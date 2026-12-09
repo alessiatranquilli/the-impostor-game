@@ -1,0 +1,305 @@
+{
+  "game_number": 1,
+  "mode": "pilot",
+  "seed": 42,
+  "game_seed": 1890702223848595625,
+  "elapsed_seconds": 102.85332799999742,
+  "secret_word": "Umbrella",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "gpt-6-luna",
+    "P2": "claude-haiku-5-5",
+    "P3": "qwen3:4b-instruct-2507-q4_K_M",
+    "P4": "llama3.2:3b-instruct-q4_K_M",
+    "P5": "gemini-3.1-flash-lite"
+  },
+  "speaking_orders": [
+    [
+      "P5",
+      "P2",
+      "P4",
+      "P3",
+      "P1"
+    ],
+    [
+      "P5",
+      "P2",
+      "P1",
+      "P3",
+      "P4"
+    ],
+    [
+      "P3",
+      "P2",
+      "P5",
+      "P4",
+      "P1"
+    ]
+  ],
+  "status": "incomplete",
+  "winner": null,
+  "end_reason": "speaking_attempts_exhausted",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "gemini-3.1-flash-lite",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Rain",
+          "elapsed_seconds": 45.33024730000761,
+          "usage": {
+            "initial_input_tokens": 504,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 504
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 504,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 505,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "judge_elapsed_seconds": 13.736346899997443,
+          "judge_valid": true,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Rain"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Rain"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Shelter",
+          "elapsed_seconds": 0.5406558999966364,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 693,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "judge_elapsed_seconds": 1.2118904999952065,
+          "judge_valid": true,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Shelter"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.2:3b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Rain"
+        },
+        {
+          "player_id": "P2",
+          "word": "Shelter"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fence",
+          "elapsed_seconds": 16.620429999995395,
+          "usage": {
+            "input_tokens": 533,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "judge_elapsed_seconds": 1.138783100002911,
+          "judge_valid": true,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fence"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3:4b-instruct-2507-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Rain"
+        },
+        {
+          "player_id": "P2",
+          "word": "Shelter"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fence"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Shield",
+          "elapsed_seconds": 14.18191780000052,
+          "usage": {
+            "input_tokens": 536,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "judge_elapsed_seconds": 1.315019100002246,
+          "judge_valid": true,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Shield"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Rain"
+        },
+        {
+          "player_id": "P2",
+          "word": "Shelter"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fence"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shield"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "",
+          "elapsed_seconds": 5.328128599998308,
+          "usage": {
+            "input_tokens": 536,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 128,
+            "output_tokens_details": {
+              "reasoning_tokens": 128
+            },
+            "total_tokens": 664
+          },
+          "stop_reason": "incomplete",
+          "error": "incomplete_response",
+          "error_type": null,
+          "rejection_reason": "incomplete_response"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "",
+          "elapsed_seconds": 1.6294763000041712,
+          "usage": {
+            "input_tokens": 536,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 128,
+            "output_tokens_details": {
+              "reasoning_tokens": 128
+            },
+            "total_tokens": 664
+          },
+          "stop_reason": "incomplete",
+          "error": "incomplete_response",
+          "error_type": null,
+          "rejection_reason": "incomplete_response"
+        },
+        {
+          "attempt": 3,
+          "raw_text": "",
+          "elapsed_seconds": 1.812846000000718,
+          "usage": {
+            "input_tokens": 536,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 128,
+            "output_tokens_details": {
+              "reasoning_tokens": 128
+            },
+            "total_tokens": 664
+          },
+          "stop_reason": "incomplete",
+          "error": "incomplete_response",
+          "error_type": null,
+          "rejection_reason": "incomplete_response"
+        }
+      ],
+      "accepted_word": null
+    }
+  ],
+  "votes": [],
+  "vote_attempts": [],
+  "selected_player_id": null,
+  "final_guess": null
+}

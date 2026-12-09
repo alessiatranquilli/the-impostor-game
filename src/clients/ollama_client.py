@@ -10,13 +10,20 @@ class OllamaClient:
         self.options = {"temperature": temperature} if temperature is not None else None
 
     def generate(
-            self, messages:list[dict[str,str]], *, output_model: type[BaseModel] | None = None
+        self, messages: list[dict[str, str]], *, output_model: type[BaseModel] | None = None
     ):
+        if output_model is None:
+            return chat(
+                model=self.model,
+                messages=messages,
+                think=self.think,
+                options=self.options,
+            )
 
         return chat(
             model=self.model,
             messages=messages,
-            format=output_model.model_json_schema() if output_model is not None else None,
+            format=output_model.model_json_schema(),
             think=self.think,
             options=self.options,
         )

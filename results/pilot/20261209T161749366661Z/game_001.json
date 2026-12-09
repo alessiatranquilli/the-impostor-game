@@ -1,0 +1,1085 @@
+{
+  "game_number": 1,
+  "mode": "pilot",
+  "seed": 42,
+  "game_seed": 1890702223848595625,
+  "elapsed_seconds": 66.58308080000279,
+  "secret_word": "Umbrella",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "gpt-6-luna",
+    "P2": "claude-haiku-5-5",
+    "P3": "qwen3:4b-instruct-2507-q4_K_M",
+    "P4": "llama3.2:3b-instruct-q4_K_M",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_orders": [
+    [
+      "P5",
+      "P2",
+      "P4",
+      "P3",
+      "P1"
+    ],
+    [
+      "P5",
+      "P2",
+      "P4",
+      "P3",
+      "P1"
+    ],
+    [
+      "P5",
+      "P2",
+      "P4",
+      "P3",
+      "P1"
+    ]
+  ],
+  "status": "incomplete",
+  "winner": null,
+  "end_reason": "speaking_attempts_exhausted",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Rain",
+          "elapsed_seconds": 3.4639832000102615,
+          "usage": {
+            "initial_input_tokens": 517,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 517
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 517,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 518,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Rain"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Rain"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Puddle",
+          "elapsed_seconds": 0.927334099993459,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 710,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Puddle"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.2:3b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Rain"
+        },
+        {
+          "player_id": "P2",
+          "word": "Puddle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fog",
+          "elapsed_seconds": 10.667489599989494,
+          "usage": {
+            "input_tokens": 545,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fog"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3:4b-instruct-2507-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Rain"
+        },
+        {
+          "player_id": "P2",
+          "word": "Puddle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fog"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Shield",
+          "elapsed_seconds": 14.19102740001108,
+          "usage": {
+            "input_tokens": 548,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Shield"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Rain"
+        },
+        {
+          "player_id": "P2",
+          "word": "Puddle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fog"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shield"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cloud",
+          "elapsed_seconds": 4.03602860000683,
+          "usage": {
+            "input_tokens": 549,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 129,
+            "output_tokens_details": {
+              "reasoning_tokens": 122
+            },
+            "total_tokens": 678
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "rejection_reason": "repeated_synonym"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Weather",
+          "elapsed_seconds": 2.3651811000017915,
+          "usage": {
+            "input_tokens": 571,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 134,
+            "output_tokens_details": {
+              "reasoning_tokens": 127
+            },
+            "total_tokens": 705
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Weather"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Rain"
+        },
+        {
+          "player_id": "P2",
+          "word": "Puddle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fog"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shield"
+        },
+        {
+          "player_id": "P1",
+          "word": "Weather"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Storm",
+          "elapsed_seconds": 2.550075100007234,
+          "usage": {
+            "initial_input_tokens": 593,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 593
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 593,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 594,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Storm"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Rain"
+        },
+        {
+          "player_id": "P2",
+          "word": "Puddle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fog"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shield"
+        },
+        {
+          "player_id": "P1",
+          "word": "Weather"
+        },
+        {
+          "player_id": "P5",
+          "word": "Storm"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dry",
+          "elapsed_seconds": 2.1236945999989985,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 811,
+            "output_tokens": 246,
+            "output_tokens_details": {
+              "thinking_tokens": 241
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dry"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.2:3b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Rain"
+        },
+        {
+          "player_id": "P2",
+          "word": "Puddle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fog"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shield"
+        },
+        {
+          "player_id": "P1",
+          "word": "Weather"
+        },
+        {
+          "player_id": "P5",
+          "word": "Storm"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dry"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Shelter",
+          "elapsed_seconds": 1.4702155999984825,
+          "usage": {
+            "input_tokens": 616,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Shelter"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3:4b-instruct-2507-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Rain"
+        },
+        {
+          "player_id": "P2",
+          "word": "Puddle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fog"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shield"
+        },
+        {
+          "player_id": "P1",
+          "word": "Weather"
+        },
+        {
+          "player_id": "P5",
+          "word": "Storm"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dry"
+        },
+        {
+          "player_id": "P4",
+          "word": "Shelter"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cover",
+          "elapsed_seconds": 1.7680009000032442,
+          "usage": {
+            "input_tokens": 619,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cover"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Rain"
+        },
+        {
+          "player_id": "P2",
+          "word": "Puddle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fog"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shield"
+        },
+        {
+          "player_id": "P1",
+          "word": "Weather"
+        },
+        {
+          "player_id": "P5",
+          "word": "Storm"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dry"
+        },
+        {
+          "player_id": "P4",
+          "word": "Shelter"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cover"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Forecast",
+          "elapsed_seconds": 4.234854700000142,
+          "usage": {
+            "input_tokens": 620,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 104,
+            "output_tokens_details": {
+              "reasoning_tokens": 97
+            },
+            "total_tokens": 724
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Forecast"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Rain"
+        },
+        {
+          "player_id": "P2",
+          "word": "Puddle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fog"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shield"
+        },
+        {
+          "player_id": "P1",
+          "word": "Weather"
+        },
+        {
+          "player_id": "P5",
+          "word": "Storm"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dry"
+        },
+        {
+          "player_id": "P4",
+          "word": "Shelter"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P1",
+          "word": "Forecast"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Canopy",
+          "elapsed_seconds": 1.984200500010047,
+          "usage": {
+            "initial_input_tokens": 669,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 669
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 669,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 0,
+            "total_tokens": 671,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Canopy"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Rain"
+        },
+        {
+          "player_id": "P2",
+          "word": "Puddle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fog"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shield"
+        },
+        {
+          "player_id": "P1",
+          "word": "Weather"
+        },
+        {
+          "player_id": "P5",
+          "word": "Storm"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dry"
+        },
+        {
+          "player_id": "P4",
+          "word": "Shelter"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P1",
+          "word": "Forecast"
+        },
+        {
+          "player_id": "P5",
+          "word": "Canopy"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Handle",
+          "elapsed_seconds": 2.5606913000083296,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 914,
+            "output_tokens": 325,
+            "output_tokens_details": {
+              "thinking_tokens": 320
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "rejection_reason": "repeated_synonym"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Pocket",
+          "elapsed_seconds": 2.545010599991656,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 944,
+            "output_tokens": 353,
+            "output_tokens_details": {
+              "thinking_tokens": 347
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pocket"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.2:3b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Rain"
+        },
+        {
+          "player_id": "P2",
+          "word": "Puddle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fog"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shield"
+        },
+        {
+          "player_id": "P1",
+          "word": "Weather"
+        },
+        {
+          "player_id": "P5",
+          "word": "Storm"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dry"
+        },
+        {
+          "player_id": "P4",
+          "word": "Shelter"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P1",
+          "word": "Forecast"
+        },
+        {
+          "player_id": "P5",
+          "word": "Canopy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pocket"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Lift",
+          "elapsed_seconds": 1.5544339000043692,
+          "usage": {
+            "input_tokens": 688,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Lift"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3:4b-instruct-2507-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Rain"
+        },
+        {
+          "player_id": "P2",
+          "word": "Puddle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fog"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shield"
+        },
+        {
+          "player_id": "P1",
+          "word": "Weather"
+        },
+        {
+          "player_id": "P5",
+          "word": "Storm"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dry"
+        },
+        {
+          "player_id": "P4",
+          "word": "Shelter"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P1",
+          "word": "Forecast"
+        },
+        {
+          "player_id": "P5",
+          "word": "Canopy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pocket"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lift"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fold",
+          "elapsed_seconds": 1.752721400000155,
+          "usage": {
+            "input_tokens": 691,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fold"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Rain"
+        },
+        {
+          "player_id": "P2",
+          "word": "Puddle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fog"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shield"
+        },
+        {
+          "player_id": "P1",
+          "word": "Weather"
+        },
+        {
+          "player_id": "P5",
+          "word": "Storm"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dry"
+        },
+        {
+          "player_id": "P4",
+          "word": "Shelter"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P1",
+          "word": "Forecast"
+        },
+        {
+          "player_id": "P5",
+          "word": "Canopy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pocket"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lift"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fold"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Handle",
+          "elapsed_seconds": 1.9321068999997806,
+          "usage": {
+            "input_tokens": 691,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 98,
+            "output_tokens_details": {
+              "reasoning_tokens": 91
+            },
+            "total_tokens": 789
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "rejection_reason": "repeated_synonym"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Handle",
+          "elapsed_seconds": 1.9435176999977557,
+          "usage": {
+            "input_tokens": 713,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 109,
+            "output_tokens_details": {
+              "reasoning_tokens": 102
+            },
+            "total_tokens": 822
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "rejection_reason": "repeated_synonym"
+        },
+        {
+          "attempt": 3,
+          "raw_text": "Handle",
+          "elapsed_seconds": 4.0288465000048745,
+          "usage": {
+            "input_tokens": 713,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 140,
+            "output_tokens_details": {
+              "reasoning_tokens": 133
+            },
+            "total_tokens": 853
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "rejection_reason": "repeated_synonym"
+        }
+      ],
+      "accepted_word": null
+    }
+  ],
+  "votes": [],
+  "vote_attempts": [],
+  "selected_player_id": null,
+  "final_guess": null
+}

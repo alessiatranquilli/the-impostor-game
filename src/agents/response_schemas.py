@@ -2,13 +2,9 @@
 
 from enum import StrEnum
 
-from pydantic import BaseModel, ConfigDict, create_model, StrictBool
+from pydantic import BaseModel, ConfigDict, create_model
 
 from ..game.state import PlayerId
-
-class JudgeVerdict(BaseModel):
-    model_config = ConfigDict(extra="forbid")
-    valid: StrictBool
 
 def make_vote_format(eligible_player_ids: list[PlayerId]) -> type[BaseModel]:
     """Build a single-vote response model for the current voter."""

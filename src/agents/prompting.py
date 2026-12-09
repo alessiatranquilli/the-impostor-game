@@ -22,6 +22,17 @@ TURN_PROMPTS = {
     Turn.WORD_GUESSING: "final_guess_prompt.txt",
 }
 
+SPEAKING_FEEDBACK = {
+    "invalid_format": "Your previous response did not follow the required word format.",
+    "invalid_compound": "Your previous response is not a listed compound in that spelling.",
+    "secret_word": "Your previous word is the secret word.",
+    "secret_word_inflection": "Your previous word is an inflected form of the secret word.",
+    "secret_word_synonym": "Your previous word is a direct synonym of the secret word.",
+    "repeated_word": "Your previous word has already been used in this game.",
+    "repeated_lemma": "Your previous word is an inflected form of a word already used in this game.",
+    "repeated_synonym": "Your previous word is a direct synonym of a word already used in this game.",
+}
+
 
 def build_messages(
     turn: Turn,
@@ -54,20 +65,17 @@ def build_messages(
     ]
 
 
-def build_judge_messages(
-    secret_word: str, proposed_word: str
+def add_speaking_feedback(
+    messages: list[dict[str, str]], rejection: str
 ) -> list[dict[str, str]]:
-    """Build the instructions and word pair for the semantic judge."""
-    instructions = (PROMPTS_DIR / "judge_prompt.txt").read_text(
-        encoding="utf-8"
-    ).strip()
-    word_pair = {
-        "secret_word": secret_word,
-        "proposed_word": proposed_word,
-    }
-
+    """Append a rejection reason to the original speaking request."""
+    feedback = SPEAKING_FEEDBACK[rejection]
+    original = messages[-1]
     return [
-        {"role": "system", "content": instructions},
-        {"role": "user", "content": json.dumps(word_pair, ensure_ascii=False)},
+        *messages[:-1],
+        {
+            "role": original["role"],
+            "content": f"{original['content']}\n\n{feedback} Reply with a different word.",
+        },
     ]
 

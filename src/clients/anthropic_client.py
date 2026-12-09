@@ -3,7 +3,7 @@
 from anthropic import Anthropic
 from pydantic import BaseModel
 
-MAX_TOKENS = 128
+MAX_TOKENS = 1024
 
 
 class AnthropicClient:
