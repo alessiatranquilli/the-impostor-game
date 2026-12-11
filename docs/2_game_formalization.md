@@ -75,8 +75,8 @@ Let:
 - \(a_i^t\) denote the word selected by player \(i\) during round \(t\).
 - \(A_i(h)\) denote the set of admissible words available to player \(i\), given the current game history \(h\).
 - \(V_{\mathrm{EN}}\) denote the English vocabulary.
-- \(F(W)\) denote the set of words forbidden to non-impostors because they are identical to, direct morphological variations of, or direct synonyms of the secret word.
-- \(H(h)\) denote the set of words already pronounced before the current turn.
+- \(F(W)\) denote the set containing the secret word, its inflected forms, directly related derivatives and direct synonyms.
+- \(H(h)\) denote the set containing the words already spoken and their inflected forms, directly related derivatives and direct synonyms.
 
 The admissible action set depends on the player's role.
 
@@ -102,8 +102,8 @@ a_i^t \in A_i(h)
 The following constraints apply:
 
 - All selected words must be in English.
-- Words already pronounced by any player cannot be repeated.
-- Non-impostors cannot select the secret word, its direct morphological variations or its direct synonyms.
+- Players cannot repeat words already spoken or use their inflected forms, directly related derivatives or direct synonyms.
+- Non-impostors cannot select the secret word or use its inflected forms, directly related derivatives or direct synonyms.
 - Other semantically associated words are allowed for non-impostors.
 - The impostor is not subject to the restrictions concerning the secret word, since they do not know its identity.
 - Compounds with a single entry in the English reference dictionary count as one word, including compounds written with spaces or hyphens. See the [game rules](1.game_rules.md#gameplay).
@@ -137,7 +137,7 @@ votes_j^{(1)} =
 
 If exactly one player belongs to \(C^{(1)}\), that player is selected as the suspected impostor.
 
-If multiple players receive the same highest number of votes, a second voting round takes place.
+If multiple players receive the same highest number of votes, the full first-round ballot is revealed to all players before the second voting round.
 
 During the second voting round, players can only vote for candidates in \(C^{(1)}\), excluding themselves:
 
@@ -174,10 +174,10 @@ The final guess must be an English word:
 G_I \in V_{\mathrm{EN}}
 \]
 
-The guess is successful if:
+Let \(A(W)\) contain the normalised secret word and any form that shares one of its noun lemmas and preserves its internal spacing and hyphenation. The guess is successful if its normalised form belongs to this set:
 
 \[
-G_I = W
+\operatorname{norm}(G_I) \in A(W)
 \]
 
 Otherwise, the guess is unsuccessful.

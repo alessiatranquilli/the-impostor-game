@@ -13,7 +13,7 @@ class GameResult:
     secret_word: str
     impostor_id: PlayerId
     players: dict[PlayerId, Model]
-    speaking_orders: list[list[PlayerId]]
+    speaking_order: list[PlayerId]
 
     status: str
     winner: str | None
@@ -24,3 +24,4 @@ class GameResult:
     vote_attempts: list[dict[str, object]] = field(default_factory=list)
     selected_player_id: PlayerId | None = None
     final_guess: dict[str, object] | None = None
+    post_game_guess: dict[str, object] | None = None

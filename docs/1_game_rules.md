@@ -38,10 +38,10 @@ All players are aware of the words spoken by every participant throughout the ga
 The game consists of three rounds.
 During each round, every player must say exactly one word. The following rules apply:
 * The spoken word must be different from the secret word.
-* Words directly derived from or related to the secret word are forbidden. This includes morphological variations and direct synonyms.
+* Non-impostors may not use inflected forms, directly related derivatives or direct synonyms of the secret word.
 * Other semantically associated words are allowed.
 * English compounds listed as a single entry in the reference dictionary are allowed, including compounds written with spaces or hyphens. A listed compound such as `ice cream` counts as one word for the turn.
-* Words already spoken by any player cannot be repeated. This restriction applies throughout the entire game, including across different rounds. 
+* Players may not repeat a word already spoken by any player or use its inflected forms, directly related derivatives or direct synonyms. This restriction applies across rounds.
 * All words must be in English.
 
 The speaking order is randomized at the beginning of each round.
@@ -65,7 +65,7 @@ The following rules apply:
 The player receiving the highest number of votes is selected as the suspected impostor. If multiple players receive the same highest number of votes, the voting procedure is repeated.
 
 ### (Optional) Second Voting Round
-If the voting procedure is repeated, players vote again selecting one of the players who had the highest number of votes. If the result remains tied, the impostor wins automatically.
+If the voting procedure is repeated, all players see who voted for whom in the completed first voting round. They then vote again for one of the players who had the highest number of votes, excluding themselves. The new votes remain hidden until everyone has voted. If the result remains tied, the impostor wins automatically.
 
 ## 6. Winning Conditions
 
@@ -79,7 +79,7 @@ If the impostor receives the highest number of votes, they are given one final o
 
 The impostor:
 * Has only one attempt
-* Must provide the exact secret word
+* Must provide the secret word or its singular or plural form
 * Cannot receive additional hints or suggestions
 * Can only rely on the words spoken by other players during the previous rounds
 

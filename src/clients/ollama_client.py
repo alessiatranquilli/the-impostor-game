@@ -3,11 +3,15 @@
 from ollama import chat
 from pydantic import BaseModel
 
+MAX_TOKENS = 1024
+
 class OllamaClient:
     def __init__(self, model: str, *, think: bool | None = None, temperature: float | None = None):
         self.model = model
         self.think = think
-        self.options = {"temperature": temperature} if temperature is not None else None
+        self.options: dict[str, int | float] = {"num_predict": MAX_TOKENS}
+        if temperature is not None:
+            self.options["temperature"] = temperature
 
     def generate(
         self, messages: list[dict[str, str]], *, output_model: type[BaseModel] | None = None

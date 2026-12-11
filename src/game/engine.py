@@ -10,7 +10,7 @@ from ..agents.prompting import SPEAKING_FEEDBACK, Turn, add_speaking_feedback, b
 from ..agents.response_schemas import make_vote_format
 from .result import GameResult
 from .state import GameState, PlayerId, PublicWord
-from .validation import validate_word
+from .validation import clean_spoken_word, is_correct_guess, validate_word
 from .voting import count_votes, create_vote_list, leading_candidates
 
 
@@ -35,20 +35,19 @@ def run_game(
 
     player_ids = list(players)
     speaking_order = rng.sample(player_ids, k=len(player_ids))
-    speaking_orders = [speaking_order.copy() for _ in range(3)]
 
     result = GameResult(
         secret_word=secret_word,
         impostor_id=impostor_id,
         players={player_id: player.model for player_id, player in players.items()},
-        speaking_orders=speaking_orders,
+        speaking_order=speaking_order,
         status="incomplete",
         winner=None,
         end_reason="",
     )
 
-    for round_number, order in enumerate(speaking_orders, start=1):
-        for position, player_id in enumerate(order, start=1):
+    for round_number in range(1, 4):
+        for position, player_id in enumerate(speaking_order, start=1):
             player = players[player_id]
             turn: dict[str, object] = {
                 "player_id": player_id,
@@ -73,12 +72,14 @@ def run_game(
             result.selected_player_id = candidates[0]
             break
 
-    if result.selected_player_id is None:
-        return _complete_game(result, "impostor", "tied_runoff")
-    if result.selected_player_id != impostor_id:
-        return _complete_game(result, "impostor", "impostor_not_identified")
+    impostor = players[impostor_id]
+    if result.selected_player_id == impostor_id:
+        return _play_final_guess(state, result, impostor)
 
-    return _play_final_guess(state, result, players[impostor_id])
+    reason = "tied_runoff" if result.selected_player_id is None else "impostor_not_identified"
+    _complete_game(result, "impostor", reason)
+    result.post_game_guess = _request_guess(state, impostor, Turn.POST_GAME_GUESS)
+    return result
 
 
 def _play_speaking_turn(
@@ -109,7 +110,6 @@ def _play_speaking_turn(
         logger.info(
             "%s | %s in %.1fs", label, reply.error or "response received", reply.elapsed_seconds
         )
-        word = reply.raw_text.strip()
         attempt = {"attempt": attempt_number, **asdict(reply), "matched_word": None}
         attempts.append(attempt)
 
@@ -125,7 +125,7 @@ def _play_speaking_turn(
         matched_word = None
         if reason is None:
             rejection = validate_word(
-                word, state.secret_word, state.public_history, is_impostor=is_impostor
+                reply.raw_text, state.secret_word, state.public_history, is_impostor=is_impostor
             )
             if rejection is not None:
                 reason = rejection.reason
@@ -134,16 +134,17 @@ def _play_speaking_turn(
         attempt["rejection_reason"] = reason
         attempt["matched_word"] = matched_word
         if reason is None:
+            word = clean_spoken_word(reply.raw_text)
             state.public_history.append(PublicWord(player_id=player_id, word=word))
             turn["accepted_word"] = word
             return None
         match_details = f" | matched word: {matched_word!r}" if matched_word is not None else ""
         logger.info(
             "%s | attempt %d rejected (%s) | proposal: %r%s",
-            label, attempt_number, reason, word, match_details,
+            label, attempt_number, reason, reply.raw_text, match_details,
         )
         if reason in SPEAKING_FEEDBACK:
-            messages = add_speaking_feedback(original_messages, reason)
+            messages = add_speaking_feedback(original_messages, reason, reply.raw_text)
 
     return "speaking_attempts_exhausted"
 
@@ -155,12 +156,16 @@ def _collect_votes(
     voting_round: int,
     candidates: list[PlayerId] | None,
 ) -> str | None:
+    first_round_votes = result.votes[0] if voting_round == 2 else None
     round_votes: dict[PlayerId, PlayerId] = {}
     result.votes.append(round_votes)
     for voter, player in players.items():
         eligible = create_vote_list(voter, candidates)
         messages = build_messages(
-            Turn.VOTING, state.create_player_view(voter), eligible_player_ids=eligible
+            Turn.VOTING,
+            state.create_player_view(voter),
+            eligible_player_ids=eligible,
+            first_round_votes=first_round_votes,
         )
         vote_format = make_vote_format(eligible)
         label = f"Vote {voting_round} | {voter} ({player.model})"
@@ -190,29 +195,33 @@ def _collect_votes(
     return None
 
 
-def _play_final_guess(
-    state: GameState, result: GameResult, player: Player
-) -> GameResult:
+def _request_guess(state: GameState, player: Player, turn: Turn) -> dict[str, object]:
     view = state.create_player_view(state.impostor_id)
     view["public_history"] = [
         {"player_id": entry.player_id, "word": entry.word}
         for entry in state.public_history
         if entry.player_id != state.impostor_id
     ]
-    messages = build_messages(Turn.WORD_GUESSING, view)
-    label = f"Final guess | {state.impostor_id} ({player.model})"
+    messages = build_messages(turn, view)
+    phase = "Final guess" if turn == Turn.WORD_GUESSING else "Post-game guess"
+    label = f"{phase} | {state.impostor_id} ({player.model})"
     logger.info("%s | request started", label)
     reply = request_player(player.client, player.model, messages)
     logger.info("%s | %s in %.1fs", label, reply.error or "response received", reply.elapsed_seconds)
-    guess = reply.raw_text.strip()
-    result.final_guess = {"word": guess, "correct": None, **asdict(reply)}
-    if reply.error is not None:
+    guess = clean_spoken_word(reply.raw_text)
+    correct = is_correct_guess(guess, state.secret_word) if reply.error is None else None
+    return {"word": guess, "correct": correct, **asdict(reply)}
+
+
+def _play_final_guess(
+    state: GameState, result: GameResult, player: Player
+) -> GameResult:
+    result.final_guess = _request_guess(state, player, Turn.WORD_GUESSING)
+    if result.final_guess["error"] is not None:
         result.end_reason = "final_guess_error"
         return result
 
-    correct = guess.casefold() == state.secret_word.strip().casefold()
-    result.final_guess["correct"] = correct
-    if correct:
+    if result.final_guess["correct"]:
         return _complete_game(result, "impostor", "correct_guess")
     return _complete_game(result, "non-impostors", "incorrect_guess")
 

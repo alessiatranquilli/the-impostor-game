@@ -39,13 +39,17 @@ class ScriptedClient:
         self.requests = []
 
     def generate(self, messages, *, output_model=None):
-        _, state, instructions = messages[1]["content"].split("\n", 2)
+        _, _, state_and_instructions = messages[1]["content"].partition("Current game state:\n")
+        state, _, instructions = state_and_instructions.partition("\n\n")
         view = json.loads(state)
         if output_model is not None:
             phase = "voting"
             text = json.dumps({"vote": next(self.votes)})
         elif "You have been identified" in instructions:
             phase = "guess"
+            text = self.guess
+        elif "The game has ended." in instructions:
+            phase = "post_game_guess"
             text = self.guess
         else:
             phase = "speaking"
@@ -70,7 +74,8 @@ class ScriptedClient:
 
 
 def scripted_game(
-    first_votes, *, runoff=None, guess="ice cream", speaking_overrides=None, seed=42
+    first_votes, *, runoff=None, guess="ice cream", speaking_overrides=None, seed=42,
+    secret_word="ice cream",
 ):
     players = {}
     speaking_overrides = speaking_overrides or {}
@@ -80,7 +85,7 @@ def scripted_game(
             votes.append(runoff[index])
         client = ScriptedClient(model, speaking_overrides.get(player_id, WORDS[index]), votes, guess)
         players[player_id] = Player(model=model, client=client)
-    result = run_game(players, "ice cream", PlayerId.P1, Random(seed))
+    result = run_game(players, secret_word, PlayerId.P1, Random(seed))
     return result, players
 
 
@@ -90,14 +95,17 @@ class RunGameTests(unittest.TestCase):
         result, _ = scripted_game(IDENTIFY_IMPOSTOR)
 
         self.assertEqual(result.status, "completed")
-        self.assertEqual(result.speaking_orders, [order, order, order])
+        self.assertEqual(result.speaking_order, order)
+        saved = json.loads(json.dumps(asdict(result)))
+        self.assertEqual(saved["speaking_order"], [player_id.value for player_id in order])
+        self.assertNotIn("speaking_orders", saved)
         for round_number in range(1, 4):
             turns = [turn for turn in result.turns if turn["round"] == round_number]
             self.assertEqual([turn["player_id"] for turn in turns], order)
             self.assertEqual([turn["speaking_position"] for turn in turns], list(range(1, 6)))
 
         another_game, _ = scripted_game(IDENTIFY_IMPOSTOR, seed=43)
-        self.assertNotEqual(another_game.speaking_orders[0], order)
+        self.assertNotEqual(another_game.speaking_order, order)
 
     def test_progress_reports_requests_and_durations_without_revealing_the_secret(self):
         with self.assertLogs("src.game.engine", level="INFO") as progress:
@@ -134,6 +142,26 @@ class RunGameTests(unittest.TestCase):
         ))
         self.assertNotIn("matched word:", players[PlayerId.P2].client.requests[1])
 
+    def test_derivation_rejection_is_logged_and_explained_on_retry(self):
+        result, players = scripted_game(
+            MISS_IMPOSTOR,
+            speaking_overrides={
+                PlayerId.P1: ("flexible", *WORDS[0][1:]),
+                PlayerId.P2: ("flexibility", *WORDS[1]),
+            },
+        )
+
+        self.assertEqual(result.status, "completed")
+        turn = next(turn for turn in result.turns if turn["player_id"] == PlayerId.P2)
+        attempt = turn["attempts"][0]
+        self.assertEqual(attempt["rejection_reason"], "repeated_derivation")
+        self.assertEqual(attempt["matched_word"], "flexible")
+        self.assertEqual(turn["accepted_word"], WORDS[1][0])
+        self.assertIn(
+            'You proposed "flexibility". This word is directly related by derivation',
+            players[PlayerId.P2].client.requests[1],
+        )
+
     def test_speaking_retry_keeps_view_and_only_accepted_words_enter_history(self):
         result, players = scripted_game(
             MISS_IMPOSTOR,
@@ -154,18 +182,38 @@ class RunGameTests(unittest.TestCase):
         views = [view for phase, view in players[PlayerId.P2].client.calls if phase == "speaking"]
         self.assertEqual(views[:3], [views[0]] * 3)
         first, second, third = players[PlayerId.P2].client.requests[:3]
-        self.assertTrue(second.startswith(first))
+        self.assertTrue(second.endswith(first))
+        self.assertTrue(second.startswith('You proposed "ice cream".'))
         self.assertIn("is the secret word", second)
-        self.assertTrue(third.startswith(first))
+        self.assertTrue(third.endswith(first))
+        self.assertTrue(third.startswith('You proposed "stones".'))
         self.assertIn("inflected form of a word already used", third)
-        self.assertNotIn("is the secret word", third.removeprefix(first))
+        self.assertNotIn("is the secret word", third.removesuffix(first))
+        self.assertTrue(third.endswith("Output only that word or compound."))
         self.assertTrue(all("secret_word" not in view for _, view in players[PlayerId.P1].client.calls))
         logged_models = json.loads(json.dumps(asdict(result)))["players"]
         self.assertEqual(logged_models, {player_id.value: model.value for player_id, model in PLAYER_MODELS.items()})
 
+    def test_impostor_receives_only_history_feedback_for_repeating_the_secret(self):
+        result, players = scripted_game(
+            MISS_IMPOSTOR,
+            speaking_overrides={PlayerId.P1: ("ice cream", "ice cream", "elm", "fir")},
+        )
+
+        self.assertEqual(result.status, "completed")
+        impostor_turns = [turn for turn in result.turns if turn["player_id"] == PlayerId.P1]
+        self.assertEqual(impostor_turns[0]["accepted_word"], "ice cream")
+        self.assertEqual(impostor_turns[1]["attempts"][0]["rejection_reason"], "repeated_word")
+        _, initial, retry = players[PlayerId.P1].client.requests[:3]
+        self.assertTrue(retry.endswith(initial))
+        feedback = retry.removesuffix(initial)
+        self.assertIn('You proposed "ice cream".', feedback)
+        self.assertIn("has already been used", feedback)
+        self.assertNotIn("secret word", feedback)
+
     def test_three_invalid_words_end_the_game(self):
         result, players = scripted_game(
-            MISS_IMPOSTOR, speaking_overrides={PlayerId.P1: ("", "word123", "word.")}
+            MISS_IMPOSTOR, speaking_overrides={PlayerId.P1: ("", "word123", "wo.rd")}
         )
         self.assertEqual(result.status, "incomplete")
         self.assertEqual(result.end_reason, "speaking_attempts_exhausted")
@@ -177,7 +225,7 @@ class RunGameTests(unittest.TestCase):
         with patch("src.game.engine.sleep") as wait:
             result, players = scripted_game(
                 MISS_IMPOSTOR,
-                speaking_overrides={PlayerId.P1: (TimeoutError(), "invalid.", *WORDS[0])},
+                speaking_overrides={PlayerId.P1: (TimeoutError(), "inva!lid", *WORDS[0])},
             )
 
         self.assertEqual(result.status, "completed")
@@ -188,7 +236,7 @@ class RunGameTests(unittest.TestCase):
         )
         self.assertTrue(turn["attempts"][0]["retryable"])
         self.assertEqual(turn["attempts"][0]["error_type"], "TimeoutError")
-        self.assertEqual(turn["attempts"][1]["raw_text"], "invalid.")
+        self.assertEqual(turn["attempts"][1]["raw_text"], "inva!lid")
         views = [view for phase, view in players[PlayerId.P1].client.calls if phase == "speaking"]
         self.assertEqual(views[:3], [views[0]] * 3)
         first, second, third = players[PlayerId.P1].client.requests[:3]
@@ -222,7 +270,7 @@ class RunGameTests(unittest.TestCase):
         self.assertEqual(len(result.turns[-1]["attempts"]), 3)
         self.assertEqual(wait.call_args_list, [call(1), call(2)])
 
-    def test_runoff_uses_tied_candidates_and_keeps_each_vote_private(self):
+    def test_runoff_reveals_only_completed_first_round_votes_and_uses_tied_candidates(self):
         result, players = scripted_game(
             ["P2", "P1", "P1", "P2", "P3"], runoff=["P2", "P1", "P2", "P2", "P2"]
         )
@@ -231,7 +279,9 @@ class RunGameTests(unittest.TestCase):
         self.assertEqual(result.end_reason, "impostor_not_identified")
         for player_id, player in players.items():
             first, second = [view for phase, view in player.client.calls if phase == "voting"]
-            self.assertEqual(set(first), set(second))
+            self.assertEqual(set(second) - set(first), {"first_round_votes"})
+            self.assertNotIn("first_round_votes", first)
+            self.assertEqual(second["first_round_votes"], result.votes[0])
             self.assertEqual(first["public_history"], second["public_history"])
             self.assertEqual(
                 second["eligible_player_ids"], [v for v in ("P1", "P2") if v != player_id]
@@ -242,19 +292,49 @@ class RunGameTests(unittest.TestCase):
         result, _ = scripted_game(ALL_TIED, runoff=ALL_TIED)
         self.assertEqual((result.winner, result.end_reason), ("impostor", "tied_runoff"))
         self.assertIsNone(result.final_guess)
+        self.assertTrue(result.post_game_guess["correct"])
+
+    def test_post_game_guess_uses_only_other_players_words_and_never_changes_the_outcome(self):
+        for guess, error in (("desk", None), (TimeoutError(), "request_error")):
+            with self.subTest(guess=guess):
+                result, players = scripted_game(MISS_IMPOSTOR, guess=guess)
+                self.assertEqual(
+                    (result.status, result.winner, result.end_reason),
+                    ("completed", "impostor", "impostor_not_identified"),
+                )
+                self.assertIsNone(result.final_guess)
+                self.assertEqual(result.post_game_guess["error"], error)
+                self.assertIs(result.post_game_guess["correct"], None if error else False)
+                views = [
+                    view for phase, view in players[PlayerId.P1].client.calls
+                    if phase == "post_game_guess"
+                ]
+                self.assertEqual(len(views), 1)
+                self.assertEqual(set(views[0]), {"role", "player_id", "public_history"})
+                self.assertEqual(len(views[0]["public_history"]), 12)
+                self.assertTrue(all(entry["player_id"] != "P1" for entry in views[0]["public_history"]))
 
     def test_invalid_vote_has_no_retry_and_leaves_the_game_incomplete(self):
         result, players = scripted_game(["P1", *IDENTIFY_IMPOSTOR[1:]])
         self.assertEqual((result.status, result.end_reason), ("incomplete", "invalid_vote"))
         self.assertIsNone(result.winner)
+        self.assertIsNone(result.post_game_guess)
         self.assertEqual([phase for phase, _ in players[PlayerId.P1].client.calls].count("voting"), 1)
         self.assertEqual(result.vote_attempts[0]["error"], "invalid_vote")
 
-    def test_final_guess_ignores_case_and_padding_but_requires_exact_compound(self):
-        for guess, winner in (("  ICE CREAM\n", "impostor"), ("ice-cream", "non-impostors")):
+    def test_final_guess_ignores_case_and_padding_and_preserves_compound_separators(self):
+        for guess, cleaned, winner in (
+            ('  **"ICE CREAM"**!\n', "ICE CREAM", "impostor"),
+            ("ice creams", "ice creams", "impostor"),
+            ('"ice-cream".', "ice-cream", "non-impostors"),
+            ("ice-creams", "ice-creams", "non-impostors"),
+            ("[ice  cream]", "ice  cream", "non-impostors"),
+        ):
             with self.subTest(guess=guess):
                 result, players = scripted_game(IDENTIFY_IMPOSTOR, guess=guess)
                 self.assertEqual((result.status, result.winner), ("completed", winner))
+                self.assertEqual(result.final_guess["raw_text"], guess)
+                self.assertEqual(result.final_guess["word"], cleaned)
                 self.assertEqual(result.final_guess["correct"], winner == "impostor")
                 views = [view for phase, view in players[PlayerId.P1].client.calls if phase == "guess"]
                 self.assertEqual(len(views), 1)
@@ -264,8 +344,61 @@ class RunGameTests(unittest.TestCase):
                     all(entry["player_id"] != "P1" for entry in views[0]["public_history"])
                 )
 
+    def test_final_guess_accepts_noun_number_but_not_other_inflections_or_synonyms(self):
+        for secret, guess, correct in (
+            ("car", "cars", True),
+            ("geese", "goose", True),
+            ("run", "ran", False),
+            ("car", "automobile", False),
+        ):
+            with self.subTest(secret=secret, guess=guess):
+                result, _ = scripted_game(IDENTIFY_IMPOSTOR, secret_word=secret, guess=guess)
+                self.assertEqual(result.status, "completed")
+                self.assertEqual(result.final_guess["correct"], correct)
+                self.assertEqual(result.winner, "impostor" if correct else "non-impostors")
+
 
 class LexicalValidationTests(unittest.TestCase):
+    def test_direct_derivations_apply_to_history_and_to_non_impostor_secrets(self):
+        for earlier, proposal in (("flexible", "flexibility"), ("flexibility", "flexible")):
+            with self.subTest(earlier=earlier, proposal=proposal):
+                history = [PublicWord(player_id=PlayerId.P1, word=earlier)]
+                for is_impostor in (False, True):
+                    self.assertEqual(
+                        validate_word(proposal, "desk", history, is_impostor=is_impostor),
+                        WordRejection("repeated_derivation", earlier),
+                    )
+                self.assertEqual(
+                    validate_word(proposal, earlier, [], is_impostor=False),
+                    WordRejection("secret_word_derivation", earlier),
+                )
+                self.assertIsNone(validate_word(proposal, earlier, [], is_impostor=True))
+        self.assertIsNone(validate_word("stretch", "flexibility", [], is_impostor=False))
+
+    def test_speaking_keeps_original_response_and_adds_cleaned_word_to_history(self):
+        response = '  **["Canopy"]**!\n'
+        result, _ = scripted_game(
+            MISS_IMPOSTOR, speaking_overrides={PlayerId.P1: (response, *WORDS[0][1:])}
+        )
+
+        self.assertEqual(result.status, "completed")
+        first_turn, next_turn = result.turns[:2]
+        self.assertEqual(first_turn["attempts"][0]["raw_text"], response)
+        self.assertEqual(first_turn["accepted_word"], "Canopy")
+        self.assertEqual(next_turn["public_history"][0]["word"], "Canopy")
+
+    def test_outer_cleanup_preserves_internal_spelling_and_word_checks(self):
+        for proposal, expected in (
+            ("[ice-cold]!", None),
+            ("“o'clock”", None),
+            ("+-✨", WordRejection("invalid_format")),
+            ("ca!nopy", WordRejection("invalid_format")),
+            ("[ice--cold]", WordRejection("invalid_compound")),
+            ('"car".', WordRejection("secret_word", "car")),
+        ):
+            with self.subTest(proposal=proposal):
+                self.assertEqual(validate_word(proposal, "car", [], is_impostor=False), expected)
+
     def test_synonym_matching_prioritises_noun_senses(self):
         for earlier, proposal, matches in (
             ("Cover", "Handle", False),

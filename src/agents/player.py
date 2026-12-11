@@ -1,5 +1,6 @@
 """Read player responses and metrics from the provider clients."""
 
+import logging
 from dataclasses import dataclass
 from time import perf_counter
 from typing import Any, Protocol
@@ -11,6 +12,8 @@ from openai import APIConnectionError as OpenAIConnectionError
 from pydantic import BaseModel, ValidationError
 
 from .models import Model
+
+thinking_logger = logging.getLogger(f"{__name__}.thinking")
 
 class ModelClient(Protocol):
     def generate(
@@ -32,6 +35,31 @@ class PlayerReply:
     error_type: str | None = None
     http_status: int | None = None
     retryable: bool = False
+    thinking_text: str | None = None
+
+
+def get_thinking_text(model: Model, response: Any) -> str:
+    """Read the thinking text or summary exposed by the provider."""
+    if model == Model.GPT:
+        parts = [
+            item.text
+            for block in getattr(response, "output", None) or []
+            if block.type == "reasoning"
+            for item in block.summary or []
+        ]
+    elif model == Model.GEMINI:
+        parts = [
+            item.text
+            for step in getattr(response, "steps", None) or []
+            if step.type == "thought"
+            for item in step.summary or []
+            if item.type == "text"
+        ]
+    elif model == Model.CLAUDE:
+        parts = [block.thinking for block in response.content if block.type == "thinking"]
+    else:
+        parts = [getattr(response.message, "thinking", None)]
+    return "\n".join(text.strip() for text in parts if text and text.strip())
 
 
 def request_player(
@@ -82,6 +110,11 @@ def request_player(
         )
 
     elapsed = perf_counter() - started
+    thinking = get_thinking_text(model, response) or None
+    if thinking:
+        label = "Thinking" if model in (Model.LLAMA, Model.QWEN) else "Thinking summary"
+        thinking_logger.info("%s | %s\n%s", model, label, thinking)
+
     if model in (Model.LLAMA, Model.QWEN):
         return PlayerReply(
             raw_text=response.message.content or "",
@@ -89,6 +122,7 @@ def request_player(
             usage={"input_tokens": response.prompt_eval_count, "output_tokens": response.eval_count},
             stop_reason=response.done_reason,
             error="incomplete_response" if response.done_reason == "length" else None,
+            thinking_text=thinking,
         )
 
     usage = response.usage.model_dump(mode="json", exclude_none=True) if response.usage else None
@@ -99,6 +133,7 @@ def request_player(
             usage=usage,
             stop_reason=response.stop_reason,
             error="incomplete_response" if response.stop_reason == "max_tokens" else None,
+            thinking_text=thinking,
         )
 
     return PlayerReply(
@@ -107,4 +142,5 @@ def request_player(
         usage=usage,
         stop_reason=response.status,
         error="incomplete_response" if response.status not in (None, "completed") else None,
+        thinking_text=thinking,
     )

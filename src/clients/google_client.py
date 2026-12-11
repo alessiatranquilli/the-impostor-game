@@ -3,12 +3,15 @@
 from google import genai
 from pydantic import BaseModel
 
-MAX_TOKENS = 128
+MAX_TOKENS = 1024
 
 class GoogleClient:
-    def __init__(self, model: str):
+    def __init__(self, model: str, *, thinking_summary: bool = False):
         self.model = model
         self.client = genai.Client()
+        self.generation_config = {"max_output_tokens": MAX_TOKENS, "thinking_level": "low"}
+        if thinking_summary:
+            self.generation_config["thinking_summaries"] = "auto"
 
     def generate(
         self, messages: list[dict[str, str]], *, output_model: type[BaseModel] | None = None
@@ -33,7 +36,7 @@ class GoogleClient:
             model=self.model,
             input=prompt,
             system_instruction=system,
-            generation_config={"max_output_tokens": MAX_TOKENS},
+            generation_config=self.generation_config,
             **options,
         )
 

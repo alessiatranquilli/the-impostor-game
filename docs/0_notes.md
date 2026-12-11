@@ -54,11 +54,3 @@ Valutare se i diversi modelli:
 - Mostrano prestazioni e comportamenti diversi a seconda del ruolo assegnato.
 Si potrebbero confrontare le metriche comportamentali e i risultati ottenuti dai singoli modelli, verificando se emergono pattern specifici e statisticamente significativi.
 
-### RQ4 – How does access to shared gameplay history affect the behaviour of LLM agents across repeated games?
-
-Utilizzando sempre gli stessi cinque modelli e rendendo disponibile la cronologia delle partite precedenti, valutare se:
-- I modelli riconoscono comportamenti ricorrenti degli altri giocatori.
-- Modificano il proprio comportamento in base alle esperienze precedenti.
-- Emergono forme di adattamento reciproco tra i modelli.
-Si confronterebbero partite con accesso alla cronologia condivisa e partite senza memoria, analizzando l'evoluzione dei comportamenti e delle prestazioni.
-
