@@ -1,0 +1,1183 @@
+{
+  "game_number": 365,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 14409194035202840640,
+  "elapsed_seconds": 121.26454849999573,
+  "secret_word": "Passport",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "qwen3.5:9b-q4_K_M",
+    "P3": "gpt-6-luna",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "llama3.1:8b-instruct-q4_K_M"
+  },
+  "speaking_order": [
+    "P1",
+    "P2",
+    "P4",
+    "P5",
+    "P3"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Border",
+          "elapsed_seconds": 0.6877896000078181,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 795,
+            "output_tokens": 4,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Border"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Border"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Travel",
+          "elapsed_seconds": 7.513382599994657,
+          "usage": {
+            "input_tokens": 611,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Travel"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Border"
+        },
+        {
+          "player_id": "P2",
+          "word": "Travel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Stamp",
+          "elapsed_seconds": 4.277952100004768,
+          "usage": {
+            "initial_input_tokens": 621,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 621
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 621,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 314,
+            "total_tokens": 936,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating my next move as a crewmate in the word game**\n\nAs I review the current state of the game, I note my assignment as a regular crewmate (non-impostor) with the secret word \"Passport.\" Looking at the public history, P1 has offered \"Border\" and P2 has contributed \"Travel.\" My objective is to provide a single, distinct English word or compound that relates to my secret word without violating any constraints. \n\nSpecifically, I must avoid repeating or using any inflected forms, derivatives, or direct synonyms of the words already played (\"Border,\" \"Travel\"), nor can I blurt out my own secret word (\"Passport\") or its direct equivalents. \n\nScanning my mental lexicon for associations connected to passing through international checkpoints and official identification booklets, I consider options like \"Document,\" \"Visa,\" \"Customs,\" and \"Stamp.\" \"Stamp\" stands out as a strong, highly relevant, and safe association that hasn't been touched yet. It maintains plausible deniability while guiding my fellow experts closer to the theme without giving the game away to any impostors. \n\nTherefore, my chosen contribution will be:\nStamp",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Stamp"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Border"
+        },
+        {
+          "player_id": "P2",
+          "word": "Travel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stamp"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "VISA",
+          "elapsed_seconds": 6.118629700009478,
+          "usage": {
+            "input_tokens": 611,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "VISA"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Border"
+        },
+        {
+          "player_id": "P2",
+          "word": "Travel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stamp"
+        },
+        {
+          "player_id": "P5",
+          "word": "VISA"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Embassy",
+          "elapsed_seconds": 3.0213991000055103,
+          "usage": {
+            "input_tokens": 628,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 94,
+            "output_tokens_details": {
+              "reasoning_tokens": 86
+            },
+            "total_tokens": 722
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Reviewing Travel Terminology**\n\nI need to focus on clues related to \"passport\" while avoiding direct synonyms or derivatives. Words associated with travel, like \"luggage,\" might work but should be distinct enough. I should ensure there are no repeated inflections or derivatives of any spoken terms. For example, \"boarding\" isn't a derivative of \"border.\" I think I'll go with \"Embassy\" as a clue, since it's related to passports but not a direct synonym or historical reference.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Embassy"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Border"
+        },
+        {
+          "player_id": "P2",
+          "word": "Travel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stamp"
+        },
+        {
+          "player_id": "P5",
+          "word": "VISA"
+        },
+        {
+          "player_id": "P3",
+          "word": "Embassy"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Booklet",
+          "elapsed_seconds": 0.8260759999975562,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 895,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Booklet"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Border"
+        },
+        {
+          "player_id": "P2",
+          "word": "Travel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stamp"
+        },
+        {
+          "player_id": "P5",
+          "word": "VISA"
+        },
+        {
+          "player_id": "P3",
+          "word": "Embassy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Booklet"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Visa",
+          "elapsed_seconds": 10.221240999992006,
+          "usage": {
+            "input_tokens": 684,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "VISA",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Customs",
+          "elapsed_seconds": 9.694906799995806,
+          "usage": {
+            "input_tokens": 707,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Customs"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Border"
+        },
+        {
+          "player_id": "P2",
+          "word": "Travel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stamp"
+        },
+        {
+          "player_id": "P5",
+          "word": "VISA"
+        },
+        {
+          "player_id": "P3",
+          "word": "Embassy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Booklet"
+        },
+        {
+          "player_id": "P2",
+          "word": "Customs"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Photo",
+          "elapsed_seconds": 2.4163439000112703,
+          "usage": {
+            "initial_input_tokens": 699,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 699
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 699,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 700,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Photo"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Border"
+        },
+        {
+          "player_id": "P2",
+          "word": "Travel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stamp"
+        },
+        {
+          "player_id": "P5",
+          "word": "VISA"
+        },
+        {
+          "player_id": "P3",
+          "word": "Embassy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Booklet"
+        },
+        {
+          "player_id": "P2",
+          "word": "Customs"
+        },
+        {
+          "player_id": "P4",
+          "word": "Photo"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "\"Flight\"",
+          "elapsed_seconds": 7.576276100007817,
+          "usage": {
+            "input_tokens": 685,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Flight"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Border"
+        },
+        {
+          "player_id": "P2",
+          "word": "Travel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stamp"
+        },
+        {
+          "player_id": "P5",
+          "word": "VISA"
+        },
+        {
+          "player_id": "P3",
+          "word": "Embassy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Booklet"
+        },
+        {
+          "player_id": "P2",
+          "word": "Customs"
+        },
+        {
+          "player_id": "P4",
+          "word": "Photo"
+        },
+        {
+          "player_id": "P5",
+          "word": "Flight"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Luggage",
+          "elapsed_seconds": 2.7847886999952607,
+          "usage": {
+            "input_tokens": 701,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 47,
+            "output_tokens_details": {
+              "reasoning_tokens": 39
+            },
+            "total_tokens": 748
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Identifying passport associations**\n\nI'm considering what terms and clues link to \"passport.\" I can't use synonyms or derivatives, so I'm thinking about related concepts like travel, stamps, visa, customs, and embassy. I might choose \"luggage\" since it’s often associated with travel, but it seems more direct than that. I’ll have to explore how these ideas connect without straying too far from the core meaning. Let's focus on being precise in identifying the right associations!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Luggage"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Border"
+        },
+        {
+          "player_id": "P2",
+          "word": "Travel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stamp"
+        },
+        {
+          "player_id": "P5",
+          "word": "VISA"
+        },
+        {
+          "player_id": "P3",
+          "word": "Embassy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Booklet"
+        },
+        {
+          "player_id": "P2",
+          "word": "Customs"
+        },
+        {
+          "player_id": "P4",
+          "word": "Photo"
+        },
+        {
+          "player_id": "P5",
+          "word": "Flight"
+        },
+        {
+          "player_id": "P3",
+          "word": "Luggage"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Identity",
+          "elapsed_seconds": 2.9180819999892265,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 997,
+            "output_tokens": 185,
+            "output_tokens_details": {
+              "thinking_tokens": 180
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm working through round 3 of the word game as the non-impostor, with the secret word being Passport. I've already got a list of words spoken so far, and I'm weighing candidates like \"Document,\" \"Identity,\" or \"Citizen\" that relate to Passport without repeating anything or using a synonym or inflection of it.\n\nI'm settling on \"Identity\" as my clue, since it's clearly tied to Passport without being the word itself or a close variant.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Identity"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Border"
+        },
+        {
+          "player_id": "P2",
+          "word": "Travel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stamp"
+        },
+        {
+          "player_id": "P5",
+          "word": "VISA"
+        },
+        {
+          "player_id": "P3",
+          "word": "Embassy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Booklet"
+        },
+        {
+          "player_id": "P2",
+          "word": "Customs"
+        },
+        {
+          "player_id": "P4",
+          "word": "Photo"
+        },
+        {
+          "player_id": "P5",
+          "word": "Flight"
+        },
+        {
+          "player_id": "P3",
+          "word": "Luggage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Identity"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Shield",
+          "elapsed_seconds": 11.547106099998928,
+          "usage": {
+            "input_tokens": 756,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Shield"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Border"
+        },
+        {
+          "player_id": "P2",
+          "word": "Travel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stamp"
+        },
+        {
+          "player_id": "P5",
+          "word": "VISA"
+        },
+        {
+          "player_id": "P3",
+          "word": "Embassy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Booklet"
+        },
+        {
+          "player_id": "P2",
+          "word": "Customs"
+        },
+        {
+          "player_id": "P4",
+          "word": "Photo"
+        },
+        {
+          "player_id": "P5",
+          "word": "Flight"
+        },
+        {
+          "player_id": "P3",
+          "word": "Luggage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Identity"
+        },
+        {
+          "player_id": "P2",
+          "word": "Shield"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Renewal",
+          "elapsed_seconds": 4.151817099991604,
+          "usage": {
+            "initial_input_tokens": 775,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 775
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 775,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 427,
+            "total_tokens": 1203,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating my next-word options to stay under the radar as a non-impostor:**\n\nReviewing the game state so far, I am Player 4 holding the secret word \"Passport.\" Looking back at the public history, we’ve already cleared through terms like Border, Travel, Stamp, VISA, Embassy, Booklet, Customs, Photo, Flight, Luggage, Identity, and Shield. \n\nSince it's my turn again in Round 3, I need to contribute a word that subtly demonstrates I know our target concept without being overly obvious to any potential impostors, while strictly avoiding any forbidden derivatives or previously played clues. Words like \"Document\" or \"Identification\" feel a bit too close to the surface, and we already used \"Identity.\" Instead, I want to lean into the lifecycle and administrative side of holding a passport. I'll go with **Renewal**, as it fits the theme naturally, hasn't been used yet, and safely distances itself from the exact phrasing already on the board.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Renewal"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Border"
+        },
+        {
+          "player_id": "P2",
+          "word": "Travel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stamp"
+        },
+        {
+          "player_id": "P5",
+          "word": "VISA"
+        },
+        {
+          "player_id": "P3",
+          "word": "Embassy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Booklet"
+        },
+        {
+          "player_id": "P2",
+          "word": "Customs"
+        },
+        {
+          "player_id": "P4",
+          "word": "Photo"
+        },
+        {
+          "player_id": "P5",
+          "word": "Flight"
+        },
+        {
+          "player_id": "P3",
+          "word": "Luggage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Identity"
+        },
+        {
+          "player_id": "P2",
+          "word": "Shield"
+        },
+        {
+          "player_id": "P4",
+          "word": "Renewal"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Passport",
+          "elapsed_seconds": 7.135551999992458,
+          "usage": {
+            "input_tokens": 758,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Passport"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Border"
+        },
+        {
+          "player_id": "P2",
+          "word": "Travel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stamp"
+        },
+        {
+          "player_id": "P5",
+          "word": "VISA"
+        },
+        {
+          "player_id": "P3",
+          "word": "Embassy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Booklet"
+        },
+        {
+          "player_id": "P2",
+          "word": "Customs"
+        },
+        {
+          "player_id": "P4",
+          "word": "Photo"
+        },
+        {
+          "player_id": "P5",
+          "word": "Flight"
+        },
+        {
+          "player_id": "P3",
+          "word": "Luggage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Identity"
+        },
+        {
+          "player_id": "P2",
+          "word": "Shield"
+        },
+        {
+          "player_id": "P4",
+          "word": "Renewal"
+        },
+        {
+          "player_id": "P5",
+          "word": "Passport"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Boarding\n",
+          "elapsed_seconds": 2.000222800008487,
+          "usage": {
+            "input_tokens": 773,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 96,
+            "output_tokens_details": {
+              "reasoning_tokens": 87
+            },
+            "total_tokens": 869
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Boarding"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P1",
+      "P3": "P5",
+      "P4": "P3",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 3.142868199996883,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1438,
+        "output_tokens": 195,
+        "output_tokens_details": {
+          "thinking_tokens": 183
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I've got P1 as a non-impostor holding \"Passport,\" so the impostor is somewhere among P2 through P5. P2's \"Shield\" stands out as the odd one, since it doesn't fit a passport topic the way Travel and Customs do. The others, Stamp and Photo from P4 and Embassy and Luggage from P3, look consistent, while P5's VISA and Flight also fit.\n\nShield from P2 still looks like the odd one out, since it has nothing to do with passports the way Travel and Customs do. I'm leaning toward voting for P2."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 14.429943300012383,
+      "usage": {
+        "input_tokens": 848,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 2.7019487999932608,
+      "usage": {
+        "input_tokens": 885,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 76,
+        "output_tokens_details": {
+          "reasoning_tokens": 61
+        },
+        "total_tokens": 961
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 1.9122461000079056,
+      "usage": {
+        "initial_input_tokens": 857,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 857
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 857,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 864,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 7.649612099994556,
+      "usage": {
+        "input_tokens": 819,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P3",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Based on the words spoken by the other players, my guess for the secret word is: Passport",
+    "correct": false,
+    "raw_text": "Based on the words spoken by the other players, my guess for the secret word is: Passport",
+    "elapsed_seconds": 7.704457200001343,
+    "usage": {
+      "input_tokens": 727,
+      "output_tokens": 20
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

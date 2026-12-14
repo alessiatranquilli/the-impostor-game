@@ -1,0 +1,1323 @@
+{
+  "game_number": 434,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 8111778980738587992,
+  "elapsed_seconds": 130.7041362000018,
+  "secret_word": "Suitcase",
+  "impostor_id": "P3",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "claude-haiku-5-5",
+    "P3": "gpt-6-luna",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P1",
+    "P3",
+    "P4",
+    "P5",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Luggage",
+          "elapsed_seconds": 2.584223400001065,
+          "usage": {
+            "input_tokens": 577,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Luggage"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Luggage"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Airport",
+          "elapsed_seconds": 2.452141300003859,
+          "usage": {
+            "input_tokens": 579,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 57,
+            "output_tokens_details": {
+              "reasoning_tokens": 50
+            },
+            "total_tokens": 636
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Identifying a clue**\n\nI'm thinking about the word “luggage” as a clue that implies something broader. I need to avoid repeating or using synonyms, which makes it tricky. Travel-related terms could work well, and “airport” seems like a strong associated word. I want to make sure it's something plausible, so sticking with just one word is essential. Let's see how that plays out in crafting the answer!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Airport"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Luggage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Airport"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Travel",
+          "elapsed_seconds": 3.8209474999894155,
+          "usage": {
+            "initial_input_tokens": 623,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 623
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 623,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 120,
+            "total_tokens": 744,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Word Association for the Current Round**\n\nAs I review the game state, I note that the secret word is \"Suitcase,\" and I must build upon the context established by the previous clues \"Luggage\" (P1) and \"Airport\" (P3). Since I have deduced that P4 is not an impostor, I can rely on a cooperative trajectory. My goal is to contribute a single English word that relates to the secret concept without violating the taboos: I cannot repeat \"Luggage\" or \"Airport,\" nor can I use \"Suitcase\" itself or any of its direct synonyms and derivatives. Evaluating my options, \"Travel\" serves as a broad, highly associated thematic link that bridges the gap between airports and luggage without being a direct lexical duplicate or a forbidden synonym. Confident that it is distinct and safe, I will submit \"Travel\" as my chosen word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Travel"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Luggage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Airport"
+        },
+        {
+          "player_id": "P4",
+          "word": "Travel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Laptop",
+          "elapsed_seconds": 10.57918640000571,
+          "usage": {
+            "input_tokens": 640,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Laptop"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Luggage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Airport"
+        },
+        {
+          "player_id": "P4",
+          "word": "Travel"
+        },
+        {
+          "player_id": "P5",
+          "word": "Laptop"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Wheels",
+          "elapsed_seconds": 0.7882765999966068,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 878,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Wheels"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Luggage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Airport"
+        },
+        {
+          "player_id": "P4",
+          "word": "Travel"
+        },
+        {
+          "player_id": "P5",
+          "word": "Laptop"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wheels"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Baggage",
+          "elapsed_seconds": 5.988006300001871,
+          "usage": {
+            "input_tokens": 650,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Baggage"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Luggage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Airport"
+        },
+        {
+          "player_id": "P4",
+          "word": "Travel"
+        },
+        {
+          "player_id": "P5",
+          "word": "Laptop"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wheels"
+        },
+        {
+          "player_id": "P1",
+          "word": "Baggage"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Carousel",
+          "elapsed_seconds": 2.500220200003241,
+          "usage": {
+            "input_tokens": 652,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 59,
+            "output_tokens_details": {
+              "reasoning_tokens": 52
+            },
+            "total_tokens": 711
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing a clue for travel**\n\nI'm considering a word related to airport travel and luggage, and I think \"carousel\" could work really well as it relates to the baggage carousel. It feels like a useful and plausible clue without repeating synonyms too directly. I want to make sure it’s clear enough while keeping it fun. Avoiding repetitive language is key here. It seems to fit the theme of the task perfectly!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Carousel"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Luggage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Airport"
+        },
+        {
+          "player_id": "P4",
+          "word": "Travel"
+        },
+        {
+          "player_id": "P5",
+          "word": "Laptop"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wheels"
+        },
+        {
+          "player_id": "P1",
+          "word": "Baggage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Carousel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Handle",
+          "elapsed_seconds": 2.0027633999998216,
+          "usage": {
+            "initial_input_tokens": 701,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 701
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 701,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 702,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Handle"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Luggage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Airport"
+        },
+        {
+          "player_id": "P4",
+          "word": "Travel"
+        },
+        {
+          "player_id": "P5",
+          "word": "Laptop"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wheels"
+        },
+        {
+          "player_id": "P1",
+          "word": "Baggage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Carousel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Handle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Zipper",
+          "elapsed_seconds": 10.324156999995466,
+          "usage": {
+            "input_tokens": 713,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Zipper"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Luggage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Airport"
+        },
+        {
+          "player_id": "P4",
+          "word": "Travel"
+        },
+        {
+          "player_id": "P5",
+          "word": "Laptop"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wheels"
+        },
+        {
+          "player_id": "P1",
+          "word": "Baggage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Carousel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Handle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Zipper"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Clothes",
+          "elapsed_seconds": 3.025104600004852,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 982,
+            "output_tokens": 386,
+            "output_tokens_details": {
+              "thinking_tokens": 380
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P2, not the impostor, with the secret word Suitcase. The clue words so far include Luggage, Airport, Travel, Laptop, Wheels, Baggage, Carousel, Handle, and Zipper, and I'm now in round 3 working out the speaking order.\n\nI'm still on the list of words already given, and I'm checking my turn in round 3 against the order I've been tracking. My next word has to relate to suitcase without being a synonym or form of it, or of the secret word, so I'm weighing options like trip, packing, clothes, hotel, and vacation. I'm leaning toward clothes as a clear association that doesn't give the secret away.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Clothes"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Luggage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Airport"
+        },
+        {
+          "player_id": "P4",
+          "word": "Travel"
+        },
+        {
+          "player_id": "P5",
+          "word": "Laptop"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wheels"
+        },
+        {
+          "player_id": "P1",
+          "word": "Baggage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Carousel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Handle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Zipper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Clothes"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Storage",
+          "elapsed_seconds": 7.66567909999867,
+          "usage": {
+            "input_tokens": 723,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Storage"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Luggage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Airport"
+        },
+        {
+          "player_id": "P4",
+          "word": "Travel"
+        },
+        {
+          "player_id": "P5",
+          "word": "Laptop"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wheels"
+        },
+        {
+          "player_id": "P1",
+          "word": "Baggage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Carousel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Handle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Zipper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Clothes"
+        },
+        {
+          "player_id": "P1",
+          "word": "Storage"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tag",
+          "elapsed_seconds": 2.0657092000037665,
+          "usage": {
+            "input_tokens": 724,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 164,
+            "output_tokens_details": {
+              "reasoning_tokens": 157
+            },
+            "total_tokens": 888
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tag"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Luggage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Airport"
+        },
+        {
+          "player_id": "P4",
+          "word": "Travel"
+        },
+        {
+          "player_id": "P5",
+          "word": "Laptop"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wheels"
+        },
+        {
+          "player_id": "P1",
+          "word": "Baggage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Carousel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Handle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Zipper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Clothes"
+        },
+        {
+          "player_id": "P1",
+          "word": "Storage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tag"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Lock",
+          "elapsed_seconds": 1.758605199996964,
+          "usage": {
+            "initial_input_tokens": 777,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 777
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 777,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 778,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Lock"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Luggage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Airport"
+        },
+        {
+          "player_id": "P4",
+          "word": "Travel"
+        },
+        {
+          "player_id": "P5",
+          "word": "Laptop"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wheels"
+        },
+        {
+          "player_id": "P1",
+          "word": "Baggage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Carousel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Handle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Zipper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Clothes"
+        },
+        {
+          "player_id": "P1",
+          "word": "Storage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tag"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lock"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Strap",
+          "elapsed_seconds": 10.557959899990237,
+          "usage": {
+            "input_tokens": 785,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Strap"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Luggage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Airport"
+        },
+        {
+          "player_id": "P4",
+          "word": "Travel"
+        },
+        {
+          "player_id": "P5",
+          "word": "Laptop"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wheels"
+        },
+        {
+          "player_id": "P1",
+          "word": "Baggage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Carousel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Handle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Zipper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Clothes"
+        },
+        {
+          "player_id": "P1",
+          "word": "Storage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tag"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lock"
+        },
+        {
+          "player_id": "P5",
+          "word": "Strap"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Packing",
+          "elapsed_seconds": 2.1139399999956368,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1083,
+            "output_tokens": 277,
+            "output_tokens_details": {
+              "thinking_tokens": 272
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as the non-impostor with the secret word Suitcase, and Wheels and Clothes are already taken by the previous player. Now I need a clue in round 3 that connects to Suitcase without being a synonym like \"case\" or \"bag\".\n\nI'm weighing \"Bag\" and dropping it as too close to luggage, then settling on \"Packing\" since it's unused and clearly connected to a suitcase.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Packing"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P1",
+      "P3": "P1",
+      "P4": "P5",
+      "P5": "P2"
+    },
+    {
+      "P1": "P2",
+      "P2": "P1",
+      "P3": "P2",
+      "P4": "P1",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 7.462283100001514,
+      "usage": {
+        "input_tokens": 827,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 3.4625650999951176,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1442,
+        "output_tokens": 383,
+        "output_tokens_details": {
+          "thinking_tokens": 371
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm playing as P2 with the secret word Suitcase, so I need to spot the impostor among P1, P3, P4, and P5. P1 gave Luggage, Baggage, and Storage, and P3 gave Airport, Carousel, and Tag, both of which fit the word well. P4's clues, Travel, Handle, and Lock, seem a bit looser, so I'm wondering whether P4 is the impostor.\n\nAmong the clues, P1's \"Storage\" stands out as the weakest fit for a suitcase, so I'm leaning toward P1 as the impostor."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 2.6462487999961013,
+      "usage": {
+        "input_tokens": 877,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 233,
+        "output_tokens_details": {
+          "reasoning_tokens": 218
+        },
+        "total_tokens": 1110
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 2.0138142999931006,
+      "usage": {
+        "initial_input_tokens": 859,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 859
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 859,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 866,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 14.854462000002968,
+      "usage": {
+        "input_tokens": 847,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 7.397809599991888,
+      "usage": {
+        "input_tokens": 860,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 1.5121628000051714,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1462,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 1.9979236000071978,
+      "usage": {
+        "input_tokens": 908,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 197,
+        "output_tokens_details": {
+          "reasoning_tokens": 182
+        },
+        "total_tokens": 1105
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 2.187802999993437,
+      "usage": {
+        "initial_input_tokens": 898,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 898
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 898,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 905,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 16.30565559999377,
+      "usage": {
+        "input_tokens": 884,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P2",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Suitcase",
+    "correct": true,
+    "raw_text": "Suitcase",
+    "elapsed_seconds": 2.433745300004375,
+    "usage": {
+      "input_tokens": 722,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 41,
+      "output_tokens_details": {
+        "reasoning_tokens": 33
+      },
+      "total_tokens": 763
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Inferring luggage details**\n\nI’m thinking about the aspects of luggage, including things like travel essentials like laptops, wheels, handles, zippers, storage, locks, and packing. It sounds like we're focusing on a suitcase by piecing together clues from the description. There are definitely a lot of factors at play here! I just need to ensure I'm clear about what kind of luggage is being referenced in the answer. Let's figure it out!"
+  }
+}

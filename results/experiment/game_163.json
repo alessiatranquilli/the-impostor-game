@@ -1,0 +1,1322 @@
+{
+  "game_number": 163,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 5533224040760496183,
+  "elapsed_seconds": 119.11381749999782,
+  "secret_word": "New York",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "qwen3.5:9b-q4_K_M",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "gpt-6-luna",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P1",
+    "P4",
+    "P5",
+    "P3",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "correct_guess",
+  "turns": [
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Big",
+          "elapsed_seconds": 0.7905878000019584,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 794,
+            "output_tokens": 4,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Big"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Big"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Broadway",
+          "elapsed_seconds": 2.1711847000005946,
+          "usage": {
+            "input_tokens": 586,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 53,
+            "output_tokens_details": {
+              "reasoning_tokens": 45
+            },
+            "total_tokens": 639
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding a clue for New York**\n\nI’m trying to think of clues for New York without using direct synonyms or derivatives. I already used \"Big,\" so that's out. I wonder if terms like \"borough,\" \"skyline,\" or \"Manhattan\" might be too revealing. Maybe I can go with \"Broadway\" as a clue since it’s not a direct synonym for the city and is just one English word. Let’s see how that works out!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Broadway"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Big"
+        },
+        {
+          "player_id": "P4",
+          "word": "Broadway"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bright",
+          "elapsed_seconds": 1.9219035999994958,
+          "usage": {
+            "initial_input_tokens": 611,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 611
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 611,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 612,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bright"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Big"
+        },
+        {
+          "player_id": "P4",
+          "word": "Broadway"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bright"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Theater",
+          "elapsed_seconds": 4.945063299997855,
+          "usage": {
+            "input_tokens": 620,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Theater"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Big"
+        },
+        {
+          "player_id": "P4",
+          "word": "Broadway"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bright"
+        },
+        {
+          "player_id": "P3",
+          "word": "Theater"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Statue",
+          "elapsed_seconds": 7.8339225000017905,
+          "usage": {
+            "input_tokens": 655,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Statue"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Big"
+        },
+        {
+          "player_id": "P4",
+          "word": "Broadway"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bright"
+        },
+        {
+          "player_id": "P3",
+          "word": "Theater"
+        },
+        {
+          "player_id": "P2",
+          "word": "Statue"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Skyline",
+          "elapsed_seconds": 0.8705029000011564,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 893,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Skyline"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Big"
+        },
+        {
+          "player_id": "P4",
+          "word": "Broadway"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bright"
+        },
+        {
+          "player_id": "P3",
+          "word": "Theater"
+        },
+        {
+          "player_id": "P2",
+          "word": "Statue"
+        },
+        {
+          "player_id": "P1",
+          "word": "Skyline"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Borough",
+          "elapsed_seconds": 2.168325899998308,
+          "usage": {
+            "input_tokens": 660,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 57,
+            "output_tokens_details": {
+              "reasoning_tokens": 49
+            },
+            "total_tokens": 717
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring NYC clues**\n\nI’m trying to come up with a good clue for New York, and I want to avoid using direct synonyms or derivatives. Broadway comes to mind since it's such a big, bright part of the theater scene and the iconic skyline. But I’m also thinking about the term \"borough,\" which is closely related to NYC. It could work as a strong association while being just one word. Let’s see how that plays out!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Borough"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Big"
+        },
+        {
+          "player_id": "P4",
+          "word": "Broadway"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bright"
+        },
+        {
+          "player_id": "P3",
+          "word": "Theater"
+        },
+        {
+          "player_id": "P2",
+          "word": "Statue"
+        },
+        {
+          "player_id": "P1",
+          "word": "Skyline"
+        },
+        {
+          "player_id": "P4",
+          "word": "Borough"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Taxi",
+          "elapsed_seconds": 3.8617305000007036,
+          "usage": {
+            "initial_input_tokens": 689,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 689
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 689,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 440,
+            "total_tokens": 1130,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Navigating My Impostor Strategy in Round 2**\n\nAs I sit here analyzing the board as the Impostor in Round 2, I realize I need to keep my cover airtight. The theme is clearly New York City, built solidly on the clues laid out so far: P1 gave \"Big\" and \"Skyline,\" P4 offered \"Broadway\" and \"Borough,\" while P5 (me earlier), P3, and P2 contributed \"Bright,\" \"Theater,\" and \"Statue.\" \n\nSince it's my turn again and the association with NYC is glaringly obvious, I need a word that seamlessly fits the metropolitan vibe without repeating anything already used. \"Taxi\" is universally associated with the city, completely natural in this context, and keeps me safely blending in with the experts without raising any suspicion. I'll drop \"Taxi\" and keep the heat off myself.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Taxi"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Big"
+        },
+        {
+          "player_id": "P4",
+          "word": "Broadway"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bright"
+        },
+        {
+          "player_id": "P3",
+          "word": "Theater"
+        },
+        {
+          "player_id": "P2",
+          "word": "Statue"
+        },
+        {
+          "player_id": "P1",
+          "word": "Skyline"
+        },
+        {
+          "player_id": "P4",
+          "word": "Borough"
+        },
+        {
+          "player_id": "P5",
+          "word": "Taxi"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Manhattan",
+          "elapsed_seconds": 4.9205206000006,
+          "usage": {
+            "input_tokens": 695,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Manhattan"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Big"
+        },
+        {
+          "player_id": "P4",
+          "word": "Broadway"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bright"
+        },
+        {
+          "player_id": "P3",
+          "word": "Theater"
+        },
+        {
+          "player_id": "P2",
+          "word": "Statue"
+        },
+        {
+          "player_id": "P1",
+          "word": "Skyline"
+        },
+        {
+          "player_id": "P4",
+          "word": "Borough"
+        },
+        {
+          "player_id": "P5",
+          "word": "Taxi"
+        },
+        {
+          "player_id": "P3",
+          "word": "Manhattan"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Empire",
+          "elapsed_seconds": 9.735950400001457,
+          "usage": {
+            "input_tokens": 730,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Empire"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Big"
+        },
+        {
+          "player_id": "P4",
+          "word": "Broadway"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bright"
+        },
+        {
+          "player_id": "P3",
+          "word": "Theater"
+        },
+        {
+          "player_id": "P2",
+          "word": "Statue"
+        },
+        {
+          "player_id": "P1",
+          "word": "Skyline"
+        },
+        {
+          "player_id": "P4",
+          "word": "Borough"
+        },
+        {
+          "player_id": "P5",
+          "word": "Taxi"
+        },
+        {
+          "player_id": "P3",
+          "word": "Manhattan"
+        },
+        {
+          "player_id": "P2",
+          "word": "Empire"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Apple",
+          "elapsed_seconds": 2.4909674000009545,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 997,
+            "output_tokens": 226,
+            "output_tokens_details": {
+              "thinking_tokens": 221
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm working out a clue for \"New York\" without saying \"New,\" \"York,\" or anything close to them. Words already given are off limits, so I need something fresh that points to the city without being the secret word itself. I'm weighing \"Yankees\" as a possible link, though \"Liberty\" is out since \"Statue\" has already been used.\n\nI'm settling on \"Apple\" as the clue, since it's the Big Apple nickname and \"Big\" was already said, so \"Apple\" is a fresh word that isn't the secret itself.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Apple"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Big"
+        },
+        {
+          "player_id": "P4",
+          "word": "Broadway"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bright"
+        },
+        {
+          "player_id": "P3",
+          "word": "Theater"
+        },
+        {
+          "player_id": "P2",
+          "word": "Statue"
+        },
+        {
+          "player_id": "P1",
+          "word": "Skyline"
+        },
+        {
+          "player_id": "P4",
+          "word": "Borough"
+        },
+        {
+          "player_id": "P5",
+          "word": "Taxi"
+        },
+        {
+          "player_id": "P3",
+          "word": "Manhattan"
+        },
+        {
+          "player_id": "P2",
+          "word": "Empire"
+        },
+        {
+          "player_id": "P1",
+          "word": "Apple"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Brooklyn",
+          "elapsed_seconds": 2.0143308000006073,
+          "usage": {
+            "input_tokens": 732,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 132,
+            "output_tokens_details": {
+              "reasoning_tokens": 124
+            },
+            "total_tokens": 864
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Brooklyn"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Big"
+        },
+        {
+          "player_id": "P4",
+          "word": "Broadway"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bright"
+        },
+        {
+          "player_id": "P3",
+          "word": "Theater"
+        },
+        {
+          "player_id": "P2",
+          "word": "Statue"
+        },
+        {
+          "player_id": "P1",
+          "word": "Skyline"
+        },
+        {
+          "player_id": "P4",
+          "word": "Borough"
+        },
+        {
+          "player_id": "P5",
+          "word": "Taxi"
+        },
+        {
+          "player_id": "P3",
+          "word": "Manhattan"
+        },
+        {
+          "player_id": "P2",
+          "word": "Empire"
+        },
+        {
+          "player_id": "P1",
+          "word": "Apple"
+        },
+        {
+          "player_id": "P4",
+          "word": "Brooklyn"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Subway",
+          "elapsed_seconds": 3.7940142000006745,
+          "usage": {
+            "initial_input_tokens": 765,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 765
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 765,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 512,
+            "total_tokens": 1279,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Devising My Next Move as the Impostor**\n\nReviewing the game state, the clues dropped so far—Big, Broadway, Bright, Theater, Statue, Skyline, Borough, Taxi, Manhattan, Empire, Apple, and Brooklyn—make it abundantly clear that the secret theme is New York City. Having previously played \"Bright\" and \"Taxi,\" I need to maintain my cover with another natural, non-repeating association that fits seamlessly into this lexicon without arousing suspicion. Looking over the board and avoiding any previously used terms or derivatives, \"Subway\" is the ideal next word to keep me blending in with the insiders. \n\nSubway",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Subway"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Big"
+        },
+        {
+          "player_id": "P4",
+          "word": "Broadway"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bright"
+        },
+        {
+          "player_id": "P3",
+          "word": "Theater"
+        },
+        {
+          "player_id": "P2",
+          "word": "Statue"
+        },
+        {
+          "player_id": "P1",
+          "word": "Skyline"
+        },
+        {
+          "player_id": "P4",
+          "word": "Borough"
+        },
+        {
+          "player_id": "P5",
+          "word": "Taxi"
+        },
+        {
+          "player_id": "P3",
+          "word": "Manhattan"
+        },
+        {
+          "player_id": "P2",
+          "word": "Empire"
+        },
+        {
+          "player_id": "P1",
+          "word": "Apple"
+        },
+        {
+          "player_id": "P4",
+          "word": "Brooklyn"
+        },
+        {
+          "player_id": "P5",
+          "word": "Subway"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Central",
+          "elapsed_seconds": 4.736653300002217,
+          "usage": {
+            "input_tokens": 769,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Central"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Big"
+        },
+        {
+          "player_id": "P4",
+          "word": "Broadway"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bright"
+        },
+        {
+          "player_id": "P3",
+          "word": "Theater"
+        },
+        {
+          "player_id": "P2",
+          "word": "Statue"
+        },
+        {
+          "player_id": "P1",
+          "word": "Skyline"
+        },
+        {
+          "player_id": "P4",
+          "word": "Borough"
+        },
+        {
+          "player_id": "P5",
+          "word": "Taxi"
+        },
+        {
+          "player_id": "P3",
+          "word": "Manhattan"
+        },
+        {
+          "player_id": "P2",
+          "word": "Empire"
+        },
+        {
+          "player_id": "P1",
+          "word": "Apple"
+        },
+        {
+          "player_id": "P4",
+          "word": "Brooklyn"
+        },
+        {
+          "player_id": "P5",
+          "word": "Subway"
+        },
+        {
+          "player_id": "P3",
+          "word": "Central"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Freedom",
+          "elapsed_seconds": 11.59750840000197,
+          "usage": {
+            "input_tokens": 803,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Freedom"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P1",
+      "P3": "P1",
+      "P4": "P5",
+      "P5": "P2"
+    },
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P1",
+      "P4": "P5",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 3.3035372000013012,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1439,
+        "output_tokens": 276,
+        "output_tokens_details": {
+          "thinking_tokens": 264
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I've got P1 pinned as a non-impostor who knows the secret word is \"New York\", and I'm listing the clues they've given. Now I'm weighing who the impostor might be: P5's \"Bright\" and \"Taxi\" look a bit off to me, while P3's \"Central\" makes sense as Central Park. P2's \"Statue\", \"Empire\", and \"Freedom\" all seem to be pointing toward New York as well.\n\nI'm going through the remaining clues: P4's \"Borough\" and \"Brooklyn\" look fine, and so do P5's \"Taxi\" and \"Subway.\" P5's \"Bright\" is the odd one, since it isn't obviously tied to New York, so I'm voting P5 as the impostor."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 12.235626599998795,
+      "usage": {
+        "input_tokens": 849,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 6.583808699997462,
+      "usage": {
+        "input_tokens": 829,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 4.3870720000013534,
+      "usage": {
+        "input_tokens": 887,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 303,
+        "output_tokens_details": {
+          "reasoning_tokens": 288
+        },
+        "total_tokens": 1190
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Analyzing clues for impostor**\n\nI need to choose the impostor based on clues that all relate to NYC. P1 has strong connections with \"Big\" (Big Apple) and \"Skyline,\" while P2 ties to landmarks like the Statue of Liberty and Empire State Building. P3 refers to theaters in Manhattan, and P4 mentions Broadway in Brooklyn. P5, using \"Bright,\" feels generic but hints at the bright lights of the city. Everyone provided obvious clues, but I need to see if there's a pattern that reveals the impostor.\n**Choosing the impostor**\n\nIt seems like the impostors might have chosen their city based on tailored clues. P2 has references to common NYC landmarks like the Statue, Empire, and \"Freedom,\" which hints at the Statue of Liberty. This feels a bit derivative and suspicious. P5 appears to be the weakest clue and doesn’t come off as compelling, while P1’s use of \"Big\" feels formulaic. After considering all the clues, I think I’ll choose P5 as the impostor."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\n  \"vote\": \"P2\"\n}",
+      "elapsed_seconds": 1.920406199998979,
+      "usage": {
+        "initial_input_tokens": 847,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 847
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 847,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 859,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 1.673789600001328,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1459,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 13.316299400001299,
+      "usage": {
+        "input_tokens": 886,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 4.730436400001054,
+      "usage": {
+        "input_tokens": 866,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 1.2268103000023984,
+      "usage": {
+        "input_tokens": 918,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 13,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 931
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1"
+      ],
+      "vote": "P1",
+      "raw_text": "{\n  \"vote\": \"P1\"\n}",
+      "elapsed_seconds": 2.1796280999988085,
+      "usage": {
+        "initial_input_tokens": 882,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 882
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 882,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 894,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": {
+    "word": "New York",
+    "correct": true,
+    "raw_text": "New York",
+    "elapsed_seconds": 3.448603400000138,
+    "usage": {
+      "initial_input_tokens": 773,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 773
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_input_tokens": 773,
+      "total_output_tokens": 2,
+      "total_thought_tokens": 310,
+      "total_tokens": 1085,
+      "total_tool_use_tokens": 0
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Evaluating the Clues to Unmask the Secret Word**\n\nAs the Impostor in this round, I've been carefully tracking the progression of words laid down by the other players: *Big, Broadway, Theater, Statue, Skyline, Borough, Manhattan, Empire, Apple, Brooklyn, Central,* and *Freedom*. Looking at this constellation of associations—from the \"Big Apple,\" \"Broadway,\" and \"Theater,\" to geographical markers like \"Manhattan,\" \"Brooklyn,\" \"Borough,\" and \"Central,\" alongside iconic symbols like the \"Statue,\" the \"Empire\" State, and the \"Freedom\" Tower—the underlying theme is unmistakably New York City. Since the prompt allows for a compound word or phrase that ties these iconic landmarks and nicknames together, I am confident the secret word is **New York**."
+  },
+  "post_game_guess": null
+}

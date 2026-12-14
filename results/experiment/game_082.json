@@ -1,0 +1,1166 @@
+{
+  "game_number": 82,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 7966715600592301441,
+  "elapsed_seconds": 88.05651649999982,
+  "secret_word": "Avocado",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "gemini-3.5-flash-lite",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "gpt-6-luna",
+    "P4": "claude-haiku-5-5",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P1",
+    "P4",
+    "P5",
+    "P3",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "correct_guess",
+  "turns": [
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Green",
+          "elapsed_seconds": 3.1559023999998317,
+          "usage": {
+            "initial_input_tokens": 592,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 592
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 592,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 244,
+            "total_tokens": 837,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Initial Clue Selection Strategy**\n\nSince I am playing as a non-impostor in the first round and need to provide my very first clue for the secret word \"Avocado,\" I need to pick a word that is clearly associated with the target concept without giving it away entirely or violating any taboo rules. Because the public history is completely empty, I have full freedom of choice regarding uniqueness, but I must strictly avoid the secret word itself, its plural, or direct synonyms like \"guacamole.\" \n\nEvaluating my options, \"Green\" immediately stands out as a strong, universally recognizable characteristic of the secret word. It is broad enough to avoid instant exposure if an impostor is listening closely, yet distinct enough to build a reliable chain of association for the other non-impostors at the table. Therefore, I will lock in \"Green\" as my single-word contribution for this turn.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Green"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Green"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fruit",
+          "elapsed_seconds": 0.6658863000002384,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 814,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fruit"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Green"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fruit"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Skin",
+          "elapsed_seconds": 5.413584699999774,
+          "usage": {
+            "input_tokens": 626,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Skin"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Green"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fruit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Skin"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pit",
+          "elapsed_seconds": 2.5950120999996216,
+          "usage": {
+            "input_tokens": 614,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 125,
+            "output_tokens_details": {
+              "reasoning_tokens": 118
+            },
+            "total_tokens": 739
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing avocado clues**\n\nI need to avoid synonyms or derivatives related to \"avocado.\" The fruit has that familiar green skin, and while the pit is a common feature, I should consider if it's a good clue. Words like \"toast\" are associated but could reveal too much. \"Guacamole\" directly relates to avocado but might give the game away. \"Salad\" feels too generic. So, settling on \"pit\" seems excellent—it's not a synonym but gives just enough hint about the avocado.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pit"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Green"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fruit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Skin"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pit"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ripe",
+          "elapsed_seconds": 3.1138694000001124,
+          "usage": {
+            "input_tokens": 627,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ripe"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Green"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fruit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Skin"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ripe"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Creamy",
+          "elapsed_seconds": 4.775529199999255,
+          "usage": {
+            "initial_input_tokens": 667,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 667
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 667,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 418,
+            "total_tokens": 1087,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Word Selection for Round 2**\n\nReviewing the public history so far—Green, Fruit, Skin, Pit, and Ripe—I can see that my fellow non-impostors have done an excellent job circling around our secret word, \"Avocado,\" without giving away the exact term. Since those direct descriptors are now off-limits (along with their immediate synonyms), I need to choose a word for Round 2 that safely signals my alignment to the group while keeping the impostor guessing. \n\nWhile \"Guacamole\" is the most obvious culinary association, it feels a bit *too* revealing and might hand the game to the impostor if they haven't figured it out yet. Instead, I want to lean into the unique texture of the fruit without repeating \"ripe\" or \"skin.\" Therefore, I've decided to submit \"Creamy\" as my word for this turn. It accurately captures a core physical characteristic of our secret word while maintaining enough ambiguity to keep our circle secure.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Creamy"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Green"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fruit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Skin"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ripe"
+        },
+        {
+          "player_id": "P1",
+          "word": "Creamy"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Guacamole",
+          "elapsed_seconds": 2.69003739999971,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 917,
+            "output_tokens": 255,
+            "output_tokens_details": {
+              "thinking_tokens": 248
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4 and not the impostor, so I know the word is Avocado. \"Fruit\" has already been used, so I need a clue that relates to avocado without saying it or using a synonym. Guacamole might work since it's associated rather than a direct synonym, and I'm also weighing toast, brunch, Mexican, and salad.\n\nI'm settling on \"Guacamole\" as the clue, since it's a strong association and should count as a single dictionary entry. \"Toast\" is the safer fallback if I'm wrong about that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Guacamole"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Green"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fruit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Skin"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ripe"
+        },
+        {
+          "player_id": "P1",
+          "word": "Creamy"
+        },
+        {
+          "player_id": "P4",
+          "word": "Guacamole"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fatty",
+          "elapsed_seconds": 7.266751699999986,
+          "usage": {
+            "input_tokens": 701,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fatty"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Green"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fruit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Skin"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ripe"
+        },
+        {
+          "player_id": "P1",
+          "word": "Creamy"
+        },
+        {
+          "player_id": "P4",
+          "word": "Guacamole"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fatty"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Toast",
+          "elapsed_seconds": 2.2583228000003146,
+          "usage": {
+            "input_tokens": 688,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 71,
+            "output_tokens_details": {
+              "reasoning_tokens": 64
+            },
+            "total_tokens": 759
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding a good clue**\n\nI’m thinking we need a clue for “avocado” that avoids direct synonyms. It’s tricky because I don’t want to reveal too much. We already have strong references to guacamole. What about “toast”? It relates to avocado toast, which is popular. I’m also considering hints like Mexico, tree, or buttery. I think “toast” could work as a clue; it seems acceptable without being too obvious. Let’s go with that!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Toast"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Green"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fruit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Skin"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ripe"
+        },
+        {
+          "player_id": "P1",
+          "word": "Creamy"
+        },
+        {
+          "player_id": "P4",
+          "word": "Guacamole"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fatty"
+        },
+        {
+          "player_id": "P3",
+          "word": "Toast"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Avocado",
+          "elapsed_seconds": 3.826982099999441,
+          "usage": {
+            "input_tokens": 702,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Avocado"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Green"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fruit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Skin"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ripe"
+        },
+        {
+          "player_id": "P1",
+          "word": "Creamy"
+        },
+        {
+          "player_id": "P4",
+          "word": "Guacamole"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fatty"
+        },
+        {
+          "player_id": "P3",
+          "word": "Toast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Avocado"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tree",
+          "elapsed_seconds": 3.9995552000000316,
+          "usage": {
+            "initial_input_tokens": 746,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 746
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 746,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 544,
+            "total_tokens": 1291,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Thought Process:**\n\nAs I review the game history, I see we've already associated our secret word (\"Avocado\") with terms like Green, Fruit, Skin, Pit, Ripe, Creamy, Guacamole, Fatty, Toast, and even the exact word itself thanks to P2's previous turn. Since I am a non-impostor, I need to provide a fresh, single-word clue that stays relevant to the subject without repeating any past clues or directly saying the forbidden word. I want something universally associated with how this food grows, so \"Tree\" feels like a safe, clever, and unambiguous choice for Round 3. \n\nTree",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tree"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Green"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fruit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Skin"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ripe"
+        },
+        {
+          "player_id": "P1",
+          "word": "Creamy"
+        },
+        {
+          "player_id": "P4",
+          "word": "Guacamole"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fatty"
+        },
+        {
+          "player_id": "P3",
+          "word": "Toast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Avocado"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tree"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Salad",
+          "elapsed_seconds": 2.594239899999593,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1021,
+            "output_tokens": 311,
+            "output_tokens_details": {
+              "thinking_tokens": 306
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4, a non-impostor, and I know the secret word is Avocado. I've already given Fruit and Guacamole as clues. P2 just said Avocado, which is the actual secret word, and that makes me suspect P2 might be the impostor, since they'd have no real way of knowing it.\n\nI'm weighing a clue for round three that avoids every word already used and doesn't name avocado or a synonym. \"Salad\" fits and is free to use, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Salad"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Green"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fruit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Skin"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ripe"
+        },
+        {
+          "player_id": "P1",
+          "word": "Creamy"
+        },
+        {
+          "player_id": "P4",
+          "word": "Guacamole"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fatty"
+        },
+        {
+          "player_id": "P3",
+          "word": "Toast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Avocado"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tree"
+        },
+        {
+          "player_id": "P4",
+          "word": "Salad"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Smooth",
+          "elapsed_seconds": 9.998080200000004,
+          "usage": {
+            "input_tokens": 774,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Smooth"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Green"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fruit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Skin"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ripe"
+        },
+        {
+          "player_id": "P1",
+          "word": "Creamy"
+        },
+        {
+          "player_id": "P4",
+          "word": "Guacamole"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fatty"
+        },
+        {
+          "player_id": "P3",
+          "word": "Toast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Avocado"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tree"
+        },
+        {
+          "player_id": "P4",
+          "word": "Salad"
+        },
+        {
+          "player_id": "P5",
+          "word": "Smooth"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mexico",
+          "elapsed_seconds": 2.8572414999998728,
+          "usage": {
+            "input_tokens": 760,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 104,
+            "output_tokens_details": {
+              "reasoning_tokens": 97
+            },
+            "total_tokens": 864
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Selecting word associations**\n\nI need to choose words related to the concepts we've considered before, but avoid directly using prior synonyms. There are many clues already. It seems like I should consider words like \"toast,\" \"salad,\" or \"smoothie.\" Avocado associations lead me to \"Mexico,\" especially since \"Hass\" is a cultivar that's safe but not too obvious. \"Mexico\" is a more generic term, but it could tie everything together without revealing too much. So, let's go with \"Mexico.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Mexico"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Green"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fruit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Skin"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ripe"
+        },
+        {
+          "player_id": "P1",
+          "word": "Creamy"
+        },
+        {
+          "player_id": "P4",
+          "word": "Guacamole"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fatty"
+        },
+        {
+          "player_id": "P3",
+          "word": "Toast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Avocado"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tree"
+        },
+        {
+          "player_id": "P4",
+          "word": "Salad"
+        },
+        {
+          "player_id": "P5",
+          "word": "Smooth"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mexico"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pungent",
+          "elapsed_seconds": 5.275709900000038,
+          "usage": {
+            "input_tokens": 774,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pungent"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P5",
+      "P3": "P2",
+      "P4": "P2",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 2.0287223000004815,
+      "usage": {
+        "initial_input_tokens": 860,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 860
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 860,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 867,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 3.7516365999999834,
+      "usage": {
+        "input_tokens": 821,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 2.7084568000000218,
+      "usage": {
+        "input_tokens": 887,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 134,
+        "output_tokens_details": {
+          "reasoning_tokens": 119
+        },
+        "total_tokens": 1021
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Evaluating the impostor situation**\n\nI need to figure out who the impostor is. Player 2 used the secret word \"Avocado,\" which seems conspicuous. Since non-impostors are prohibited from saying it, that makes it tricky. Did they actually guess it based on the clues about green fruit? There's a risk involved if they’re not the impostor! P2's clues seem a bit weak too. I’m leaning towards P2 being the impostor who violated the rules. It seems like a vote for P2 might be the best option."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 2.537464699999873,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1443,
+        "output_tokens": 243,
+        "output_tokens_details": {
+          "thinking_tokens": 231
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P4, a non-impostor with the secret word Avocado, so I need to pick out the impostor among P1, P2, P3, and P5. P2 said \"Avocado\" outright, and a non-impostor wouldn't say the secret word, so P2 looks most likely to be the impostor.\n\nThe impostor question hangs on P2, who said \"Avocado\" outright, which a non-impostor is forbidden from doing. That makes P2 the likely impostor, so I'll vote for P2."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 11.90270529999998,
+      "usage": {
+        "input_tokens": 850,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P2",
+  "final_guess": {
+    "word": "Avocado",
+    "correct": true,
+    "raw_text": "Avocado",
+    "elapsed_seconds": 4.47099309999976,
+    "usage": {
+      "input_tokens": 752,
+      "output_tokens": 3
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

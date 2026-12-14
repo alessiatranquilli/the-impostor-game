@@ -1,0 +1,1177 @@
+{
+  "game_number": 22,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 4926318109177701524,
+  "elapsed_seconds": 104.45415560001857,
+  "secret_word": "Curiosity",
+  "impostor_id": "P4",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "claude-haiku-5-5",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P5",
+    "P1",
+    "P3",
+    "P4",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "correct_guess",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "investigation",
+          "elapsed_seconds": 2.6882281999860425,
+          "usage": {
+            "input_tokens": 572,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 66,
+            "output_tokens_details": {
+              "reasoning_tokens": 58
+            },
+            "total_tokens": 638
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring word choices**\n\nI want to make sure I avoid direct synonyms and derivatives that might be too broad. For instance, I think \"question\" could be associated but \"inquisitiveness\" is definitely off the table as a synonym. Maybe I can use \"wonder\" as it feels synonym-ish. However, I'm also considering \"探,\" which might fit better. When I think of \"investigation,\" it’s something related but not a direct synonym. So, I'm weighing these options carefully!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "investigation"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "investigation"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "discovery",
+          "elapsed_seconds": 8.566637799987802,
+          "usage": {
+            "input_tokens": 612,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "discovery"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "investigation"
+        },
+        {
+          "player_id": "P1",
+          "word": "discovery"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Question",
+          "elapsed_seconds": 0.8519990000058897,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 836,
+            "output_tokens": 4,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Question"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "investigation"
+        },
+        {
+          "player_id": "P1",
+          "word": "discovery"
+        },
+        {
+          "player_id": "P3",
+          "word": "Question"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "search",
+          "elapsed_seconds": 7.607724100002088,
+          "usage": {
+            "initial_input_tokens": 627,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 627
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 627,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 628,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "search"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "investigation"
+        },
+        {
+          "player_id": "P1",
+          "word": "discovery"
+        },
+        {
+          "player_id": "P3",
+          "word": "Question"
+        },
+        {
+          "player_id": "P4",
+          "word": "search"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Inquiry",
+          "elapsed_seconds": 3.8780802999972366,
+          "usage": {
+            "input_tokens": 635,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Inquiry"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "investigation"
+        },
+        {
+          "player_id": "P1",
+          "word": "discovery"
+        },
+        {
+          "player_id": "P3",
+          "word": "Question"
+        },
+        {
+          "player_id": "P4",
+          "word": "search"
+        },
+        {
+          "player_id": "P2",
+          "word": "Inquiry"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "knowledge",
+          "elapsed_seconds": 2.5109743000066373,
+          "usage": {
+            "input_tokens": 644,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 95,
+            "output_tokens_details": {
+              "reasoning_tokens": 88
+            },
+            "total_tokens": 739
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring associated concepts**\n\nI’m thinking about how to convey the idea of curiosity without using synonyms or direct derivatives. The challenge is to find words associated with inquiry and wonder. “Interest” might work, but “nosiness” feels wrong. Maybe “telescope” could represent inquisitiveness, as it connects to exploration. Curiosity often links to learning and asking questions. Although “research” is close, it doesn't quite fit, so I'll consider “knowledge” as something connected to curiosity.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "knowledge"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "investigation"
+        },
+        {
+          "player_id": "P1",
+          "word": "discovery"
+        },
+        {
+          "player_id": "P3",
+          "word": "Question"
+        },
+        {
+          "player_id": "P4",
+          "word": "search"
+        },
+        {
+          "player_id": "P2",
+          "word": "Inquiry"
+        },
+        {
+          "player_id": "P5",
+          "word": "knowledge"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Eagerness",
+          "elapsed_seconds": 11.601780600001803,
+          "usage": {
+            "input_tokens": 684,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Eagerness"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "investigation"
+        },
+        {
+          "player_id": "P1",
+          "word": "discovery"
+        },
+        {
+          "player_id": "P3",
+          "word": "Question"
+        },
+        {
+          "player_id": "P4",
+          "word": "search"
+        },
+        {
+          "player_id": "P2",
+          "word": "Inquiry"
+        },
+        {
+          "player_id": "P5",
+          "word": "knowledge"
+        },
+        {
+          "player_id": "P1",
+          "word": "Eagerness"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mystery",
+          "elapsed_seconds": 2.7765825999958906,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 938,
+            "output_tokens": 297,
+            "output_tokens_details": {
+              "thinking_tokens": 291
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm working out a word related to \"curiosity\" that isn't the word itself or a direct derivative, and that avoids the words already used, like \"Question\" and \"Inquiry.\" I'm weighing a few options, such as \"Wonder\" and \"Interest.\"\n\nI'm narrowing the choice between \"Wonder\" and \"Mystery.\" \"Cat\" is allowed as an associated word, but \"Wonder\" might read as a synonym, so \"Mystery\" feels safer, and I'm going with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Mystery"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "investigation"
+        },
+        {
+          "player_id": "P1",
+          "word": "discovery"
+        },
+        {
+          "player_id": "P3",
+          "word": "Question"
+        },
+        {
+          "player_id": "P4",
+          "word": "search"
+        },
+        {
+          "player_id": "P2",
+          "word": "Inquiry"
+        },
+        {
+          "player_id": "P5",
+          "word": "knowledge"
+        },
+        {
+          "player_id": "P1",
+          "word": "Eagerness"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mystery"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Curiosity",
+          "elapsed_seconds": 4.83433739998145,
+          "usage": {
+            "initial_input_tokens": 705,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 705
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 705,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 0,
+            "total_tokens": 707,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Curiosity"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "investigation"
+        },
+        {
+          "player_id": "P1",
+          "word": "discovery"
+        },
+        {
+          "player_id": "P3",
+          "word": "Question"
+        },
+        {
+          "player_id": "P4",
+          "word": "search"
+        },
+        {
+          "player_id": "P2",
+          "word": "Inquiry"
+        },
+        {
+          "player_id": "P5",
+          "word": "knowledge"
+        },
+        {
+          "player_id": "P1",
+          "word": "Eagerness"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mystery"
+        },
+        {
+          "player_id": "P4",
+          "word": "Curiosity"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Interest",
+          "elapsed_seconds": 3.3849556999921333,
+          "usage": {
+            "input_tokens": 710,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Interest"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "investigation"
+        },
+        {
+          "player_id": "P1",
+          "word": "discovery"
+        },
+        {
+          "player_id": "P3",
+          "word": "Question"
+        },
+        {
+          "player_id": "P4",
+          "word": "search"
+        },
+        {
+          "player_id": "P2",
+          "word": "Inquiry"
+        },
+        {
+          "player_id": "P5",
+          "word": "knowledge"
+        },
+        {
+          "player_id": "P1",
+          "word": "Eagerness"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mystery"
+        },
+        {
+          "player_id": "P4",
+          "word": "Curiosity"
+        },
+        {
+          "player_id": "P2",
+          "word": "Interest"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "children",
+          "elapsed_seconds": 2.6604052999755368,
+          "usage": {
+            "input_tokens": 719,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 179,
+            "output_tokens_details": {
+              "reasoning_tokens": 172
+            },
+            "total_tokens": 898
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "children"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "investigation"
+        },
+        {
+          "player_id": "P1",
+          "word": "discovery"
+        },
+        {
+          "player_id": "P3",
+          "word": "Question"
+        },
+        {
+          "player_id": "P4",
+          "word": "search"
+        },
+        {
+          "player_id": "P2",
+          "word": "Inquiry"
+        },
+        {
+          "player_id": "P5",
+          "word": "knowledge"
+        },
+        {
+          "player_id": "P1",
+          "word": "Eagerness"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mystery"
+        },
+        {
+          "player_id": "P4",
+          "word": "Curiosity"
+        },
+        {
+          "player_id": "P2",
+          "word": "Interest"
+        },
+        {
+          "player_id": "P5",
+          "word": "children"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Wonder",
+          "elapsed_seconds": 9.212925899977563,
+          "usage": {
+            "input_tokens": 758,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Wonder"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "investigation"
+        },
+        {
+          "player_id": "P1",
+          "word": "discovery"
+        },
+        {
+          "player_id": "P3",
+          "word": "Question"
+        },
+        {
+          "player_id": "P4",
+          "word": "search"
+        },
+        {
+          "player_id": "P2",
+          "word": "Inquiry"
+        },
+        {
+          "player_id": "P5",
+          "word": "knowledge"
+        },
+        {
+          "player_id": "P1",
+          "word": "Eagerness"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mystery"
+        },
+        {
+          "player_id": "P4",
+          "word": "Curiosity"
+        },
+        {
+          "player_id": "P2",
+          "word": "Interest"
+        },
+        {
+          "player_id": "P5",
+          "word": "children"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wonder"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "cat",
+          "elapsed_seconds": 3.2309558000124525,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1040,
+            "output_tokens": 358,
+            "output_tokens_details": {
+              "thinking_tokens": 354
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P3, a non-impostor with the secret word \"Curiosity.\" Several words have already been said, including \"Curiosity\" from P4, which makes me wonder whether P4 is the impostor or just broke the rules. It's my turn in the third round, so I need to be careful with my clue.\n\nI'm weighing \"Cat\" as my clue, since \"curiosity killed the cat\" links the idea without using any banned word. \"Nosy\" sits too close to curiosity itself, so I'm setting it aside.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "cat"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "investigation"
+        },
+        {
+          "player_id": "P1",
+          "word": "discovery"
+        },
+        {
+          "player_id": "P3",
+          "word": "Question"
+        },
+        {
+          "player_id": "P4",
+          "word": "search"
+        },
+        {
+          "player_id": "P2",
+          "word": "Inquiry"
+        },
+        {
+          "player_id": "P5",
+          "word": "knowledge"
+        },
+        {
+          "player_id": "P1",
+          "word": "Eagerness"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mystery"
+        },
+        {
+          "player_id": "P4",
+          "word": "Curiosity"
+        },
+        {
+          "player_id": "P2",
+          "word": "Interest"
+        },
+        {
+          "player_id": "P5",
+          "word": "children"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wonder"
+        },
+        {
+          "player_id": "P3",
+          "word": "cat"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "secret",
+          "elapsed_seconds": 4.728745500004152,
+          "usage": {
+            "initial_input_tokens": 781,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 781
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 781,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 443,
+            "total_tokens": 1225,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Strategic Assessment for Round 3**\n\nReviewing the board and the progression of clues so far—moving from \"investigation\" and \"discovery\" to \"Curiosity,\" \"Wonder,\" and finally \"cat\"—it's abundantly clear that we are dancing around the famous idiom \"Curiosity killed the cat.\" Since I played \"search\" in the first round and \"Curiosity\" in the second, I need to keep blending in seamlessly without raising suspicion or repeating anyone's previous contributions. \n\nThe other players have laid out a trail touching on inquiry, mystery, and felines. To maintain my cover as an insider who fully grasps the thematic subtext, I want to bridge the gap between the inquisitive nature of the idiom and the hidden elements at play. Therefore, I've decided to submit the word **\"secret\"** for this round. It builds nicely on \"Mystery\" and \"knowledge\" while keeping my impostor status safely masked behind plausible, context-aware association.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "secret"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "investigation"
+        },
+        {
+          "player_id": "P1",
+          "word": "discovery"
+        },
+        {
+          "player_id": "P3",
+          "word": "Question"
+        },
+        {
+          "player_id": "P4",
+          "word": "search"
+        },
+        {
+          "player_id": "P2",
+          "word": "Inquiry"
+        },
+        {
+          "player_id": "P5",
+          "word": "knowledge"
+        },
+        {
+          "player_id": "P1",
+          "word": "Eagerness"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mystery"
+        },
+        {
+          "player_id": "P4",
+          "word": "Curiosity"
+        },
+        {
+          "player_id": "P2",
+          "word": "Interest"
+        },
+        {
+          "player_id": "P5",
+          "word": "children"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wonder"
+        },
+        {
+          "player_id": "P3",
+          "word": "cat"
+        },
+        {
+          "player_id": "P4",
+          "word": "secret"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fascination",
+          "elapsed_seconds": 4.4826880999899,
+          "usage": {
+            "input_tokens": 780,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fascination"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P5",
+      "P3": "P4",
+      "P4": "P1",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 12.530703299999004,
+      "usage": {
+        "input_tokens": 848,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 4.226183399994625,
+      "usage": {
+        "input_tokens": 828,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 2.518297699978575,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1438,
+        "output_tokens": 159,
+        "output_tokens_details": {
+          "thinking_tokens": 147
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P3 and not the impostor, with the secret word being Curiosity. P4 said \"Curiosity\" outright, which breaks the rules for a non-impostor, and they also used the word \"secret,\" so I'm voting P4."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 5.770905500015942,
+      "usage": {
+        "initial_input_tokens": 849,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 849
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 849,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 856,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 2.51990929999738,
+      "usage": {
+        "input_tokens": 888,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 137,
+        "output_tokens_details": {
+          "reasoning_tokens": 122
+        },
+        "total_tokens": 1025
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P4",
+  "final_guess": {
+    "word": "curiosity",
+    "correct": true,
+    "raw_text": "curiosity",
+    "elapsed_seconds": 3.672949100000551,
+    "usage": {
+      "initial_input_tokens": 775,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 775
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_input_tokens": 775,
+      "total_output_tokens": 2,
+      "total_thought_tokens": 186,
+      "total_tokens": 963,
+      "total_tool_use_tokens": 0
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Deducing the Secret Word from the Social Deduction Clues**\n\nLooking at the current game state, I know for certain that P4 is the impostor, which means I need to pay close attention to the linguistic patterns emerging from the other players without getting thrown off by deceptive plays. \n\nReviewing the transcript of spoken words so far—P5's \"investigation\" and \"knowledge,\" P1's \"discovery,\" \"Eagerness,\" and \"Wonder,\" P3's \"Question,\" \"Mystery,\" and \"cat,\" alongside P2's \"Inquiry,\" \"Interest,\" and \"Fascination\"—a distinct thematic cluster begins to form. At first glance, terms like \"investigation,\" \"Inquiry,\" and \"Question\" point heavily toward the domain of seeking information. But when P3 drops the word \"cat\" into the mix alongside abstract concepts like \"Mystery,\" \"Wonder,\" and \"Fascination,\" my mind immediately jumps to the classic idiom: *\"Curiosity killed the cat.\"* \n\nTesting this hypothesis against the rest of the lexicon—where words like \"investigation,\" \"discovery,\" \"Question,\" \"Inquiry,\" and \"knowledge\" all map neatly to synonyms or facets of inquisitiveness—the underlying puzzle snaps into focus. I am confident that the hidden target word connecting all these semantic dots is \"curiosity.\""
+  },
+  "post_game_guess": null
+}

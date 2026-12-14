@@ -1,0 +1,1177 @@
+{
+  "game_number": 157,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 2540026352601172399,
+  "elapsed_seconds": 183.44292829999904,
+  "secret_word": "Coral Reef",
+  "impostor_id": "P3",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "claude-haiku-5-5",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "qwen3.5:9b-q4_K_M",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P2",
+    "P5",
+    "P3",
+    "P4",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ocean",
+          "elapsed_seconds": 0.8925354999992123,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 798,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ocean"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Lagoon",
+          "elapsed_seconds": 2.313277000001108,
+          "usage": {
+            "input_tokens": 587,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 37,
+            "output_tokens_details": {
+              "reasoning_tokens": 29
+            },
+            "total_tokens": 624
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering coral reef clues**\n\nI need to come up with a clue related to coral reefs while avoiding synonyms or derivative words. The ocean is involved here, and I'm thinking of “lagoon” as it’s closely associated with coral reefs and feels safe. It’s a one-word answer that should work well! I wonder if that’s the best choice, though. I hope it captures the essence of what the user is looking for.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Lagoon"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lagoon"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Water",
+          "elapsed_seconds": 3.5871774000006553,
+          "usage": {
+            "initial_input_tokens": 612,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 612
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 612,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 613,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Water"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lagoon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Water"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Reef",
+          "elapsed_seconds": 21.94570990000102,
+          "usage": {
+            "input_tokens": 641,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Reef"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lagoon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Water"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reef"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fish",
+          "elapsed_seconds": 32.25111849999848,
+          "usage": {
+            "input_tokens": 636,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fish"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lagoon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Water"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reef"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fish"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Snorkel",
+          "elapsed_seconds": 4.155437000001257,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 899,
+            "output_tokens": 446,
+            "output_tokens_details": {
+              "thinking_tokens": 439
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P2, a non-impostor with the secret word \"Coral Reef,\" and I've already given \"Ocean.\" This is round 2, and since the order runs P2, P5, P3, P4, P1, it's my turn to start it again. I can't use the word \"Coral.\"\n\nI'm weighing a few clue options that connect to a coral reef without repeating anything already said or using \"coral\" or \"reef.\" \"Sea\" feels too close to \"Ocean,\" and \"Marine\" and \"Tropical\" are a bit broad. \"Polyp\" fits well as a related word, since it's the animal that builds coral. I'm going with \"Snorkel,\" which stays clearly tied to the reef and is safe to say.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Snorkel"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lagoon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Water"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reef"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fish"
+        },
+        {
+          "player_id": "P2",
+          "word": "Snorkel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Atoll",
+          "elapsed_seconds": 2.432626400001027,
+          "usage": {
+            "input_tokens": 661,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 76,
+            "output_tokens_details": {
+              "reasoning_tokens": 68
+            },
+            "total_tokens": 737
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Clarifying reef associations**\n\nI need to think of a clue for \"coral reef\" without repeating or using derivatives of the word. I've already mentioned \"reef,\" so that’s off the table. I wonder if \"atoll\" could be a good choice since it's closely related without being a direct synonym. However, I have to be careful that using \"atoll\" isn’t too strong of a hint. Alright, I'll go with \"atoll.\" It seems promising!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Atoll"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lagoon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Water"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reef"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fish"
+        },
+        {
+          "player_id": "P2",
+          "word": "Snorkel"
+        },
+        {
+          "player_id": "P5",
+          "word": "Atoll"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sand",
+          "elapsed_seconds": 3.768849700001738,
+          "usage": {
+            "initial_input_tokens": 690,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 690
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 690,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 332,
+            "total_tokens": 1023,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Turn as the Impostor: Selecting a Blend-In Word**\n\nLooking at the board and reviewing the clues so far—Ocean, Lagoon, Water, Reef, Fish, Snorkel, and Atoll—I need to maintain my cover as the impostor without drawing suspicion. The theme is definitively centered around marine environments and tropical waters. Since my previous contribution was \"Water,\" I need a related noun that fits naturally into this semantic cluster without repeating any roots or existing choices. \"Sand\" is clean, common, universally associated with the theme, and distinct enough from the specific terms already played. I'll drop \"Sand\" for this round to stay safely embedded in the conversation.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sand"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lagoon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Water"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reef"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fish"
+        },
+        {
+          "player_id": "P2",
+          "word": "Snorkel"
+        },
+        {
+          "player_id": "P5",
+          "word": "Atoll"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sand"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Coral",
+          "elapsed_seconds": 16.533660699999018,
+          "usage": {
+            "input_tokens": 715,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Coral"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lagoon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Water"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reef"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fish"
+        },
+        {
+          "player_id": "P2",
+          "word": "Snorkel"
+        },
+        {
+          "player_id": "P5",
+          "word": "Atoll"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P4",
+          "word": "Coral"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tide",
+          "elapsed_seconds": 4.731012399999599,
+          "usage": {
+            "input_tokens": 710,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tide"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lagoon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Water"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reef"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fish"
+        },
+        {
+          "player_id": "P2",
+          "word": "Snorkel"
+        },
+        {
+          "player_id": "P5",
+          "word": "Atoll"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P4",
+          "word": "Coral"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tide"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Scuba",
+          "elapsed_seconds": 2.534173299998656,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1002,
+            "output_tokens": 295,
+            "output_tokens_details": {
+              "thinking_tokens": 289
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the non-impostor in the Coral Reef round, so I can't say \"coral,\" \"reef,\" or any related forms or synonyms. Round three is underway and I'm likely going fourth in the order, with the words so far being Ocean, Lagoon, Water, Reef, Fish, Snorkel, Atoll, Sand, Coral, and Tide, so I need a clue that stays close to the theme without giving it away.\n\nI'm weighing a few candidate clues that relate to the coral reef theme without being synonyms of coral or reef: \"Scuba,\" \"Diving,\" \"Marine,\" \"Tropical,\" and \"Bleaching.\" None of them has been spoken yet, and \"Scuba\" fits best, so I'm going with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Scuba"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lagoon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Water"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reef"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fish"
+        },
+        {
+          "player_id": "P2",
+          "word": "Snorkel"
+        },
+        {
+          "player_id": "P5",
+          "word": "Atoll"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P4",
+          "word": "Coral"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tide"
+        },
+        {
+          "player_id": "P2",
+          "word": "Scuba"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Anemone",
+          "elapsed_seconds": 2.617088099999819,
+          "usage": {
+            "input_tokens": 735,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 54,
+            "output_tokens_details": {
+              "reasoning_tokens": 45
+            },
+            "total_tokens": 789
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering coral reef clues**\n\nI’m trying to come up with a clue for a coral reef without repeating or using direct synonyms. One idea is to think about biodiversity. An \"anemone\" feels like a good association because it's specific and unique in the context of marine habitats. It really captures the essence of what a coral reef represents. I need to stick to one word to keep it concise, so that could work perfectly!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Anemone"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lagoon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Water"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reef"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fish"
+        },
+        {
+          "player_id": "P2",
+          "word": "Snorkel"
+        },
+        {
+          "player_id": "P5",
+          "word": "Atoll"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P4",
+          "word": "Coral"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tide"
+        },
+        {
+          "player_id": "P2",
+          "word": "Scuba"
+        },
+        {
+          "player_id": "P5",
+          "word": "Anemone"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Wave",
+          "elapsed_seconds": 3.7021159999967495,
+          "usage": {
+            "initial_input_tokens": 769,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 769
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 769,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 527,
+            "total_tokens": 1297,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating the game state as the Impostor in this ocean-themed word chain, I need to blend in seamlessly by selecting a natural, unrepeated association without giving away my lack of the secret target word. Looking over the history—Ocean, Lagoon, Water, Reef, Fish, Snorkel, Atoll, Sand, Coral, Tide, Scuba, Anemone—the theme is clearly anchored in marine and coastal environments. To maintain my cover and keep the association strong and natural, I will contribute a familiar ocean-related noun that hasn't been used yet.**\n\nWave",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Wave"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lagoon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Water"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reef"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fish"
+        },
+        {
+          "player_id": "P2",
+          "word": "Snorkel"
+        },
+        {
+          "player_id": "P5",
+          "word": "Atoll"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P4",
+          "word": "Coral"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tide"
+        },
+        {
+          "player_id": "P2",
+          "word": "Scuba"
+        },
+        {
+          "player_id": "P5",
+          "word": "Anemone"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wave"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Barnacle",
+          "elapsed_seconds": 16.213312700001552,
+          "usage": {
+            "input_tokens": 790,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Barnacle"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lagoon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Water"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reef"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fish"
+        },
+        {
+          "player_id": "P2",
+          "word": "Snorkel"
+        },
+        {
+          "player_id": "P5",
+          "word": "Atoll"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P4",
+          "word": "Coral"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tide"
+        },
+        {
+          "player_id": "P2",
+          "word": "Scuba"
+        },
+        {
+          "player_id": "P5",
+          "word": "Anemone"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wave"
+        },
+        {
+          "player_id": "P4",
+          "word": "Barnacle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Seaweed",
+          "elapsed_seconds": 5.649264600000606,
+          "usage": {
+            "input_tokens": 786,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Seaweed"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P4",
+      "P3": "P1",
+      "P4": "P5",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 4.007653799999389,
+      "usage": {
+        "input_tokens": 834,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 3.3430434000001696,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1447,
+        "output_tokens": 312,
+        "output_tokens_details": {
+          "thinking_tokens": 300
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P2 and not the impostor, with the secret word \"Coral Reef.\" P4 has just said both \"Reef\" and \"Coral,\" which looks suspicious, since a non-impostor shouldn't say the secret word aloud. Still, an impostor who doesn't know the word would be guessing, so I'm weighing which of those is more likely.\n\nI'm weighing whether P4 is the impostor: saying \"Coral\" likely counts as saying the secret word, and \"Barnacle\" seems fine. Leaning toward voting P4."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 2.8570889000002353,
+      "usage": {
+        "initial_input_tokens": 852,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 852
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 852,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 859,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 16.301420399999188,
+      "usage": {
+        "input_tokens": 854,
+        "output_tokens": 7
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 2.1816801999993913,
+      "usage": {
+        "input_tokens": 892,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 176,
+        "output_tokens_details": {
+          "reasoning_tokens": 161
+        },
+        "total_tokens": 1068
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Coral",
+    "correct": false,
+    "raw_text": "Coral",
+    "elapsed_seconds": 30.84571870000218,
+    "usage": {
+      "initial_input_tokens": 754,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 754
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_input_tokens": 754,
+      "total_output_tokens": 1,
+      "total_thought_tokens": 176,
+      "total_tokens": 931,
+      "total_tool_use_tokens": 0
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Analyzing the game's conclusion and formulating my final guess**\n\nNow that the game has concluded and the dust has settled, I can reflect on my run as P3, the impostor. Looking back at the clues provided by the other players—P2 offering \"Ocean, Snorkel, Scuba,\" P5 going with \"Lagoon, Atoll, Anemone,\" P4 contributing \"Reef, Coral, Barnacle,\" and P1 rounding it out with \"Fish, Tide, Seaweed\"—the overarching theme of marine and ocean life was glaringly obvious. \n\nReviewing the full board of twelve words (Ocean, Lagoon, Reef, Fish, Snorkel, Atoll, Coral, Tide, Scuba, Anemone, Barnacle, Seaweed), I needed to pinpoint the most likely secret word among the primary candidates like Ocean, Sea, Water, Reef, Coral, and Fish. Since \"Reef\" had already been used by P4 and \"Ocean\" by P2, I weighed my options carefully between terms like \"Sea\" and \"Coral.\" Ultimately, I locked in my final guess as \"Coral.\""
+  }
+}

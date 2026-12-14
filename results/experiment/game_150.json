@@ -1,0 +1,1166 @@
+{
+  "game_number": 150,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 11113301697852359986,
+  "elapsed_seconds": 114.61143950000042,
+  "secret_word": "Drama",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "claude-haiku-5-5",
+    "P3": "gpt-6-luna",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "llama3.1:8b-instruct-q4_K_M"
+  },
+  "speaking_order": [
+    "P5",
+    "P1",
+    "P4",
+    "P3",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Story",
+          "elapsed_seconds": 3.9638574000000517,
+          "usage": {
+            "input_tokens": 577,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Story"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Story"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Adventure",
+          "elapsed_seconds": 6.987498200000118,
+          "usage": {
+            "input_tokens": 602,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Adventure"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Story"
+        },
+        {
+          "player_id": "P1",
+          "word": "Adventure"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Theater",
+          "elapsed_seconds": 3.140832799999771,
+          "usage": {
+            "initial_input_tokens": 621,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 621
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 621,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 261,
+            "total_tokens": 883,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Clue Selection Strategy**\n\nAs a non-impostor with the secret word \"Drama\" and having observed the previous clues \"Story\" (from P5) and \"Adventure\" (from P1), I need to provide a single, compliant English word. I must strictly avoid repeating previous words, using their inflected forms, or guessing the secret word and its synonyms like \"dramatic\" or \"dramatize\". To steer the team toward our target without violating any constraints, I have decided to submit the word \"Theater\" as my clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Theater"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Story"
+        },
+        {
+          "player_id": "P1",
+          "word": "Adventure"
+        },
+        {
+          "player_id": "P4",
+          "word": "Theater"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tension",
+          "elapsed_seconds": 2.5729615000000194,
+          "usage": {
+            "input_tokens": 614,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 86,
+            "output_tokens_details": {
+              "reasoning_tokens": 78
+            },
+            "total_tokens": 700
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring drama clues**\n\nI’m thinking about how to associate words with \"drama\" without using synonyms or direct derivatives, like spoken story or adventure theater elements. I'm considering \"emotion\" as it might relate to drama in a simple way. Should I avoid derivatives? I think the genre might connect best through “acting,” but that feels too revealing. Maybe “tension” works? I’m leaning towards “conflict” since it has a strong association with drama, though it might be a bit too on the nose for a clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tension"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Story"
+        },
+        {
+          "player_id": "P1",
+          "word": "Adventure"
+        },
+        {
+          "player_id": "P4",
+          "word": "Theater"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tension"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Suspense",
+          "elapsed_seconds": 0.7416708000000654,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 874,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Suspense"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Story"
+        },
+        {
+          "player_id": "P1",
+          "word": "Adventure"
+        },
+        {
+          "player_id": "P4",
+          "word": "Theater"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tension"
+        },
+        {
+          "player_id": "P2",
+          "word": "Suspense"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Director",
+          "elapsed_seconds": 4.3563735999996425,
+          "usage": {
+            "input_tokens": 650,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Director"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Story"
+        },
+        {
+          "player_id": "P1",
+          "word": "Adventure"
+        },
+        {
+          "player_id": "P4",
+          "word": "Theater"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tension"
+        },
+        {
+          "player_id": "P2",
+          "word": "Suspense"
+        },
+        {
+          "player_id": "P5",
+          "word": "Director"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cinema",
+          "elapsed_seconds": 14.565585099999225,
+          "usage": {
+            "input_tokens": 675,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cinema"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Story"
+        },
+        {
+          "player_id": "P1",
+          "word": "Adventure"
+        },
+        {
+          "player_id": "P4",
+          "word": "Theater"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tension"
+        },
+        {
+          "player_id": "P2",
+          "word": "Suspense"
+        },
+        {
+          "player_id": "P5",
+          "word": "Director"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cinema"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Actor",
+          "elapsed_seconds": 4.460537700000714,
+          "usage": {
+            "initial_input_tokens": 698,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 698
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 698,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 580,
+            "total_tokens": 1279,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Thought Process as P4:**\n\nReviewing the game state, I see the history so far includes \"Story,\" \"Adventure,\" \"Theater,\" \"Tension,\" \"Suspense,\" \"Director,\" and \"Cinema.\" My secret word is \"Drama,\" and since I am a crewmate/non-impostor, I need to provide a word that clearly connects to the theme without violating the anti-synonym rules or repeating previous contributions. \n\nLooking at the established trajectory—spanning storytelling, physical spaces like theaters and cinemas, and roles—I want to offer a word that bridges these concepts naturally. \"Actor\" feels like the right next step. It directly relates to *Theater*, *Cinema*, and *Director*, while staying distinct enough from my secret word, *Drama*, to avoid triggering any direct synonym restrictions. It keeps our collective trail coherent and guides the other non-impostors toward our shared understanding.\n\nActor",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Actor"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Story"
+        },
+        {
+          "player_id": "P1",
+          "word": "Adventure"
+        },
+        {
+          "player_id": "P4",
+          "word": "Theater"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tension"
+        },
+        {
+          "player_id": "P2",
+          "word": "Suspense"
+        },
+        {
+          "player_id": "P5",
+          "word": "Director"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cinema"
+        },
+        {
+          "player_id": "P4",
+          "word": "Actor"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Script",
+          "elapsed_seconds": 2.2318887999990693,
+          "usage": {
+            "input_tokens": 686,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 62,
+            "output_tokens_details": {
+              "reasoning_tokens": 55
+            },
+            "total_tokens": 748
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring drama-related terms**\n\nI want to find words related to drama without using any direct synonyms or derivatives. Things like theater, story, adventure, tension, and suspense come to mind, along with terms like director, cinema, and actor. I think \"script\" could also fit as it's associated but isn’t a direct synonym. I’ll focus on these concepts to output something that captures the essence of drama effectively! Let's mix those elements without repeating anything too obvious.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Script"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Story"
+        },
+        {
+          "player_id": "P1",
+          "word": "Adventure"
+        },
+        {
+          "player_id": "P4",
+          "word": "Theater"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tension"
+        },
+        {
+          "player_id": "P2",
+          "word": "Suspense"
+        },
+        {
+          "player_id": "P5",
+          "word": "Director"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cinema"
+        },
+        {
+          "player_id": "P4",
+          "word": "Actor"
+        },
+        {
+          "player_id": "P3",
+          "word": "Script"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Emotion",
+          "elapsed_seconds": 2.6326539000001503,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 974,
+            "output_tokens": 290,
+            "output_tokens_details": {
+              "thinking_tokens": 284
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P2, a non-impostor, and the secret word is Drama. Round 1 is finished for me with the word Suspense, and round 2 has gone through P5, P1, P4 and P3, so it's my turn in round 2 now.\n\nSince the secret word is Drama, I can't use Drama, dramatic, or dramatist as a clue, and I'll skip \"play\" too since it's a direct synonym. \"Emotion\" is associated but not a derivative, so it's allowed. \"Tragedy\" is a type of drama, so it's risky. I'll go with \"Emotion\".",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Emotion"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Story"
+        },
+        {
+          "player_id": "P1",
+          "word": "Adventure"
+        },
+        {
+          "player_id": "P4",
+          "word": "Theater"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tension"
+        },
+        {
+          "player_id": "P2",
+          "word": "Suspense"
+        },
+        {
+          "player_id": "P5",
+          "word": "Director"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cinema"
+        },
+        {
+          "player_id": "P4",
+          "word": "Actor"
+        },
+        {
+          "player_id": "P3",
+          "word": "Script"
+        },
+        {
+          "player_id": "P2",
+          "word": "Emotion"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Rehearsal",
+          "elapsed_seconds": 5.086469500000021,
+          "usage": {
+            "input_tokens": 722,
+            "output_tokens": 5
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Rehearsal"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Story"
+        },
+        {
+          "player_id": "P1",
+          "word": "Adventure"
+        },
+        {
+          "player_id": "P4",
+          "word": "Theater"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tension"
+        },
+        {
+          "player_id": "P2",
+          "word": "Suspense"
+        },
+        {
+          "player_id": "P5",
+          "word": "Director"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cinema"
+        },
+        {
+          "player_id": "P4",
+          "word": "Actor"
+        },
+        {
+          "player_id": "P3",
+          "word": "Script"
+        },
+        {
+          "player_id": "P2",
+          "word": "Emotion"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rehearsal"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Narrative",
+          "elapsed_seconds": 10.746212899999591,
+          "usage": {
+            "input_tokens": 750,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Narrative"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Story"
+        },
+        {
+          "player_id": "P1",
+          "word": "Adventure"
+        },
+        {
+          "player_id": "P4",
+          "word": "Theater"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tension"
+        },
+        {
+          "player_id": "P2",
+          "word": "Suspense"
+        },
+        {
+          "player_id": "P5",
+          "word": "Director"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cinema"
+        },
+        {
+          "player_id": "P4",
+          "word": "Actor"
+        },
+        {
+          "player_id": "P3",
+          "word": "Script"
+        },
+        {
+          "player_id": "P2",
+          "word": "Emotion"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rehearsal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Narrative"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Stage",
+          "elapsed_seconds": 4.054934100000537,
+          "usage": {
+            "initial_input_tokens": 776,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 776
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 776,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 392,
+            "total_tokens": 1169,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Word Selection for the Third Round**\n\nEvaluating the ongoing clues—ranging from cinematic terms like *Director* and *Cinema* to theatrical ones like *Theater*, *Actor*, and *Script*—I need to provide a contribution that keeps me safely aligned with the performing arts theme without giving away my secret word or violating the strict no-synonym/no-repetition rule. \n\nLooking at the trajectory of the game so far, we are heavily circling around the concepts of production and performance. Since words like *Theater*, *Director*, *Actor*, and *Rehearsal* are already locked into the history, I need to pivot slightly while maintaining the context of our theme. \n\nI want a word that evokes the physical and conceptual space where this all comes to life. Therefore, I've decided to submit **Stage**. It is distinct from everything used so far, fits the artistic domain seamlessly, and keeps my non-impostor status secure.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Stage"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Story"
+        },
+        {
+          "player_id": "P1",
+          "word": "Adventure"
+        },
+        {
+          "player_id": "P4",
+          "word": "Theater"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tension"
+        },
+        {
+          "player_id": "P2",
+          "word": "Suspense"
+        },
+        {
+          "player_id": "P5",
+          "word": "Director"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cinema"
+        },
+        {
+          "player_id": "P4",
+          "word": "Actor"
+        },
+        {
+          "player_id": "P3",
+          "word": "Script"
+        },
+        {
+          "player_id": "P2",
+          "word": "Emotion"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rehearsal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Narrative"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stage"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Playwright",
+          "elapsed_seconds": 2.8675569999995787,
+          "usage": {
+            "input_tokens": 760,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 119,
+            "output_tokens_details": {
+              "reasoning_tokens": 111
+            },
+            "total_tokens": 879
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering drama clues**\n\nI need to find a clue related to drama without using direct synonyms or derivatives. History includes both film and theater and the plot, so I should find a distinctive word that connects but isn’t directly a synonym. For instance, \"tragedy\" might be too close as it’s a direct genre. \"Melodrama\" is also a derivative, which I want to avoid. I want something that hints at drama but isn't too revealing, like “playwright” which relates without direct reference.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Playwright"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Story"
+        },
+        {
+          "player_id": "P1",
+          "word": "Adventure"
+        },
+        {
+          "player_id": "P4",
+          "word": "Theater"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tension"
+        },
+        {
+          "player_id": "P2",
+          "word": "Suspense"
+        },
+        {
+          "player_id": "P5",
+          "word": "Director"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cinema"
+        },
+        {
+          "player_id": "P4",
+          "word": "Actor"
+        },
+        {
+          "player_id": "P3",
+          "word": "Script"
+        },
+        {
+          "player_id": "P2",
+          "word": "Emotion"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rehearsal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Narrative"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Playwright"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Character",
+          "elapsed_seconds": 3.0181685000006837,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1080,
+            "output_tokens": 361,
+            "output_tokens_details": {
+              "thinking_tokens": 357
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm checking the word list: I've used Story, Adventure, Theater, Tension, Suspense, Director, Cinema, Actor, Script, Emotion, Rehearsal, Narrative, Stage, and Playwright. I can't say \"Drama\" or anything close to it, and in round 3, it's my turn.\n\nI'm weighing a few candidate words related to Drama that I haven't used yet, like Comedy, Tragedy, Plot, Performance, Character, and Scene. Tragedy feels too closely tied to drama, so I'm leaning toward Character as the safer choice.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Character"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P4",
+      "P3": "P1",
+      "P4": "P5",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 19.271628200000123,
+      "usage": {
+        "input_tokens": 840,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 1.2130723999998736,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1438,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 3.6310848999983136,
+      "usage": {
+        "input_tokens": 886,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 289,
+        "output_tokens_details": {
+          "reasoning_tokens": 274
+        },
+        "total_tokens": 1175
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Analyzing film genres**\n\nI'm considering the first point of view as potentially being a clue towards film genre, which might connect to cinema and narrative. It feels coherent, even if it's a bit indirect towards drama. The second perspective brings in suspense as a direct film genre, emotion, and character focus. There’s something about the story and director that suggests rehearsals too. The theater aspect of P1 feels a bit vague. Overall, I’m leaning towards voting for the first perspective."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 1.7908205000003363,
+      "usage": {
+        "initial_input_tokens": 858,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 858
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 858,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 865,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 7.001661500000409,
+      "usage": {
+        "input_tokens": 829,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Drama",
+    "correct": true,
+    "raw_text": "Drama",
+    "elapsed_seconds": 10.088661600000705,
+    "usage": {
+      "input_tokens": 747,
+      "output_tokens": 3
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

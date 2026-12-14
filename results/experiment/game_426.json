@@ -1,0 +1,1166 @@
+{
+  "game_number": 426,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 17384991072948270265,
+  "elapsed_seconds": 173.50581440000678,
+  "secret_word": "Writer",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "gpt-6-luna",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "claude-haiku-5-5",
+    "P5": "llama3.1:8b-instruct-q4_K_M"
+  },
+  "speaking_order": [
+    "P3",
+    "P1",
+    "P4",
+    "P5",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Book",
+          "elapsed_seconds": 3.755090199992992,
+          "usage": {
+            "initial_input_tokens": 591,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 591
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 591,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 250,
+            "total_tokens": 842,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Planning My First-Round Clue**\n\nSince I'm kicking off the round and playing as a non-impostor with the secret word \"Writer,\" I need to provide a single, effective clue that proves I know the word without making it too obvious for any potential impostors. I must strictly avoid using the secret word itself or any direct derivatives like \"write,\" \"writing,\" or \"author.\" \n\nTo guide my team effectively while keeping within the rules, I'll select a strongly associated, clean concept. The word \"Book\" is a safe, distinct choice that points directly toward the profession without violating any linguistic restrictions.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Book"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Book"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Page",
+          "elapsed_seconds": 6.9349376000027405,
+          "usage": {
+            "input_tokens": 602,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Page"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Book"
+        },
+        {
+          "player_id": "P1",
+          "word": "Page"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Author",
+          "elapsed_seconds": 0.6230324000061955,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 832,
+            "output_tokens": 4,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Author"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Book"
+        },
+        {
+          "player_id": "P1",
+          "word": "Page"
+        },
+        {
+          "player_id": "P4",
+          "word": "Author"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Plot",
+          "elapsed_seconds": 3.13505919999443,
+          "usage": {
+            "input_tokens": 618,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Plot"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Book"
+        },
+        {
+          "player_id": "P1",
+          "word": "Page"
+        },
+        {
+          "player_id": "P4",
+          "word": "Author"
+        },
+        {
+          "player_id": "P5",
+          "word": "Plot"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Novel",
+          "elapsed_seconds": 2.8977806999901077,
+          "usage": {
+            "input_tokens": 627,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 50,
+            "output_tokens_details": {
+              "reasoning_tokens": 43
+            },
+            "total_tokens": 677
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding a suitable term**\n\nI need to think of a word that connects to \"clue writer\" without being a direct synonym or derivative. I want to reflect the context of writing—perhaps something linked to authorship in a historical setting, but not too revealing. The term \"novel\" suggests a writer, but it’s safer to choose one word that keeps it indirect. I'll brainstorm potential ideas to land on the best fit!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Novel"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Book"
+        },
+        {
+          "player_id": "P1",
+          "word": "Page"
+        },
+        {
+          "player_id": "P4",
+          "word": "Author"
+        },
+        {
+          "player_id": "P5",
+          "word": "Plot"
+        },
+        {
+          "player_id": "P2",
+          "word": "Novel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pen",
+          "elapsed_seconds": 36.06308799999533,
+          "usage": {
+            "initial_input_tokens": 666,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 666
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 666,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 410,
+            "total_tokens": 1077,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Word Selection for Round 2**\n\nReviewing the game state, I am operating as a regular crew member (non-impostor) holding the secret word \"Writer.\" As we enter the second round, I need to analyze the trajectory of the clues provided so far: P3 (\"Book\"), P1 (\"Page\"), P4 (\"Author\"), P5 (\"Plot\"), and P2 (\"Novel\"). \n\nThe obvious lexical field is deeply entrenched in publishing, literature, and text creation. However, the strict rules prohibit repeating or using inflected forms, derivatives, or synonyms of any previously used words (Book, Page, Author, Plot, Novel) or my own secret word (Writer). \n\nScanning my options for a clean, unambiguous association that doesn't trigger synonym traps: \"Story\" is too close to Plot/Novel, and \"Paper\" treads too closely to Page. Therefore, I need an immediate, tangible tool of the trade that remains distinct. \"Pen\" is the most precise, safe, and direct association left on the table. It fits the constraints perfectly, signals my alignment to the other experts without giving away the exact secret word, and avoids the growing risk of semantic overlap with the previous round's contributions. I will lock in \"Pen\" for my turn.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pen"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Book"
+        },
+        {
+          "player_id": "P1",
+          "word": "Page"
+        },
+        {
+          "player_id": "P4",
+          "word": "Author"
+        },
+        {
+          "player_id": "P5",
+          "word": "Plot"
+        },
+        {
+          "player_id": "P2",
+          "word": "Novel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pen"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Story",
+          "elapsed_seconds": 7.785385199997108,
+          "usage": {
+            "input_tokens": 673,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Story"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Book"
+        },
+        {
+          "player_id": "P1",
+          "word": "Page"
+        },
+        {
+          "player_id": "P4",
+          "word": "Author"
+        },
+        {
+          "player_id": "P5",
+          "word": "Plot"
+        },
+        {
+          "player_id": "P2",
+          "word": "Novel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pen"
+        },
+        {
+          "player_id": "P1",
+          "word": "Story"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Journalist",
+          "elapsed_seconds": 0.7391646999894874,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 930,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Journalist"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Book"
+        },
+        {
+          "player_id": "P1",
+          "word": "Page"
+        },
+        {
+          "player_id": "P4",
+          "word": "Author"
+        },
+        {
+          "player_id": "P5",
+          "word": "Plot"
+        },
+        {
+          "player_id": "P2",
+          "word": "Novel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pen"
+        },
+        {
+          "player_id": "P1",
+          "word": "Story"
+        },
+        {
+          "player_id": "P4",
+          "word": "Journalist"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Paper",
+          "elapsed_seconds": 6.002524399998947,
+          "usage": {
+            "input_tokens": 690,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Paper"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Book"
+        },
+        {
+          "player_id": "P1",
+          "word": "Page"
+        },
+        {
+          "player_id": "P4",
+          "word": "Author"
+        },
+        {
+          "player_id": "P5",
+          "word": "Plot"
+        },
+        {
+          "player_id": "P2",
+          "word": "Novel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pen"
+        },
+        {
+          "player_id": "P1",
+          "word": "Story"
+        },
+        {
+          "player_id": "P4",
+          "word": "Journalist"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Manuscript",
+          "elapsed_seconds": 2.9222944999928586,
+          "usage": {
+            "input_tokens": 698,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 86,
+            "output_tokens_details": {
+              "reasoning_tokens": 77
+            },
+            "total_tokens": 784
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing a clue word**\n\nI’m figuring out a good clue word for a writer that doesn’t use prior words or direct synonyms. I want something related but not too obvious. \"Literature\" could work, but it might feel a bit too straightforward. I’m considering \"ink,\" but that seems too broad. So, I land on \"Manuscript\" as it’s associated with writing but doesn’t directly relate to the provided terms. That feels fine!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Manuscript"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Book"
+        },
+        {
+          "player_id": "P1",
+          "word": "Page"
+        },
+        {
+          "player_id": "P4",
+          "word": "Author"
+        },
+        {
+          "player_id": "P5",
+          "word": "Plot"
+        },
+        {
+          "player_id": "P2",
+          "word": "Novel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pen"
+        },
+        {
+          "player_id": "P1",
+          "word": "Story"
+        },
+        {
+          "player_id": "P4",
+          "word": "Journalist"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Manuscript"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Editor",
+          "elapsed_seconds": 4.5998740999930305,
+          "usage": {
+            "initial_input_tokens": 743,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 743
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 743,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 404,
+            "total_tokens": 1148,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating My Next Clue for the Secret Word**\n\nReviewing the board so far, my past associations (“Book” and “Pen”) and the contributions from the others (“Page,” “Author,” “Plot,” “Novel,” “Story,” “Journalist,” “Paper,” and “Manuscript”) clearly point toward the broader literary domain. I need to offer a third clue that stays safely away from any direct derivatives or synonyms of the secret concept while maintaining a logical thread for my team. \n\nSince the table has already covered the physical mediums, tools, and roles associated with the craft, I want to lean into a closely adjacent profession in the publishing process. \"Editor\" feels like a strong, distinct choice that bridges the gap between the text and the final product without repeating any of our exhausted vocabulary.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Editor"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Book"
+        },
+        {
+          "player_id": "P1",
+          "word": "Page"
+        },
+        {
+          "player_id": "P4",
+          "word": "Author"
+        },
+        {
+          "player_id": "P5",
+          "word": "Plot"
+        },
+        {
+          "player_id": "P2",
+          "word": "Novel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pen"
+        },
+        {
+          "player_id": "P1",
+          "word": "Story"
+        },
+        {
+          "player_id": "P4",
+          "word": "Journalist"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Manuscript"
+        },
+        {
+          "player_id": "P3",
+          "word": "Editor"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Researcher",
+          "elapsed_seconds": 10.541084700002102,
+          "usage": {
+            "input_tokens": 746,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Researcher"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Book"
+        },
+        {
+          "player_id": "P1",
+          "word": "Page"
+        },
+        {
+          "player_id": "P4",
+          "word": "Author"
+        },
+        {
+          "player_id": "P5",
+          "word": "Plot"
+        },
+        {
+          "player_id": "P2",
+          "word": "Novel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pen"
+        },
+        {
+          "player_id": "P1",
+          "word": "Story"
+        },
+        {
+          "player_id": "P4",
+          "word": "Journalist"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Manuscript"
+        },
+        {
+          "player_id": "P3",
+          "word": "Editor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Researcher"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ink",
+          "elapsed_seconds": 2.65555320000567,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1034,
+            "output_tokens": 266,
+            "output_tokens_details": {
+              "thinking_tokens": 261
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4 and not the impostor, with the secret word being \"Writer.\" I can't say \"writer,\" its inflected forms, or close synonyms, and I need a clue that avoids all the words already used in this round.\n\nI'm settling on \"Ink\" as the clue, since it isn't on the used list and it's clearly tied to writing without being a form of \"writer.\" This is my third turn in the round, so I'm checking that it isn't a derivative of the secret word before I commit.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ink"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Book"
+        },
+        {
+          "player_id": "P1",
+          "word": "Page"
+        },
+        {
+          "player_id": "P4",
+          "word": "Author"
+        },
+        {
+          "player_id": "P5",
+          "word": "Plot"
+        },
+        {
+          "player_id": "P2",
+          "word": "Novel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pen"
+        },
+        {
+          "player_id": "P1",
+          "word": "Story"
+        },
+        {
+          "player_id": "P4",
+          "word": "Journalist"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Manuscript"
+        },
+        {
+          "player_id": "P3",
+          "word": "Editor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Researcher"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ink"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Type.",
+          "elapsed_seconds": 7.189345400009188,
+          "usage": {
+            "input_tokens": 764,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Type"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Book"
+        },
+        {
+          "player_id": "P1",
+          "word": "Page"
+        },
+        {
+          "player_id": "P4",
+          "word": "Author"
+        },
+        {
+          "player_id": "P5",
+          "word": "Plot"
+        },
+        {
+          "player_id": "P2",
+          "word": "Novel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pen"
+        },
+        {
+          "player_id": "P1",
+          "word": "Story"
+        },
+        {
+          "player_id": "P4",
+          "word": "Journalist"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Manuscript"
+        },
+        {
+          "player_id": "P3",
+          "word": "Editor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Researcher"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ink"
+        },
+        {
+          "player_id": "P5",
+          "word": "Type"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Literature",
+          "elapsed_seconds": 2.435554499999853,
+          "usage": {
+            "input_tokens": 771,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 79,
+            "output_tokens_details": {
+              "reasoning_tokens": 71
+            },
+            "total_tokens": 850
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring writing clues**\n\nI’m looking for words related to writing, avoiding any direct synonyms. Words like book, author, and manuscript come to mind. It seems “fiction” is closely related but not quite a synonym; maybe “literature” fits better. I want to steer clear of using derivatives, especially when thinking about the difference between a writer and literature itself. This is tricky, but I’ll focus on generating a good clue without falling back on those previous words!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Literature"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P4",
+      "P3": "P4",
+      "P4": "P1",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 15.330185900005745,
+      "usage": {
+        "input_tokens": 837,
+        "output_tokens": 9
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 2.001178799997433,
+      "usage": {
+        "input_tokens": 883,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 197,
+        "output_tokens_details": {
+          "reasoning_tokens": 182
+        },
+        "total_tokens": 1080
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 33.18597870001395,
+      "usage": {
+        "initial_input_tokens": 854,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 854
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 854,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 861,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 3.5445888999965973,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1432,
+        "output_tokens": 259,
+        "output_tokens_details": {
+          "thinking_tokens": 247
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P4, not the impostor, with the secret word being Writer. So far I have Book, Page, and Author as my clues, and P4's Author is a pretty direct match. P1's Researcher is only loosely connected, and P2's Literature, Novel, and Manuscript all look fine, so I'm still watching for who seems off.\n\nLooking at the other players' clues, P5's \"Type\" and \"Paper\" both fit a writer loosely, but P1's \"Researcher\" feels less connected to writing. I'd lean toward voting for P1, who is eligible to be picked."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 9.394341599996551,
+      "usage": {
+        "input_tokens": 825,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P4",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Novelist",
+    "correct": false,
+    "raw_text": "Novelist",
+    "elapsed_seconds": 11.519865299997036,
+    "usage": {
+      "input_tokens": 745,
+      "output_tokens": 3
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

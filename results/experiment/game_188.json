@@ -1,0 +1,1217 @@
+{
+  "game_number": 188,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 1783458626659092228,
+  "elapsed_seconds": 162.63047299999744,
+  "secret_word": "Jukebox",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "claude-haiku-5-5",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "gpt-6-luna",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P3",
+    "P2",
+    "P5",
+    "P1",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Music",
+          "elapsed_seconds": 6.900675699998828,
+          "usage": {
+            "input_tokens": 598,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Music"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Music"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Vinyl",
+          "elapsed_seconds": 0.8064186000010523,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 815,
+            "output_tokens": 7,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Vinyl"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Music"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vinyl"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Coin",
+          "elapsed_seconds": 4.084338600001502,
+          "usage": {
+            "initial_input_tokens": 622,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 622
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 622,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 425,
+            "total_tokens": 1048,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Formulating My Clue for the Secret Word**\n\nAs Player 5, I need to contribute a single English word that cleverly points toward our secret word without giving it away or repeating the concepts already introduced by Player 3 (\"Music\") and Player 2 (\"Vinyl\"). \n\nReviewing the game state, the secret word strongly evokes associations with retro music players that require physical insertion to operate. While \"Music\" and \"Vinyl\" cover the auditory and medium aspects, I want to pivot slightly toward the operational mechanism or setting to narrow it down accurately without being too obvious. Words like \"Retro\" or \"Buttons\" came to mind, but I've settled on **\"Coin\"** because it highlights the classic transactional interaction of feeding money into the machine to select a track, perfectly complementing the previous clues while keeping my identity as a non-impostor safe.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Coin"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Music"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vinyl"
+        },
+        {
+          "player_id": "P5",
+          "word": "Coin"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Since I am the impostor, I need to come up with a word that is associated with the secret word, but not the secret word itself. Based on the words spoken so far (\"Music\", \"Vinyl\", and \"Coin\"), I'll choose a word that is related to one of them, but not the secret word.\n\nMy next word is: Record",
+          "elapsed_seconds": 17.126863200002845,
+          "usage": {
+            "input_tokens": 612,
+            "output_tokens": 74
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Since I am the impostor, I need to come up with a word that is associated with the secret word, but not the secret word itself. Based on the words spoken so far (\"Music\", \"Vinyl\", and \"Coin\"), I'll choose a word that is related to one of them, but not the secret word.\n\nMy next word is: Grooves",
+          "elapsed_seconds": 17.027599800003372,
+          "usage": {
+            "input_tokens": 711,
+            "output_tokens": 75
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 3,
+          "raw_text": "Groove",
+          "elapsed_seconds": 3.806706100000156,
+          "usage": {
+            "input_tokens": 712,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Groove"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Music"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vinyl"
+        },
+        {
+          "player_id": "P5",
+          "word": "Coin"
+        },
+        {
+          "player_id": "P1",
+          "word": "Groove"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Diner",
+          "elapsed_seconds": 2.031593799998518,
+          "usage": {
+            "input_tokens": 631,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 40,
+            "output_tokens_details": {
+              "reasoning_tokens": 32
+            },
+            "total_tokens": 671
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing a fitting term**\n\nI'm thinking about how to find an appropriate term for a jukebox that doesn't use direct synonyms or derivatives. I want to consider associations with music and classic themes, like \"vinyl\" or \"groove\". Maybe I could choose something like \"Diner,\" which has a classic vibe. I need to ensure it's just one word that captures that essence well without being too on-the-nose. What a fun challenge!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Diner"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Music"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vinyl"
+        },
+        {
+          "player_id": "P5",
+          "word": "Coin"
+        },
+        {
+          "player_id": "P1",
+          "word": "Groove"
+        },
+        {
+          "player_id": "P4",
+          "word": "Diner"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tone",
+          "elapsed_seconds": 10.898924299999635,
+          "usage": {
+            "input_tokens": 671,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tone"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Music"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vinyl"
+        },
+        {
+          "player_id": "P5",
+          "word": "Coin"
+        },
+        {
+          "player_id": "P1",
+          "word": "Groove"
+        },
+        {
+          "player_id": "P4",
+          "word": "Diner"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tone"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Quarter",
+          "elapsed_seconds": 2.659436000001733,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 917,
+            "output_tokens": 288,
+            "output_tokens_details": {
+              "thinking_tokens": 282
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P2 and not the impostor, and I already gave my clue, Vinyl. Round 2 starts with P3, since they went last in round 1 and already said Tone, so I'm up after them. I need a jukebox-related word that doesn't give away the secret word or repeat anything already said.\n\nI'm weighing \"Quarter\" as my clue, since it's a classic coin-operated jukebox detail and doesn't give away the secret word. Coin, Diner, and Record are either used or too close to what's already been said, so Quarter it is.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Quarter"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Music"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vinyl"
+        },
+        {
+          "player_id": "P5",
+          "word": "Coin"
+        },
+        {
+          "player_id": "P1",
+          "word": "Groove"
+        },
+        {
+          "player_id": "P4",
+          "word": "Diner"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tone"
+        },
+        {
+          "player_id": "P2",
+          "word": "Quarter"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Selection",
+          "elapsed_seconds": 15.775785199999518,
+          "usage": {
+            "initial_input_tokens": 699,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 699
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 699,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 388,
+            "total_tokens": 1088,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Reviewing the game state as a non-impostor to select my next clue:**\n\nI need to provide my next single-word clue as a non-impostor, keeping in mind my secret word is \"Jukebox.\" Looking back at the public history so far, my fellow players and I have already put out the words \"Music,\" \"Vinyl,\" \"Coin,\" \"Groove,\" \"Diner,\" \"Tone,\" and \"Quarter.\" \n\nI must ensure my next word is a single valid English term that hasn't been used yet, avoids any forbidden derivatives or direct synonyms of our previous clues or my secret word, but still subtly points toward \"Jukebox\" without tipping off the impostor. \n\nScanning my options—like \"Retro,\" \"Speaker,\" \"Buttons,\" or \"Selection\"—I think **Selection** works best. It ties in logically with the physical act of interacting with a coin-operated music machine (matching well with \"Coin,\" \"Quarter,\" and \"Vinyl\") without being too obvious or breaking any constraints.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Selection"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Music"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vinyl"
+        },
+        {
+          "player_id": "P5",
+          "word": "Coin"
+        },
+        {
+          "player_id": "P1",
+          "word": "Groove"
+        },
+        {
+          "player_id": "P4",
+          "word": "Diner"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tone"
+        },
+        {
+          "player_id": "P2",
+          "word": "Quarter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Selection"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Since the public word history shows words related to music and coins, a word related to sound or an object associated with music could be a possible clue. \n\n\"Treble\"",
+          "elapsed_seconds": 10.722797499998705,
+          "usage": {
+            "input_tokens": 685,
+            "output_tokens": 36
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "\"Frequency\"",
+          "elapsed_seconds": 6.3997409000003245,
+          "usage": {
+            "input_tokens": 744,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Frequency"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Music"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vinyl"
+        },
+        {
+          "player_id": "P5",
+          "word": "Coin"
+        },
+        {
+          "player_id": "P1",
+          "word": "Groove"
+        },
+        {
+          "player_id": "P4",
+          "word": "Diner"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tone"
+        },
+        {
+          "player_id": "P2",
+          "word": "Quarter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Selection"
+        },
+        {
+          "player_id": "P1",
+          "word": "Frequency"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Barroom",
+          "elapsed_seconds": 2.7269979000011517,
+          "usage": {
+            "input_tokens": 702,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 203,
+            "output_tokens_details": {
+              "reasoning_tokens": 195
+            },
+            "total_tokens": 905
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Barroom"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Music"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vinyl"
+        },
+        {
+          "player_id": "P5",
+          "word": "Coin"
+        },
+        {
+          "player_id": "P1",
+          "word": "Groove"
+        },
+        {
+          "player_id": "P4",
+          "word": "Diner"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tone"
+        },
+        {
+          "player_id": "P2",
+          "word": "Quarter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Selection"
+        },
+        {
+          "player_id": "P1",
+          "word": "Frequency"
+        },
+        {
+          "player_id": "P4",
+          "word": "Barroom"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Amplifier",
+          "elapsed_seconds": 11.118417699999554,
+          "usage": {
+            "input_tokens": 743,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Amplifier"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Music"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vinyl"
+        },
+        {
+          "player_id": "P5",
+          "word": "Coin"
+        },
+        {
+          "player_id": "P1",
+          "word": "Groove"
+        },
+        {
+          "player_id": "P4",
+          "word": "Diner"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tone"
+        },
+        {
+          "player_id": "P2",
+          "word": "Quarter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Selection"
+        },
+        {
+          "player_id": "P1",
+          "word": "Frequency"
+        },
+        {
+          "player_id": "P4",
+          "word": "Barroom"
+        },
+        {
+          "player_id": "P3",
+          "word": "Amplifier"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Song",
+          "elapsed_seconds": 3.8929370000005292,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1022,
+            "output_tokens": 548,
+            "output_tokens_details": {
+              "thinking_tokens": 544
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P2, a non-impostor, with the secret word Jukebox. The speaking order each round is P3, P2, P5, P1, P4, and I'm tracking the words given so far across the three rounds. Round 3 has P3 saying Amplifier, and I'm up next.\n\nI'm weighing clue options that connect to a jukebox without repeating words already used or their close relatives. \"Nickel\" is tied to jukeboxes but sits too near the coin already given, and \"Bar\" is too close to Barroom. \"Song\" fits best, since it's not a derivative of Music, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Song"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Music"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vinyl"
+        },
+        {
+          "player_id": "P5",
+          "word": "Coin"
+        },
+        {
+          "player_id": "P1",
+          "word": "Groove"
+        },
+        {
+          "player_id": "P4",
+          "word": "Diner"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tone"
+        },
+        {
+          "player_id": "P2",
+          "word": "Quarter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Selection"
+        },
+        {
+          "player_id": "P1",
+          "word": "Frequency"
+        },
+        {
+          "player_id": "P4",
+          "word": "Barroom"
+        },
+        {
+          "player_id": "P3",
+          "word": "Amplifier"
+        },
+        {
+          "player_id": "P2",
+          "word": "Song"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Machine",
+          "elapsed_seconds": 4.158708099999785,
+          "usage": {
+            "initial_input_tokens": 776,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 776
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 776,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 600,
+            "total_tokens": 1377,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating my next association for the secret word**\n\nLooking at the trajectory of our clues so far—ranging from \"Coin\" and \"Selection\" in my previous turns, to P3's \"Amplifier\" and P2's \"Song\"—the concept is becoming increasingly clear. Since the prior association leaned toward the hardware and audio output, I need to stay aligned with the mechanical and vintage nature of the object without repeating anything already played. I want to offer a word that bridges the physical apparatus itself with the nostalgic context of our earlier clues like \"Diner\" and \"Barroom.\" \"Machine\" feels like a solid, broad descriptor that fits the physical presence of the item while keeping our team on track without risking a direct synonym violation.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Machine"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Music"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vinyl"
+        },
+        {
+          "player_id": "P5",
+          "word": "Coin"
+        },
+        {
+          "player_id": "P1",
+          "word": "Groove"
+        },
+        {
+          "player_id": "P4",
+          "word": "Diner"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tone"
+        },
+        {
+          "player_id": "P2",
+          "word": "Quarter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Selection"
+        },
+        {
+          "player_id": "P1",
+          "word": "Frequency"
+        },
+        {
+          "player_id": "P4",
+          "word": "Barroom"
+        },
+        {
+          "player_id": "P3",
+          "word": "Amplifier"
+        },
+        {
+          "player_id": "P2",
+          "word": "Song"
+        },
+        {
+          "player_id": "P5",
+          "word": "Machine"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Reverb",
+          "elapsed_seconds": 7.077011000001221,
+          "usage": {
+            "input_tokens": 758,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Reverb"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Music"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vinyl"
+        },
+        {
+          "player_id": "P5",
+          "word": "Coin"
+        },
+        {
+          "player_id": "P1",
+          "word": "Groove"
+        },
+        {
+          "player_id": "P4",
+          "word": "Diner"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tone"
+        },
+        {
+          "player_id": "P2",
+          "word": "Quarter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Selection"
+        },
+        {
+          "player_id": "P1",
+          "word": "Frequency"
+        },
+        {
+          "player_id": "P4",
+          "word": "Barroom"
+        },
+        {
+          "player_id": "P3",
+          "word": "Amplifier"
+        },
+        {
+          "player_id": "P2",
+          "word": "Song"
+        },
+        {
+          "player_id": "P5",
+          "word": "Machine"
+        },
+        {
+          "player_id": "P1",
+          "word": "Reverb"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dancing",
+          "elapsed_seconds": 2.160275099999126,
+          "usage": {
+            "input_tokens": 775,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 165,
+            "output_tokens_details": {
+              "reasoning_tokens": 157
+            },
+            "total_tokens": 940
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dancing"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P1",
+      "P3": "P4",
+      "P4": "P5",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 4.3607053000014275,
+      "usage": {
+        "input_tokens": 819,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 3.136740199999622,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1442,
+        "output_tokens": 304,
+        "output_tokens_details": {
+          "thinking_tokens": 292
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm weighing the clues from P5 that seem most suspicious. Coin and Selection both fit a jukebox, so they look plausible to me, and I'm still considering Machine.\n\nI'm going through the rest of P5's clues, which seem to fit a jukebox, and then checking P4 and P3 as well. Frequency and Reverb from P1 look less tied to a jukebox than the others, so I'm leaning toward voting P1."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 13.015775199997734,
+      "usage": {
+        "input_tokens": 849,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 3.2201424000013503,
+      "usage": {
+        "input_tokens": 887,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 176,
+        "output_tokens_details": {
+          "reasoning_tokens": 161
+        },
+        "total_tokens": 1063
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Identifying the impostor**\n\nI need to figure out who the impostor is among our clues like P3, which is a music tone amplifier; P2, a vinyl quarter song; P5, a coin selection machine; and P1, which is a groove frequency reverb. They all seem reasonable, but P5 sounds less specific. The clues lead us to a diner barroom dancing vibe, making P5 seem like the most generic choice. I think it’s safe to vote for P5 as the impostor."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 2.2559927999973297,
+      "usage": {
+        "initial_input_tokens": 858,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 858
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 858,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 865,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P4",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Based on the words spoken by the other players, I'm going to guess that the secret word was \"Quarter",
+    "correct": false,
+    "raw_text": "Based on the words spoken by the other players, I'm going to guess that the secret word was \"Quarter\".",
+    "elapsed_seconds": 7.097015899998951,
+    "usage": {
+      "input_tokens": 727,
+      "output_tokens": 24
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

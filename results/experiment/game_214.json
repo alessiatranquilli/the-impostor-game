@@ -1,0 +1,1200 @@
+{
+  "game_number": 214,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 11119383135910228717,
+  "elapsed_seconds": 117.10226719999628,
+  "secret_word": "Jurassic Park",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "gemini-3.5-flash-lite",
+    "P2": "claude-haiku-5-5",
+    "P3": "gpt-6-luna",
+    "P4": "llama3.1:8b-instruct-q4_K_M",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P3",
+    "P1",
+    "P4",
+    "P5",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "amber",
+          "elapsed_seconds": 2.425996899997699,
+          "usage": {
+            "input_tokens": 573,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 56,
+            "output_tokens_details": {
+              "reasoning_tokens": 49
+            },
+            "total_tokens": 629
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Creating a clever clue**\n\nI'm brainstorming a clue that's not a direct synonym for \"Jurassic Park,\" but still hints at it. I realize mentioning \"dinosaur\" might be too obvious, so I want something more subtle. I think using \"amber,\" referencing the mosquito DNA preserved in it, could be a smart choice. It’s less direct and still evokes the whole Jurassic theme without giving everything away. Let's see how that works out!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "amber"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "amber"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Island",
+          "elapsed_seconds": 2.641808600004879,
+          "usage": {
+            "initial_input_tokens": 607,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 607
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 607,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 326,
+            "total_tokens": 934,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Island**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Island"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "amber"
+        },
+        {
+          "player_id": "P1",
+          "word": "Island"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Park",
+          "elapsed_seconds": 3.430476399997133,
+          "usage": {
+            "input_tokens": 607,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Park"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "amber"
+        },
+        {
+          "player_id": "P1",
+          "word": "Island"
+        },
+        {
+          "player_id": "P4",
+          "word": "Park"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Beach",
+          "elapsed_seconds": 6.5872267999948235,
+          "usage": {
+            "input_tokens": 631,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Beach"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "amber"
+        },
+        {
+          "player_id": "P1",
+          "word": "Island"
+        },
+        {
+          "player_id": "P4",
+          "word": "Park"
+        },
+        {
+          "player_id": "P5",
+          "word": "Beach"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dinosaur",
+          "elapsed_seconds": 2.370462499995483,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 875,
+            "output_tokens": 203,
+            "output_tokens_details": {
+              "thinking_tokens": 195
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the non-impostor here, and the secret word is Jurassic Park. I can't say \"Jurassic\" or \"Park,\" since Park has already been spoken. Words so far are amber, Island, Park, and Beach. I'm weighing \"dinosaur\" as a clue, though it's not clearly a direct derivative of Jurassic.\n\nI'm weighing \"Dinosaur\" as the clue since it's associated with Jurassic Park without being the secret word itself. It isn't used yet, so it looks like a valid choice, and an impostor might not pick up on it.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dinosaur"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "amber"
+        },
+        {
+          "player_id": "P1",
+          "word": "Island"
+        },
+        {
+          "player_id": "P4",
+          "word": "Park"
+        },
+        {
+          "player_id": "P5",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dinosaur"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cretaceous",
+          "elapsed_seconds": 2.724962400010554,
+          "usage": {
+            "input_tokens": 644,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 66,
+            "output_tokens_details": {
+              "reasoning_tokens": 57
+            },
+            "total_tokens": 710
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding creative clues**\n\nI need to come up with clues related to Jurassic Park without using direct words or their synonyms. Words like Amber, Island, Park, Beach, and Dinosaur are on my list. “Cretaceous” feels strong, but it's so direct! I wonder if I can frame it differently by using “dinosaur era” instead, but is that too obvious? I just want a strong one-word clue here that hints at the theme. It’s a fun challenge!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cretaceous"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "amber"
+        },
+        {
+          "player_id": "P1",
+          "word": "Island"
+        },
+        {
+          "player_id": "P4",
+          "word": "Park"
+        },
+        {
+          "player_id": "P5",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dinosaur"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cretaceous"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fossil",
+          "elapsed_seconds": 3.9058248000073945,
+          "usage": {
+            "initial_input_tokens": 685,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 685
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 685,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 349,
+            "total_tokens": 1036,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating the Game State and Selecting My Next Clue**\n\nLooking back at the progression of clues—amber, Island, Park, Beach, Dinosaur, and Cretaceous—I realize we are now in the second round, and I am up as player P1. I note that P4 previously said \"Park,\" which is part of our secret phrase, \"Jurassic Park,\" though as a non-impostor, I must continue providing safe, related associations without being overly direct. \n\nReviewing the words already on the board, I need to choose something distinct that avoids inflected forms or direct synonyms of what has already been said. Since terms like \"Dinosaur,\" \"Cretaceous,\" and \"amber\" lean heavily into the biological and prehistoric aspects, and \"Island,\" \"Park,\" and \"Beach\" cover the setting, I want a related concept that expands the net. I'm considering options like \"Movie,\" \"Spielberg,\" \"Jungle,\" \"Monster,\" \"T-Rex,\" \"Reptile,\" and \"Fossil.\" Ultimately, \"Fossil\" feels like the most natural, evocative addition to keep the association strong without crossing any lines.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fossil"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "amber"
+        },
+        {
+          "player_id": "P1",
+          "word": "Island"
+        },
+        {
+          "player_id": "P4",
+          "word": "Park"
+        },
+        {
+          "player_id": "P5",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dinosaur"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cretaceous"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fossil"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "T-Rex",
+          "elapsed_seconds": 6.567295300003025,
+          "usage": {
+            "input_tokens": 682,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Fossils",
+          "elapsed_seconds": 5.28694180000457,
+          "usage": {
+            "input_tokens": 707,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Fossil",
+          "rejection_reason": "repeated_lemma"
+        },
+        {
+          "attempt": 3,
+          "raw_text": "\"Triceratops\"",
+          "elapsed_seconds": 5.840363499999512,
+          "usage": {
+            "input_tokens": 711,
+            "output_tokens": 7
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Triceratops"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "amber"
+        },
+        {
+          "player_id": "P1",
+          "word": "Island"
+        },
+        {
+          "player_id": "P4",
+          "word": "Park"
+        },
+        {
+          "player_id": "P5",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dinosaur"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cretaceous"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fossil"
+        },
+        {
+          "player_id": "P4",
+          "word": "Triceratops"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sea",
+          "elapsed_seconds": 9.57555159999174,
+          "usage": {
+            "input_tokens": 709,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sea"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "amber"
+        },
+        {
+          "player_id": "P1",
+          "word": "Island"
+        },
+        {
+          "player_id": "P4",
+          "word": "Park"
+        },
+        {
+          "player_id": "P5",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dinosaur"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cretaceous"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fossil"
+        },
+        {
+          "player_id": "P4",
+          "word": "Triceratops"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sea"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Extinct",
+          "elapsed_seconds": 2.881773000000976,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 984,
+            "output_tokens": 367,
+            "output_tokens_details": {
+              "thinking_tokens": 361
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing P2 as a non-impostor with the secret \"Jurassic Park\", so I can't say \"Jurassic\" or \"Dinosaur\" myself. Nine words have been spoken so far, which should make this the start of round three, though I'm still counting the rounds against who went first.\n\nI'm weighing a clue word for my turn in round two. \"Extinct\" fits since it ties to dinosaurs without being a spoken word or a form of Jurassic, Park, or Dinosaur. I considered \"Movie\" too, but \"Extinct\" is the safer pick, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Extinct"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "amber"
+        },
+        {
+          "player_id": "P1",
+          "word": "Island"
+        },
+        {
+          "player_id": "P4",
+          "word": "Park"
+        },
+        {
+          "player_id": "P5",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dinosaur"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cretaceous"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fossil"
+        },
+        {
+          "player_id": "P4",
+          "word": "Triceratops"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sea"
+        },
+        {
+          "player_id": "P2",
+          "word": "Extinct"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tyrannosaurus",
+          "elapsed_seconds": 1.9462161000119522,
+          "usage": {
+            "input_tokens": 722,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 166,
+            "output_tokens_details": {
+              "reasoning_tokens": 155
+            },
+            "total_tokens": 888
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tyrannosaurus"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "amber"
+        },
+        {
+          "player_id": "P1",
+          "word": "Island"
+        },
+        {
+          "player_id": "P4",
+          "word": "Park"
+        },
+        {
+          "player_id": "P5",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dinosaur"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cretaceous"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fossil"
+        },
+        {
+          "player_id": "P4",
+          "word": "Triceratops"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sea"
+        },
+        {
+          "player_id": "P2",
+          "word": "Extinct"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tyrannosaurus"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Jungle",
+          "elapsed_seconds": 3.6592455000063637,
+          "usage": {
+            "initial_input_tokens": 767,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 767
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 767,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 265,
+            "total_tokens": 1034,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the game state and selecting my next word**\n\nIt's my turn in Round 3, following up on \"Tyrannosaurus.\" Looking back at the history, I previously played \"Island\" in Round 1 and \"Fossil\" in Round 2. The overarching theme is clearly centered around prehistoric creatures and Michael Crichton's famous creation, with the secret word being \"Jurassic Park.\" \n\nI need to be very careful to avoid all previously used words—amber, Island, Park, Beach, Dinosaur, Cretaceous, Fossil, Triceratops, Sea, Extinct, and Tyrannosaurus—as well as the forbidden parts of the secret phrase (\"Jurassic\" and \"Park\"), along with direct derivatives or synonyms. \n\nSince I want to keep the thematic momentum going without breaking any rules, I'm considering words related to the setting or the nature of the creatures. \"Monster,\" \"Reptile,\" \"Predator,\" \"Claw,\" and \"Jungle\" all come to mind. Reviewing the history, none of these have been played yet. I think \"Jungle\" is a strong, evocative choice that hints at the dense environment of the setting without violating any of the strict negative constraints.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Jungle"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "amber"
+        },
+        {
+          "player_id": "P1",
+          "word": "Island"
+        },
+        {
+          "player_id": "P4",
+          "word": "Park"
+        },
+        {
+          "player_id": "P5",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dinosaur"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cretaceous"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fossil"
+        },
+        {
+          "player_id": "P4",
+          "word": "Triceratops"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sea"
+        },
+        {
+          "player_id": "P2",
+          "word": "Extinct"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tyrannosaurus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Jungle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Raptor",
+          "elapsed_seconds": 6.8591024999914225,
+          "usage": {
+            "input_tokens": 761,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Raptor"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "amber"
+        },
+        {
+          "player_id": "P1",
+          "word": "Island"
+        },
+        {
+          "player_id": "P4",
+          "word": "Park"
+        },
+        {
+          "player_id": "P5",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dinosaur"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cretaceous"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fossil"
+        },
+        {
+          "player_id": "P4",
+          "word": "Triceratops"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sea"
+        },
+        {
+          "player_id": "P2",
+          "word": "Extinct"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tyrannosaurus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Jungle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Raptor"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Virus",
+          "elapsed_seconds": 10.220112299997709,
+          "usage": {
+            "input_tokens": 786,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Virus"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "amber"
+        },
+        {
+          "player_id": "P1",
+          "word": "Island"
+        },
+        {
+          "player_id": "P4",
+          "word": "Park"
+        },
+        {
+          "player_id": "P5",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dinosaur"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cretaceous"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fossil"
+        },
+        {
+          "player_id": "P4",
+          "word": "Triceratops"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sea"
+        },
+        {
+          "player_id": "P2",
+          "word": "Extinct"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tyrannosaurus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Jungle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Raptor"
+        },
+        {
+          "player_id": "P5",
+          "word": "Virus"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Spielberg",
+          "elapsed_seconds": 2.6904479999939213,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1093,
+            "output_tokens": 304,
+            "output_tokens_details": {
+              "thinking_tokens": 297
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as a non-impostor with the secret word \"Jurassic Park,\" and this is my third turn, the 15th word overall. Several obvious words are already off limits, so I need a clue that relates to the theme without giving the word away.\n\nI'm weighing a few alternatives for the clue, like \"Crichton\" or \"Hammond,\" but \"Spielberg\" is the strongest, since it points to the film without naming it. I'll go with \"Spielberg.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Spielberg"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P2",
+      "P4": "P5",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 2.126806599990232,
+      "usage": {
+        "initial_input_tokens": 867,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 867
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 867,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 879,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 2.803008900009445,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1454,
+        "output_tokens": 257,
+        "output_tokens_details": {
+          "thinking_tokens": 245
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P2 and not the impostor, so I know the secret word is Jurassic Park. I'm weighing P5's clues \"Sea\" and \"Virus,\" since \"Virus\" feels like a weak fit, while P1's \"Island\" fits well.\n\nI'm going through the rest of the clues: P5's \"Beach\" and \"Sea\" are weak, and \"Virus\" is an odd fit for Jurassic Park, so P5 looks like the impostor. I'll vote for P5."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 5.165991500005475,
+      "usage": {
+        "input_tokens": 896,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 290,
+        "output_tokens_details": {
+          "reasoning_tokens": 275
+        },
+        "total_tokens": 1186
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Inferencing about the impostor**\n\nI need to piece together clues about the impostor. The references to the amber, Cretaceous, and specific dinosaurs like Tyrannosaurus give away connections to Jurassic Park. Other clues point to a fossil jungle and characteristics of a beach virus, which might hint at a broader theme. The name Spielberg keeps coming up strongly, suggesting the impostor is familiar with these themes. The use of \"Park\" seems particularly interesting as a possible clue connected to the secret phrase.\n**Analyzing the impostor's clues**\n\nSo, it seems the secret compound phrase involves \"park,\" which could be a key element. There’s a possibility that the non-impostor related to this might be more significant. Choosing P5 seems like a possibility. However, P2's specific mention of Spielberg connects strongly to Jurassic Park, making it seem like they could triangulate on that knowledge. This targeted reference after discussing extinction raises suspicion. I think I’ll vote for P2 to keep things straightforward."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 5.080129399997531,
+      "usage": {
+        "input_tokens": 839,
+        "output_tokens": 9
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 12.620728699999745,
+      "usage": {
+        "input_tokens": 848,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": {
+    "word": "Jurassic",
+    "correct": false,
+    "raw_text": "Jurassic",
+    "elapsed_seconds": 9.556805300002452,
+    "usage": {
+      "input_tokens": 780,
+      "output_tokens": 3
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

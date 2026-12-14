@@ -1,0 +1,1195 @@
+{
+  "game_number": 248,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 7683214004369544695,
+  "elapsed_seconds": 103.42348889999994,
+  "secret_word": "Scandal",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "gpt-6-luna",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P5",
+    "P2",
+    "P1",
+    "P4",
+    "P3"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "scandalous",
+          "elapsed_seconds": 8.119910999997956,
+          "usage": {
+            "input_tokens": 597,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Scandal",
+          "rejection_reason": "secret_word_derivation"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Reputation",
+          "elapsed_seconds": 7.191831500000262,
+          "usage": {
+            "input_tokens": 623,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Reputation"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Reputation"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Rumor",
+          "elapsed_seconds": 3.7691111999993154,
+          "usage": {
+            "initial_input_tokens": 608,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 608
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 608,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 340,
+            "total_tokens": 950,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Rumor**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Rumor"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Reputation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Rumor"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Gossip",
+          "elapsed_seconds": 0.8827283000027819,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 823,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Gossip"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Reputation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Rumor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Gossip"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tabloid",
+          "elapsed_seconds": 2.2132573000017146,
+          "usage": {
+            "input_tokens": 617,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 45,
+            "output_tokens_details": {
+              "reasoning_tokens": 37
+            },
+            "total_tokens": 662
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding a related term**\n\nI need to figure out a way to avoid synonyms or derivatives that directly tie to the idea of a \"scandal.\" I want to focus on words like \"reputation,\" \"rumor,\" and \"gossip,\" but I also need something more indirect. A word like \"tabloid\" comes to mind, as it’s associated with the idea of scandal without being a direct synonym. I’ll keep searching for that perfect fit!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tabloid"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Reputation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Rumor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Gossip"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tabloid"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Exposure",
+          "elapsed_seconds": 4.197801999998774,
+          "usage": {
+            "input_tokens": 637,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Exposure"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Reputation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Rumor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Gossip"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tabloid"
+        },
+        {
+          "player_id": "P3",
+          "word": "Exposure"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Investigation",
+          "elapsed_seconds": 7.827740799999447,
+          "usage": {
+            "input_tokens": 672,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Investigation"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Reputation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Rumor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Gossip"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tabloid"
+        },
+        {
+          "player_id": "P3",
+          "word": "Exposure"
+        },
+        {
+          "player_id": "P5",
+          "word": "Investigation"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Coverup",
+          "elapsed_seconds": 3.8136776000028476,
+          "usage": {
+            "initial_input_tokens": 686,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 686
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 686,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 336,
+            "total_tokens": 1024,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Navigating the Word Association Strategy**\n\nAs a non-impostor holding the secret word \"Scandal,\" I need to review the clues played so far: Reputation (P5), Rumor (P2), Gossip (P1), Tabloid (P4), Exposure (P3), and Investigation (P5). The association chain has steadily progressed from informal chat and media to the fallout and probing phases of a scandal. \n\nSince I cannot use the secret word itself or any direct synonyms that would give away my knowledge too easily, I want to pick something that fits the investigative and secretive aftermath of a major scandal without being a forbidden derivative. Looking at the progression—from rumor and gossip to exposure and investigation—the logical next phase or mechanism of a scandal is the attempt to hide it. Therefore, I've decided to submit the word \"Coverup\" for my Round 2 turn.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Coverup"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Reputation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Rumor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Gossip"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tabloid"
+        },
+        {
+          "player_id": "P3",
+          "word": "Exposure"
+        },
+        {
+          "player_id": "P5",
+          "word": "Investigation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Coverup"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Drama",
+          "elapsed_seconds": 2.2556524999999965,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 929,
+            "output_tokens": 238,
+            "output_tokens_details": {
+              "thinking_tokens": 233
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here, P1, and I don't know the secret word, so I'm looking for something that fits the clues already given without giving myself away. Scandal seems the likeliest target, so I want a word that matches that theme.\n\nI'll go with \"Drama\" as the clue, since it fits a scandal theme without exposing that I don't know the secret word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Drama"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Reputation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Rumor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Gossip"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tabloid"
+        },
+        {
+          "player_id": "P3",
+          "word": "Exposure"
+        },
+        {
+          "player_id": "P5",
+          "word": "Investigation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Coverup"
+        },
+        {
+          "player_id": "P1",
+          "word": "Drama"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Watergate",
+          "elapsed_seconds": 1.9948965000003227,
+          "usage": {
+            "input_tokens": 690,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 146,
+            "output_tokens_details": {
+              "reasoning_tokens": 138
+            },
+            "total_tokens": 836
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Watergate"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Reputation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Rumor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Gossip"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tabloid"
+        },
+        {
+          "player_id": "P3",
+          "word": "Exposure"
+        },
+        {
+          "player_id": "P5",
+          "word": "Investigation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Coverup"
+        },
+        {
+          "player_id": "P1",
+          "word": "Drama"
+        },
+        {
+          "player_id": "P4",
+          "word": "Watergate"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Enquiry",
+          "elapsed_seconds": 4.265719099999842,
+          "usage": {
+            "input_tokens": 712,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Enquiry"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Reputation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Rumor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Gossip"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tabloid"
+        },
+        {
+          "player_id": "P3",
+          "word": "Exposure"
+        },
+        {
+          "player_id": "P5",
+          "word": "Investigation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Coverup"
+        },
+        {
+          "player_id": "P1",
+          "word": "Drama"
+        },
+        {
+          "player_id": "P4",
+          "word": "Watergate"
+        },
+        {
+          "player_id": "P3",
+          "word": "Enquiry"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Whistleblower",
+          "elapsed_seconds": 9.979398200001015,
+          "usage": {
+            "input_tokens": 747,
+            "output_tokens": 5
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Whistleblower"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Reputation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Rumor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Gossip"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tabloid"
+        },
+        {
+          "player_id": "P3",
+          "word": "Exposure"
+        },
+        {
+          "player_id": "P5",
+          "word": "Investigation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Coverup"
+        },
+        {
+          "player_id": "P1",
+          "word": "Drama"
+        },
+        {
+          "player_id": "P4",
+          "word": "Watergate"
+        },
+        {
+          "player_id": "P3",
+          "word": "Enquiry"
+        },
+        {
+          "player_id": "P5",
+          "word": "Whistleblower"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Blackmail",
+          "elapsed_seconds": 3.7926995000016177,
+          "usage": {
+            "initial_input_tokens": 766,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 766
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 766,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 245,
+            "total_tokens": 1013,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Selecting My Clue for \"Scandal\"**\n\nWith my secret word established as \"Scandal\" and my role confirmed as a non-impostor, my immediate task is to provide a fresh clue while strictly avoiding any previously used terms (Reputation, Rumor, Gossip, Tabloid, Exposure, Investigation, Coverup, Drama, Watergate, Enquiry, Whistleblower), their derivatives, or direct synonyms. \n\nI brainstormed several candidates—Disgrace, Corrupt, Infamy, Outrage, and Shame—but needed to be careful about avoiding overly direct synonyms. After evaluating options like \"Corruption\" and \"Outrage,\" I settled on \"Blackmail.\" Since it hasn't been used yet and fits the thematic gravity of the secret word without crossing the line into a forbidden direct synonym, it is the safest and most effective choice for my turn.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Blackmail"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Reputation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Rumor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Gossip"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tabloid"
+        },
+        {
+          "player_id": "P3",
+          "word": "Exposure"
+        },
+        {
+          "player_id": "P5",
+          "word": "Investigation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Coverup"
+        },
+        {
+          "player_id": "P1",
+          "word": "Drama"
+        },
+        {
+          "player_id": "P4",
+          "word": "Watergate"
+        },
+        {
+          "player_id": "P3",
+          "word": "Enquiry"
+        },
+        {
+          "player_id": "P5",
+          "word": "Whistleblower"
+        },
+        {
+          "player_id": "P2",
+          "word": "Blackmail"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Headline",
+          "elapsed_seconds": 3.643159499999456,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1037,
+            "output_tokens": 323,
+            "output_tokens_details": {
+              "thinking_tokens": 318
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P1 and I think I'm the impostor, with the secret word probably something like \"Scandal,\" \"Journalism,\" or \"Press.\" So far the words have been about reputation, rumor, and exposure: Gossip, Tabloid, Investigation, Watergate, Blackmail, and others. It's my turn again in round 3, and we're twelve words in.\n\nI'm weighing \"Headline\" as my word for round 3: it's tied to the press and tabloid theme and hasn't been said yet. I'm still a bit uneasy about \"Scandal,\" since it's the likely secret word and I don't actually know it, so I'm leaning toward the safer option.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Headline"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Reputation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Rumor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Gossip"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tabloid"
+        },
+        {
+          "player_id": "P3",
+          "word": "Exposure"
+        },
+        {
+          "player_id": "P5",
+          "word": "Investigation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Coverup"
+        },
+        {
+          "player_id": "P1",
+          "word": "Drama"
+        },
+        {
+          "player_id": "P4",
+          "word": "Watergate"
+        },
+        {
+          "player_id": "P3",
+          "word": "Enquiry"
+        },
+        {
+          "player_id": "P5",
+          "word": "Whistleblower"
+        },
+        {
+          "player_id": "P2",
+          "word": "Blackmail"
+        },
+        {
+          "player_id": "P1",
+          "word": "Headline"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Resignation",
+          "elapsed_seconds": 2.677685599999677,
+          "usage": {
+            "input_tokens": 765,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 112,
+            "output_tokens_details": {
+              "reasoning_tokens": 104
+            },
+            "total_tokens": 877
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Selecting scandal clues**\n\nI need to choose a clue related to a scandal, but I shouldn’t use direct synonyms or derivatives. For Round 3, Part 4, I could mention \"corruption,\" but that might be too direct. Scandals can involve corruption without it being a synonym. Options like \"Congress\" specifically for Watergate could work, as it’s strongly associated without giving too much away. \"Affair\" is an inappropriate synonym, and “controversy” might be problematic too. So, “resignation” from Watergate seems like a safe choice!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Resignation"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Reputation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Rumor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Gossip"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tabloid"
+        },
+        {
+          "player_id": "P3",
+          "word": "Exposure"
+        },
+        {
+          "player_id": "P5",
+          "word": "Investigation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Coverup"
+        },
+        {
+          "player_id": "P1",
+          "word": "Drama"
+        },
+        {
+          "player_id": "P4",
+          "word": "Watergate"
+        },
+        {
+          "player_id": "P3",
+          "word": "Enquiry"
+        },
+        {
+          "player_id": "P5",
+          "word": "Whistleblower"
+        },
+        {
+          "player_id": "P2",
+          "word": "Blackmail"
+        },
+        {
+          "player_id": "P1",
+          "word": "Headline"
+        },
+        {
+          "player_id": "P4",
+          "word": "Resignation"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Leakage",
+          "elapsed_seconds": 4.264453899999353,
+          "usage": {
+            "input_tokens": 790,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Leakage"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P3",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 3.310957400000916,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1438,
+        "output_tokens": 251,
+        "output_tokens_details": {
+          "thinking_tokens": 239
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm playing as the impostor here, and I'm guessing the secret word is something like \"Scandal,\" since the clues all point to media scandal. I need to pick a non-impostor to vote for, so I'm weighing which player seems least suspicious, though it's hard to tell from the clues so far.\n\nI'm still weighing which player to vote for, and I'm leaning toward P3 because of their \"Enquiry\" and \"Leakage\" clues, though I could just as easily go with P4 or P2. Since voting for someone else is fine for me as the impostor, any non-impostor choice works, so I'll settle on P2."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 1.6548659000000043,
+      "usage": {
+        "initial_input_tokens": 865,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 865
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 865,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 872,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 4.446952599999349,
+      "usage": {
+        "input_tokens": 838,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 1.9250776000008045,
+      "usage": {
+        "input_tokens": 892,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 157,
+        "output_tokens_details": {
+          "reasoning_tokens": 142
+        },
+        "total_tokens": 1049
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\n\"vote\": \"P4\"\n}",
+      "elapsed_seconds": 20.17189320000034,
+      "usage": {
+        "input_tokens": 858,
+        "output_tokens": 14
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Scandal",
+    "correct": true,
+    "raw_text": "Scandal",
+    "elapsed_seconds": 0.8277727000022423,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 1013,
+      "output_tokens": 6,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

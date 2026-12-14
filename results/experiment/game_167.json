@@ -1,0 +1,1166 @@
+{
+  "game_number": 167,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 10605042545405091556,
+  "elapsed_seconds": 178.47760489999928,
+  "secret_word": "Pride",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "qwen3.5:9b-q4_K_M",
+    "P3": "claude-haiku-5-5",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P2",
+    "P4",
+    "P3",
+    "P5",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "blue",
+          "elapsed_seconds": 22.247174299998733,
+          "usage": {
+            "input_tokens": 589,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "blue"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "blue"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Lion",
+          "elapsed_seconds": 4.858333699998184,
+          "usage": {
+            "initial_input_tokens": 606,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 606
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 606,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 346,
+            "total_tokens": 953,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Thought Process as P4 (Non-Impostor)**\n\nReviewing my current state, I note that I am assigned the non-impostor role and my secret word is \"Pride.\" I also have to keep in mind that P2 previously stated the word \"blue.\" \n\nSince my task is to provide a single English word as a clue that relates to my secret word without violating the rules against using the word itself, its inflections, derivatives, direct synonyms (like *arrogance*, *hubris*, *vanity*, or *ego*), or previously used words, I need to think laterally. \n\nI consider a few angles: \n- Using \"Rainbow\" or \"March\" to point toward the cultural context of Pride.\n- Using \"Lion\" to point toward the zoological definition (a \"pride\" of lions).\n\nI decide that \"Lion\" is the most clever and least obvious direct giveaway while still maintaining a strong, logical connection to the secret word. It avoids all forbidden synonyms and stands distinct from P2's contribution.\n\nLion",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Lion"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "blue"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lion"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Parade",
+          "elapsed_seconds": 0.6551776999986032,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 833,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Parade"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "blue"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lion"
+        },
+        {
+          "player_id": "P3",
+          "word": "Parade"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "rainbow",
+          "elapsed_seconds": 3.6097345000016503,
+          "usage": {
+            "input_tokens": 615,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 105,
+            "output_tokens_details": {
+              "reasoning_tokens": 97
+            },
+            "total_tokens": 720
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring Pride clues**\n\nI need to think about how to clue \"Pride\" without using direct synonyms or derivatives, especially avoiding phrases like \"blue lion parade.\" I should consider that \"Pride\" can represent emotions like confidence or dignity, but those synonyms are off the table. \n\nIt seems \"mane\" ties into lions, and \"March\" relates to parades like a pride parade. I wonder if there's a way to reference pride month or even \"rainbow,\" since that's a safe association in this context.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "rainbow"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "blue"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lion"
+        },
+        {
+          "player_id": "P3",
+          "word": "Parade"
+        },
+        {
+          "player_id": "P5",
+          "word": "rainbow"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tiger",
+          "elapsed_seconds": 39.301786200001516,
+          "usage": {
+            "input_tokens": 636,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tiger"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "blue"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lion"
+        },
+        {
+          "player_id": "P3",
+          "word": "Parade"
+        },
+        {
+          "player_id": "P5",
+          "word": "rainbow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tiger"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Trapezoid",
+          "elapsed_seconds": 20.246169300000474,
+          "usage": {
+            "input_tokens": 662,
+            "output_tokens": 5
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Trapezoid"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "blue"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lion"
+        },
+        {
+          "player_id": "P3",
+          "word": "Parade"
+        },
+        {
+          "player_id": "P5",
+          "word": "rainbow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tiger"
+        },
+        {
+          "player_id": "P2",
+          "word": "Trapezoid"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Savannah",
+          "elapsed_seconds": 4.841668600001867,
+          "usage": {
+            "initial_input_tokens": 684,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 684
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 684,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 653,
+            "total_tokens": 1339,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the Game State and Selecting My Next Clue**\n\nLooking at the current board and the history of clues—*blue, Lion, Parade, rainbow, Tiger, Trapezoid*—I can see that the other players are definitely circling around the conceptual space of my secret word, \"Pride,\" leaning into both the animal connection (lion, tiger) and the cultural/event connection (parade, rainbow). \n\nSince my previous contribution was \"Lion,\" I want to maintain a subtle thread that reinforces my understanding of the secret word without violating any rules against repetition, inflections, derivatives, or direct synonyms. I need a word that naturally connects to the \"pride of lions\" definition while staying distinct from what has already been said. \n\nReviewing my options: words like *March* or *Dignity* might be too close to direct synonyms or themes already heavily implied by \"Parade.\" Instead, I want to pivot slightly to the habitat of the animal while keeping the association sharp for anyone paying attention. Therefore, I've decided to go with **\"Savannah\"** as my next clue. It keeps the lion association alive without giving the game away too overtly, and it steers clear of any forbidden words.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Savannah"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "blue"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lion"
+        },
+        {
+          "player_id": "P3",
+          "word": "Parade"
+        },
+        {
+          "player_id": "P5",
+          "word": "rainbow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tiger"
+        },
+        {
+          "player_id": "P2",
+          "word": "Trapezoid"
+        },
+        {
+          "player_id": "P4",
+          "word": "Savannah"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Flag",
+          "elapsed_seconds": 2.59104379999917,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 939,
+            "output_tokens": 264,
+            "output_tokens_details": {
+              "thinking_tokens": 259
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the non-impostor here, and the secret word is Pride. Everyone has already said blue, Lion, Parade, rainbow, Tiger, Trapezoid and Savannah, and I've used \"Parade\" myself. So I need a clue that points to Pride without using pride, prides, or the obvious synonyms like arrogance, vanity or dignity. Conceit and ego come to mind, and I should steer clear of proud and prideful.\n\nI'm settling on a clue now. \"Flag\" ties to the pride flag without giving the word away, so that's the one I'm leaning toward over \"Festival\".",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Flag"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "blue"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lion"
+        },
+        {
+          "player_id": "P3",
+          "word": "Parade"
+        },
+        {
+          "player_id": "P5",
+          "word": "rainbow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tiger"
+        },
+        {
+          "player_id": "P2",
+          "word": "Trapezoid"
+        },
+        {
+          "player_id": "P4",
+          "word": "Savannah"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flag"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "June",
+          "elapsed_seconds": 3.9206941000011284,
+          "usage": {
+            "input_tokens": 690,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 163,
+            "output_tokens_details": {
+              "reasoning_tokens": 156
+            },
+            "total_tokens": 853
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "June"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "blue"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lion"
+        },
+        {
+          "player_id": "P3",
+          "word": "Parade"
+        },
+        {
+          "player_id": "P5",
+          "word": "rainbow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tiger"
+        },
+        {
+          "player_id": "P2",
+          "word": "Trapezoid"
+        },
+        {
+          "player_id": "P4",
+          "word": "Savannah"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flag"
+        },
+        {
+          "player_id": "P5",
+          "word": "June"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cub",
+          "elapsed_seconds": 4.215776000000915,
+          "usage": {
+            "input_tokens": 712,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cub"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "blue"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lion"
+        },
+        {
+          "player_id": "P3",
+          "word": "Parade"
+        },
+        {
+          "player_id": "P5",
+          "word": "rainbow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tiger"
+        },
+        {
+          "player_id": "P2",
+          "word": "Trapezoid"
+        },
+        {
+          "player_id": "P4",
+          "word": "Savannah"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flag"
+        },
+        {
+          "player_id": "P5",
+          "word": "June"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cub"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cloud",
+          "elapsed_seconds": 15.93025729999863,
+          "usage": {
+            "input_tokens": 738,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cloud"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "blue"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lion"
+        },
+        {
+          "player_id": "P3",
+          "word": "Parade"
+        },
+        {
+          "player_id": "P5",
+          "word": "rainbow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tiger"
+        },
+        {
+          "player_id": "P2",
+          "word": "Trapezoid"
+        },
+        {
+          "player_id": "P4",
+          "word": "Savannah"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flag"
+        },
+        {
+          "player_id": "P5",
+          "word": "June"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cub"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cloud"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mane",
+          "elapsed_seconds": 3.4389596000000893,
+          "usage": {
+            "initial_input_tokens": 760,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 760
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 760,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 265,
+            "total_tokens": 1027,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating My Next Clue for the Secret Word \"Pride\"**\n\nReviewing the game state, I see the secret word is \"Pride,\" which connects directly to the \"Lion\" theme established by P4 (along with \"Savannah\"). Looking over the previous turns from P2, P4, P3, P5, and P1—including words like blue, Lion, Parade, rainbow, Tiger, Trapezoid, Savannah, Flag, June, Cub, and Cloud—I notice that key anatomical and behavioral descriptors for lions are still available. \n\nSince P4's turn has come around again and already contributed \"Lion\" and \"Savannah,\" I need a strong, synergistic word that points toward a pride of lions without giving the game away too easily. Checking the history, \"Mane\" remains unused. It fits the animal theme, reinforces the context of P4's previous contributions, and logically leads back toward our secret word, \"Pride.\" Therefore, \"Mane\" is my optimal choice for this turn.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Mane"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "blue"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lion"
+        },
+        {
+          "player_id": "P3",
+          "word": "Parade"
+        },
+        {
+          "player_id": "P5",
+          "word": "rainbow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tiger"
+        },
+        {
+          "player_id": "P2",
+          "word": "Trapezoid"
+        },
+        {
+          "player_id": "P4",
+          "word": "Savannah"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flag"
+        },
+        {
+          "player_id": "P5",
+          "word": "June"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cub"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cloud"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mane"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Family",
+          "elapsed_seconds": 2.9032987999999023,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1038,
+            "output_tokens": 361,
+            "output_tokens_details": {
+              "thinking_tokens": 357
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "The secret word here is \"Pride,\" and I'm a non-impostor on this round. I'm checking the word list, which includes things like Lion, Parade, rainbow, and Flag, to think of a clue that doesn't use \"pride\" or a close synonym and steers clear of the Lion group.\n\nI'm weighing \"Family\" against \"Group\" as the clue, since lions live in family groups. \"Family\" feels a bit generic, but it avoids repeating any used word and doesn't give away the pride synonym, so I'm leaning toward it.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Family"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "blue"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lion"
+        },
+        {
+          "player_id": "P3",
+          "word": "Parade"
+        },
+        {
+          "player_id": "P5",
+          "word": "rainbow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tiger"
+        },
+        {
+          "player_id": "P2",
+          "word": "Trapezoid"
+        },
+        {
+          "player_id": "P4",
+          "word": "Savannah"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flag"
+        },
+        {
+          "player_id": "P5",
+          "word": "June"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cub"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cloud"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mane"
+        },
+        {
+          "player_id": "P3",
+          "word": "Family"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Equality",
+          "elapsed_seconds": 4.383023800000956,
+          "usage": {
+            "input_tokens": 761,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 240,
+            "output_tokens_details": {
+              "reasoning_tokens": 233
+            },
+            "total_tokens": 1001
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Generating clues for Pride**\n\nI need to come up with clues around the word \"pride\" without using direct synonyms. The term can refer to a group of lions, but I should suggest a term like \"coalition\" instead. I want to avoid any obvious links to the secret word. I know \"feline\" fits in, and I might note related concepts like \"Africa,\" \"zoo,\" and then there's the emotional aspect of pride. I see connections to LGBTQ pride with words like \"rainbow,\" \"flag,\" and \"equality,\" but must tread carefully not to give away too much.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Equality"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "blue"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lion"
+        },
+        {
+          "player_id": "P3",
+          "word": "Parade"
+        },
+        {
+          "player_id": "P5",
+          "word": "rainbow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tiger"
+        },
+        {
+          "player_id": "P2",
+          "word": "Trapezoid"
+        },
+        {
+          "player_id": "P4",
+          "word": "Savannah"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flag"
+        },
+        {
+          "player_id": "P5",
+          "word": "June"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cub"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cloud"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mane"
+        },
+        {
+          "player_id": "P3",
+          "word": "Family"
+        },
+        {
+          "player_id": "P5",
+          "word": "Equality"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Grassland",
+          "elapsed_seconds": 4.762589500001923,
+          "usage": {
+            "input_tokens": 784,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Grassland"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P1",
+      "P3": "P2",
+      "P4": "P2",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 4.0817018000016105,
+      "usage": {
+        "input_tokens": 832,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 18.411250299999665,
+      "usage": {
+        "input_tokens": 843,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 3.1214723000011873,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1437,
+        "output_tokens": 285,
+        "output_tokens_details": {
+          "thinking_tokens": 273
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P3, a non-impostor, and the secret word is Pride. The impostor probably doesn't know that word, so I'm checking who seems off. P1's \"Tiger,\" \"Cub,\" and \"Grassland\" fit a pride of lions well, and I'm weighing P4's Lion and Savannah clues next.\n\nP2's clues of blue, Trapezoid, and Cloud feel disconnected from Pride, and P5's rainbow, June, and Equality point to the pride theme, so P2 looks like the impostor. I'm going to vote for P2."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 2.198214600000938,
+      "usage": {
+        "initial_input_tokens": 858,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 858
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 858,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 865,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 2.560223500000575,
+      "usage": {
+        "input_tokens": 887,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 170,
+        "output_tokens_details": {
+          "reasoning_tokens": 155
+        },
+        "total_tokens": 1057
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P2",
+  "final_guess": {
+    "word": "Flagstaff",
+    "correct": false,
+    "raw_text": "Flagstaff",
+    "elapsed_seconds": 9.9517717000017,
+    "usage": {
+      "input_tokens": 774,
+      "output_tokens": 3
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

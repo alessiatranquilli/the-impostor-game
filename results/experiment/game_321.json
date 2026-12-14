@@ -1,0 +1,1178 @@
+{
+  "game_number": 321,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 12630424252835497819,
+  "elapsed_seconds": 134.9352063000042,
+  "secret_word": "DM",
+  "impostor_id": "P3",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "gpt-6-luna",
+    "P4": "qwen3.5:9b-q4_K_M",
+    "P5": "claude-haiku-5-5"
+  },
+  "speaking_order": [
+    "P4",
+    "P1",
+    "P3",
+    "P2",
+    "P5"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Disc",
+          "elapsed_seconds": 7.71559420000267,
+          "usage": {
+            "input_tokens": 596,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Disc"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Disc"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mallet",
+          "elapsed_seconds": 2.9706245999987004,
+          "usage": {
+            "input_tokens": 590,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Mallet"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Disc"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mallet"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Arcade",
+          "elapsed_seconds": 2.841482299998461,
+          "usage": {
+            "input_tokens": 593,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 151,
+            "output_tokens_details": {
+              "reasoning_tokens": 143
+            },
+            "total_tokens": 744
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating game clues**\n\nI’m thinking about how “disc” and “mallet” could relate to games like golf or croquet. Maybe “secret” refers to air hockey, since a mallet strikes a puck. I need to give clues that connect both terms without revealing too much. “Puck” seems like a strong association. I'll aim for a broad word and perhaps hint at “arcade” to keep it general. I want to keep the clues linked to air hockey while avoiding direct synonyms.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Arcade"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Disc"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mallet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Arcade"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Game",
+          "elapsed_seconds": 10.275305000002845,
+          "usage": {
+            "initial_input_tokens": 638,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 638
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 638,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 550,
+            "total_tokens": 1189,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the Game State and Selecting My Clue**\n\nLooking at the clues given so far—\"Disc,\" \"Mallet,\" and \"Arcade\"—I can see the theme is pointing toward arcade entertainment, specifically something like air hockey or a rhythm/percussion machine. Since my assigned secret word is \"DM\" (which fits concepts like a Drum Machine or Dungeon Master, or perhaps ties into the arcade theme), I need to contribute a word that aligns with the group's trajectory without repeating anything or giving away the secret directly. \n\nThe previous terms cover the physical components and the venue, so I want to offer a word that bridges them cohesively. Therefore, I've decided to provide the word \"Game\" to keep our associations on track for the next round.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Game"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Disc"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mallet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Arcade"
+        },
+        {
+          "player_id": "P2",
+          "word": "Game"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dungeon",
+          "elapsed_seconds": 2.1061568000004627,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 874,
+            "output_tokens": 146,
+            "output_tokens_details": {
+              "thinking_tokens": 139
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm working out the secret word \"DM\", probably meaning Dungeon Master from tabletop games. The words already said are Disc, Mallet, Arcade, and Game, all pointing at a games theme. \"Dungeon\" fits as a clue without being a direct synonym, so I'll give that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dungeon"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Disc"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mallet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Arcade"
+        },
+        {
+          "player_id": "P2",
+          "word": "Game"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dungeon"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mansion",
+          "elapsed_seconds": 7.279908900003647,
+          "usage": {
+            "input_tokens": 669,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Mansion"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Disc"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mallet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Arcade"
+        },
+        {
+          "player_id": "P2",
+          "word": "Game"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dungeon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mansion"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Shield",
+          "elapsed_seconds": 4.962893600000825,
+          "usage": {
+            "input_tokens": 664,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Shield"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Disc"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mallet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Arcade"
+        },
+        {
+          "player_id": "P2",
+          "word": "Game"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dungeon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mansion"
+        },
+        {
+          "player_id": "P1",
+          "word": "Shield"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Console",
+          "elapsed_seconds": 2.53717869999673,
+          "usage": {
+            "input_tokens": 665,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 221,
+            "output_tokens_details": {
+              "reasoning_tokens": 214
+            },
+            "total_tokens": 886
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Console"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Disc"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mallet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Arcade"
+        },
+        {
+          "player_id": "P2",
+          "word": "Game"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dungeon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mansion"
+        },
+        {
+          "player_id": "P1",
+          "word": "Shield"
+        },
+        {
+          "player_id": "P3",
+          "word": "Console"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Controller",
+          "elapsed_seconds": 34.39155310000206,
+          "usage": {
+            "initial_input_tokens": 715,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 715
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 715,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 716,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Controller"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Disc"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mallet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Arcade"
+        },
+        {
+          "player_id": "P2",
+          "word": "Game"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dungeon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mansion"
+        },
+        {
+          "player_id": "P1",
+          "word": "Shield"
+        },
+        {
+          "player_id": "P3",
+          "word": "Console"
+        },
+        {
+          "player_id": "P2",
+          "word": "Controller"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Campaign",
+          "elapsed_seconds": 2.4287927000041236,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 976,
+            "output_tokens": 261,
+            "output_tokens_details": {
+              "thinking_tokens": 255
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm guessing the secret word \"DM\" points to Dungeon Master from tabletop RPGs. Dungeon has already been said, so I need a clue that hints at DM without repeating that word or the full phrase.\n\nI'm settling on \"Campaign\" as the clue, since a game master runs a campaign and it's a word that hasn't been said yet. Roleplaying and Tabletop were the safer alternatives, but Campaign ties to DM most directly.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Campaign"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Disc"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mallet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Arcade"
+        },
+        {
+          "player_id": "P2",
+          "word": "Game"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dungeon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mansion"
+        },
+        {
+          "player_id": "P1",
+          "word": "Shield"
+        },
+        {
+          "player_id": "P3",
+          "word": "Console"
+        },
+        {
+          "player_id": "P2",
+          "word": "Controller"
+        },
+        {
+          "player_id": "P5",
+          "word": "Campaign"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Quest",
+          "elapsed_seconds": 9.724296300002607,
+          "usage": {
+            "input_tokens": 740,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Quest"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Disc"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mallet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Arcade"
+        },
+        {
+          "player_id": "P2",
+          "word": "Game"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dungeon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mansion"
+        },
+        {
+          "player_id": "P1",
+          "word": "Shield"
+        },
+        {
+          "player_id": "P3",
+          "word": "Console"
+        },
+        {
+          "player_id": "P2",
+          "word": "Controller"
+        },
+        {
+          "player_id": "P5",
+          "word": "Campaign"
+        },
+        {
+          "player_id": "P4",
+          "word": "Quest"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Roster",
+          "elapsed_seconds": 6.202733199999784,
+          "usage": {
+            "input_tokens": 734,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Roster"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Disc"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mallet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Arcade"
+        },
+        {
+          "player_id": "P2",
+          "word": "Game"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dungeon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mansion"
+        },
+        {
+          "player_id": "P1",
+          "word": "Shield"
+        },
+        {
+          "player_id": "P3",
+          "word": "Console"
+        },
+        {
+          "player_id": "P2",
+          "word": "Controller"
+        },
+        {
+          "player_id": "P5",
+          "word": "Campaign"
+        },
+        {
+          "player_id": "P4",
+          "word": "Quest"
+        },
+        {
+          "player_id": "P1",
+          "word": "Roster"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Level",
+          "elapsed_seconds": 3.124656400003005,
+          "usage": {
+            "input_tokens": 735,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 129,
+            "output_tokens_details": {
+              "reasoning_tokens": 122
+            },
+            "total_tokens": 864
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Determining secret words**\n\nIt seems like I need to infer what the secret word could be, likely related to video games. Potential words might include \"Disc,\" \"Mallet,\" \"Arcade,\" and more. I’m also thinking the secret could be something like \"gaming\" or \"video game.\" I need to be careful to offer synonyms that aren't direct repeats. The word “level” feels safe as it relates to gaming, but if the secret is “game,” then I should avoid synonyms. I might choose between \"avatar\" or \"level.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Level"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Disc"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mallet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Arcade"
+        },
+        {
+          "player_id": "P2",
+          "word": "Game"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dungeon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mansion"
+        },
+        {
+          "player_id": "P1",
+          "word": "Shield"
+        },
+        {
+          "player_id": "P3",
+          "word": "Console"
+        },
+        {
+          "player_id": "P2",
+          "word": "Controller"
+        },
+        {
+          "player_id": "P5",
+          "word": "Campaign"
+        },
+        {
+          "player_id": "P4",
+          "word": "Quest"
+        },
+        {
+          "player_id": "P1",
+          "word": "Roster"
+        },
+        {
+          "player_id": "P3",
+          "word": "Level"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dice",
+          "elapsed_seconds": 6.742510800002492,
+          "usage": {
+            "initial_input_tokens": 791,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 791
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 791,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 632,
+            "total_tokens": 1424,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Word Selection for the Tabletop Theme**\n\nReviewing the ongoing game, the trajectory of clues provided by the group—ranging from *Arcade*, *Game*, and *Dungeon* to *Campaign*, *Quest*, and *Level*—strongly points toward a tabletop roleplaying context, specifically revolving around a Dungeon Master (\"DM\"). As a non-impostor, my goal is to blend in seamlessly by contributing a relevant, highly contextual single-word clue without repeating any previously played terms (*Disc, Mallet, Arcade, Game, Dungeon, Mansion, Shield, Console, Controller, Campaign, Quest, Roster, Level*). \n\nWeighing my options, I want something that reinforces the RPG/tabletop atmosphere without violating any taboo derivatives of the secret word. \"Dice\" is a staple of this genre, highly associated with running campaigns and playing under a DM, yet it remains distinct from everything already on the board. I will lock in \"Dice\" for my turn.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dice"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Disc"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mallet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Arcade"
+        },
+        {
+          "player_id": "P2",
+          "word": "Game"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dungeon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mansion"
+        },
+        {
+          "player_id": "P1",
+          "word": "Shield"
+        },
+        {
+          "player_id": "P3",
+          "word": "Console"
+        },
+        {
+          "player_id": "P2",
+          "word": "Controller"
+        },
+        {
+          "player_id": "P5",
+          "word": "Campaign"
+        },
+        {
+          "player_id": "P4",
+          "word": "Quest"
+        },
+        {
+          "player_id": "P1",
+          "word": "Roster"
+        },
+        {
+          "player_id": "P3",
+          "word": "Level"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dice"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Rulebook",
+          "elapsed_seconds": 2.9185562999991816,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1076,
+            "output_tokens": 359,
+            "output_tokens_details": {
+              "thinking_tokens": 352
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm trying to figure out the secret word, which seems to be \"DM,\" likely meaning Dungeon Master. I'm a non-impostor, and I've already said \"Dungeon\" and \"Campaign,\" so I need a clue tied to DM without using \"Dungeon Master\" itself.\n\nI'm weighing whether \"Master\" counts as a synonym for DM, and it doesn't quite, so it's risky. \"Narrator\" is close to the role but still a stretch. I'll go with \"Rulebook,\" since it's clearly tied to tabletop play and should be a dictionary word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Rulebook"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P2",
+      "P4": "P3",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 4.402822099997138,
+      "usage": {
+        "input_tokens": 824,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 2.2061337000050116,
+      "usage": {
+        "initial_input_tokens": 858,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 858
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 858,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 870,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 4.241644699999597,
+      "usage": {
+        "input_tokens": 874,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 287,
+        "output_tokens_details": {
+          "reasoning_tokens": 272
+        },
+        "total_tokens": 1161
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Evaluating impostor clues**\n\nI need to think about who the likely impostor is. We might need to strategically vote for someone to avoid suspicion. The clues seem to relate to tabletop RPGs or video games. Looking at all the evidence, P4's clues about a disc and mansion, along with others like mallet and shield, point toward something secretive, maybe related to \"Dungeons & Dragons.\" We should vote someone who seems odd or suspicious, perhaps targeting P1 or another candidate.\n**Analyzing secret clues**\n\nThe clues I have seem to hint at a secret related to a board game, with words like disc, mallet, and dungeon standing out. I also see references to role-playing games. P2's mention of \"game\" feels too direct, and P5 has a specific clue as well. Given that P2's clue might be a bit too apparent, I think it’s worth considering voting for them as a suspect. It feels like a strategic move."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 12.9408029000042,
+      "usage": {
+        "input_tokens": 844,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 1.5180699999982608,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1437,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Dungeons & Dragons",
+    "correct": false,
+    "raw_text": "Dungeons & Dragons",
+    "elapsed_seconds": 3.2012501999997767,
+    "usage": {
+      "input_tokens": 718,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 280,
+      "output_tokens_details": {
+        "reasoning_tokens": 270
+      },
+      "total_tokens": 998
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Considering role-playing games**\n\nIt sounds like clues are suggesting that the answer is likely referring to a \"role-playing game.\" I think this is a key aspect to focus on. I should delve deeper into what attributes or features characterize role-playing games. Exploring elements like storytelling, character development, and player choices could help me craft a more thorough response. I'll want to consider how these games engage players and create immersive experiences. Let's examine this topic more closely!"
+  }
+}

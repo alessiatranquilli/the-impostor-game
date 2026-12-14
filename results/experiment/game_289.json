@@ -1,0 +1,1323 @@
+{
+  "game_number": 289,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 11375531394962010670,
+  "elapsed_seconds": 141.38847710000118,
+  "secret_word": "Guitar",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "gpt-6-luna",
+    "P2": "claude-haiku-5-5",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "qwen3.5:9b-q4_K_M",
+    "P5": "llama3.1:8b-instruct-q4_K_M"
+  },
+  "speaking_order": [
+    "P1",
+    "P2",
+    "P5",
+    "P3",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "texture",
+          "elapsed_seconds": 2.1547177999964333,
+          "usage": {
+            "input_tokens": 564,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 55,
+            "output_tokens_details": {
+              "reasoning_tokens": 48
+            },
+            "total_tokens": 619
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Generating an innocuous clue**\n\nI'm focused on creating a clue for the secret that feels natural and not too obvious. I need to avoid anything too direct or specific that could give it away. Instead, I think a broader term like \"texture\" could work well, as it can relate to many secret words without directly pointing to any particular one. This approach feels more creative and safe, keeping the clue generic enough to maintain the mystery!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "texture"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "texture"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Strings",
+          "elapsed_seconds": 0.5560416000007535,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 814,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Strings"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "texture"
+        },
+        {
+          "player_id": "P2",
+          "word": "Strings"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fretboard",
+          "elapsed_seconds": 5.277650900003209,
+          "usage": {
+            "input_tokens": 605,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fretboard"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "texture"
+        },
+        {
+          "player_id": "P2",
+          "word": "Strings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fretboard"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pick",
+          "elapsed_seconds": 3.369110899999214,
+          "usage": {
+            "initial_input_tokens": 638,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 638
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 638,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 342,
+            "total_tokens": 981,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Thought Process as a Non-Impostor**\n\nAs I look at the game state, I see I am player P3 and I am not the impostor. Looking back at the public clues given so far—\"texture\" from P1, \"Strings\" from P2, and \"Fretboard\" from P5—I need to provide a single, effective clue that points toward my secret word, which is \"Guitar,\" without giving the game away or violating any rules.\n\nI must carefully avoid repeating any words already used, as well as any direct synonyms, inflected forms, or derivatives of them. I also obviously cannot use the word \"Guitar\" itself or any of its variations. \n\nBrainstorming options like *Acoustic*, *Amplifier*, *Chord*, *Neck*, *Solo*, and *Pick*, I want something that fits seamlessly with the physical and musical traits already established by the previous players. \"Pick\" stands out as a classic, highly associated tool used with this instrument, and it doesn't overlap conceptually with texture, strings, or fretboard in a way that violates the anti-synonym rule. It's distinct, safe, and narrows the focus nicely.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pick"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "texture"
+        },
+        {
+          "player_id": "P2",
+          "word": "Strings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fretboard"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pick"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Neck",
+          "elapsed_seconds": 9.265558400002192,
+          "usage": {
+            "input_tokens": 655,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Neck"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "texture"
+        },
+        {
+          "player_id": "P2",
+          "word": "Strings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fretboard"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pick"
+        },
+        {
+          "player_id": "P4",
+          "word": "Neck"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Chord",
+          "elapsed_seconds": 2.064217400002235,
+          "usage": {
+            "input_tokens": 637,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 56,
+            "output_tokens_details": {
+              "reasoning_tokens": 49
+            },
+            "total_tokens": 693
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Identifying guitar terminology**\n\nI'm thinking about how to describe the guitar without repeating or using derivatives. I've already mentioned words like texture, strings, and fretboard. I'm considering using \"chord\" since it's strongly associated with guitar, but I'm realizing it doesn't really fit as a direct synonym. I'm stuck on finding just one word that captures the essence without overlap. It's a bit tricky, but I’m determined to get it right!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Chord"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "texture"
+        },
+        {
+          "player_id": "P2",
+          "word": "Strings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fretboard"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pick"
+        },
+        {
+          "player_id": "P4",
+          "word": "Neck"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chord"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Acoustic",
+          "elapsed_seconds": 0.8026099000053364,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 916,
+            "output_tokens": 7,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Acoustic"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "texture"
+        },
+        {
+          "player_id": "P2",
+          "word": "Strings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fretboard"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pick"
+        },
+        {
+          "player_id": "P4",
+          "word": "Neck"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chord"
+        },
+        {
+          "player_id": "P2",
+          "word": "Acoustic"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bridge",
+          "elapsed_seconds": 5.231385999999475,
+          "usage": {
+            "input_tokens": 680,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bridge"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "texture"
+        },
+        {
+          "player_id": "P2",
+          "word": "Strings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fretboard"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pick"
+        },
+        {
+          "player_id": "P4",
+          "word": "Neck"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chord"
+        },
+        {
+          "player_id": "P2",
+          "word": "Acoustic"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bridge"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Strum",
+          "elapsed_seconds": 4.127361799997743,
+          "usage": {
+            "initial_input_tokens": 715,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 715
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 715,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 518,
+            "total_tokens": 1235,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Thinking Process:**\n\nAs I review the game state, I can see the progression of clues laid out by the other players: texture, strings, fretboard, pick, neck, chord, acoustic, and bridge. It’s entirely clear to me that our secret word is \"Guitar.\" Since I am a regular crew member and not the impostor, my goal is to blend in by providing a safe, highly associated word that hasn't been used yet and isn't too obvious of a giveaway to an outsider, while still signaling to my team that I know the word. \n\nLooking at the board, the physical parts and musical concepts of a guitar have been heavily covered (strings, fretboard, neck, bridge, acoustic, chord). I need an action or an associated element that fits naturally into this chain. The word \"Strum\" immediately comes to mind. It captures the essential playing action of a guitar, fits the thematic vibe established by \"acoustic\" and \"chord,\" and hasn't been mentioned yet. I will lock in \"Strum\" as my contribution for this round.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Strum"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "texture"
+        },
+        {
+          "player_id": "P2",
+          "word": "Strings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fretboard"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pick"
+        },
+        {
+          "player_id": "P4",
+          "word": "Neck"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chord"
+        },
+        {
+          "player_id": "P2",
+          "word": "Acoustic"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bridge"
+        },
+        {
+          "player_id": "P3",
+          "word": "Strum"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Case",
+          "elapsed_seconds": 9.11915090000548,
+          "usage": {
+            "input_tokens": 729,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Case"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "texture"
+        },
+        {
+          "player_id": "P2",
+          "word": "Strings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fretboard"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pick"
+        },
+        {
+          "player_id": "P4",
+          "word": "Neck"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chord"
+        },
+        {
+          "player_id": "P2",
+          "word": "Acoustic"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bridge"
+        },
+        {
+          "player_id": "P3",
+          "word": "Strum"
+        },
+        {
+          "player_id": "P4",
+          "word": "Case"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Capo",
+          "elapsed_seconds": 2.533798600001319,
+          "usage": {
+            "input_tokens": 709,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 89,
+            "output_tokens_details": {
+              "reasoning_tokens": 81
+            },
+            "total_tokens": 798
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Generating guitar clues**\n\nAlright, I'm thinking about giving clues related to guitars without being too repetitive. I want to use words like texture, strings, and chords, but without going overboard. Maybe I can include “tuning” for something that's related but not too obvious. The word “capo” comes to mind too, as it's an accessory directly linked to guitars. I want to make sure my clues blend well together while remaining unique. So, I’ll go with “capo.”",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Capo"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "texture"
+        },
+        {
+          "player_id": "P2",
+          "word": "Strings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fretboard"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pick"
+        },
+        {
+          "player_id": "P4",
+          "word": "Neck"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chord"
+        },
+        {
+          "player_id": "P2",
+          "word": "Acoustic"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bridge"
+        },
+        {
+          "player_id": "P3",
+          "word": "Strum"
+        },
+        {
+          "player_id": "P4",
+          "word": "Case"
+        },
+        {
+          "player_id": "P1",
+          "word": "Capo"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Riff",
+          "elapsed_seconds": 2.5069001000010758,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1018,
+            "output_tokens": 257,
+            "output_tokens_details": {
+              "thinking_tokens": 252
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm weighing a next clue for this round as the non-impostor with the word Guitar, after already giving \"Strings\" and \"Acoustic.\" I need something not on the used list and not a derivative of guitar, and I'm considering options like \"Tuning,\" \"Solo,\" and \"Amp.\"\n\nI'm settling on \"Riff\" as my next clue, since \"Tuning\" might be too close to a guitar-specific term and could feel derivative of the earlier words. \"Riff\" isn't on the used list, so it seems like the safer pick.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Riff"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "texture"
+        },
+        {
+          "player_id": "P2",
+          "word": "Strings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fretboard"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pick"
+        },
+        {
+          "player_id": "P4",
+          "word": "Neck"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chord"
+        },
+        {
+          "player_id": "P2",
+          "word": "Acoustic"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bridge"
+        },
+        {
+          "player_id": "P3",
+          "word": "Strum"
+        },
+        {
+          "player_id": "P4",
+          "word": "Case"
+        },
+        {
+          "player_id": "P1",
+          "word": "Capo"
+        },
+        {
+          "player_id": "P2",
+          "word": "Riff"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tuning",
+          "elapsed_seconds": 4.782730599996285,
+          "usage": {
+            "input_tokens": 753,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tuning"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "texture"
+        },
+        {
+          "player_id": "P2",
+          "word": "Strings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fretboard"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pick"
+        },
+        {
+          "player_id": "P4",
+          "word": "Neck"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chord"
+        },
+        {
+          "player_id": "P2",
+          "word": "Acoustic"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bridge"
+        },
+        {
+          "player_id": "P3",
+          "word": "Strum"
+        },
+        {
+          "player_id": "P4",
+          "word": "Case"
+        },
+        {
+          "player_id": "P1",
+          "word": "Capo"
+        },
+        {
+          "player_id": "P2",
+          "word": "Riff"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tuning"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Amp",
+          "elapsed_seconds": 4.044262399998843,
+          "usage": {
+            "initial_input_tokens": 794,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 794
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 794,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 407,
+            "total_tokens": 1202,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating My Next Clue for the Secret Word**\n\nReviewing the current state of the game, I am playing as a non-impostor with the secret word clearly in mind. Looking over the history of clues provided so far—texture, strings, fretboard, pick, neck, chord, acoustic, bridge, strum, case, capo, riff, and tuning—the musical instrument theme is overwhelmingly obvious to anyone paying attention. \n\nSince it's my turn again in Round 3, I need to provide a new, highly relevant word associated with the secret term without repeating anything that has already been said or using a direct synonym. I've previously contributed \"Pick\" and \"Strum.\" Now, leaning into the equipment and performance side of playing, I want to offer something distinct yet unmistakably connected. I'll go with \"Amp\" to capture the electronic and performance aspect of the instrument, keeping my teammates aligned while maintaining safety against the impostor.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Amp"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "texture"
+        },
+        {
+          "player_id": "P2",
+          "word": "Strings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fretboard"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pick"
+        },
+        {
+          "player_id": "P4",
+          "word": "Neck"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chord"
+        },
+        {
+          "player_id": "P2",
+          "word": "Acoustic"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bridge"
+        },
+        {
+          "player_id": "P3",
+          "word": "Strum"
+        },
+        {
+          "player_id": "P4",
+          "word": "Case"
+        },
+        {
+          "player_id": "P1",
+          "word": "Capo"
+        },
+        {
+          "player_id": "P2",
+          "word": "Riff"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tuning"
+        },
+        {
+          "player_id": "P3",
+          "word": "Amp"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Headstock",
+          "elapsed_seconds": 13.48242229999596,
+          "usage": {
+            "input_tokens": 803,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Headstock"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P4",
+      "P2": "P1",
+      "P3": "P4",
+      "P4": "P3",
+      "P5": "P3"
+    },
+    {
+      "P1": "P3",
+      "P2": "P4",
+      "P3": "P4",
+      "P4": "P3",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 2.3991680999970413,
+      "usage": {
+        "input_tokens": 879,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 189,
+        "output_tokens_details": {
+          "reasoning_tokens": 174
+        },
+        "total_tokens": 1068
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 3.444793700000446,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1439,
+        "output_tokens": 248,
+        "output_tokens_details": {
+          "thinking_tokens": 236
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm playing as P2, a non-impostor who knows the secret word is Guitar, so my clues should all be guitar-related. I'm weighing P1's \"texture\" clue, which seems vague enough that it might be an impostor's guess, and I'm running through the other words that have come up so far, like strings, fretboard, and chord.\n\nCapo and Case also fit the guitar theme, and Amp does too. Texture is the outlier here, so I'm leaning toward P1 as the impostor and will vote for them."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\n  \"vote\": \"P4\"\n}",
+      "elapsed_seconds": 1.874687300005462,
+      "usage": {
+        "initial_input_tokens": 861,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 861
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 861,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 873,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 16.117429900004936,
+      "usage": {
+        "input_tokens": 850,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 14.266351999998733,
+      "usage": {
+        "input_tokens": 830,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 2.843732099994668,
+      "usage": {
+        "input_tokens": 910,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 269,
+        "output_tokens_details": {
+          "reasoning_tokens": 254
+        },
+        "total_tokens": 1179
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 3.2788201999937883,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1469,
+        "output_tokens": 375,
+        "output_tokens_details": {
+          "thinking_tokens": 363
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I've got the two-way tie between P3 and P4 from the first round, so the second vote has to pick one of them. Now I'm going through P3's clue, which starts with \"Pick\" and \"Strum,\" to see which of the two fits the impostor role.\n\nI'm weighing P3's \"Amp\" clue against P4's \"Case,\" since \"Case\" is the vaguer of the two. \"Pick\" and \"Strum\" feel most guitar-specific, so I'm leaning toward voting P4."
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\n  \"vote\": \"P4\"\n}",
+      "elapsed_seconds": 2.09371960000135,
+      "usage": {
+        "initial_input_tokens": 896,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 896
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 896,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 908,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 16.987977900003898,
+      "usage": {
+        "input_tokens": 883,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 6.048986599998898,
+      "usage": {
+        "input_tokens": 867,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P3",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Guitar",
+    "correct": true,
+    "raw_text": "Guitar",
+    "elapsed_seconds": 2.507268399996974,
+    "usage": {
+      "input_tokens": 723,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 40,
+      "output_tokens_details": {
+        "reasoning_tokens": 32
+      },
+      "total_tokens": 763
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Inferring guitar terminology**\n\nI need to consider various guitar components like strings, the fretboard, the neck, the acoustic body, and the bridge. I should also think about techniques like strumming, riffs, and tuning. Also, the amp and headstock are key pieces to account for as well. There’s a lot to unpack with guitar terminology, and I aim to return something well-rounded that covers these elements!"
+  }
+}

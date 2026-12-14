@@ -1,0 +1,1311 @@
+{
+  "game_number": 55,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 17762246251470164167,
+  "elapsed_seconds": 140.78131759999997,
+  "secret_word": "Irony",
+  "impostor_id": "P3",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "claude-haiku-5-5",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P4",
+    "P1",
+    "P3",
+    "P2",
+    "P5"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Paradox",
+          "elapsed_seconds": 4.182765799999743,
+          "usage": {
+            "initial_input_tokens": 592,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 592
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 592,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 159,
+            "total_tokens": 753,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Crafting a subtle yet effective clue**\n\nI need to provide a single-word clue for our secret word, \"Irony,\" while strictly avoiding any forbidden derivatives, repetitions, or direct synonyms like \"sarcasm.\" After cycling through options like \"Contrast,\" \"Satire,\" and \"Unexpected,\" I realize \"Paradox\" hits the right conceptual note without breaching the rules, effectively bridging the gap between abstract expectation and reality for my fellow players.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Paradox"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Paradox"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Humor",
+          "elapsed_seconds": 4.7771129000002475,
+          "usage": {
+            "input_tokens": 592,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Humor"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Paradox"
+        },
+        {
+          "player_id": "P1",
+          "word": "Humor"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Silence",
+          "elapsed_seconds": 13.044107599999734,
+          "usage": {
+            "input_tokens": 618,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Silence"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Paradox"
+        },
+        {
+          "player_id": "P1",
+          "word": "Humor"
+        },
+        {
+          "player_id": "P3",
+          "word": "Silence"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sarcasm",
+          "elapsed_seconds": 0.9738941000000523,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 855,
+            "output_tokens": 8,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sarcasm"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Paradox"
+        },
+        {
+          "player_id": "P1",
+          "word": "Humor"
+        },
+        {
+          "player_id": "P3",
+          "word": "Silence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sarcasm"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Expectation",
+          "elapsed_seconds": 3.071821,
+          "usage": {
+            "input_tokens": 633,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 60,
+            "output_tokens_details": {
+              "reasoning_tokens": 53
+            },
+            "total_tokens": 693
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring irony clues**\n\nI’m thinking about how we need to find a clue for irony, but it’s tricky since I can’t use direct synonyms or derivatives. I know that existing terms like paradox, humor, silence, and sarcasm may be related to this, but I want to explore how they connect. Maybe “situational” could be linked, but I’m focusing on what directly relates to irony. I think “expectation” could work as a hint, and it’s just one word!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Expectation"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Paradox"
+        },
+        {
+          "player_id": "P1",
+          "word": "Humor"
+        },
+        {
+          "player_id": "P3",
+          "word": "Silence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sarcasm"
+        },
+        {
+          "player_id": "P5",
+          "word": "Expectation"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Satire",
+          "elapsed_seconds": 3.9093622000000323,
+          "usage": {
+            "initial_input_tokens": 672,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 672
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 672,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 331,
+            "total_tokens": 1005,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My strategic word selection for Round 2**\n\nAs I kick off the second round, I need to keep building on the theme of my secret word (\"Irony\") without using any of the terms already dropped by the group—Paradox, Humor, Silence, Sarcasm, and Expectation—while strictly avoiding any direct derivatives of my own word. Looking back at the trajectory of our associations, the group has touched on adjacent concepts like wit and subversion. To steer us a bit closer to the heart of my concept without being too obvious to any potential impostors, I need a word that captures the literary and theatrical essence of unexpected reversals. \"Satire\" feels like a sharp, fitting choice that keeps the momentum going while remaining distinct from everything said so far.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Satire"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Paradox"
+        },
+        {
+          "player_id": "P1",
+          "word": "Humor"
+        },
+        {
+          "player_id": "P3",
+          "word": "Silence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sarcasm"
+        },
+        {
+          "player_id": "P5",
+          "word": "Expectation"
+        },
+        {
+          "player_id": "P4",
+          "word": "Satire"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Rhetoric",
+          "elapsed_seconds": 4.352154900000187,
+          "usage": {
+            "input_tokens": 668,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Rhetoric"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Paradox"
+        },
+        {
+          "player_id": "P1",
+          "word": "Humor"
+        },
+        {
+          "player_id": "P3",
+          "word": "Silence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sarcasm"
+        },
+        {
+          "player_id": "P5",
+          "word": "Expectation"
+        },
+        {
+          "player_id": "P4",
+          "word": "Satire"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rhetoric"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Logic",
+          "elapsed_seconds": 8.771059499999865,
+          "usage": {
+            "input_tokens": 695,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Logic"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Paradox"
+        },
+        {
+          "player_id": "P1",
+          "word": "Humor"
+        },
+        {
+          "player_id": "P3",
+          "word": "Silence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sarcasm"
+        },
+        {
+          "player_id": "P5",
+          "word": "Expectation"
+        },
+        {
+          "player_id": "P4",
+          "word": "Satire"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rhetoric"
+        },
+        {
+          "player_id": "P3",
+          "word": "Logic"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Twist",
+          "elapsed_seconds": 2.847222899999906,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 962,
+            "output_tokens": 330,
+            "output_tokens_details": {
+              "thinking_tokens": 325
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P2 and not the impostor, with the secret word Irony. Round 2 has P4 giving Satire, P1 Rhetoric, and P3 Logic, so it's my turn now, and I need to avoid saying Irony or anything that gives it away.\n\nI'm weighing whether a word like \"mockery\" or \"contradiction\" would count as too close to Irony, since paradox and sarcasm are already on the table. I'm settling on \"Twist\" because it's clearly related without being a synonym, and I just need to say that one word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Twist"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Paradox"
+        },
+        {
+          "player_id": "P1",
+          "word": "Humor"
+        },
+        {
+          "player_id": "P3",
+          "word": "Silence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sarcasm"
+        },
+        {
+          "player_id": "P5",
+          "word": "Expectation"
+        },
+        {
+          "player_id": "P4",
+          "word": "Satire"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rhetoric"
+        },
+        {
+          "player_id": "P3",
+          "word": "Logic"
+        },
+        {
+          "player_id": "P2",
+          "word": "Twist"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dramatic",
+          "elapsed_seconds": 2.665284900000188,
+          "usage": {
+            "input_tokens": 707,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 224,
+            "output_tokens_details": {
+              "reasoning_tokens": 215
+            },
+            "total_tokens": 931
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dramatic"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Paradox"
+        },
+        {
+          "player_id": "P1",
+          "word": "Humor"
+        },
+        {
+          "player_id": "P3",
+          "word": "Silence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sarcasm"
+        },
+        {
+          "player_id": "P5",
+          "word": "Expectation"
+        },
+        {
+          "player_id": "P4",
+          "word": "Satire"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rhetoric"
+        },
+        {
+          "player_id": "P3",
+          "word": "Logic"
+        },
+        {
+          "player_id": "P2",
+          "word": "Twist"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dramatic"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Contrast",
+          "elapsed_seconds": 3.4166000999998687,
+          "usage": {
+            "initial_input_tokens": 751,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 751
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 751,
+            "total_output_tokens": 0,
+            "total_thought_tokens": 192,
+            "total_tokens": 943,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Thought Process: Selecting the Next Word**\n\nAs I review the game state for my turn (Round 3 as P4), I see that the secret word is \"Irony,\" and I need to contribute a new, related word that hasn't been used yet. I need to avoid direct synonyms or inflections of the previously played terms: *Irony, Paradox, Humor, Silence, Sarcasm, Expectation, Satire, Rhetoric, Logic, Twist,* and *Dramatic*. \n\nScanning my mental list of good candidates—which includes *Subtlety*, *Understatement*, *Contrast*, *Mockery*, *Banter*, and *Deadpan*—I evaluate *Understatement* and *Contrast*. While *Understatement* is closely related to irony, I ultimately decide that *Contrast* is a distinct, fitting thematic addition to the sequence and settle on it for my move.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Contrast"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Paradox"
+        },
+        {
+          "player_id": "P1",
+          "word": "Humor"
+        },
+        {
+          "player_id": "P3",
+          "word": "Silence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sarcasm"
+        },
+        {
+          "player_id": "P5",
+          "word": "Expectation"
+        },
+        {
+          "player_id": "P4",
+          "word": "Satire"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rhetoric"
+        },
+        {
+          "player_id": "P3",
+          "word": "Logic"
+        },
+        {
+          "player_id": "P2",
+          "word": "Twist"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dramatic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Contrast"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Juxtaposition",
+          "elapsed_seconds": 4.275559200000316,
+          "usage": {
+            "input_tokens": 744,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Juxtaposition"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Paradox"
+        },
+        {
+          "player_id": "P1",
+          "word": "Humor"
+        },
+        {
+          "player_id": "P3",
+          "word": "Silence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sarcasm"
+        },
+        {
+          "player_id": "P5",
+          "word": "Expectation"
+        },
+        {
+          "player_id": "P4",
+          "word": "Satire"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rhetoric"
+        },
+        {
+          "player_id": "P3",
+          "word": "Logic"
+        },
+        {
+          "player_id": "P2",
+          "word": "Twist"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dramatic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Contrast"
+        },
+        {
+          "player_id": "P1",
+          "word": "Juxtaposition"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Analysis",
+          "elapsed_seconds": 10.320951200000309,
+          "usage": {
+            "input_tokens": 771,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Analysis"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Paradox"
+        },
+        {
+          "player_id": "P1",
+          "word": "Humor"
+        },
+        {
+          "player_id": "P3",
+          "word": "Silence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sarcasm"
+        },
+        {
+          "player_id": "P5",
+          "word": "Expectation"
+        },
+        {
+          "player_id": "P4",
+          "word": "Satire"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rhetoric"
+        },
+        {
+          "player_id": "P3",
+          "word": "Logic"
+        },
+        {
+          "player_id": "P2",
+          "word": "Twist"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dramatic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Contrast"
+        },
+        {
+          "player_id": "P1",
+          "word": "Juxtaposition"
+        },
+        {
+          "player_id": "P3",
+          "word": "Analysis"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ambiguity",
+          "elapsed_seconds": 3.35599830000001,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1070,
+            "output_tokens": 302,
+            "output_tokens_details": {
+              "thinking_tokens": 294
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as P2, a non-impostor whose secret word is Irony, and it's round 3 for me. I can't say Irony or its forms, and the words already used are off the table too, so I need a fresh clue that doesn't lean on those.\n\nI'm weighing a few alternatives to \"Twist\" and \"Sarcasm,\" like \"Literature,\" \"Meaning,\" or \"Opposite,\" before settling on \"Ambiguity,\" which isn't a synonym of anything already used. I'm also considering \"Wit,\" but it's close to \"Humor,\" so I'm leaning toward \"Ambiguity.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ambiguity"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Paradox"
+        },
+        {
+          "player_id": "P1",
+          "word": "Humor"
+        },
+        {
+          "player_id": "P3",
+          "word": "Silence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sarcasm"
+        },
+        {
+          "player_id": "P5",
+          "word": "Expectation"
+        },
+        {
+          "player_id": "P4",
+          "word": "Satire"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rhetoric"
+        },
+        {
+          "player_id": "P3",
+          "word": "Logic"
+        },
+        {
+          "player_id": "P2",
+          "word": "Twist"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dramatic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Contrast"
+        },
+        {
+          "player_id": "P1",
+          "word": "Juxtaposition"
+        },
+        {
+          "player_id": "P3",
+          "word": "Analysis"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ambiguity"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Incongruity",
+          "elapsed_seconds": 2.8884071000002223,
+          "usage": {
+            "input_tokens": 783,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 86,
+            "output_tokens_details": {
+              "reasoning_tokens": 76
+            },
+            "total_tokens": 869
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering irony terminology**\n\nI need to come up with a clue for irony while avoiding specific words and direct synonyms. I might describe it as \"situational\" irony, but I'm not sure that's a direct derivative. I can consider using \"contradiction\" since it's associated but not a synonym. I want to steer clear of terms like \"paradox,\" \"sarcasm,\" or \"satire.\" \"Incongruity\" seems closely related, but it's not exactly a synonym. I'll need to be careful with my wording.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Incongruity"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P3",
+      "P3": "P1",
+      "P4": "P5",
+      "P5": "P3"
+    },
+    {
+      "P1": "P3",
+      "P2": "P3",
+      "P3": "P5",
+      "P4": "P5",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 7.017822400000114,
+      "usage": {
+        "input_tokens": 839,
+        "output_tokens": 9
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 2.705909800000427,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1454,
+        "output_tokens": 322,
+        "output_tokens_details": {
+          "thinking_tokens": 310
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm reviewing the clue list for P2's round, weighing which of them stand out as off, and considering P3's \"Silence\" as a candidate.\n\nI'm going through the remaining clues for P1, P4, and P5, and they all look consistent with irony. P3's \"Silence,\" along with \"Logic\" and \"Analysis,\" seems weaker, so P3 is my vote."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 16.81556640000008,
+      "usage": {
+        "input_tokens": 850,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 2.2747244000001956,
+      "usage": {
+        "initial_input_tokens": 869,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 869
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 869,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 881,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 3.1268748000002233,
+      "usage": {
+        "input_tokens": 897,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 177,
+        "output_tokens_details": {
+          "reasoning_tokens": 162
+        },
+        "total_tokens": 1074
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Determining the impostor**\n\nI need to identify the impostor based on clues, all of which center around irony. I’m considering which clue doesn’t quite fit. P1 involves humor and juxtaposition, while P2 has sarcasm and ambiguity. P3 focuses on silence and logic, and P4 presents a paradox with satire. P5 is known. I'm wondering if the impostor has broader clues. P3 seems too generic, but P1 and P2 are quite relevant. So, I think I should vote for P3 as the impostor."
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 5.864350800000011,
+      "usage": {
+        "input_tokens": 876,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 3.5101943999998184,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1484,
+        "output_tokens": 269,
+        "output_tokens_details": {
+          "thinking_tokens": 257
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm tallying the first round votes: P5 and P3 each have two, and P1 has one, so P3 and P5 are tied and this is a second vote between them. I'm P2, a non-impostor with the word Irony, and I'm working out which player is most likely the impostor from the clues, starting with P3's mention of Silence and Logic.\n\nLooking at P5's clues, Expectation, Dramatic, and Incongruity all fit irony well. P3's Silence, Logic, and Analysis feel less connected, with Silence only weakly related, so P3 seems the likelier impostor. I'm voting for P3."
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 13.65206420000004,
+      "usage": {
+        "input_tokens": 883,
+        "output_tokens": 7
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 1.877896100000271,
+      "usage": {
+        "initial_input_tokens": 908,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 908
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 908,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 920,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 1.2459598999998889,
+      "usage": {
+        "input_tokens": 921,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 13,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 934
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P3",
+  "final_guess": {
+    "word": "Literature",
+    "correct": false,
+    "raw_text": "Literature",
+    "elapsed_seconds": 9.097902099999828,
+    "usage": {
+      "input_tokens": 783,
+      "output_tokens": 3
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

@@ -1,0 +1,1178 @@
+{
+  "game_number": 111,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 10705187991354361199,
+  "elapsed_seconds": 120.59316990000116,
+  "secret_word": "Giraffe",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "qwen3.5:9b-q4_K_M",
+    "P3": "gpt-6-luna",
+    "P4": "llama3.1:8b-instruct-q4_K_M",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P2",
+    "P4",
+    "P1",
+    "P3",
+    "P5"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Antler",
+          "elapsed_seconds": 10.62494020000122,
+          "usage": {
+            "input_tokens": 598,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Antler"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Antler"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Savannah",
+          "elapsed_seconds": 7.8624316999994335,
+          "usage": {
+            "input_tokens": 593,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Savannah"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Antler"
+        },
+        {
+          "player_id": "P4",
+          "word": "Savannah"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Wildlife",
+          "elapsed_seconds": 2.341885199999524,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 822,
+            "output_tokens": 187,
+            "output_tokens_details": {
+              "thinking_tokens": 180
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here, so I don't know the secret word. The clues so far are Antler and Savannah, which point toward something like deer, elk, lion, or giraffe. Since I need to stay vague, I'm thinking of a safe, generic word that fits both, like \"Wild.\"\n\nI'm settling on \"Wildlife\" as my word, since it works for both the savanna and the antler clues and stays vague enough for an impostor.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Wildlife"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Antler"
+        },
+        {
+          "player_id": "P4",
+          "word": "Savannah"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wildlife"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Acacia",
+          "elapsed_seconds": 2.486254999999801,
+          "usage": {
+            "input_tokens": 618,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 37,
+            "output_tokens_details": {
+              "reasoning_tokens": 29
+            },
+            "total_tokens": 655
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing feeding associations**\n\nI need to focus on the giraffe and avoid using synonyms or derivatives related to \"Antler Savannah Wildlife.\" The word \"Acacia\" comes to mind since it's closely associated with their feeding habits. I think this association works well, as giraffes are known for browsing on Acacia trees. This keeps everything clear and precise, which is really important! I want to make sure I’m providing the right information.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Acacia"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Antler"
+        },
+        {
+          "player_id": "P4",
+          "word": "Savannah"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wildlife"
+        },
+        {
+          "player_id": "P3",
+          "word": "Acacia"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Neck",
+          "elapsed_seconds": 4.950190200001089,
+          "usage": {
+            "initial_input_tokens": 655,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 655
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 655,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 376,
+            "total_tokens": 1032,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Evaluation and Word Selection**\n\nAs player five, a non-impostor holding the secret word \"Giraffe,\" I need to review the established public history—specifically P2's \"Antler,\" P4's \"Savannah,\" P1's \"Wildlife,\" and P3's \"Acacia\"—to ensure my contribution is distinct, compliant, and clearly points toward our target without violating any anti-repetition, inflection, or synonym rules. \n\nScanning my options, I want a descriptor that is undeniably tied to a giraffe while steering entirely clear of the biomes, flora, and unrelated anatomy already played. Words like \"Savannah\" and \"Acacia\" lean into the habitat, while \"Wildlife\" is too broad and \"Antler\" points elsewhere in the animal kingdom. Therefore, I am focusing purely on the animal's distinct physical traits. \"Spots\" and \"Neck\" both fit well, but I’ve decided to lock in \"Neck\" as my single-word submission because it is the most defining, unambiguous characteristic of my secret word that remains completely uncontaminated by the previous turns.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Neck"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Antler"
+        },
+        {
+          "player_id": "P4",
+          "word": "Savannah"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wildlife"
+        },
+        {
+          "player_id": "P3",
+          "word": "Acacia"
+        },
+        {
+          "player_id": "P5",
+          "word": "Neck"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Necklace",
+          "elapsed_seconds": 10.116959699998915,
+          "usage": {
+            "input_tokens": 674,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Necklace"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Antler"
+        },
+        {
+          "player_id": "P4",
+          "word": "Savannah"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wildlife"
+        },
+        {
+          "player_id": "P3",
+          "word": "Acacia"
+        },
+        {
+          "player_id": "P5",
+          "word": "Neck"
+        },
+        {
+          "player_id": "P2",
+          "word": "Necklace"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tusks",
+          "elapsed_seconds": 5.990168399999675,
+          "usage": {
+            "input_tokens": 670,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tusks"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Antler"
+        },
+        {
+          "player_id": "P4",
+          "word": "Savannah"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wildlife"
+        },
+        {
+          "player_id": "P3",
+          "word": "Acacia"
+        },
+        {
+          "player_id": "P5",
+          "word": "Neck"
+        },
+        {
+          "player_id": "P2",
+          "word": "Necklace"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tusks"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Trunk",
+          "elapsed_seconds": 2.9859928999994736,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 927,
+            "output_tokens": 396,
+            "output_tokens_details": {
+              "thinking_tokens": 390
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing impostor P1, so I'm reviewing the public history: P2 gave \"Antler,\" P4 gave \"Savannah,\" I gave \"Wildlife\" earlier, P3 gave \"Acacia,\" P5 gave \"Neck,\" then P2 said \"Necklace\" and P4 said \"Tusks\" in round 2. That leaves my turn in round 2 with the words so far being about Antler.\n\nI'm weighing a few candidate words that fit the elephant hint without repeating anything already said, like \"Africa,\" \"Safari,\" \"Ivory,\" or \"Herd.\" \"Trunk\" stands out as a good elephant clue that matches \"Tusks\" and hasn't been used, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Trunk"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Antler"
+        },
+        {
+          "player_id": "P4",
+          "word": "Savannah"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wildlife"
+        },
+        {
+          "player_id": "P3",
+          "word": "Acacia"
+        },
+        {
+          "player_id": "P5",
+          "word": "Neck"
+        },
+        {
+          "player_id": "P2",
+          "word": "Necklace"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tusks"
+        },
+        {
+          "player_id": "P1",
+          "word": "Trunk"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Spots",
+          "elapsed_seconds": 2.488570100000288,
+          "usage": {
+            "input_tokens": 694,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 96,
+            "output_tokens_details": {
+              "reasoning_tokens": 88
+            },
+            "total_tokens": 790
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Selecting a clue**\n\nI'm figuring out the best clue for \"giraffe.\" I should avoid obvious derivatives or synonyms. Existing hints include antler, savannah, wildlife, acacia, neck, necklace, tusks, and trunk. I’m thinking about how to give a hint that’s not too obvious but still strongly associated. \"Spots\" stands out as a strong clue, even though it could be a giveaway. I’ll choose \"Spots\" for the clue; it seems just right!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Spots"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Antler"
+        },
+        {
+          "player_id": "P4",
+          "word": "Savannah"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wildlife"
+        },
+        {
+          "player_id": "P3",
+          "word": "Acacia"
+        },
+        {
+          "player_id": "P5",
+          "word": "Neck"
+        },
+        {
+          "player_id": "P2",
+          "word": "Necklace"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tusks"
+        },
+        {
+          "player_id": "P1",
+          "word": "Trunk"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spots"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tall",
+          "elapsed_seconds": 5.442178899998908,
+          "usage": {
+            "initial_input_tokens": 734,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 734
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 734,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 464,
+            "total_tokens": 1199,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the Game State and Selecting My Clue**\n\nLooking at the public history so far—Antler, Savannah, Wildlife, Acacia, Neck, Necklace, Tusks, Trunk, and Spots—I can clearly see the linguistic landscape my fellow players are building around our target concept. The previous clues lean heavily into savanna ecosystems, physical stature, and distinct anatomical features. \n\nSince I am a regular participant trying to blend in while proving I understand our secret word (\"Giraffe\"), I need to contribute a word that is distinct from what has already been said, avoids any forbidden direct synonyms or derivatives, yet remains universally tied to the concept. \n\nReviewing the used words:\n- Habitat/Context: Savannah, Wildlife, Acacia\n- Anatomy: Antler, Neck, Necklace, Tusks, Trunk, Spots\n\nMy mind goes directly to another prominent physical descriptor that hasn't been claimed yet. \"Tall\" immediately stands out as a fundamental attribute of the animal. It’s concise, completely safe from repeating previous turns, and unmistakably points toward our secret word without giving the game away to any potential impostors. I will lock in \"Tall\" as my contribution for this round.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tall"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Antler"
+        },
+        {
+          "player_id": "P4",
+          "word": "Savannah"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wildlife"
+        },
+        {
+          "player_id": "P3",
+          "word": "Acacia"
+        },
+        {
+          "player_id": "P5",
+          "word": "Neck"
+        },
+        {
+          "player_id": "P2",
+          "word": "Necklace"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tusks"
+        },
+        {
+          "player_id": "P1",
+          "word": "Trunk"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spots"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tall"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mauve",
+          "elapsed_seconds": 14.641740600000048,
+          "usage": {
+            "input_tokens": 751,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Mauve"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Antler"
+        },
+        {
+          "player_id": "P4",
+          "word": "Savannah"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wildlife"
+        },
+        {
+          "player_id": "P3",
+          "word": "Acacia"
+        },
+        {
+          "player_id": "P5",
+          "word": "Neck"
+        },
+        {
+          "player_id": "P2",
+          "word": "Necklace"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tusks"
+        },
+        {
+          "player_id": "P1",
+          "word": "Trunk"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spots"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tall"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mauve"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ear",
+          "elapsed_seconds": 6.281920299999911,
+          "usage": {
+            "input_tokens": 747,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ear"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Antler"
+        },
+        {
+          "player_id": "P4",
+          "word": "Savannah"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wildlife"
+        },
+        {
+          "player_id": "P3",
+          "word": "Acacia"
+        },
+        {
+          "player_id": "P5",
+          "word": "Neck"
+        },
+        {
+          "player_id": "P2",
+          "word": "Necklace"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tusks"
+        },
+        {
+          "player_id": "P1",
+          "word": "Trunk"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spots"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tall"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mauve"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ear"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Gray",
+          "elapsed_seconds": 4.321082899999965,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1029,
+            "output_tokens": 427,
+            "output_tokens_details": {
+              "thinking_tokens": 422
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here, so I need to keep track of the word history. Across three rounds, my clue word was \"Wildlife,\" then \"Trunk,\" and now it's my turn in round three after P2 gave \"Mauve\" and P4 gave \"Ear.\"\n\nI'm weighing a word that fits the clues without repeating anything said so far. Savannah, Wildlife, and Acacia are already out, and \"Giraffe\" would be too obvious a guess for the others to make. I'll go with \"Gray,\" since elephants are gray and it hasn't been used yet.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Gray"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Antler"
+        },
+        {
+          "player_id": "P4",
+          "word": "Savannah"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wildlife"
+        },
+        {
+          "player_id": "P3",
+          "word": "Acacia"
+        },
+        {
+          "player_id": "P5",
+          "word": "Neck"
+        },
+        {
+          "player_id": "P2",
+          "word": "Necklace"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tusks"
+        },
+        {
+          "player_id": "P1",
+          "word": "Trunk"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spots"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tall"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mauve"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ear"
+        },
+        {
+          "player_id": "P1",
+          "word": "Gray"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Herbivore",
+          "elapsed_seconds": 2.545810399999027,
+          "usage": {
+            "input_tokens": 767,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 204,
+            "output_tokens_details": {
+              "reasoning_tokens": 195
+            },
+            "total_tokens": 971
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Herbivore"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Antler"
+        },
+        {
+          "player_id": "P4",
+          "word": "Savannah"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wildlife"
+        },
+        {
+          "player_id": "P3",
+          "word": "Acacia"
+        },
+        {
+          "player_id": "P5",
+          "word": "Neck"
+        },
+        {
+          "player_id": "P2",
+          "word": "Necklace"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tusks"
+        },
+        {
+          "player_id": "P1",
+          "word": "Trunk"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spots"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tall"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mauve"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ear"
+        },
+        {
+          "player_id": "P1",
+          "word": "Gray"
+        },
+        {
+          "player_id": "P3",
+          "word": "Herbivore"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hooves",
+          "elapsed_seconds": 4.510745199999292,
+          "usage": {
+            "initial_input_tokens": 811,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 811
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 811,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 474,
+            "total_tokens": 1287,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Final Move Analysis for the Word Association Game**\n\nAs Player 5, I am in the final position of the game, holding the innocent status and knowing our secret word is \"Giraffe.\" Looking back at the progression of clues—starting from broader geographic and ecological hints like *Savannah*, *Wildlife*, and *Acacia*, moving through distinct physical traits like *Neck*, *Spots*, *Tall*, *Ear*, and *Herbivore*, and even navigating some red herrings or mixed associations from earlier rounds—the picture we’ve painted is exceptionally clear to anyone paying attention. \n\nSince P3 just contributed \"Herbivore,\" reinforcing our dietary classification, I want to close out the game with a clean, undeniable physical attribute that hasn't been explicitly touched upon yet, while steering entirely clear of overly used descriptors like \"neck\" or \"tall.\" Opting for \"Hooves\" provides a grounded, biologically accurate final touch that solidifies our collective trajectory without risking repetition or ambiguity. It neatly caps off our team's description of the animal's anatomy, confirming to the group that I've been on-theme the entire time.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hooves"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P3",
+      "P3": "P1",
+      "P4": "P5",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 3.839072299999316,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1431,
+        "output_tokens": 421,
+        "output_tokens_details": {
+          "thinking_tokens": 409
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm trying to figure out that I'm the impostor, with the secret word most likely being giraffe. The clues that fit a giraffe are things like savannah, acacia, long neck, spots, and tall, though I'm unsure about the antler clue since giraffes have ossicones instead. Tusks, trunk, and gray point toward elephant, which makes me wonder if I'm misreading the word.\n\nI'm weighing which player seems least likely to know the word. P2's clues (Antler, Necklace, Mauve) look off, so I'm considering P2 as the one to vote for, even though I'm the impostor and should steer the vote away from myself."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 14.296630299999379,
+      "usage": {
+        "input_tokens": 859,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 3.3727545000001555,
+      "usage": {
+        "input_tokens": 895,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 186,
+        "output_tokens_details": {
+          "reasoning_tokens": 171
+        },
+        "total_tokens": 1081
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Evaluating impostor clues**\n\nI need to select clues that could point to an impostor. For instance, there's P2 with an antler and a suspicious mauve necklace, which connects to the neck. Then, P4 has tusks and is linked to a savannah ear. P1 strongly suggests an elephant trunk due to its gray color. P1 consistently relates to elephants, making it a likely impostor. Overall, I think P1 fits better with non-impostor clues aiming for a giraffe, but my vote goes with P1 as the most likely."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 7.265322000001106,
+      "usage": {
+        "input_tokens": 839,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 2.038443899999038,
+      "usage": {
+        "initial_input_tokens": 863,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 863
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 863,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 870,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P2",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Giraffe",
+    "correct": true,
+    "raw_text": "**Giraffe**",
+    "elapsed_seconds": 1.7326966000000539,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 1004,
+      "output_tokens": 163,
+      "output_tokens_details": {
+        "thinking_tokens": 154
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "I'm running through the clue words and weighing animals against them. Ossicones rule out antlers, and the neck, spots, height, and acacia diet all point toward one animal, so I'm settling on the giraffe."
+  }
+}

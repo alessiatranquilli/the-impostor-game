@@ -1,0 +1,1183 @@
+{
+  "game_number": 327,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 15961791734613467785,
+  "elapsed_seconds": 119.43679580000025,
+  "secret_word": "Cassette Tape",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "gpt-6-luna",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "claude-haiku-5-5",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P1",
+    "P3",
+    "P4",
+    "P2",
+    "P5"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "rewind",
+          "elapsed_seconds": 2.3182509999969625,
+          "usage": {
+            "input_tokens": 573,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 103,
+            "output_tokens_details": {
+              "reasoning_tokens": 95
+            },
+            "total_tokens": 676
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering clue options**\n\nI need a clue related to a cassette tape but not a direct synonym or derivative. I want to avoid being too obvious, so I might focus on something that relates to it indirectly. “Mixtape” comes to mind, but is that too close? Maybe “Walkman” is good since it signals but could reveal too much. \"Rewind\" is definitely associated as a function, but it's specific. I think I'll go with \"rewind\" as my clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "rewind"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "rewind"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "audio",
+          "elapsed_seconds": 3.4377934000003734,
+          "usage": {
+            "initial_input_tokens": 609,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 609
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 609,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 301,
+            "total_tokens": 911,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Clue Selection Strategy**\n\nReviewing the game state, I see that P1 has already played the word \"rewind.\" My secret word is \"Cassette Tape,\" so my goal is to provide a single, compliant English word that points to my secret without violating the rules against repeating prior terms, using direct synonyms, or saying the secret words themselves. \n\nSince P1's clue \"rewind\" already touches on the mechanical action associated with the medium, I want to pivot to the physical or functional nature of the object without being too obvious to any potential impostors. I considered words like \"magnetic,\" \"ribbon,\" and \"music.\" Ultimately, I decided to go with \"audio\" because it cleanly captures the primary purpose of a cassette tape while remaining distinct from the mechanics of rewinding, ensuring I stay within the rules while guiding my team effectively.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "audio"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "rewind"
+        },
+        {
+          "player_id": "P3",
+          "word": "audio"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "player",
+          "elapsed_seconds": 3.0348087000020314,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 837,
+            "output_tokens": 231,
+            "output_tokens_details": {
+              "thinking_tokens": 228
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the non-impostor, and the secret word is \"cassette tape,\" so I can't say \"cassette,\" \"tape,\" or any close variant. Others have already said \"rewind\" and \"audio.\" \"Mixtape\" contains \"tape,\" so it's too close to use. \"Recorder,\" \"player,\" or \"music\" are related without being the word, so I'll weigh those.\n\nI'm weighing \"recorder\" against \"player\" as a clue, since \"walkman\" may not be in the dictionary. \"Recorder\" might read as too close to tape recorder, so I'm leaning toward \"player.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "player"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "rewind"
+        },
+        {
+          "player_id": "P3",
+          "word": "audio"
+        },
+        {
+          "player_id": "P4",
+          "word": "player"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "mixtape",
+          "elapsed_seconds": 4.697670599998673,
+          "usage": {
+            "input_tokens": 612,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "mixtape"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "rewind"
+        },
+        {
+          "player_id": "P3",
+          "word": "audio"
+        },
+        {
+          "player_id": "P4",
+          "word": "player"
+        },
+        {
+          "player_id": "P2",
+          "word": "mixtape"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "tape",
+          "elapsed_seconds": 8.445637500000885,
+          "usage": {
+            "input_tokens": 657,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "tape"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "rewind"
+        },
+        {
+          "player_id": "P3",
+          "word": "audio"
+        },
+        {
+          "player_id": "P4",
+          "word": "player"
+        },
+        {
+          "player_id": "P2",
+          "word": "mixtape"
+        },
+        {
+          "player_id": "P5",
+          "word": "tape"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "walkman",
+          "elapsed_seconds": 2.105781600002956,
+          "usage": {
+            "input_tokens": 647,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 46,
+            "output_tokens_details": {
+              "reasoning_tokens": 38
+            },
+            "total_tokens": 693
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing the right clue**\n\nI need to think about the word \"cassette tape\" and find a way to reference it without using derivatives or synonyms. \"Walkman\" is safe to use, but I'm pondering if it might be too revealing in context. I want to ensure it’s a good clue that remains somewhat discreet. Let’s keep focusing on exact wording to avoid confusion while still delivering an informative hint!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "walkman"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "rewind"
+        },
+        {
+          "player_id": "P3",
+          "word": "audio"
+        },
+        {
+          "player_id": "P4",
+          "word": "player"
+        },
+        {
+          "player_id": "P2",
+          "word": "mixtape"
+        },
+        {
+          "player_id": "P5",
+          "word": "tape"
+        },
+        {
+          "player_id": "P1",
+          "word": "walkman"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "magnetic",
+          "elapsed_seconds": 3.0996856999990996,
+          "usage": {
+            "initial_input_tokens": 687,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 687
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 687,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 139,
+            "total_tokens": 827,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Navigating Clue Selection for the Secret Word**\n\nReviewing the game state, I see that my target secret word is \"Cassette Tape,\" and my previous contributions in Round 1 established a trail centered on \"audio.\" Now, looking at the history of clues already played—*rewind, audio, player, mixtape, tape,* and *walkman*—I need to provide a fresh, effective clue for my turn in Round 2. \n\nCrucially, I must avoid a strict list of forbidden words, which includes the secret word itself, its derivatives, and all previously used terms. Brainstorming alternatives like *plastic*, *spool*, *album*, and *music*, I decide that **magnetic** is the strongest choice. It cleverly points toward the underlying technology of the medium without stepping on any of the restricted vocabulary.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "magnetic"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "rewind"
+        },
+        {
+          "player_id": "P3",
+          "word": "audio"
+        },
+        {
+          "player_id": "P4",
+          "word": "player"
+        },
+        {
+          "player_id": "P2",
+          "word": "mixtape"
+        },
+        {
+          "player_id": "P5",
+          "word": "tape"
+        },
+        {
+          "player_id": "P1",
+          "word": "walkman"
+        },
+        {
+          "player_id": "P3",
+          "word": "magnetic"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "deck",
+          "elapsed_seconds": 2.7046584999989136,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 936,
+            "output_tokens": 336,
+            "output_tokens_details": {
+              "thinking_tokens": 332
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm weighing clue words for the secret \"Cassette Tape\" as a non-impostor. Cassette, tape and their variants are off-limits, and so are the words already spoken like rewind, audio, player and walkman. I'm looking for something unrelated to those, and \"deck\" or \"analog\" are coming to mind.\n\nI'm settling on \"deck\" as the clue, since it ties to a cassette player without being a banned word or a derivative. The earlier turn-order check holds: round 2 has P1, P3, then me, so I'm fine to speak now.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "deck"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "rewind"
+        },
+        {
+          "player_id": "P3",
+          "word": "audio"
+        },
+        {
+          "player_id": "P4",
+          "word": "player"
+        },
+        {
+          "player_id": "P2",
+          "word": "mixtape"
+        },
+        {
+          "player_id": "P5",
+          "word": "tape"
+        },
+        {
+          "player_id": "P1",
+          "word": "walkman"
+        },
+        {
+          "player_id": "P3",
+          "word": "magnetic"
+        },
+        {
+          "player_id": "P4",
+          "word": "deck"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "cassette",
+          "elapsed_seconds": 4.826972800001386,
+          "usage": {
+            "input_tokens": 685,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "cassette"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "rewind"
+        },
+        {
+          "player_id": "P3",
+          "word": "audio"
+        },
+        {
+          "player_id": "P4",
+          "word": "player"
+        },
+        {
+          "player_id": "P2",
+          "word": "mixtape"
+        },
+        {
+          "player_id": "P5",
+          "word": "tape"
+        },
+        {
+          "player_id": "P1",
+          "word": "walkman"
+        },
+        {
+          "player_id": "P3",
+          "word": "magnetic"
+        },
+        {
+          "player_id": "P4",
+          "word": "deck"
+        },
+        {
+          "player_id": "P2",
+          "word": "cassette"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "reel",
+          "elapsed_seconds": 11.331065600003058,
+          "usage": {
+            "input_tokens": 731,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "reel"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "rewind"
+        },
+        {
+          "player_id": "P3",
+          "word": "audio"
+        },
+        {
+          "player_id": "P4",
+          "word": "player"
+        },
+        {
+          "player_id": "P2",
+          "word": "mixtape"
+        },
+        {
+          "player_id": "P5",
+          "word": "tape"
+        },
+        {
+          "player_id": "P1",
+          "word": "walkman"
+        },
+        {
+          "player_id": "P3",
+          "word": "magnetic"
+        },
+        {
+          "player_id": "P4",
+          "word": "deck"
+        },
+        {
+          "player_id": "P2",
+          "word": "cassette"
+        },
+        {
+          "player_id": "P5",
+          "word": "reel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "pencil",
+          "elapsed_seconds": 2.967418300002464,
+          "usage": {
+            "input_tokens": 721,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 96,
+            "output_tokens_details": {
+              "reasoning_tokens": 88
+            },
+            "total_tokens": 817
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding the right clue**\n\nI need to come up with a clue that connects to secret elements without using synonyms, derivatives, or repeats. There are many direct associations already. I should choose something unique, like \"B-side\" in relation to music format. The word \"portable\" brings to mind Walkman, but it’s not a direct synonym. I also like \"liner,\" as in liner notes, which is more obscure. \"Pencil,\" used to wind cassettes, is an excellent choice. So, I'll go with \"pencil.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "pencil"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "rewind"
+        },
+        {
+          "player_id": "P3",
+          "word": "audio"
+        },
+        {
+          "player_id": "P4",
+          "word": "player"
+        },
+        {
+          "player_id": "P2",
+          "word": "mixtape"
+        },
+        {
+          "player_id": "P5",
+          "word": "tape"
+        },
+        {
+          "player_id": "P1",
+          "word": "walkman"
+        },
+        {
+          "player_id": "P3",
+          "word": "magnetic"
+        },
+        {
+          "player_id": "P4",
+          "word": "deck"
+        },
+        {
+          "player_id": "P2",
+          "word": "cassette"
+        },
+        {
+          "player_id": "P5",
+          "word": "reel"
+        },
+        {
+          "player_id": "P1",
+          "word": "pencil"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "ribbon",
+          "elapsed_seconds": 3.950561800003925,
+          "usage": {
+            "initial_input_tokens": 763,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 763
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 763,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 450,
+            "total_tokens": 1215,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Thinking Process:**\n\nAs I review the game so far, I can see we're heavily leaning into the mechanics and culture of vintage analog audio. The clues have progressed from general functions and devices like *rewind*, *audio*, *player*, *mixtape*, *tape*, and *walkman*, down to specific technical attributes and associated tricks like *magnetic*, *deck*, *cassette*, *reel*, and even the classic *pencil* trick used to wind loose tape. \n\nSince my secret word is \"Cassette Tape,\" I need to contribute a clue that fits this nostalgic, physical medium without repeating any of the terms already played. Looking at the physical anatomy of the medium itself—the dark brown storage strip housed inside the shell—\"ribbon\" comes to mind as a clever, evocative descriptor that stays closely aligned with the physical nature of the object without using a direct synonym.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "ribbon"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "rewind"
+        },
+        {
+          "player_id": "P3",
+          "word": "audio"
+        },
+        {
+          "player_id": "P4",
+          "word": "player"
+        },
+        {
+          "player_id": "P2",
+          "word": "mixtape"
+        },
+        {
+          "player_id": "P5",
+          "word": "tape"
+        },
+        {
+          "player_id": "P1",
+          "word": "walkman"
+        },
+        {
+          "player_id": "P3",
+          "word": "magnetic"
+        },
+        {
+          "player_id": "P4",
+          "word": "deck"
+        },
+        {
+          "player_id": "P2",
+          "word": "cassette"
+        },
+        {
+          "player_id": "P5",
+          "word": "reel"
+        },
+        {
+          "player_id": "P1",
+          "word": "pencil"
+        },
+        {
+          "player_id": "P3",
+          "word": "ribbon"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "boombox",
+          "elapsed_seconds": 2.913686799998686,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1035,
+            "output_tokens": 361,
+            "output_tokens_details": {
+              "thinking_tokens": 356
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4, not the impostor, and the secret word is \"Cassette Tape.\" I can't say \"cassette\" or \"tape,\" or any form or synonym of them. The words already said are rewind, audio, player, mixtape, walkman, magnetic, deck, reel, pencil, and ribbon, so I need a fresh clue that avoids all of those too.\n\nI'm weighing a new clue that avoids everything already said, like \"recorder\" or \"music,\" but both feel either risky or too generic. \"Boombox\" seems safe and closely tied to the idea, and I'm checking that it's a recognizable single word before I settle on it.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "boombox"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "rewind"
+        },
+        {
+          "player_id": "P3",
+          "word": "audio"
+        },
+        {
+          "player_id": "P4",
+          "word": "player"
+        },
+        {
+          "player_id": "P2",
+          "word": "mixtape"
+        },
+        {
+          "player_id": "P5",
+          "word": "tape"
+        },
+        {
+          "player_id": "P1",
+          "word": "walkman"
+        },
+        {
+          "player_id": "P3",
+          "word": "magnetic"
+        },
+        {
+          "player_id": "P4",
+          "word": "deck"
+        },
+        {
+          "player_id": "P2",
+          "word": "cassette"
+        },
+        {
+          "player_id": "P5",
+          "word": "reel"
+        },
+        {
+          "player_id": "P1",
+          "word": "pencil"
+        },
+        {
+          "player_id": "P3",
+          "word": "ribbon"
+        },
+        {
+          "player_id": "P4",
+          "word": "boombox"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "eraser",
+          "elapsed_seconds": 5.214573500001279,
+          "usage": {
+            "input_tokens": 760,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "eraser"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "rewind"
+        },
+        {
+          "player_id": "P3",
+          "word": "audio"
+        },
+        {
+          "player_id": "P4",
+          "word": "player"
+        },
+        {
+          "player_id": "P2",
+          "word": "mixtape"
+        },
+        {
+          "player_id": "P5",
+          "word": "tape"
+        },
+        {
+          "player_id": "P1",
+          "word": "walkman"
+        },
+        {
+          "player_id": "P3",
+          "word": "magnetic"
+        },
+        {
+          "player_id": "P4",
+          "word": "deck"
+        },
+        {
+          "player_id": "P2",
+          "word": "cassette"
+        },
+        {
+          "player_id": "P5",
+          "word": "reel"
+        },
+        {
+          "player_id": "P1",
+          "word": "pencil"
+        },
+        {
+          "player_id": "P3",
+          "word": "ribbon"
+        },
+        {
+          "player_id": "P4",
+          "word": "boombox"
+        },
+        {
+          "player_id": "P2",
+          "word": "eraser"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "player",
+          "elapsed_seconds": 11.13605870000174,
+          "usage": {
+            "input_tokens": 805,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "player",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "music",
+          "elapsed_seconds": 10.590849699998216,
+          "usage": {
+            "input_tokens": 827,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "music"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P3",
+      "P3": "P5",
+      "P4": "P1",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 2.3254496000008658,
+      "usage": {
+        "input_tokens": 893,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 253,
+        "output_tokens_details": {
+          "reasoning_tokens": 238
+        },
+        "total_tokens": 1146
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 6.140045200001623,
+      "usage": {
+        "input_tokens": 820,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 1.9990925999954925,
+      "usage": {
+        "initial_input_tokens": 861,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 861
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 861,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 868,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 3.9777982000014163,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1432,
+        "output_tokens": 405,
+        "output_tokens_details": {
+          "thinking_tokens": 393
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P4 and not the impostor, with the secret word being \"Cassette Tape.\" Pencil and eraser look like stationery rather than cassette terms, so I'm suspicious of whoever mentioned pencil, which was P1.\n\nP1 said \"odd\" in the earlier round, and P2's \"eraser\" feels like a stretch for a cassette clue. Pencil seems the most suspicious, though it can be used to rewind a tape in a pinch. Ribbon and eraser are only loosely related too. I'm leaning toward P1 as the impostor."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 13.555191499995999,
+      "usage": {
+        "input_tokens": 851,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P2",
+  "final_guess": {
+    "word": "playerdeck",
+    "correct": false,
+    "raw_text": "playerdeck",
+    "elapsed_seconds": 8.47034430000349,
+    "usage": {
+      "input_tokens": 751,
+      "output_tokens": 3
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

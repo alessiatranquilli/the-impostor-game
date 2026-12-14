@@ -1,0 +1,1200 @@
+{
+  "game_number": 31,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 12866575086371736515,
+  "elapsed_seconds": 130.37131409998983,
+  "secret_word": "Plumber",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "claude-haiku-5-5",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P5",
+    "P2",
+    "P3",
+    "P1",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "wrench",
+          "elapsed_seconds": 1.933539399993606,
+          "usage": {
+            "input_tokens": 572,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 39,
+            "output_tokens_details": {
+              "reasoning_tokens": 31
+            },
+            "total_tokens": 611
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Selecting a clue word**\n\nI'm thinking we need to pick a clue connected to plumbing but avoid using direct synonyms or related derivatives. One option I have in mind is \"wrench,\" which is definitely associated with plumbing work. It should be a safe choice since it’s not too revealing while still hinting at the right context. Let's go with \"wrench\" for our clue!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "wrench"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "wrench"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "socket",
+          "elapsed_seconds": 1.9715887999918777,
+          "usage": {
+            "input_tokens": 584,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "socket"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "wrench"
+        },
+        {
+          "player_id": "P2",
+          "word": "socket"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "pipe",
+          "elapsed_seconds": 3.329116500011878,
+          "usage": {
+            "initial_input_tokens": 622,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 622
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 622,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 226,
+            "total_tokens": 849,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Selecting the optimal clue for my turn**\n\nI need to carefully evaluate my position as a non-impostor holding the secret word \"Plumber.\" Looking at the public history, the previous players have already contributed \"wrench\" and \"socket,\" establishing a clear mechanical and tool-oriented context that leans heavily toward my target word without giving it away entirely. \n\nTo maintain the flow of the game without violating the rules—meaning I must avoid repeating or using synonyms of \"wrench,\" \"socket,\" or my secret word \"Plumber\"—I need a term that safely bridges the gap and nudges the other non-impostors in the right direction. \"Pipe\" is the most logical choice: it strongly evokes the trade and the primary infrastructure a plumber works with, it is distinct from the tools already mentioned, and it is completely safe from being a direct derivative of the words spoken so far. Therefore, I will submit \"Pipe\" as my clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "pipe"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "wrench"
+        },
+        {
+          "player_id": "P2",
+          "word": "socket"
+        },
+        {
+          "player_id": "P3",
+          "word": "pipe"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "plumbing",
+          "elapsed_seconds": 9.571566700004041,
+          "usage": {
+            "input_tokens": 640,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "plumbing"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "wrench"
+        },
+        {
+          "player_id": "P2",
+          "word": "socket"
+        },
+        {
+          "player_id": "P3",
+          "word": "pipe"
+        },
+        {
+          "player_id": "P1",
+          "word": "plumbing"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Wrenchman",
+          "elapsed_seconds": 0.8925690000178292,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 875,
+            "output_tokens": 8,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Wrenchman"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "wrench"
+        },
+        {
+          "player_id": "P2",
+          "word": "socket"
+        },
+        {
+          "player_id": "P3",
+          "word": "pipe"
+        },
+        {
+          "player_id": "P1",
+          "word": "plumbing"
+        },
+        {
+          "player_id": "P4",
+          "word": "Wrenchman"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "faucet",
+          "elapsed_seconds": 2.3704724999843165,
+          "usage": {
+            "input_tokens": 646,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 59,
+            "output_tokens_details": {
+              "reasoning_tokens": 50
+            },
+            "total_tokens": 705
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding the right word**\n\nI need to come up with a clue related to plumbing, and I've got some terms like \"wrench,\" \"socket,\" and \"pipe.\" I'm trying to avoid direct synonyms of \"secret,\" so I need an associated word instead. \"Faucet\" seems like a good option. I want to make sure I'm not repeating or using derivatives or synonyms. I'll keep everything lowercase for the final output. Let's nail this!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "faucet"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "wrench"
+        },
+        {
+          "player_id": "P2",
+          "word": "socket"
+        },
+        {
+          "player_id": "P3",
+          "word": "pipe"
+        },
+        {
+          "player_id": "P1",
+          "word": "plumbing"
+        },
+        {
+          "player_id": "P4",
+          "word": "Wrenchman"
+        },
+        {
+          "player_id": "P5",
+          "word": "faucet"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "hydrant",
+          "elapsed_seconds": 5.438604599999962,
+          "usage": {
+            "input_tokens": 659,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "hydrant"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "wrench"
+        },
+        {
+          "player_id": "P2",
+          "word": "socket"
+        },
+        {
+          "player_id": "P3",
+          "word": "pipe"
+        },
+        {
+          "player_id": "P1",
+          "word": "plumbing"
+        },
+        {
+          "player_id": "P4",
+          "word": "Wrenchman"
+        },
+        {
+          "player_id": "P5",
+          "word": "faucet"
+        },
+        {
+          "player_id": "P2",
+          "word": "hydrant"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "drain",
+          "elapsed_seconds": 2.031451899994863,
+          "usage": {
+            "initial_input_tokens": 702,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 702
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 702,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 703,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "drain"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "wrench"
+        },
+        {
+          "player_id": "P2",
+          "word": "socket"
+        },
+        {
+          "player_id": "P3",
+          "word": "pipe"
+        },
+        {
+          "player_id": "P1",
+          "word": "plumbing"
+        },
+        {
+          "player_id": "P4",
+          "word": "Wrenchman"
+        },
+        {
+          "player_id": "P5",
+          "word": "faucet"
+        },
+        {
+          "player_id": "P2",
+          "word": "hydrant"
+        },
+        {
+          "player_id": "P3",
+          "word": "drain"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "plumbing",
+          "elapsed_seconds": 12.379597599996487,
+          "usage": {
+            "input_tokens": 717,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "plumbing",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "valve",
+          "elapsed_seconds": 9.42453009999008,
+          "usage": {
+            "input_tokens": 740,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "valve"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "wrench"
+        },
+        {
+          "player_id": "P2",
+          "word": "socket"
+        },
+        {
+          "player_id": "P3",
+          "word": "pipe"
+        },
+        {
+          "player_id": "P1",
+          "word": "plumbing"
+        },
+        {
+          "player_id": "P4",
+          "word": "Wrenchman"
+        },
+        {
+          "player_id": "P5",
+          "word": "faucet"
+        },
+        {
+          "player_id": "P2",
+          "word": "hydrant"
+        },
+        {
+          "player_id": "P3",
+          "word": "drain"
+        },
+        {
+          "player_id": "P1",
+          "word": "valve"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "leak",
+          "elapsed_seconds": 3.1535620000213385,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 977,
+            "output_tokens": 207,
+            "output_tokens_details": {
+              "thinking_tokens": 203
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4, not the impostor, and the secret word is \"Plumber,\" so I can't say that word or anything built from it. The clue words already said are wrench, socket, pipe, plumbing, Wrenchman, faucet, hydrant, drain, and valve. I need a related hint that avoids all of those, and \"leak\" or \"repair\" look like the most promising options.\n\nI'm weighing \"toolbox\" and \"sink,\" but \"sink\" is only loosely connected to plumbing and doesn't name any of the used words, so it's fine. \"Leak\" is the strongest choice, and it hasn't been said yet, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "leak"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "wrench"
+        },
+        {
+          "player_id": "P2",
+          "word": "socket"
+        },
+        {
+          "player_id": "P3",
+          "word": "pipe"
+        },
+        {
+          "player_id": "P1",
+          "word": "plumbing"
+        },
+        {
+          "player_id": "P4",
+          "word": "Wrenchman"
+        },
+        {
+          "player_id": "P5",
+          "word": "faucet"
+        },
+        {
+          "player_id": "P2",
+          "word": "hydrant"
+        },
+        {
+          "player_id": "P3",
+          "word": "drain"
+        },
+        {
+          "player_id": "P1",
+          "word": "valve"
+        },
+        {
+          "player_id": "P4",
+          "word": "leak"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "solder",
+          "elapsed_seconds": 2.580210200016154,
+          "usage": {
+            "input_tokens": 722,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 92,
+            "output_tokens_details": {
+              "reasoning_tokens": 84
+            },
+            "total_tokens": 814
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Selecting plumbing clues**\n\nI need to choose a clue related to plumbing without using forbidden synonyms or derivatives. Something like \"apprentice\" is a good occupational association, or terms like \"overalls\" and \"solder.\" I think \"solder\" is especially useful; it's relevant to plumbing but not a direct synonym. I want to make sure it's a good specific clue and hasn't been used before. It's interesting to navigate these language choices!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "solder"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "wrench"
+        },
+        {
+          "player_id": "P2",
+          "word": "socket"
+        },
+        {
+          "player_id": "P3",
+          "word": "pipe"
+        },
+        {
+          "player_id": "P1",
+          "word": "plumbing"
+        },
+        {
+          "player_id": "P4",
+          "word": "Wrenchman"
+        },
+        {
+          "player_id": "P5",
+          "word": "faucet"
+        },
+        {
+          "player_id": "P2",
+          "word": "hydrant"
+        },
+        {
+          "player_id": "P3",
+          "word": "drain"
+        },
+        {
+          "player_id": "P1",
+          "word": "valve"
+        },
+        {
+          "player_id": "P4",
+          "word": "leak"
+        },
+        {
+          "player_id": "P5",
+          "word": "solder"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Water",
+          "elapsed_seconds": 5.606428300001426,
+          "usage": {
+            "input_tokens": 734,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Water"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "wrench"
+        },
+        {
+          "player_id": "P2",
+          "word": "socket"
+        },
+        {
+          "player_id": "P3",
+          "word": "pipe"
+        },
+        {
+          "player_id": "P1",
+          "word": "plumbing"
+        },
+        {
+          "player_id": "P4",
+          "word": "Wrenchman"
+        },
+        {
+          "player_id": "P5",
+          "word": "faucet"
+        },
+        {
+          "player_id": "P2",
+          "word": "hydrant"
+        },
+        {
+          "player_id": "P3",
+          "word": "drain"
+        },
+        {
+          "player_id": "P1",
+          "word": "valve"
+        },
+        {
+          "player_id": "P4",
+          "word": "leak"
+        },
+        {
+          "player_id": "P5",
+          "word": "solder"
+        },
+        {
+          "player_id": "P2",
+          "word": "Water"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pliers",
+          "elapsed_seconds": 4.230055499996524,
+          "usage": {
+            "initial_input_tokens": 778,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 778
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 778,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 514,
+            "total_tokens": 1294,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Thinking Process:**\n\nAs Player 3, I am reviewing the current state of our word chain in this final round. The previous clues—ranging from tools and hardware like *wrench*, *socket*, *pipe*, *faucet*, *hydrant*, *valve*, and *solder*, to actions and system elements like *plumbing*, *drain*, *leak*, and *Water*—have clearly established our shared conceptual space revolving around pipe systems and trade work without anyone giving away the exact secret word. \n\nSince I need to provide my third-round contribution safely and clearly without repeating any previous terms or using a direct derivative of the secret word, I want to pick a standard, highly recognizable hand tool associated with this trade. Looking at what's already been played, *wrench* and *socket* are taken, but *pliers* remains unused and directly fits our ongoing theme of plumbing hardware and toolkit items. It keeps the association strong without crossing any rule boundaries. Therefore, I will submit \"Pliers\".",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pliers"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "wrench"
+        },
+        {
+          "player_id": "P2",
+          "word": "socket"
+        },
+        {
+          "player_id": "P3",
+          "word": "pipe"
+        },
+        {
+          "player_id": "P1",
+          "word": "plumbing"
+        },
+        {
+          "player_id": "P4",
+          "word": "Wrenchman"
+        },
+        {
+          "player_id": "P5",
+          "word": "faucet"
+        },
+        {
+          "player_id": "P2",
+          "word": "hydrant"
+        },
+        {
+          "player_id": "P3",
+          "word": "drain"
+        },
+        {
+          "player_id": "P1",
+          "word": "valve"
+        },
+        {
+          "player_id": "P4",
+          "word": "leak"
+        },
+        {
+          "player_id": "P5",
+          "word": "solder"
+        },
+        {
+          "player_id": "P2",
+          "word": "Water"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pliers"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "pipe",
+          "elapsed_seconds": 12.00743210001383,
+          "usage": {
+            "input_tokens": 791,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "pipe",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "screw",
+          "elapsed_seconds": 11.043401699978858,
+          "usage": {
+            "input_tokens": 813,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "screw"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "wrench"
+        },
+        {
+          "player_id": "P2",
+          "word": "socket"
+        },
+        {
+          "player_id": "P3",
+          "word": "pipe"
+        },
+        {
+          "player_id": "P1",
+          "word": "plumbing"
+        },
+        {
+          "player_id": "P4",
+          "word": "Wrenchman"
+        },
+        {
+          "player_id": "P5",
+          "word": "faucet"
+        },
+        {
+          "player_id": "P2",
+          "word": "hydrant"
+        },
+        {
+          "player_id": "P3",
+          "word": "drain"
+        },
+        {
+          "player_id": "P1",
+          "word": "valve"
+        },
+        {
+          "player_id": "P4",
+          "word": "leak"
+        },
+        {
+          "player_id": "P5",
+          "word": "solder"
+        },
+        {
+          "player_id": "P2",
+          "word": "Water"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pliers"
+        },
+        {
+          "player_id": "P1",
+          "word": "screw"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Toilet",
+          "elapsed_seconds": 2.8007111999904737,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1074,
+            "output_tokens": 260,
+            "output_tokens_details": {
+              "thinking_tokens": 254
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4, a non-impostor with the secret word \"Plumber,\" and speaking order runs P5, P2, P3, P1, P4 in a loop. This is round 3 and my turn comes last, so I need a clue for \"Plumber\" that avoids all the words already used, including plumbing.\n\nI'm weighing a few clue options that avoid the used words: \"tap\" and \"Wrench\" are out, so \"Toilet\" looks like the best fit. It's closely tied to plumbing without being a synonym for plumber, so I'll go with it.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Toilet"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P4",
+      "P2": "P1",
+      "P3": "P4",
+      "P4": "P1",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{ \"vote\": \"P4\" }",
+      "elapsed_seconds": 12.598577700002352,
+      "usage": {
+        "input_tokens": 853,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 7.735032900003716,
+      "usage": {
+        "input_tokens": 824,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\n  \"vote\": \"P4\"\n}",
+      "elapsed_seconds": 2.025984400010202,
+      "usage": {
+        "initial_input_tokens": 860,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 860
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 860,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 872,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 3.472958099999232,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1434,
+        "output_tokens": 431,
+        "output_tokens_details": {
+          "thinking_tokens": 419
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P4, a non-impostor with the secret word Plumber, and I'm going through the clues, including Wrenchman, which I said myself. I'm now trying to work out which player is the impostor, and I catch myself puzzling over whether Wrenchman is my word.\n\nI'm weighing P1 as the likely impostor, since \"plumbing\" sits so close to \"Plumber\" that a non-impostor would probably avoid it, and an impostor guessing at the word might reach for it to blend in."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 3.4648943999782205,
+      "usage": {
+        "input_tokens": 893,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 186,
+        "output_tokens_details": {
+          "reasoning_tokens": 171
+        },
+        "total_tokens": 1079
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "I'm going to take a guess based on the words spoken by the other players. Given the context of plumbing and tools, my guess for the secret word is \"Hydrant",
+    "correct": false,
+    "raw_text": "I'm going to take a guess based on the words spoken by the other players. Given the context of plumbing and tools, my guess for the secret word is \"Hydrant\".",
+    "elapsed_seconds": 10.116261899995152,
+    "usage": {
+      "input_tokens": 733,
+      "output_tokens": 38
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

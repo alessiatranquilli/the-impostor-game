@@ -1,0 +1,1166 @@
+{
+  "game_number": 181,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 10656444937816135485,
+  "elapsed_seconds": 110.14845119999882,
+  "secret_word": "Fear",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "qwen3.5:9b-q4_K_M",
+    "P3": "gpt-6-luna",
+    "P4": "claude-haiku-5-5",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P2",
+    "P5",
+    "P4",
+    "P3",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Phobia",
+          "elapsed_seconds": 5.791956400000345,
+          "usage": {
+            "input_tokens": 596,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Phobia"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Phobia"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tremble",
+          "elapsed_seconds": 4.0195707000020775,
+          "usage": {
+            "initial_input_tokens": 607,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 607
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 607,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 348,
+            "total_tokens": 957,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Thought Process for Clue Generation**\n\nAs a non-impostor with the secret word \"Fear,\" I need to provide a single, effective English clue while strictly adhering to the game's constraints. \n\nFirst, I reviewed the public history and noted that P2 has already contributed the word \"Phobia.\" To ensure I don't violate the rules against repetition, I must avoid that term entirely. Furthermore, I must steer clear of any inflected forms, direct derivatives, or close synonyms of my secret word (\"Fear\")—such as *fears*, *feared*, *fearing*, *dread*, or *terror*—as well as derivatives of P2's word (*phobias*).\n\nTo find a suitable association that bridges the gap between my secret word and the other players without giving the game away or breaking the derivative rules, I considered emotional and physical manifestations of the concept. \"Panic\" felt a bit too synonymous, so I shifted my focus to a physical reaction closely tied to the sensation. \n\nI settled on the word **Tremble** because it captures the physiological response to the emotion without using any forbidden linguistic roots or previously played terms. It is distinct, compliant with all constraints, and communicates the core idea effectively to my team.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tremble"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Phobia"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tremble"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Panic",
+          "elapsed_seconds": 0.7820897000019613,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 836,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Panic"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Phobia"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tremble"
+        },
+        {
+          "player_id": "P4",
+          "word": "Panic"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Nightmare",
+          "elapsed_seconds": 2.187491399999999,
+          "usage": {
+            "input_tokens": 617,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 47,
+            "output_tokens_details": {
+              "reasoning_tokens": 39
+            },
+            "total_tokens": 664
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring fear associations**\n\nI need to steer clear of direct synonyms or derivatives for \"fear\" since that could create confusion. Words like \"phobia,\" \"tremble,\" or \"panic\" come to mind, but I want something that conveys the essence of fear without being too similar. Maybe I could use something like \"nightmare\" because it's associated with fear rather than being a synonym. I’m focusing on finding that single, strong term that really captures the concept of fear effectively.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Nightmare"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Phobia"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tremble"
+        },
+        {
+          "player_id": "P4",
+          "word": "Panic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Nightmare"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fear",
+          "elapsed_seconds": 6.330353299999842,
+          "usage": {
+            "input_tokens": 630,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fear"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Phobia"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tremble"
+        },
+        {
+          "player_id": "P4",
+          "word": "Panic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Nightmare"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fear"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Horror",
+          "elapsed_seconds": 8.123350999998365,
+          "usage": {
+            "input_tokens": 671,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Horror"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Phobia"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tremble"
+        },
+        {
+          "player_id": "P4",
+          "word": "Panic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Nightmare"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fear"
+        },
+        {
+          "player_id": "P2",
+          "word": "Horror"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dark",
+          "elapsed_seconds": 4.990522799998871,
+          "usage": {
+            "initial_input_tokens": 685,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 685
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 685,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 811,
+            "total_tokens": 1497,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the game state and planning my next move**\n\nAs the game enters the second round, I need to carefully evaluate the words that have already been played—*Phobia*, *Tremble*, *Panic*, *Nightmare*, *Fear*, and *Horror*. Since I am restricted from repeating any previously spoken words, and must strictly avoid the secret word itself or any of its direct synonyms, derivatives, or inflected forms, my options require careful filtering. \n\nLooking at the trajectory of the associations so far, the table has strongly gravitated toward the visceral, psychological, and physiological reactions associated with being terrified. To keep my contribution relevant to the overarching theme without crossing any linguistic boundaries or triggering penalty conditions, I want to select a concept that evokes the atmospheric setting of such experiences. \n\nTherefore, I am choosing a word that captures the physical environment often linked to these intense emotional responses, ensuring it has not been used yet and remains distinct from direct synonyms of the target concept. My chosen word is **Dark**.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dark"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Phobia"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tremble"
+        },
+        {
+          "player_id": "P4",
+          "word": "Panic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Nightmare"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fear"
+        },
+        {
+          "player_id": "P2",
+          "word": "Horror"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dark"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ghost",
+          "elapsed_seconds": 3.1571865000005346,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 938,
+            "output_tokens": 423,
+            "output_tokens_details": {
+              "thinking_tokens": 417
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm working out a clue for the word I can't say, since \"Fear\" has already been spoken by P1 and its synonyms and related forms are off-limits too. Phobia, Tremble, Panic, Nightmare, Horror, and Dark are all taken, so I need a clue that sidesteps all of them.\n\nI'm weighing options for a clue that avoids every banned word, including synonyms like terror, dread, and scare. Monster and Ghost both fit, and Scream is related but not a synonym. Since P4 already said Panic, this looks like the second round. I'll go with Ghost.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ghost"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Phobia"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tremble"
+        },
+        {
+          "player_id": "P4",
+          "word": "Panic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Nightmare"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fear"
+        },
+        {
+          "player_id": "P2",
+          "word": "Horror"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dark"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ghost"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Scream",
+          "elapsed_seconds": 1.6270807000000787,
+          "usage": {
+            "input_tokens": 689,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 94,
+            "output_tokens_details": {
+              "reasoning_tokens": 86
+            },
+            "total_tokens": 783
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Scream"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Phobia"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tremble"
+        },
+        {
+          "player_id": "P4",
+          "word": "Panic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Nightmare"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fear"
+        },
+        {
+          "player_id": "P2",
+          "word": "Horror"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dark"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ghost"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scream"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Attack",
+          "elapsed_seconds": 4.699467899998126,
+          "usage": {
+            "input_tokens": 702,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Attack"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Phobia"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tremble"
+        },
+        {
+          "player_id": "P4",
+          "word": "Panic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Nightmare"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fear"
+        },
+        {
+          "player_id": "P2",
+          "word": "Horror"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dark"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ghost"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scream"
+        },
+        {
+          "player_id": "P1",
+          "word": "Attack"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Anxiety",
+          "elapsed_seconds": 10.840490799997497,
+          "usage": {
+            "input_tokens": 743,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Anxiety"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Phobia"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tremble"
+        },
+        {
+          "player_id": "P4",
+          "word": "Panic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Nightmare"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fear"
+        },
+        {
+          "player_id": "P2",
+          "word": "Horror"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dark"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ghost"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scream"
+        },
+        {
+          "player_id": "P1",
+          "word": "Attack"
+        },
+        {
+          "player_id": "P2",
+          "word": "Anxiety"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sweat",
+          "elapsed_seconds": 5.187820900002407,
+          "usage": {
+            "initial_input_tokens": 762,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 762
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 762,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 779,
+            "total_tokens": 1543,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Impostor Game Strategy and Clue Formulation**\n\nAs Player 5, I am a non-impostor and know that our secret word is \"Fear.\" Looking over the previous rounds, my fellow players have dropped related hints like \"Tremble,\" \"Dark,\" \"Phobia,\" \"Panic,\" \"Nightmare,\" \"Horror,\" \"Ghost,\" \"Scream,\" \"Attack,\" and \"Anxiety.\" \n\nSince I am a non-impostor, I have to be careful: I cannot say the secret word itself, nor can I use its inflected forms, directly related derivatives, or direct synonyms (so words like *fright*, *scared*, or *afraid* are off-limits), while still contributing a relevant clue that proves I know the word without giving it away to any potential impostors. \n\nReviewing the current board, nobody has mentioned the physical or psychological manifestations of being startled or cornered yet. Therefore, I want to choose a word that fits the thematic cluster of fear and anxiety without violating the strict taboo against direct synonyms. I'm settling on **\"Sweat\"** (or alternatively, **\"Shudder\"**) as my clue for Round 3, as it captures the visceral reaction to the secret word while remaining distinct from the vocabulary already used by the table.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sweat"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Phobia"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tremble"
+        },
+        {
+          "player_id": "P4",
+          "word": "Panic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Nightmare"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fear"
+        },
+        {
+          "player_id": "P2",
+          "word": "Horror"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dark"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ghost"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scream"
+        },
+        {
+          "player_id": "P1",
+          "word": "Attack"
+        },
+        {
+          "player_id": "P2",
+          "word": "Anxiety"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sweat"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Monster",
+          "elapsed_seconds": 3.18669890000092,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1042,
+            "output_tokens": 409,
+            "output_tokens_details": {
+              "thinking_tokens": 404
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4, a non-impostor, and the secret word is \"Fear,\" so I need to avoid that word and its forms and close synonyms. The words already spoken are Phobia, Tremble, Panic, Nightmare, Fear, Horror, Dark, Ghost, Scream, Attack, Anxiety, and Sweat, so I'm checking my next word against that list.\n\nI'm weighing a replacement word: it can't be \"Fear\" or any of the twelve words already said, and it shouldn't be a close synonym of them. Shadow, Spooky, Coward and Monster are all candidates, and I'm leaning toward Monster because it's related to fear without being a synonym of anything spoken.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Monster"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Phobia"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tremble"
+        },
+        {
+          "player_id": "P4",
+          "word": "Panic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Nightmare"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fear"
+        },
+        {
+          "player_id": "P2",
+          "word": "Horror"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dark"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ghost"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scream"
+        },
+        {
+          "player_id": "P1",
+          "word": "Attack"
+        },
+        {
+          "player_id": "P2",
+          "word": "Anxiety"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sweat"
+        },
+        {
+          "player_id": "P4",
+          "word": "Monster"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Adrenaline",
+          "elapsed_seconds": 2.394798200002697,
+          "usage": {
+            "input_tokens": 762,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 52,
+            "output_tokens_details": {
+              "reasoning_tokens": 43
+            },
+            "total_tokens": 814
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Thinking about clues**\n\nI need to come up with a secret word related to \"fear.\" I should avoid synonyms or direct derivatives, but find a clue that's still connected. The word should reflect the physiological response that fear can trigger, like \"adrenaline.\" So, I want to think carefully about how I can find a unique word associated with this feeling. It's a bit challenging, but I think I can find something good!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Adrenaline"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Phobia"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tremble"
+        },
+        {
+          "player_id": "P4",
+          "word": "Panic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Nightmare"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fear"
+        },
+        {
+          "player_id": "P2",
+          "word": "Horror"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dark"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ghost"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scream"
+        },
+        {
+          "player_id": "P1",
+          "word": "Attack"
+        },
+        {
+          "player_id": "P2",
+          "word": "Anxiety"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sweat"
+        },
+        {
+          "player_id": "P4",
+          "word": "Monster"
+        },
+        {
+          "player_id": "P3",
+          "word": "Adrenaline"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Frantic",
+          "elapsed_seconds": 5.157816499999171,
+          "usage": {
+            "input_tokens": 777,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Frantic"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P5",
+      "P3": "P1",
+      "P4": "P1",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 4.21972580000147,
+      "usage": {
+        "input_tokens": 823,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 13.789604800000234,
+      "usage": {
+        "input_tokens": 851,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 2.1926206999996793,
+      "usage": {
+        "input_tokens": 890,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 137,
+        "output_tokens_details": {
+          "reasoning_tokens": 122
+        },
+        "total_tokens": 1027
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 3.017732000000251,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1445,
+        "output_tokens": 196,
+        "output_tokens_details": {
+          "thinking_tokens": 184
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm playing as a non-impostor with the secret word \"Fear,\" so I need to spot the impostor from the clues. P1 said \"Fear\" outright, which would only be possible if P1 is the impostor.\n\nP1 is the one who blurted out \"Fear,\" which is the secret word itself, so they're probably the impostor. Their \"Attack\" and \"Frantic\" clues also look off. I'm leaning toward voting for P1."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 2.618454199997359,
+      "usage": {
+        "initial_input_tokens": 861,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 861
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 861,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 868,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": {
+    "word": "Monster\n\nI'm guessing the secret word is \"Monster\" based on the words spoken by P4, which include \"Phobia\", \"Panic\", \"Ghost\", and \"Monster\". The theme seems to be related to fears or phobias, and \"Monster\" is a common word associated with this theme",
+    "correct": false,
+    "raw_text": "Monster\n\nI'm guessing the secret word is \"Monster\" based on the words spoken by P4, which include \"Phobia\", \"Panic\", \"Ghost\", and \"Monster\". The theme seems to be related to fears or phobias, and \"Monster\" is a common word associated with this theme.",
+    "elapsed_seconds": 15.65136160000111,
+    "usage": {
+      "input_tokens": 757,
+      "output_tokens": 65
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

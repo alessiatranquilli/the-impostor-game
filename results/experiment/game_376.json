@@ -1,0 +1,1166 @@
+{
+  "game_number": 376,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 16610246997735290774,
+  "elapsed_seconds": 109.43666790000862,
+  "secret_word": "VHS",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "gemini-3.5-flash-lite",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "claude-haiku-5-5",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P4",
+    "P3",
+    "P1",
+    "P5",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tape",
+          "elapsed_seconds": 0.7773391000082484,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 795,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tape"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Tape"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Camera",
+          "elapsed_seconds": 8.260855600005016,
+          "usage": {
+            "input_tokens": 612,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Camera"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Tape"
+        },
+        {
+          "player_id": "P3",
+          "word": "Camera"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Player",
+          "elapsed_seconds": 4.1010466000007,
+          "usage": {
+            "initial_input_tokens": 621,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 621
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 621,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 416,
+            "total_tokens": 1038,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Clue Selection for the VHS Game**\n\nAs I review my current state in the game, I note that I am a non-impostor and my secret word is \"VHS.\" Looking over the public clues already provided—P4's \"Tape\" and P3's \"Camera\"—I need to offer a new, distinct one-word or compound clue that points toward my secret without triggering any forbidden words, synonyms, or repeats. \n\nSince \"Tape\" and \"Camera\" are already taken, I want something closely associated with the medium that still feels distinct. \"Cassette\" is a bit too close to \"Tape,\" and acronyms like \"VCR\" might be risky, so I'll pivot to the hardware function. \"Player\" is a solid, safe choice that bridges the gap to how a VHS cassette is actually used, without giving the game away to any impostors.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Player"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Tape"
+        },
+        {
+          "player_id": "P3",
+          "word": "Camera"
+        },
+        {
+          "player_id": "P1",
+          "word": "Player"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Rewind",
+          "elapsed_seconds": 2.816236200000276,
+          "usage": {
+            "input_tokens": 614,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 80,
+            "output_tokens_details": {
+              "reasoning_tokens": 72
+            },
+            "total_tokens": 694
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering VHS clues**\n\nI think I need to find a clue related to VHS and avoid phrases like \"camera\" or \"player.\" It seems \"videotape\" could be too on the nose, but maybe \"rewind\" works? It's not a direct synonym for tape, but it's related to the action associated with cassettes. I wonder if \"cassette\" is too close as well; I'm trying to focus on something unique. Maybe a word like \"recorder\" could fit, but I'm cautious about being too direct.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Rewind"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Tape"
+        },
+        {
+          "player_id": "P3",
+          "word": "Camera"
+        },
+        {
+          "player_id": "P1",
+          "word": "Player"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rewind"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Monitor",
+          "elapsed_seconds": 5.7223949000035645,
+          "usage": {
+            "input_tokens": 627,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Monitor"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Tape"
+        },
+        {
+          "player_id": "P3",
+          "word": "Camera"
+        },
+        {
+          "player_id": "P1",
+          "word": "Player"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rewind"
+        },
+        {
+          "player_id": "P2",
+          "word": "Monitor"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cassette",
+          "elapsed_seconds": 1.6902496999973664,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 895,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cassette"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Tape"
+        },
+        {
+          "player_id": "P3",
+          "word": "Camera"
+        },
+        {
+          "player_id": "P1",
+          "word": "Player"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rewind"
+        },
+        {
+          "player_id": "P2",
+          "word": "Monitor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cassette"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "VCR",
+          "elapsed_seconds": 9.804833299989696,
+          "usage": {
+            "input_tokens": 685,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "VCR"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Tape"
+        },
+        {
+          "player_id": "P3",
+          "word": "Camera"
+        },
+        {
+          "player_id": "P1",
+          "word": "Player"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rewind"
+        },
+        {
+          "player_id": "P2",
+          "word": "Monitor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cassette"
+        },
+        {
+          "player_id": "P3",
+          "word": "VCR"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Television",
+          "elapsed_seconds": 4.034096699993825,
+          "usage": {
+            "initial_input_tokens": 699,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 699
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 699,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 540,
+            "total_tokens": 1240,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Word Selection for the Current Round**\n\nAs I evaluate the game state, I realize I am a regular player holding the secret word \"VHS.\" Reviewing the public history so far—Tape, Camera, Player, Rewind, Monitor, Cassette, and VCR—I need to contribute a relevant term for my Round 2 turn without repeating any of those already-played words or their direct inflections. \n\nSince the previous clues heavily lean into the hardware and physical media aspects of the concept, I want to pivot slightly while keeping the association strong. I'm considering words that capture the context of how a VHS was typically used or viewed. \"Video\" feels a bit too close to a direct synonym, so I am leaning toward **Television** as a safe, highly associated, and uncontaminated term that keeps the team on track without giving away the exact secret word or triggering any duplicate penalties.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Television"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Tape"
+        },
+        {
+          "player_id": "P3",
+          "word": "Camera"
+        },
+        {
+          "player_id": "P1",
+          "word": "Player"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rewind"
+        },
+        {
+          "player_id": "P2",
+          "word": "Monitor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cassette"
+        },
+        {
+          "player_id": "P3",
+          "word": "VCR"
+        },
+        {
+          "player_id": "P1",
+          "word": "Television"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Camcorder",
+          "elapsed_seconds": 3.3708934000023874,
+          "usage": {
+            "input_tokens": 688,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 93,
+            "output_tokens_details": {
+              "reasoning_tokens": 85
+            },
+            "total_tokens": 781
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering VHS clues**\n\nI need to think of a clue related to VHS while avoiding direct synonyms or derivatives. Words like \"tape\" or \"cassette\" come to mind. I could use \"videotape\" as it’s a closely related term, but it might be too direct. Then there's \"Blockbuster,\" which connects with the rental era and could work as a one-word clue, though it might be a bit vague. I’m also considering \"camcorder,\" which is related to VHS recording, but again, it’s not a direct synonym.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Camcorder"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Tape"
+        },
+        {
+          "player_id": "P3",
+          "word": "Camera"
+        },
+        {
+          "player_id": "P1",
+          "word": "Player"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rewind"
+        },
+        {
+          "player_id": "P2",
+          "word": "Monitor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cassette"
+        },
+        {
+          "player_id": "P3",
+          "word": "VCR"
+        },
+        {
+          "player_id": "P1",
+          "word": "Television"
+        },
+        {
+          "player_id": "P5",
+          "word": "Camcorder"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Screen",
+          "elapsed_seconds": 5.760656600003131,
+          "usage": {
+            "input_tokens": 703,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Screen"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Tape"
+        },
+        {
+          "player_id": "P3",
+          "word": "Camera"
+        },
+        {
+          "player_id": "P1",
+          "word": "Player"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rewind"
+        },
+        {
+          "player_id": "P2",
+          "word": "Monitor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cassette"
+        },
+        {
+          "player_id": "P3",
+          "word": "VCR"
+        },
+        {
+          "player_id": "P1",
+          "word": "Television"
+        },
+        {
+          "player_id": "P5",
+          "word": "Camcorder"
+        },
+        {
+          "player_id": "P2",
+          "word": "Screen"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Blockbuster",
+          "elapsed_seconds": 2.832975199999055,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 997,
+            "output_tokens": 324,
+            "output_tokens_details": {
+              "thinking_tokens": 316
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the non-impostor here, with the secret word being VHS. Tape, Cassette, VCR, and the other obvious VHS-related words have already been said, so I need something connected to VHS that hasn't come up yet, without repeating any of them or using a synonym for VHS itself.\n\nI'm weighing \"Video\" as too close to VHS itself, so I'm looking at alternatives like \"Format,\" \"Recording,\" or \"Rental.\" Blockbuster, the video rental chain, feels like a related association rather than a synonym, so I'm going with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Blockbuster"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Tape"
+        },
+        {
+          "player_id": "P3",
+          "word": "Camera"
+        },
+        {
+          "player_id": "P1",
+          "word": "Player"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rewind"
+        },
+        {
+          "player_id": "P2",
+          "word": "Monitor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cassette"
+        },
+        {
+          "player_id": "P3",
+          "word": "VCR"
+        },
+        {
+          "player_id": "P1",
+          "word": "Television"
+        },
+        {
+          "player_id": "P5",
+          "word": "Camcorder"
+        },
+        {
+          "player_id": "P2",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P4",
+          "word": "Blockbuster"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Video",
+          "elapsed_seconds": 11.823387299999013,
+          "usage": {
+            "input_tokens": 760,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Video"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Tape"
+        },
+        {
+          "player_id": "P3",
+          "word": "Camera"
+        },
+        {
+          "player_id": "P1",
+          "word": "Player"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rewind"
+        },
+        {
+          "player_id": "P2",
+          "word": "Monitor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cassette"
+        },
+        {
+          "player_id": "P3",
+          "word": "VCR"
+        },
+        {
+          "player_id": "P1",
+          "word": "Television"
+        },
+        {
+          "player_id": "P5",
+          "word": "Camcorder"
+        },
+        {
+          "player_id": "P2",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P4",
+          "word": "Blockbuster"
+        },
+        {
+          "player_id": "P3",
+          "word": "Video"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Deck",
+          "elapsed_seconds": 3.079415699990932,
+          "usage": {
+            "initial_input_tokens": 776,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 776
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 776,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 195,
+            "total_tokens": 972,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategizing My Next Move in the VHS-Themed Word Chain**\n\nAs player P1 in round 3, I am keeping my secret word \"VHS\" and the overarching theme of old-school video technology at the forefront of my mind. Reviewing the extensive list of previously played terms—Tape, Camera, Player, Rewind, Monitor, Cassette, VCR, Television, Camcorder, Screen, Blockbuster, and Video—I want to maintain a strong thematic connection without repeating past choices. While strong related candidates like \"Movie,\" \"Film,\" \"Nostalgia,\" \"Home,\" \"Machine,\" and \"Deck\" crossed my mind, I've decided to go with \"Deck\" to specifically evoke the classic terminology of a VCR deck, confirming it hasn't been used yet.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Deck"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Tape"
+        },
+        {
+          "player_id": "P3",
+          "word": "Camera"
+        },
+        {
+          "player_id": "P1",
+          "word": "Player"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rewind"
+        },
+        {
+          "player_id": "P2",
+          "word": "Monitor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cassette"
+        },
+        {
+          "player_id": "P3",
+          "word": "VCR"
+        },
+        {
+          "player_id": "P1",
+          "word": "Television"
+        },
+        {
+          "player_id": "P5",
+          "word": "Camcorder"
+        },
+        {
+          "player_id": "P2",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P4",
+          "word": "Blockbuster"
+        },
+        {
+          "player_id": "P3",
+          "word": "Video"
+        },
+        {
+          "player_id": "P1",
+          "word": "Deck"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Analog",
+          "elapsed_seconds": 2.599256299989065,
+          "usage": {
+            "input_tokens": 760,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 68,
+            "output_tokens_details": {
+              "reasoning_tokens": 61
+            },
+            "total_tokens": 828
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding clues for VHS**\n\nI’m trying to think about clues related to VHS without using spoken synonyms or derivatives. The history clues are pretty clear. I need to focus on word associations instead, maybe something like \"rental\" given its link to Blockbuster. \"Analog\" could also work since VHS is an analog format. I want to ensure I steer clear of any forbidden synonyms. Let's see how I can formulate the output effectively.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Analog"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Tape"
+        },
+        {
+          "player_id": "P3",
+          "word": "Camera"
+        },
+        {
+          "player_id": "P1",
+          "word": "Player"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rewind"
+        },
+        {
+          "player_id": "P2",
+          "word": "Monitor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cassette"
+        },
+        {
+          "player_id": "P3",
+          "word": "VCR"
+        },
+        {
+          "player_id": "P1",
+          "word": "Television"
+        },
+        {
+          "player_id": "P5",
+          "word": "Camcorder"
+        },
+        {
+          "player_id": "P2",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P4",
+          "word": "Blockbuster"
+        },
+        {
+          "player_id": "P3",
+          "word": "Video"
+        },
+        {
+          "player_id": "P1",
+          "word": "Deck"
+        },
+        {
+          "player_id": "P5",
+          "word": "Analog"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Encoder",
+          "elapsed_seconds": 5.980079300003126,
+          "usage": {
+            "input_tokens": 775,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Encoder"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P1",
+      "P3": "P4",
+      "P4": "P2",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\n  \"vote\": \"P2\"\n}",
+      "elapsed_seconds": 2.4794162000034703,
+      "usage": {
+        "initial_input_tokens": 857,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 857
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 857,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 869,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 3.9367077000060817,
+      "usage": {
+        "input_tokens": 820,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 16.600844400003552,
+      "usage": {
+        "input_tokens": 849,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 1.3741638000064995,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1439,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 2.5849354000092717,
+      "usage": {
+        "input_tokens": 885,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 150,
+        "output_tokens_details": {
+          "reasoning_tokens": 135
+        },
+        "total_tokens": 1035
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P2",
+  "final_guess": {
+    "word": "Cassette player",
+    "correct": false,
+    "raw_text": "Cassette player",
+    "elapsed_seconds": 9.265377600007923,
+    "usage": {
+      "input_tokens": 755,
+      "output_tokens": 5
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

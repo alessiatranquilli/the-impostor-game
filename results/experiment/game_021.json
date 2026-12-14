@@ -1,0 +1,1362 @@
+{
+  "game_number": 21,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 6673651290628190651,
+  "elapsed_seconds": 183.9805381000042,
+  "secret_word": "Scissors",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "gpt-6-luna",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "qwen3.5:9b-q4_K_M",
+    "P5": "claude-haiku-5-5"
+  },
+  "speaking_order": [
+    "P5",
+    "P3",
+    "P2",
+    "P1",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Blade",
+          "elapsed_seconds": 0.8208817999984603,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 796,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Blade"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Blade"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Paper",
+          "elapsed_seconds": 4.1913321999891195,
+          "usage": {
+            "initial_input_tokens": 606,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 606
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 606,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 429,
+            "total_tokens": 1036,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing My Move as a Non-Impostor**\n\nAs Player 3, I know my secret word is \"Scissors,\" and I need to provide a single-word clue that helps my fellow non-impostors identify our shared word without giving the game away to the impostor. I also need to ensure my clue doesn't violate any rules by being a direct derivative of the secret word, nor can I repeat P5's previous clue of \"Blade.\" \n\nReviewing my options, words like \"Sharp\" or \"Metal\" feel a bit too close to \"Blade.\" Instead, I want something distinct that strongly evokes the concept of scissors through association or function. \"Paper\" is a classic, highly recognizable associative link—both through the hand game and the primary material these tools are designed to cut. It’s safe, clever, and sufficiently distinct from what has already been said. \n\nPaper",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Paper"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Blade"
+        },
+        {
+          "player_id": "P3",
+          "word": "Paper"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Since my role is P2, the impostor, I need to think of a word that is related to \"Blade\" and \"Paper\" but is not the secret word or its inflected forms, directly related derivatives, or direct synonyms.\n\nA possible word is \"Sharp\".",
+          "elapsed_seconds": 10.24277599999914,
+          "usage": {
+            "input_tokens": 598,
+            "output_tokens": 58
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Knife",
+          "elapsed_seconds": 4.340792300004978,
+          "usage": {
+            "input_tokens": 679,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Knife"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Blade"
+        },
+        {
+          "player_id": "P3",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Knife"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fabric",
+          "elapsed_seconds": 2.6883092999923974,
+          "usage": {
+            "input_tokens": 614,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 99,
+            "output_tokens_details": {
+              "reasoning_tokens": 92
+            },
+            "total_tokens": 713
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding the right clues**\n\nI need to think about how to suggest \"scissors\" without using direct synonyms or derivatives. The action of \"cut\" might be related, but I’m looking for something clever. \"Craft\" comes to mind, which hints at using scissors without stating it outright. Maybe \"sewing\" is fitting too since scissors are common in that context. \"Tailoring\" could work, but I might be giving away too much. Using \"fabric\" seems like a safe option!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fabric"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Blade"
+        },
+        {
+          "player_id": "P3",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Knife"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fabric"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Weaver",
+          "elapsed_seconds": 8.400805000012042,
+          "usage": {
+            "input_tokens": 654,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Weaver"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Blade"
+        },
+        {
+          "player_id": "P3",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Knife"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fabric"
+        },
+        {
+          "player_id": "P4",
+          "word": "Weaver"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cutting",
+          "elapsed_seconds": 0.69181980000576,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 897,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cutting"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Blade"
+        },
+        {
+          "player_id": "P3",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Knife"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fabric"
+        },
+        {
+          "player_id": "P4",
+          "word": "Weaver"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cutting"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tool",
+          "elapsed_seconds": 15.931325399986235,
+          "usage": {
+            "initial_input_tokens": 682,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 682
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 682,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 442,
+            "total_tokens": 1125,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Strategic Deduction and Clue Selection Process**\n\nAs a non-impostor who knows that my secret word is \"Scissors,\" I first need to review the public history of clues already provided by the table: Blade (P5), Paper (P3 - wait, that was me earlier? Ah, my past turn), Knife (P2), Fabric (P1), Weaver (P4), and Cutting (P5). I must strictly avoid repeating any of these, as well as any inflected forms, derivatives, or direct synonyms like \"snip.\" \n\nSince my goal is to drop a subtle, valid hint without revealing \"Scissors\" itself, I need a word that captures an attribute or category of the object without stepping on the toes of the sharp-edge terminology already heavily claimed by \"Blade,\" \"Knife,\" and \"Cutting.\" \n\nI decide to pivot away from the cutting aspect entirely and focus on the functional classification of the object. Selecting a broader categorical descriptor keeps me safe from synonym traps while still steering my team in the right direction. Therefore, I settle on the word \"Tool.\" It accurately describes what scissors are without violating any constraints or repeating past contributions.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tool"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Blade"
+        },
+        {
+          "player_id": "P3",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Knife"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fabric"
+        },
+        {
+          "player_id": "P4",
+          "word": "Weaver"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cutting"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tool"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fabrication",
+          "elapsed_seconds": 4.337195199972484,
+          "usage": {
+            "input_tokens": 670,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fabrication"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Blade"
+        },
+        {
+          "player_id": "P3",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Knife"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fabric"
+        },
+        {
+          "player_id": "P4",
+          "word": "Weaver"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cutting"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tool"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fabrication"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pivot",
+          "elapsed_seconds": 5.162581800017506,
+          "usage": {
+            "input_tokens": 687,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 113,
+            "output_tokens_details": {
+              "reasoning_tokens": 106
+            },
+            "total_tokens": 800
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding Scissors Clues**\n\nI need to find clues about scissors while avoiding any direct synonyms or derivatives. Using \"shears\" is off-limits, but \"snip\" could work as an action verb. I think about associations, like \"salon\" for haircuts, but that's not quite right. \"Pinking\" is also not helpful, and although \"hinge\" is neutral, it’s a component. Maybe I can use \"pivot,\" since scissors do have that pivot screw, so I’ll go with \"pivot\" as a clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pivot"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Blade"
+        },
+        {
+          "player_id": "P3",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Knife"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fabric"
+        },
+        {
+          "player_id": "P4",
+          "word": "Weaver"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cutting"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tool"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fabrication"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pivot"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Shear",
+          "elapsed_seconds": 8.031220299977576,
+          "usage": {
+            "input_tokens": 728,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Shear"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Blade"
+        },
+        {
+          "player_id": "P3",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Knife"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fabric"
+        },
+        {
+          "player_id": "P4",
+          "word": "Weaver"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cutting"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tool"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fabrication"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pivot"
+        },
+        {
+          "player_id": "P4",
+          "word": "Shear"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sharp",
+          "elapsed_seconds": 3.5517522000009194,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1001,
+            "output_tokens": 454,
+            "output_tokens_details": {
+              "thinking_tokens": 448
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P5, a non-impostor with the secret word Scissors, and I'm tracking the ten words spoken so far. Round 2 is done and I'm checking whose turn it is in round 3, which should be my turn again.\n\nI'm checking the clue options against the used words, since \"Cutting\" and \"Shear\" are already taken and synonyms of scissors are off limits. \"Sharp\" doesn't repeat or derive from any used word, so I'll go with it.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sharp"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Blade"
+        },
+        {
+          "player_id": "P3",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Knife"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fabric"
+        },
+        {
+          "player_id": "P4",
+          "word": "Weaver"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cutting"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tool"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fabrication"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pivot"
+        },
+        {
+          "player_id": "P4",
+          "word": "Shear"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sharp"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Metal",
+          "elapsed_seconds": 8.525332699995488,
+          "usage": {
+            "initial_input_tokens": 759,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 759
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 759,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 366,
+            "total_tokens": 1126,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating my next clue as a non-impostor holding the secret word \"Scissors,\" I need to provide a single, compliant word for Round 3.** \n\nReviewing the game history so far—Blade, Paper, Knife, Fabric, Weaver, Cutting, Tool, Fabrication, Pivot, Shear, and Sharp—along with my previous contributions (Paper and Tool), I must ensure my next offering is completely distinct without repeating any prior terms, inflections, derivatives, or direct synonyms. \n\nSince \"Tool\" worked well to describe the general category, I should lean into the physical composition of what I am holding. \"Metal\" is clean, unambiguous, un-inflected, and hasn't been used yet. It points securely toward the object without giving the game away to any potential impostors. I'll lock in \"Metal\" for this turn.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Metal"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Blade"
+        },
+        {
+          "player_id": "P3",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Knife"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fabric"
+        },
+        {
+          "player_id": "P4",
+          "word": "Weaver"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cutting"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tool"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fabrication"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pivot"
+        },
+        {
+          "player_id": "P4",
+          "word": "Shear"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sharp"
+        },
+        {
+          "player_id": "P3",
+          "word": "Metal"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "I cannot provide information that could be used to deduce the secret word. Is there something else I can help you with?",
+          "elapsed_seconds": 9.316979600000195,
+          "usage": {
+            "input_tokens": 743,
+            "output_tokens": 26
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "I cannot provide a word that could potentially give away the secret word. Is there something else I can help you with?",
+          "elapsed_seconds": 10.134888200002024,
+          "usage": {
+            "input_tokens": 790,
+            "output_tokens": 25
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 3,
+          "raw_text": "Sewing",
+          "elapsed_seconds": 6.866344200010644,
+          "usage": {
+            "input_tokens": 789,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sewing"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Blade"
+        },
+        {
+          "player_id": "P3",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Knife"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fabric"
+        },
+        {
+          "player_id": "P4",
+          "word": "Weaver"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cutting"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tool"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fabrication"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pivot"
+        },
+        {
+          "player_id": "P4",
+          "word": "Shear"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sharp"
+        },
+        {
+          "player_id": "P3",
+          "word": "Metal"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sewing"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dressmaker",
+          "elapsed_seconds": 3.1969210999959614,
+          "usage": {
+            "input_tokens": 760,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 122,
+            "output_tokens_details": {
+              "reasoning_tokens": 114
+            },
+            "total_tokens": 882
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating clue options**\n\nI need to find a word related to “scissors” that connects with sewing, fabric, or cutting. \"Tailor\" seems relevant, but I'm not sure if it's directly connected. I thought about \"snip\" as a synonym, but I want to avoid that. \"Pinking\" refers to a type of scissors, though, hmm, I'm unsure if that fits either. \"Seamstress\" could work, but \"dressmaker\" sounds good too — even if it might be a bit obvious.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dressmaker"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Blade"
+        },
+        {
+          "player_id": "P3",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Knife"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fabric"
+        },
+        {
+          "player_id": "P4",
+          "word": "Weaver"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cutting"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tool"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fabrication"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pivot"
+        },
+        {
+          "player_id": "P4",
+          "word": "Shear"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sharp"
+        },
+        {
+          "player_id": "P3",
+          "word": "Metal"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sewing"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dressmaker"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Thread",
+          "elapsed_seconds": 10.51130589999957,
+          "usage": {
+            "input_tokens": 802,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Thread"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P2",
+      "P5": "P1"
+    },
+    {
+      "P1": "P2",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P5",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 3.1072870999923907,
+      "usage": {
+        "input_tokens": 886,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 215,
+        "output_tokens_details": {
+          "reasoning_tokens": 200
+        },
+        "total_tokens": 1101
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 8.905312499991851,
+      "usage": {
+        "input_tokens": 819,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 2.1637936000188347,
+      "usage": {
+        "initial_input_tokens": 857,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 857
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 857,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 864,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 12.12836130001233,
+      "usage": {
+        "input_tokens": 848,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 6.5510889000142924,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1445,
+        "output_tokens": 468,
+        "output_tokens_details": {
+          "thinking_tokens": 456
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm playing as P5, a non-impostor who knows the secret word is Scissors. I'm now trying to spot the impostor, who wouldn't know the word, and P1's early \"Pivot\" and \"Fabric\" clues look a bit off to me.\n\nI'm weighing P2's \"Fabrication\" and P4's \"Shear\" as fairly reasonable clues. P3's \"Paper\" is a common pairing with scissors, so it may be genuine. P1's \"Pivot\" and \"Fabric\" look more like guesses, so I'm leaning toward voting P1."
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 3.8249832000001334,
+      "usage": {
+        "input_tokens": 917,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 365,
+        "output_tokens_details": {
+          "reasoning_tokens": 350
+        },
+        "total_tokens": 1282
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 4.809159099997487,
+      "usage": {
+        "input_tokens": 852,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P2",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 2.003839600016363,
+      "usage": {
+        "initial_input_tokens": 896,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 896
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 896,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 908,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P2",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 12.187905099999625,
+      "usage": {
+        "input_tokens": 885,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P2"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 2.5266856999951415,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1465,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Based on the words spoken by the other players, I'm going to take a guess that the secret word was \"Sewing",
+    "correct": false,
+    "raw_text": "Based on the words spoken by the other players, I'm going to take a guess that the secret word was \"Sewing\".",
+    "elapsed_seconds": 8.57647659999202,
+    "usage": {
+      "input_tokens": 727,
+      "output_tokens": 27
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

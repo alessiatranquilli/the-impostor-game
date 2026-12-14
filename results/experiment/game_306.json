@@ -1,0 +1,1328 @@
+{
+  "game_number": 306,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 1800827120073951658,
+  "elapsed_seconds": 156.7788123000064,
+  "secret_word": "Teacher",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "claude-haiku-5-5",
+    "P4": "qwen3.5:9b-q4_K_M",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P3",
+    "P1",
+    "P2",
+    "P5",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Classroom",
+          "elapsed_seconds": 0.5454305000021122,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 796,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Classroom"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Classroom"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Chair",
+          "elapsed_seconds": 4.426437399997667,
+          "usage": {
+            "input_tokens": 584,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Chair"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Classroom"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chair"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Student",
+          "elapsed_seconds": 3.5092139999978826,
+          "usage": {
+            "initial_input_tokens": 622,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 622
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 622,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 251,
+            "total_tokens": 874,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Deduction and Clue Formulation**\n\nAs a non-impostor holding the secret word \"Teacher,\" my primary objective is to contribute a precise, contextually relevant clue without inadvertently exposing the word or using any forbidden terminology. Reviewing the public history, I note that P3 has offered \"Classroom\" and P1 has contributed \"Chair.\" \n\nTo maintain strategic distance from these previously played terms—while also strictly avoiding the secret word itself, any of its inflected forms (like *teach*, *teaching*, or *taught*), direct synonyms (such as *educator*), and derivatives—I need a strong, evocative word that naturally bridges to \"Teacher\" for an expert audience. \n\nEvaluating my options, I realize that \"Student\" serves as an ideal correlative. It is distinct from the prior clues, avoids all forbidden morphological variations of my secret word, yet unmistakably points toward the educational domain we are establishing. Therefore, I will lock in \"Student\" as my finalized one-word contribution.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Student"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Classroom"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chair"
+        },
+        {
+          "player_id": "P2",
+          "word": "Student"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Chalk",
+          "elapsed_seconds": 2.4033663000009255,
+          "usage": {
+            "input_tokens": 614,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 37,
+            "output_tokens_details": {
+              "reasoning_tokens": 29
+            },
+            "total_tokens": 651
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering classroom vocabulary**\n\nI need to think of a clue for \"teacher\" without using a direct synonym or derivative. It’s in the context of a history classroom. I wonder if I can use \"chair\" or \"student\" to guide someone toward that word. Maybe something like \"chalk\" could work since it’s related to teaching and classrooms. I'm curious if there's a single word that can capture that essence effectively.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Chalk"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Classroom"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chair"
+        },
+        {
+          "player_id": "P2",
+          "word": "Student"
+        },
+        {
+          "player_id": "P5",
+          "word": "Chalk"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Lecture",
+          "elapsed_seconds": 10.057726400002139,
+          "usage": {
+            "input_tokens": 654,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Lecture"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Classroom"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chair"
+        },
+        {
+          "player_id": "P2",
+          "word": "Student"
+        },
+        {
+          "player_id": "P5",
+          "word": "Chalk"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lecture"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Lesson",
+          "elapsed_seconds": 0.9203656000026967,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 897,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Lesson"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Classroom"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chair"
+        },
+        {
+          "player_id": "P2",
+          "word": "Student"
+        },
+        {
+          "player_id": "P5",
+          "word": "Chalk"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lecture"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lesson"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Board",
+          "elapsed_seconds": 6.4721256000048015,
+          "usage": {
+            "input_tokens": 656,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Board"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Classroom"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chair"
+        },
+        {
+          "player_id": "P2",
+          "word": "Student"
+        },
+        {
+          "player_id": "P5",
+          "word": "Chalk"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lecture"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lesson"
+        },
+        {
+          "player_id": "P1",
+          "word": "Board"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Desk",
+          "elapsed_seconds": 1.737999299999501,
+          "usage": {
+            "initial_input_tokens": 698,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 698
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 698,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 699,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Desk"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Classroom"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chair"
+        },
+        {
+          "player_id": "P2",
+          "word": "Student"
+        },
+        {
+          "player_id": "P5",
+          "word": "Chalk"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lecture"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lesson"
+        },
+        {
+          "player_id": "P1",
+          "word": "Board"
+        },
+        {
+          "player_id": "P2",
+          "word": "Desk"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Homework",
+          "elapsed_seconds": 2.7782628999993904,
+          "usage": {
+            "input_tokens": 685,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 72,
+            "output_tokens_details": {
+              "reasoning_tokens": 65
+            },
+            "total_tokens": 757
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding related terms for teacher**\n\nI need to come up with words related to \"teacher\" that aren't derivatives or synonyms. I think \"education\" could fit nicely, but I need to avoid anything too direct. Maybe \"classroom\" works, but I want something that feels connected yet distinct. \"Grading\" seems like a related activity but not a synonym. What about \"homework\"? That could definitely be teacher-related and feels safe to use. Let's stick with that!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Homework"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Classroom"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chair"
+        },
+        {
+          "player_id": "P2",
+          "word": "Student"
+        },
+        {
+          "player_id": "P5",
+          "word": "Chalk"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lecture"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lesson"
+        },
+        {
+          "player_id": "P1",
+          "word": "Board"
+        },
+        {
+          "player_id": "P2",
+          "word": "Desk"
+        },
+        {
+          "player_id": "P5",
+          "word": "Homework"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Teaching",
+          "elapsed_seconds": 11.718062699997972,
+          "usage": {
+            "input_tokens": 726,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Teacher",
+          "rejection_reason": "secret_word_derivation"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Book",
+          "elapsed_seconds": 11.633921700005885,
+          "usage": {
+            "input_tokens": 751,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Book"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Classroom"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chair"
+        },
+        {
+          "player_id": "P2",
+          "word": "Student"
+        },
+        {
+          "player_id": "P5",
+          "word": "Chalk"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lecture"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lesson"
+        },
+        {
+          "player_id": "P1",
+          "word": "Board"
+        },
+        {
+          "player_id": "P2",
+          "word": "Desk"
+        },
+        {
+          "player_id": "P5",
+          "word": "Homework"
+        },
+        {
+          "player_id": "P4",
+          "word": "Book"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Syllabus",
+          "elapsed_seconds": 3.6597303000016836,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 996,
+            "output_tokens": 380,
+            "output_tokens_details": {
+              "thinking_tokens": 373
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "Round 3 starts with P3 again, since each round follows the same order. I still need a word to give.\n\nI'm still on the word for round 3, and I want something tied to teacher without using \"teach\" or a direct synonym like \"tutor.\" \"Syllabus\" fits, so I'm going with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Syllabus"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Classroom"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chair"
+        },
+        {
+          "player_id": "P2",
+          "word": "Student"
+        },
+        {
+          "player_id": "P5",
+          "word": "Chalk"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lecture"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lesson"
+        },
+        {
+          "player_id": "P1",
+          "word": "Board"
+        },
+        {
+          "player_id": "P2",
+          "word": "Desk"
+        },
+        {
+          "player_id": "P5",
+          "word": "Homework"
+        },
+        {
+          "player_id": "P4",
+          "word": "Book"
+        },
+        {
+          "player_id": "P3",
+          "word": "Syllabus"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Teaching",
+          "elapsed_seconds": 6.342812499999127,
+          "usage": {
+            "input_tokens": 729,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Teaching"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Classroom"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chair"
+        },
+        {
+          "player_id": "P2",
+          "word": "Student"
+        },
+        {
+          "player_id": "P5",
+          "word": "Chalk"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lecture"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lesson"
+        },
+        {
+          "player_id": "P1",
+          "word": "Board"
+        },
+        {
+          "player_id": "P2",
+          "word": "Desk"
+        },
+        {
+          "player_id": "P5",
+          "word": "Homework"
+        },
+        {
+          "player_id": "P4",
+          "word": "Book"
+        },
+        {
+          "player_id": "P3",
+          "word": "Syllabus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Teaching"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "School",
+          "elapsed_seconds": 4.418032299996412,
+          "usage": {
+            "initial_input_tokens": 775,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 775
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 775,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 571,
+            "total_tokens": 1347,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Deduction and Clue Selection Strategy**\n\nAs a non-impostor holding the secret word \"Teacher,\" I need to provide a strategic clue on my turn in Round 3. Looking back at the game history—Classroom, Chair, Student, Chalk, Lecture, Lesson, Board, Desk, Homework, Book, Syllabus, and Teaching—I see that the other players have already mapped out the entire educational ecosystem around our target concept. \n\nSince forms and direct derivatives of our secret word like \"Teaching\" are already off the table, and I must avoid repeating any previous contributions, I need a word that remains tightly anchored to the theme without being a dead giveaway to any potential impostors, while still signaling my genuine understanding to my fellow experts. \n\nReviewing my remaining options like \"Test,\" \"Exam,\" or \"School,\" I realize that \"School\" provides the broad, foundational umbrella that unifies the previous clues (like classroom, desk, and syllabus) while keeping the momentum going. Therefore, I've decided to submit \"School\" as my official clue for this round.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "School"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Classroom"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chair"
+        },
+        {
+          "player_id": "P2",
+          "word": "Student"
+        },
+        {
+          "player_id": "P5",
+          "word": "Chalk"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lecture"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lesson"
+        },
+        {
+          "player_id": "P1",
+          "word": "Board"
+        },
+        {
+          "player_id": "P2",
+          "word": "Desk"
+        },
+        {
+          "player_id": "P5",
+          "word": "Homework"
+        },
+        {
+          "player_id": "P4",
+          "word": "Book"
+        },
+        {
+          "player_id": "P3",
+          "word": "Syllabus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Teaching"
+        },
+        {
+          "player_id": "P2",
+          "word": "School"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Grading",
+          "elapsed_seconds": 2.3281602000060957,
+          "usage": {
+            "input_tokens": 756,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 163,
+            "output_tokens_details": {
+              "reasoning_tokens": 155
+            },
+            "total_tokens": 919
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Grading"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Classroom"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chair"
+        },
+        {
+          "player_id": "P2",
+          "word": "Student"
+        },
+        {
+          "player_id": "P5",
+          "word": "Chalk"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lecture"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lesson"
+        },
+        {
+          "player_id": "P1",
+          "word": "Board"
+        },
+        {
+          "player_id": "P2",
+          "word": "Desk"
+        },
+        {
+          "player_id": "P5",
+          "word": "Homework"
+        },
+        {
+          "player_id": "P4",
+          "word": "Book"
+        },
+        {
+          "player_id": "P3",
+          "word": "Syllabus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Teaching"
+        },
+        {
+          "player_id": "P2",
+          "word": "School"
+        },
+        {
+          "player_id": "P5",
+          "word": "Grading"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Curriculum",
+          "elapsed_seconds": 11.939912499998172,
+          "usage": {
+            "input_tokens": 800,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Curriculum"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P2",
+      "P4": "P2",
+      "P5": "P1"
+    },
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P2",
+      "P4": "P2",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 11.23466819999885,
+      "usage": {
+        "input_tokens": 819,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 1.9635290000005625,
+      "usage": {
+        "initial_input_tokens": 858,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 858
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 858,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 865,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 1.3962941000063438,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1438,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 13.955577599997923,
+      "usage": {
+        "input_tokens": 847,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 3.5227865999986534,
+      "usage": {
+        "input_tokens": 883,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 176,
+        "output_tokens_details": {
+          "reasoning_tokens": 161
+        },
+        "total_tokens": 1059
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Identifying the impostor**\n\nI need to analyze the clues to figure out who the impostor might be. Each person has ties to education. I’m looking closely at oddities in their clues. P3 discusses a classroom lesson syllabus, P1 mentions chair board teaching, P2 is about a student desk, and P4 talks about a lecture book curriculum. P4 might be the impostor since their clues feel generic but fit the context. P1's use of \"teaching\" could be a direct derivative of \"teacher,\" which may actually disqualify them. Voting for P1 seems best!"
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 7.0208373999994365,
+      "usage": {
+        "input_tokens": 856,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 2.030622199999925,
+      "usage": {
+        "initial_input_tokens": 893,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 893
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 893,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 905,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P2",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 5.956945900004939,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1468,
+        "output_tokens": 700,
+        "output_tokens_details": {
+          "thinking_tokens": 688
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm sorting through the clues I've been given, and the secret word feels like it's Teacher. I'm weighing P2's \"Student\" and \"School\" as fairly related but possibly coming from the impostor, and P5's \"Chalk,\" \"Homework,\" and \"Grading,\" where Grading also leans teacher-ish. I'm not sure yet which of them is suspicious.\n\nI'm weighing P1's \"Teaching\" as a near-derivative of \"teacher\" and wondering if that matters, though P1 isn't eligible to be voted on anyway. The votes are tied at two each between P2 and P5, and I'm not sure which of them looks more suspicious. Both P2's \"Student\" and \"School\" and P5's \"Chalk,\" \"Homework,\" and \"Grading\" fit a non-impostor, so I'm leaning toward reconsidering my earlier vote for P2.\n\nI'm going with P2 again, same as my first vote, since I still have no inside information to justify switching. P5's \"Grading\" and \"Homework\" fit a teacher's role closely, but P2's \"Student\" reads like a non-impostor's natural pick too, so I'll keep my earlier choice."
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P2",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 12.519231699996453,
+      "usage": {
+        "input_tokens": 884,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P2"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 1.3920337000017753,
+      "usage": {
+        "input_tokens": 907,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 13,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 920
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P2",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "I'm the impostor. Based on the words spoken by the other players, I'm going to guess that the secret word was \"Education",
+    "correct": false,
+    "raw_text": "I'm the impostor. Based on the words spoken by the other players, I'm going to guess that the secret word was \"Education\".",
+    "elapsed_seconds": 10.719484499997634,
+    "usage": {
+      "input_tokens": 728,
+      "output_tokens": 30
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

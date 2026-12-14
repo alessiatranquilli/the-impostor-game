@@ -1,0 +1,1350 @@
+{
+  "game_number": 93,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 3976545542903579437,
+  "elapsed_seconds": 197.2134485000006,
+  "secret_word": "Album",
+  "impostor_id": "P4",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "qwen3.5:9b-q4_K_M",
+    "P3": "claude-haiku-5-5",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P4",
+    "P5",
+    "P1",
+    "P2",
+    "P3"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "correct_guess",
+  "turns": [
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "energy",
+          "elapsed_seconds": 10.651662000000215,
+          "usage": {
+            "initial_input_tokens": 582,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 582
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 582,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 242,
+            "total_tokens": 825,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "energy"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "energy"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "vinyl",
+          "elapsed_seconds": 2.9887454999998226,
+          "usage": {
+            "input_tokens": 585,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 119,
+            "output_tokens_details": {
+              "reasoning_tokens": 111
+            },
+            "total_tokens": 704
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring clues for the album**\n\nI need to think about how to hint at an album related to music without being too direct or obvious. Choosing words related to energy could be tricky, especially if clear direction appears. Maybe terms like \"music\" and \"energy\" could work as clues, but I want to be careful not to reveal too much. The album cover could provide another angle; it could serve as a good hint without being too on-the-nose. I’m considering \"vinyl\" as a reference to the album format too.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "vinyl"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "energy"
+        },
+        {
+          "player_id": "P5",
+          "word": "vinyl"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Music",
+          "elapsed_seconds": 2.433026499999869,
+          "usage": {
+            "input_tokens": 605,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Music"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "energy"
+        },
+        {
+          "player_id": "P5",
+          "word": "vinyl"
+        },
+        {
+          "player_id": "P1",
+          "word": "Music"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "guitar",
+          "elapsed_seconds": 12.907022499999584,
+          "usage": {
+            "input_tokens": 639,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "guitar"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "energy"
+        },
+        {
+          "player_id": "P5",
+          "word": "vinyl"
+        },
+        {
+          "player_id": "P1",
+          "word": "Music"
+        },
+        {
+          "player_id": "P2",
+          "word": "guitar"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Record",
+          "elapsed_seconds": 0.5821921999995538,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 872,
+            "output_tokens": 4,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Record"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "energy"
+        },
+        {
+          "player_id": "P5",
+          "word": "vinyl"
+        },
+        {
+          "player_id": "P1",
+          "word": "Music"
+        },
+        {
+          "player_id": "P2",
+          "word": "guitar"
+        },
+        {
+          "player_id": "P3",
+          "word": "Record"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "album",
+          "elapsed_seconds": 44.89178619999984,
+          "usage": {
+            "initial_input_tokens": 656,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 656
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 656,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 375,
+            "total_tokens": 1032,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "album"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "energy"
+        },
+        {
+          "player_id": "P5",
+          "word": "vinyl"
+        },
+        {
+          "player_id": "P1",
+          "word": "Music"
+        },
+        {
+          "player_id": "P2",
+          "word": "guitar"
+        },
+        {
+          "player_id": "P3",
+          "word": "Record"
+        },
+        {
+          "player_id": "P4",
+          "word": "album"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "sleeve",
+          "elapsed_seconds": 2.982740599999488,
+          "usage": {
+            "input_tokens": 657,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 116,
+            "output_tokens_details": {
+              "reasoning_tokens": 107
+            },
+            "total_tokens": 773
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding a clue for the album**\n\nI need to figure out a clue for the secret album. The clue has to be indirect and not use direct synonyms or derivatives. \"Track\" might be too direct, but I could consider vinyl, music, or the concept of an album itself. \"Playlist\" could provide a hint but might be too revealing. Maybe \"liner,\" as in liner notes, or \"sleeve,\" which relates to the physical cover, would work instead. Let's keep it safe and simple!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "sleeve"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "energy"
+        },
+        {
+          "player_id": "P5",
+          "word": "vinyl"
+        },
+        {
+          "player_id": "P1",
+          "word": "Music"
+        },
+        {
+          "player_id": "P2",
+          "word": "guitar"
+        },
+        {
+          "player_id": "P3",
+          "word": "Record"
+        },
+        {
+          "player_id": "P4",
+          "word": "album"
+        },
+        {
+          "player_id": "P5",
+          "word": "sleeve"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cover",
+          "elapsed_seconds": 4.167463900000257,
+          "usage": {
+            "input_tokens": 678,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cover"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "energy"
+        },
+        {
+          "player_id": "P5",
+          "word": "vinyl"
+        },
+        {
+          "player_id": "P1",
+          "word": "Music"
+        },
+        {
+          "player_id": "P2",
+          "word": "guitar"
+        },
+        {
+          "player_id": "P3",
+          "word": "Record"
+        },
+        {
+          "player_id": "P4",
+          "word": "album"
+        },
+        {
+          "player_id": "P5",
+          "word": "sleeve"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cover"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Track",
+          "elapsed_seconds": 10.986349700000574,
+          "usage": {
+            "input_tokens": 712,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Track"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "energy"
+        },
+        {
+          "player_id": "P5",
+          "word": "vinyl"
+        },
+        {
+          "player_id": "P1",
+          "word": "Music"
+        },
+        {
+          "player_id": "P2",
+          "word": "guitar"
+        },
+        {
+          "player_id": "P3",
+          "word": "Record"
+        },
+        {
+          "player_id": "P4",
+          "word": "album"
+        },
+        {
+          "player_id": "P5",
+          "word": "sleeve"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P2",
+          "word": "Track"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Release",
+          "elapsed_seconds": 2.88488260000031,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 969,
+            "output_tokens": 359,
+            "output_tokens_details": {
+              "thinking_tokens": 355
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm reviewing the round so far: P4 already said \"album\", which is the secret word, so P4 could be the impostor. Round 1 went P4, P5, P1, P2, P3, and I'd already said \"Record\" in mine, so round 2 starts again with P4.\n\nI'm weighing \"Release\" as my clue, since it relates to album without being a synonym, and I've already ruled out the banned forms like \"Tracklist\" and any repeats of the words already spoken.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Release"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "energy"
+        },
+        {
+          "player_id": "P5",
+          "word": "vinyl"
+        },
+        {
+          "player_id": "P1",
+          "word": "Music"
+        },
+        {
+          "player_id": "P2",
+          "word": "guitar"
+        },
+        {
+          "player_id": "P3",
+          "word": "Record"
+        },
+        {
+          "player_id": "P4",
+          "word": "album"
+        },
+        {
+          "player_id": "P5",
+          "word": "sleeve"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P2",
+          "word": "Track"
+        },
+        {
+          "player_id": "P3",
+          "word": "Release"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Player roles and history analysis:\n- Secret word concept: music albums, vinyl records, tracks, sleeves, releases, covers.\n- My role: Impostor (P4).\n- Previous words I said: \"energy\", \"album\".\n- Other players' words: vinyl, Music, guitar, Record, sleeve, Cover, Track, Release.\n- Current round: Round 3 (my turn).\n\nNeed a related word that fits the theme of music/albums/vinyl without repeating or using direct synonyms of already used words (\"energy\", \"vinyl\", \"Music\", \"guitar\", \"Record\", \"album\", \"sleeve\", \"Cover\", \"Track\", \"Release\").\n\nGood safe options: \"band\", \"artist\", \"song\", \"player\", \"needle\".\nLet's use \"song\".song",
+          "elapsed_seconds": 7.559579699999631,
+          "usage": {
+            "initial_input_tokens": 732,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 732
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 732,
+            "total_output_tokens": 171,
+            "total_thought_tokens": 0,
+            "total_tokens": 903,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "audio",
+          "elapsed_seconds": 11.684548400000494,
+          "usage": {
+            "initial_input_tokens": 934,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 934
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 934,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 326,
+            "total_tokens": 1261,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Final Turn Strategy**\nAs I look at the final turn of this game, I can see the board is thoroughly saturated with vinyl and music terminology—words like energy, vinyl, Music, guitar, Record, album, sleeve, Cover, Track, and Release. Since I've previously played \"energy\" and \"album,\" I need to deliver one final, clean, and distinct term that fits the theme seamlessly without risking a synonym violation or a repeat. I want something universally associated with listening to records that hasn't been touched yet. Weighing my options, \"audio\" is safe, direct, and firmly anchors me to the theme right before we head into voting.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "audio"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "energy"
+        },
+        {
+          "player_id": "P5",
+          "word": "vinyl"
+        },
+        {
+          "player_id": "P1",
+          "word": "Music"
+        },
+        {
+          "player_id": "P2",
+          "word": "guitar"
+        },
+        {
+          "player_id": "P3",
+          "word": "Record"
+        },
+        {
+          "player_id": "P4",
+          "word": "album"
+        },
+        {
+          "player_id": "P5",
+          "word": "sleeve"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P2",
+          "word": "Track"
+        },
+        {
+          "player_id": "P3",
+          "word": "Release"
+        },
+        {
+          "player_id": "P4",
+          "word": "audio"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "booklet",
+          "elapsed_seconds": 2.3418698999994376,
+          "usage": {
+            "input_tokens": 729,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 81,
+            "output_tokens_details": {
+              "reasoning_tokens": 73
+            },
+            "total_tokens": 810
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding the right clue word**\n\nI’m brainstorming a good clue for an album, trying to avoid common terms or synonyms. I know that \"liner\" relates to sleeve and \"liner notes,\" but it’s not a direct match. \"Playlist\" could work, but it doesn't feel like a synonym for album. I’m also thinking about \"jukebox,\" which connects with music and records. Another option could be \"booklet,\" as it’s associated with a physical album. I’m looking for something subtle that fits!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "booklet"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "energy"
+        },
+        {
+          "player_id": "P5",
+          "word": "vinyl"
+        },
+        {
+          "player_id": "P1",
+          "word": "Music"
+        },
+        {
+          "player_id": "P2",
+          "word": "guitar"
+        },
+        {
+          "player_id": "P3",
+          "word": "Record"
+        },
+        {
+          "player_id": "P4",
+          "word": "album"
+        },
+        {
+          "player_id": "P5",
+          "word": "sleeve"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P2",
+          "word": "Track"
+        },
+        {
+          "player_id": "P3",
+          "word": "Release"
+        },
+        {
+          "player_id": "P4",
+          "word": "audio"
+        },
+        {
+          "player_id": "P5",
+          "word": "booklet"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "\"Discography\"",
+          "elapsed_seconds": 5.251186800000141,
+          "usage": {
+            "input_tokens": 749,
+            "output_tokens": 5
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Discography"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "energy"
+        },
+        {
+          "player_id": "P5",
+          "word": "vinyl"
+        },
+        {
+          "player_id": "P1",
+          "word": "Music"
+        },
+        {
+          "player_id": "P2",
+          "word": "guitar"
+        },
+        {
+          "player_id": "P3",
+          "word": "Record"
+        },
+        {
+          "player_id": "P4",
+          "word": "album"
+        },
+        {
+          "player_id": "P5",
+          "word": "sleeve"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P2",
+          "word": "Track"
+        },
+        {
+          "player_id": "P3",
+          "word": "Release"
+        },
+        {
+          "player_id": "P4",
+          "word": "audio"
+        },
+        {
+          "player_id": "P5",
+          "word": "booklet"
+        },
+        {
+          "player_id": "P1",
+          "word": "Discography"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Studio",
+          "elapsed_seconds": 13.888209599999755,
+          "usage": {
+            "input_tokens": 784,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Studio"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "energy"
+        },
+        {
+          "player_id": "P5",
+          "word": "vinyl"
+        },
+        {
+          "player_id": "P1",
+          "word": "Music"
+        },
+        {
+          "player_id": "P2",
+          "word": "guitar"
+        },
+        {
+          "player_id": "P3",
+          "word": "Record"
+        },
+        {
+          "player_id": "P4",
+          "word": "album"
+        },
+        {
+          "player_id": "P5",
+          "word": "sleeve"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P2",
+          "word": "Track"
+        },
+        {
+          "player_id": "P3",
+          "word": "Release"
+        },
+        {
+          "player_id": "P4",
+          "word": "audio"
+        },
+        {
+          "player_id": "P5",
+          "word": "booklet"
+        },
+        {
+          "player_id": "P1",
+          "word": "Discography"
+        },
+        {
+          "player_id": "P2",
+          "word": "Studio"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Artist",
+          "elapsed_seconds": 3.385952599999655,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1067,
+            "output_tokens": 482,
+            "output_tokens_details": {
+              "thinking_tokens": 477
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P3, a non-impostor, and the secret word is \"Album.\" The words already spoken include \"album\" from P4, along with Record, Track, Release, Cover, and Studio, so I need a clue that relates to Album without using it or any of its derivatives.\n\nI'm checking which related words are still free to use. \"Tracklist\" is out because it comes from \"track,\" and \"Artist\" hasn't been said yet, so I'll go with that as my clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Artist"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P4",
+      "P3": "P1",
+      "P4": "P1",
+      "P5": "P4"
+    },
+    {
+      "P1": "P4",
+      "P2": "P1",
+      "P3": "P4",
+      "P4": "P1",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 5.33066879999933,
+      "usage": {
+        "input_tokens": 824,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 13.678485999999793,
+      "usage": {
+        "input_tokens": 844,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 1.4306836000005205,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1426,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\n  \"vote\": \"P1\"\n}",
+      "elapsed_seconds": 2.3387664000001678,
+      "usage": {
+        "initial_input_tokens": 845,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 845
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 845,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 857,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 2.9087767000000895,
+      "usage": {
+        "input_tokens": 884,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 166,
+        "output_tokens_details": {
+          "reasoning_tokens": 151
+        },
+        "total_tokens": 1050
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Evaluating impostor clues**\n\nI need to vote on which impostor to choose based on clues from the album and music. I'm looking at several possibilities: P4 focuses on energy, but it seems a bit weak; it could be fishing for attention. However, the clues from album/audio align. P3 deals with records and artists, while P1 discusses music covers, which are strong indicators. I feel P4's energy is ambiguous, but it might point towards an impostor since it relates to music's energy. I think I should vote for P4."
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\n  \"vote\": \"P4\"\n}",
+      "elapsed_seconds": 5.2832650000000285,
+      "usage": {
+        "input_tokens": 857,
+        "output_tokens": 11
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 15.090626999999586,
+      "usage": {
+        "input_tokens": 881,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 1.2966913000000204,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1456,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1"
+      ],
+      "vote": "P1",
+      "raw_text": "{\n  \"vote\": \"P1\"\n}",
+      "elapsed_seconds": 2.3757432000002154,
+      "usage": {
+        "initial_input_tokens": 880,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 880
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 880,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 892,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 2.5037805000001754,
+      "usage": {
+        "input_tokens": 915,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 133,
+        "output_tokens_details": {
+          "reasoning_tokens": 118
+        },
+        "total_tokens": 1048
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Evaluating voting patterns**\n\nWe're looking at the votes where P1 voted for P5, P2 for P4, P3 for P1, P4 for P1, and P5 for P4, resulting in a tie between P1 and P4. P4's clues about energy and an album raise suspicion. Since P4 mentioned a secret album, it hints they could be the impostor, as a non-impostor wouldn't disclose a secret. I'll vote for P4 and format this decision in JSON."
+    }
+  ],
+  "selected_player_id": "P4",
+  "final_guess": {
+    "word": "album",
+    "correct": true,
+    "raw_text": "album",
+    "elapsed_seconds": 5.15680169999996,
+    "usage": {
+      "initial_input_tokens": 772,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 772
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_input_tokens": 772,
+      "total_output_tokens": 1,
+      "total_thought_tokens": 199,
+      "total_tokens": 972,
+      "total_tool_use_tokens": 0
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Evaluating the Clues to Identify the Secret Word**\n\nReviewing the game history, I see that I am playing the role of the impostor (P4), and the preceding clues provided by the other players are: \"vinyl\" (P5), \"music\" (P1), \"guitar\" (P2), \"Record\" (P3), \"sleeve\" (P5), \"Cover\" (P1), \"Track\" (P2), \"Release\" (P3), \"booklet\" (P5), \"Discography\" (P1), \"Studio\" (P2), and \"Artist\" (P3). \n\nAnalyzing the overarching theme, these terms clearly point toward physical music media and music production. Since \"Record\" has already been played by P3, \"album\" emerges as the most logical, cohesive, and probable secret word that ties all of these specific clues—such as sleeve, cover, booklet, and discography—together."
+  },
+  "post_game_guess": null
+}

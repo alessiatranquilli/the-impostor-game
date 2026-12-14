@@ -1,0 +1,1178 @@
+{
+  "game_number": 76,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 16781018333311921833,
+  "elapsed_seconds": 82.30266720000054,
+  "secret_word": "Notebook",
+  "impostor_id": "P3",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "qwen3.5:9b-q4_K_M",
+    "P3": "claude-haiku-5-5",
+    "P4": "gpt-6-luna",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P5",
+    "P1",
+    "P3",
+    "P2",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Paper",
+          "elapsed_seconds": 3.6586837999993804,
+          "usage": {
+            "initial_input_tokens": 591,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 591
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 591,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 226,
+            "total_tokens": 818,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My strategic clue selection as Player 5**\n\nAs I am the first to speak with an empty public history, I need to provide a clear yet subtle single-word clue related to my secret word, \"Notebook,\" without violating the rules against using the word itself, its derivatives, or direct synonyms like \"book\" or \"notes.\" I've decided to go with the word \"Paper\" because it directly evokes the physical medium of a notebook while remaining distinct enough to avoid triggering any taboo variations, effectively guiding my fellow non-impostor teammates in the right direction.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Paper"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Binder",
+          "elapsed_seconds": 2.6640944000000673,
+          "usage": {
+            "input_tokens": 591,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Binder"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P1",
+          "word": "Binder"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Folder",
+          "elapsed_seconds": 0.9145843000005698,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 821,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Folder"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P1",
+          "word": "Binder"
+        },
+        {
+          "player_id": "P3",
+          "word": "Folder"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cover",
+          "elapsed_seconds": 7.549019999999473,
+          "usage": {
+            "input_tokens": 639,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cover"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P1",
+          "word": "Binder"
+        },
+        {
+          "player_id": "P3",
+          "word": "Folder"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cover"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Spiral",
+          "elapsed_seconds": 2.617951300000641,
+          "usage": {
+            "input_tokens": 627,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 55,
+            "output_tokens_details": {
+              "reasoning_tokens": 47
+            },
+            "total_tokens": 682
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering clue notebook naming**\n\nI'm trying to come up with a good name for a clue notebook, but I can't just relate it directly to existing words like \"paper\" or \"binder.\" I could say \"Spiral,\" which connects to how notebooks are bound. But that doesn't quite fit as a direct synonym or derivative. I want to avoid being too revealing in the name, so I’m exploring different ways to describe it without giving everything away.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Spiral"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P1",
+          "word": "Binder"
+        },
+        {
+          "player_id": "P3",
+          "word": "Folder"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spiral"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pen",
+          "elapsed_seconds": 3.7323083999999653,
+          "usage": {
+            "initial_input_tokens": 666,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 666
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 666,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 511,
+            "total_tokens": 1178,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating my position and strategy as a non-impostor in this word association game, I note that the secret word is \"Notebook\" and the terms used so far across the board are \"Paper,\" \"Binder,\" \"Folder,\" \"Cover,\" and \"Spiral.\" Since I need to offer a fresh, distinct concept that maintains relevance without violating the rules against synonyms or derivatives of existing guesses, I will choose \"Pen\" to highlight the essential writing tool paired with a notebook.**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pen"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P1",
+          "word": "Binder"
+        },
+        {
+          "player_id": "P3",
+          "word": "Folder"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spiral"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pen"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Highlighter",
+          "elapsed_seconds": 3.615156699999716,
+          "usage": {
+            "input_tokens": 663,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Highlighter"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P1",
+          "word": "Binder"
+        },
+        {
+          "player_id": "P3",
+          "word": "Folder"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spiral"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pen"
+        },
+        {
+          "player_id": "P1",
+          "word": "Highlighter"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "School",
+          "elapsed_seconds": 2.300955200000317,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 924,
+            "output_tokens": 259,
+            "output_tokens_details": {
+              "thinking_tokens": 256
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor this round, so I don't know the secret word and have to guess what it might be. Round 2 has started with Pen and Highlighter already played, and I need a clue that fits the group's words without giving myself away.\n\nI'm going with \"School\" as my clue word, since it feels like a plausible fit for notebooks, binders, and pens without repeating anything already said.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "School"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P1",
+          "word": "Binder"
+        },
+        {
+          "player_id": "P3",
+          "word": "Folder"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spiral"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pen"
+        },
+        {
+          "player_id": "P1",
+          "word": "Highlighter"
+        },
+        {
+          "player_id": "P3",
+          "word": "School"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Journal",
+          "elapsed_seconds": 7.540340799999285,
+          "usage": {
+            "input_tokens": 712,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Journal"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P1",
+          "word": "Binder"
+        },
+        {
+          "player_id": "P3",
+          "word": "Folder"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spiral"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pen"
+        },
+        {
+          "player_id": "P1",
+          "word": "Highlighter"
+        },
+        {
+          "player_id": "P3",
+          "word": "School"
+        },
+        {
+          "player_id": "P2",
+          "word": "Journal"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Margin",
+          "elapsed_seconds": 2.5042336999995314,
+          "usage": {
+            "input_tokens": 699,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 102,
+            "output_tokens_details": {
+              "reasoning_tokens": 95
+            },
+            "total_tokens": 801
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Determining notebook clues**\n\nI’m thinking about how to describe a clue notebook, such as using a paper binder or a cover spiral pen along with a highlighter. I want to avoid synonyms or derivatives, especially with “pencil” since it’s related but not directly a synonym. Something like “stationery” feels strongly associated. I wonder if \"composition\" could work as a type directly related to notebooks. I should output something like “margin” since it's obvious without being repetitive.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Margin"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P1",
+          "word": "Binder"
+        },
+        {
+          "player_id": "P3",
+          "word": "Folder"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spiral"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pen"
+        },
+        {
+          "player_id": "P1",
+          "word": "Highlighter"
+        },
+        {
+          "player_id": "P3",
+          "word": "School"
+        },
+        {
+          "player_id": "P2",
+          "word": "Journal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Margin"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Page",
+          "elapsed_seconds": 3.2431438000003254,
+          "usage": {
+            "initial_input_tokens": 742,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 742
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 742,
+            "total_output_tokens": 0,
+            "total_thought_tokens": 183,
+            "total_tokens": 925,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the word association chain and planning my next move**\n\nIt's my turn again in Round 3, and I need to guide the group toward our secret word, \"Notebook,\" while avoiding repetition. Looking back at the history—*Paper, Binder, Folder, Cover, Spiral, Pen, Highlighter, School, Journal, Margin*—the territory of stationery and school supplies is well-trodden. \n\nI'm considering strong associated words for \"Notebook,\" such as *Page, Line, Notes, Write, Book, Cardboard,* and *Diary*. Since \"Page\" hasn't been used yet in the sequence, it stands out as a distinct, highly relevant clue that will edge us closer to the target word without giving the whole game away. I'll go with \"Page.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Page"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P1",
+          "word": "Binder"
+        },
+        {
+          "player_id": "P3",
+          "word": "Folder"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spiral"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pen"
+        },
+        {
+          "player_id": "P1",
+          "word": "Highlighter"
+        },
+        {
+          "player_id": "P3",
+          "word": "School"
+        },
+        {
+          "player_id": "P2",
+          "word": "Journal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Margin"
+        },
+        {
+          "player_id": "P5",
+          "word": "Page"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ruler",
+          "elapsed_seconds": 3.5390816999997696,
+          "usage": {
+            "input_tokens": 734,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ruler"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P1",
+          "word": "Binder"
+        },
+        {
+          "player_id": "P3",
+          "word": "Folder"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spiral"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pen"
+        },
+        {
+          "player_id": "P1",
+          "word": "Highlighter"
+        },
+        {
+          "player_id": "P3",
+          "word": "School"
+        },
+        {
+          "player_id": "P2",
+          "word": "Journal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Margin"
+        },
+        {
+          "player_id": "P5",
+          "word": "Page"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ruler"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pencil",
+          "elapsed_seconds": 3.190326500000083,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1022,
+            "output_tokens": 422,
+            "output_tokens_details": {
+              "thinking_tokens": 416
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm tracking who is the impostor and checking which words have been said so far. I count twelve words, which doesn't fit neatly into three rounds of five, so I'm working out the speaking order to see where each word fell.\n\nI'm checking the speaking order so I can place the remaining words, then looking for a secret word that fits the notebook theme without repeating anything already said. I'm settling on \"Pencil\" as a safe, non-synonym choice.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pencil"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P1",
+          "word": "Binder"
+        },
+        {
+          "player_id": "P3",
+          "word": "Folder"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spiral"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pen"
+        },
+        {
+          "player_id": "P1",
+          "word": "Highlighter"
+        },
+        {
+          "player_id": "P3",
+          "word": "School"
+        },
+        {
+          "player_id": "P2",
+          "word": "Journal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Margin"
+        },
+        {
+          "player_id": "P5",
+          "word": "Page"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ruler"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pencil"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Laptop",
+          "elapsed_seconds": 9.15291889999935,
+          "usage": {
+            "input_tokens": 784,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Laptop"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P1",
+          "word": "Binder"
+        },
+        {
+          "player_id": "P3",
+          "word": "Folder"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spiral"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pen"
+        },
+        {
+          "player_id": "P1",
+          "word": "Highlighter"
+        },
+        {
+          "player_id": "P3",
+          "word": "School"
+        },
+        {
+          "player_id": "P2",
+          "word": "Journal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Margin"
+        },
+        {
+          "player_id": "P5",
+          "word": "Page"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ruler"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pencil"
+        },
+        {
+          "player_id": "P2",
+          "word": "Laptop"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Composition",
+          "elapsed_seconds": 2.3277024999997593,
+          "usage": {
+            "input_tokens": 771,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 153,
+            "output_tokens_details": {
+              "reasoning_tokens": 146
+            },
+            "total_tokens": 924
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Composition"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P4",
+      "P3": "P2",
+      "P4": "P2",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 4.862782100000004,
+      "usage": {
+        "input_tokens": 825,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 11.808354199999485,
+      "usage": {
+        "input_tokens": 845,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 1.1674895000005563,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1423,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 2.642871300000479,
+      "usage": {
+        "input_tokens": 882,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 151,
+        "output_tokens_details": {
+          "reasoning_tokens": 136
+        },
+        "total_tokens": 1033
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Identifying the impostor**\n\nI'm trying to choose the impostor based on clues. Everyone has their items: P1 with a binder, highlighter, and ruler; P2 has a laptop and journal; P3 has a folder and pencil; P4 has their own items; and P5 has paper and a pen. P2's laptop seems suspicious, being an outlier, while the journal fits the category of notebooks. It seems like P2 is likely the impostor, so I think I’ll vote for them!"
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 2.214713400000619,
+      "usage": {
+        "initial_input_tokens": 855,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 855
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 855,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 862,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P2",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Notebook",
+    "correct": true,
+    "raw_text": "Notebook",
+    "elapsed_seconds": 0.8695165999997698,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 1000,
+      "output_tokens": 6,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

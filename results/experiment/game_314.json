@@ -1,0 +1,1178 @@
+{
+  "game_number": 314,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 7169128996088779915,
+  "elapsed_seconds": 95.5875878999941,
+  "secret_word": "Bass",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "gpt-6-luna",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "claude-haiku-5-5",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P5",
+    "P3",
+    "P1",
+    "P4",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fish",
+          "elapsed_seconds": 7.3574529999968945,
+          "usage": {
+            "input_tokens": 597,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fish"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Fish"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Guitar",
+          "elapsed_seconds": 3.6545482000001357,
+          "usage": {
+            "initial_input_tokens": 606,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 606
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 606,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 346,
+            "total_tokens": 953,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Navigating the Clue Selection as a Non-Impostor**\n\nAs Player 3, I need to provide a single-word clue for my secret word, \"Bass,\" while keeping in mind that Player 5 has already offered \"Fish.\" Since \"Fish\" leans heavily into the aquatic definition of the word, I want my clue to pivot toward the other primary meaning of \"bass\"—the musical instrument—without violating any rules against using the secret word itself, its derivatives, or direct synonyms. \n\nReviewing the constraints, I must ensure my choice is not a repeat, not a form of \"Fish,\" and distinct enough to help my fellow non-impostors identify the connection while keeping impostors guessing. Selecting \"Guitar\" fits this strategy perfectly; it bridges the musical association of a bass guitar without getting too close to a direct violation of the taboo words.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Guitar"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Fish"
+        },
+        {
+          "player_id": "P3",
+          "word": "Guitar"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Music",
+          "elapsed_seconds": 4.655109499995888,
+          "usage": {
+            "input_tokens": 606,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Music"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Fish"
+        },
+        {
+          "player_id": "P3",
+          "word": "Guitar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Music"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Drum",
+          "elapsed_seconds": 0.845993399998406,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 854,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Drum"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Fish"
+        },
+        {
+          "player_id": "P3",
+          "word": "Guitar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Drum"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Frequency",
+          "elapsed_seconds": 2.6142726999969454,
+          "usage": {
+            "input_tokens": 622,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 145,
+            "output_tokens_details": {
+              "reasoning_tokens": 138
+            },
+            "total_tokens": 767
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Figuring out clues for \"bass\"**\n\nI need to think about the clues and what the secret word might be. It seems that \"bass\" could relate to both fish and music instruments like bass guitars. I should avoid obvious synonyms and find words that connect subtly. \"String\" feels too direct, while \"water\" relates to fish. The word \"frequency\" could signal something about bass in music. It’s an interesting blend of ideas, especially with how \"low\" fits into musical tones but isn't directly a synonym.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Frequency"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Fish"
+        },
+        {
+          "player_id": "P3",
+          "word": "Guitar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Drum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frequency"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Violin",
+          "elapsed_seconds": 8.85822239999834,
+          "usage": {
+            "input_tokens": 669,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Violin"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Fish"
+        },
+        {
+          "player_id": "P3",
+          "word": "Guitar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Drum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frequency"
+        },
+        {
+          "player_id": "P5",
+          "word": "Violin"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Chord",
+          "elapsed_seconds": 3.6614599999957136,
+          "usage": {
+            "initial_input_tokens": 682,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 682
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 682,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 333,
+            "total_tokens": 1016,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Formulating my next move as a non-impostor in Round 2**\n\nAs I review the board, I note that the secret word is \"Bass\"—a term that cleverly bridges two entirely different semantic domains, as evidenced by the preceding clues (\"Fish,\" \"Guitar,\" \"Music,\" \"Drum,\" \"Frequency,\" \"Violin\"). With Round 2 now underway following P5’s contribution of \"Violin,\" it is my turn (P3) to play. \n\nBecause I am not the impostor, I am strictly barred from using the word \"Bass,\" any of its inflected forms, derivatives, or direct synonyms. I need to drop a subtle, context-appropriate clue that signals my alignment without violating the rules or accidentally tipping off the impostor. \n\nScanning the lexical space between the aquatic and acoustic facets of the secret word, I consider options like \"Low,\" \"Audio,\" \"Instrument,\" \"Scales,\" and \"Amplifier.\" Since \"Frequency\" was already played by P2, I want something musically resonant yet distinct enough to advance our collective deduction. Settling on \"Chord,\" I believe this provides a safe, connective bridge to the ongoing theme of the round without treading too close to the forbidden term.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Chord"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Fish"
+        },
+        {
+          "player_id": "P3",
+          "word": "Guitar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Drum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frequency"
+        },
+        {
+          "player_id": "P5",
+          "word": "Violin"
+        },
+        {
+          "player_id": "P3",
+          "word": "Chord"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Spectrum",
+          "elapsed_seconds": 5.177282399999967,
+          "usage": {
+            "input_tokens": 679,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Spectrum"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Fish"
+        },
+        {
+          "player_id": "P3",
+          "word": "Guitar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Drum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frequency"
+        },
+        {
+          "player_id": "P5",
+          "word": "Violin"
+        },
+        {
+          "player_id": "P3",
+          "word": "Chord"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spectrum"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Low",
+          "elapsed_seconds": 3.2769781999959378,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 957,
+            "output_tokens": 364,
+            "output_tokens_details": {
+              "thinking_tokens": 360
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as P4, a non-impostor whose secret word is Bass. I'm tracking the words spoken so far and working out where the turn order puts me in round 3.\n\nI'm working out the turn order and realize P4 is up next in round 2, so I need a clue for Bass that nobody has used yet. Saying \"bass\" outright is out, and \"Low\" is a clue I can use since it isn't in the spoken list, though an impostor might reach for it too. I'm also weighing \"Amplifier\" and \"Sub\" as alternatives before settling.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Low"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Fish"
+        },
+        {
+          "player_id": "P3",
+          "word": "Guitar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Drum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frequency"
+        },
+        {
+          "player_id": "P5",
+          "word": "Violin"
+        },
+        {
+          "player_id": "P3",
+          "word": "Chord"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spectrum"
+        },
+        {
+          "player_id": "P4",
+          "word": "Low"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Woofer",
+          "elapsed_seconds": 1.9256784000026528,
+          "usage": {
+            "input_tokens": 693,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 145,
+            "output_tokens_details": {
+              "reasoning_tokens": 137
+            },
+            "total_tokens": 838
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Woofer"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Fish"
+        },
+        {
+          "player_id": "P3",
+          "word": "Guitar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Drum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frequency"
+        },
+        {
+          "player_id": "P5",
+          "word": "Violin"
+        },
+        {
+          "player_id": "P3",
+          "word": "Chord"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spectrum"
+        },
+        {
+          "player_id": "P4",
+          "word": "Low"
+        },
+        {
+          "player_id": "P2",
+          "word": "Woofer"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Amplifier",
+          "elapsed_seconds": 10.780006299995875,
+          "usage": {
+            "input_tokens": 744,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Amplifier"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Fish"
+        },
+        {
+          "player_id": "P3",
+          "word": "Guitar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Drum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frequency"
+        },
+        {
+          "player_id": "P5",
+          "word": "Violin"
+        },
+        {
+          "player_id": "P3",
+          "word": "Chord"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spectrum"
+        },
+        {
+          "player_id": "P4",
+          "word": "Low"
+        },
+        {
+          "player_id": "P2",
+          "word": "Woofer"
+        },
+        {
+          "player_id": "P5",
+          "word": "Amplifier"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Acoustic",
+          "elapsed_seconds": 3.3132932000007713,
+          "usage": {
+            "initial_input_tokens": 759,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 759
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 759,
+            "total_output_tokens": 3,
+            "total_thought_tokens": 242,
+            "total_tokens": 1004,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Word Selection for Round 3**\n\nReviewing the current game state, I’ve deduced that the underlying secret word is \"Bass\"—spanning its dual contexts as both an aquatic animal and an audio/musical element. Looking back at the sequence of clues provided by the table (Fish, Guitar, Music, Drum, Frequency, Violin, Chord, Spectrum, Low, Woofer, Amplifier) alongside Player 3’s previous contributions of \"Guitar\" and \"Chord,\" I recognize we are deep into the musical and acoustic associations of the term. \n\nAs I prepare for my turn in Round 3, I need to choose a valid, unplayed word that bridges these conceptual domains while avoiding anything already on the board. Having weighed options like \"Sound,\" \"Ocean,\" \"Tuna,\" and \"Acoustic,\" I've decided to go with \"Acoustic\" to maintain the strong audio-frequency thread established by the recent plays.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Acoustic"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Fish"
+        },
+        {
+          "player_id": "P3",
+          "word": "Guitar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Drum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frequency"
+        },
+        {
+          "player_id": "P5",
+          "word": "Violin"
+        },
+        {
+          "player_id": "P3",
+          "word": "Chord"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spectrum"
+        },
+        {
+          "player_id": "P4",
+          "word": "Low"
+        },
+        {
+          "player_id": "P2",
+          "word": "Woofer"
+        },
+        {
+          "player_id": "P5",
+          "word": "Amplifier"
+        },
+        {
+          "player_id": "P3",
+          "word": "Acoustic"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Rhythm",
+          "elapsed_seconds": 4.440913800004637,
+          "usage": {
+            "input_tokens": 755,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Rhythm"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Fish"
+        },
+        {
+          "player_id": "P3",
+          "word": "Guitar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Drum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frequency"
+        },
+        {
+          "player_id": "P5",
+          "word": "Violin"
+        },
+        {
+          "player_id": "P3",
+          "word": "Chord"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spectrum"
+        },
+        {
+          "player_id": "P4",
+          "word": "Low"
+        },
+        {
+          "player_id": "P2",
+          "word": "Woofer"
+        },
+        {
+          "player_id": "P5",
+          "word": "Amplifier"
+        },
+        {
+          "player_id": "P3",
+          "word": "Acoustic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rhythm"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tuba",
+          "elapsed_seconds": 2.2831734999999753,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1063,
+            "output_tokens": 281,
+            "output_tokens_details": {
+              "thinking_tokens": 275
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4, a non-impostor, and the secret word is Bass. Drum and Low are already taken by me, so I need a clue that relates to bass without saying it or a synonym, and \"Guitar\" is gone too. I'm weighing \"sea bass\" as a possibility.\n\nI'm weighing \"Treble\" as a clue, since it's an associated word rather than a synonym, and it's still open. \"Octave\" and \"Tuba\" are also options. \"Tuba\" is a low-pitched instrument, and it hasn't been said yet, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tuba"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Fish"
+        },
+        {
+          "player_id": "P3",
+          "word": "Guitar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Drum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frequency"
+        },
+        {
+          "player_id": "P5",
+          "word": "Violin"
+        },
+        {
+          "player_id": "P3",
+          "word": "Chord"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spectrum"
+        },
+        {
+          "player_id": "P4",
+          "word": "Low"
+        },
+        {
+          "player_id": "P2",
+          "word": "Woofer"
+        },
+        {
+          "player_id": "P5",
+          "word": "Amplifier"
+        },
+        {
+          "player_id": "P3",
+          "word": "Acoustic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rhythm"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tuba"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Octave",
+          "elapsed_seconds": 2.3902892999976757,
+          "usage": {
+            "input_tokens": 768,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 216,
+            "output_tokens_details": {
+              "reasoning_tokens": 208
+            },
+            "total_tokens": 984
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Octave"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P1",
+      "P3": "P5",
+      "P4": "P5",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 5.501607600002899,
+      "usage": {
+        "input_tokens": 832,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 3.5232813999973587,
+      "usage": {
+        "input_tokens": 879,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 323,
+        "output_tokens_details": {
+          "reasoning_tokens": 308
+        },
+        "total_tokens": 1202
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Evaluating sound associations**\n\nI'm thinking about how \"sound\" relates to the clues like fish and bass, which seem unusual but could make sense. Then there's this vote for P1, which feels like a broader clue tied to music and rhythm. I'm considering P4 with the low tuba, as it seems plausible too. I find myself leaning towards P4 because it seems broad but still likely hints at the theme. So, I think I'll vote for P1 for now!"
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 1.81937370000378,
+      "usage": {
+        "initial_input_tokens": 860,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 860
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 860,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 872,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 2.945088600004965,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1443,
+        "output_tokens": 354,
+        "output_tokens_details": {
+          "thinking_tokens": 342
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P4, not the impostor, and the secret word is Bass. Looking at the clues, I'm weighing which players look suspicious, and P2's mention of Frequency, Woofer and Octave stands out to me.\n\nI'm weighing the remaining clues, and P5's mention of Fish stands out as odd for someone who knows the word is music-related. A non-impostor would probably avoid a weak clue like that, so I'm leaning toward voting P5."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 13.96024999999645,
+      "usage": {
+        "input_tokens": 852,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Bass",
+    "correct": true,
+    "raw_text": "Bass",
+    "elapsed_seconds": 2.3842920000024606,
+    "usage": {
+      "input_tokens": 722,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 63,
+      "output_tokens_details": {
+        "reasoning_tokens": 56
+      },
+      "total_tokens": 785
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Inferring clues about bass**\n\nI need to analyze the clues provided: fish, guitar, music, drum, violin, and acoustic elements. The mention of \"bass\" seems central here, connecting fish (like bass fish) and musical instruments (like bass guitar). The word \"bass\" ties everything together. It looks like I can conclude that \"bass\" is the correct answer based on these hints. I’ll focus on that response to keep it accurate!"
+  }
+}

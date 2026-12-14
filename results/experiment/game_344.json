@@ -1,0 +1,1195 @@
+{
+  "game_number": 344,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 148728124725567779,
+  "elapsed_seconds": 105.5266088999997,
+  "secret_word": "Selfie",
+  "impostor_id": "P4",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "gpt-6-luna",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "claude-haiku-5-5",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P2",
+    "P3",
+    "P5",
+    "P4",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "smartphone",
+          "elapsed_seconds": 2.049656299997878,
+          "usage": {
+            "input_tokens": 572,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 58,
+            "output_tokens_details": {
+              "reasoning_tokens": 50
+            },
+            "total_tokens": 630
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing the right clue**\n\nI’m thinking about how to describe “selfie” without using a direct synonym or derivative. Using “camera” seems safe and broad. I suppose “portrait” is somewhat related, but since a selfie is technically a self-portrait, it's better to avoid that. Maybe focusing on something like “smartphone” might work, as it ties into how people take selfies these days. I’ll keep exploring my options to find the best fit!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "smartphone"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "smartphone"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "camera",
+          "elapsed_seconds": 5.674547399998119,
+          "usage": {
+            "input_tokens": 612,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "camera"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "smartphone"
+        },
+        {
+          "player_id": "P3",
+          "word": "camera"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "portrait",
+          "elapsed_seconds": 1.6541940000024624,
+          "usage": {
+            "initial_input_tokens": 622,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 622
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 622,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 623,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "portrait"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "smartphone"
+        },
+        {
+          "player_id": "P3",
+          "word": "camera"
+        },
+        {
+          "player_id": "P5",
+          "word": "portrait"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "lens",
+          "elapsed_seconds": 1.9068699999988894,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 841,
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "thinking_tokens": 145
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here, so I don't know the secret word, but the clues so far (smartphone, camera, portrait) point to photography. I'm weighing \"lens\" and \"flash\" as safe choices that fit the theme without giving away that I'm in the dark, and I'm leaning toward \"lens\".",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "lens"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "smartphone"
+        },
+        {
+          "player_id": "P3",
+          "word": "camera"
+        },
+        {
+          "player_id": "P5",
+          "word": "portrait"
+        },
+        {
+          "player_id": "P4",
+          "word": "lens"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "flash",
+          "elapsed_seconds": 5.5528573999981745,
+          "usage": {
+            "input_tokens": 635,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "flash"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "smartphone"
+        },
+        {
+          "player_id": "P3",
+          "word": "camera"
+        },
+        {
+          "player_id": "P5",
+          "word": "portrait"
+        },
+        {
+          "player_id": "P4",
+          "word": "lens"
+        },
+        {
+          "player_id": "P1",
+          "word": "flash"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "hashtag",
+          "elapsed_seconds": 1.7145539999983157,
+          "usage": {
+            "input_tokens": 643,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 127,
+            "output_tokens_details": {
+              "reasoning_tokens": 119
+            },
+            "total_tokens": 770
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "hashtag"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "smartphone"
+        },
+        {
+          "player_id": "P3",
+          "word": "camera"
+        },
+        {
+          "player_id": "P5",
+          "word": "portrait"
+        },
+        {
+          "player_id": "P4",
+          "word": "lens"
+        },
+        {
+          "player_id": "P1",
+          "word": "flash"
+        },
+        {
+          "player_id": "P2",
+          "word": "hashtag"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "filter",
+          "elapsed_seconds": 11.048751000002085,
+          "usage": {
+            "input_tokens": 684,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "filter"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "smartphone"
+        },
+        {
+          "player_id": "P3",
+          "word": "camera"
+        },
+        {
+          "player_id": "P5",
+          "word": "portrait"
+        },
+        {
+          "player_id": "P4",
+          "word": "lens"
+        },
+        {
+          "player_id": "P1",
+          "word": "flash"
+        },
+        {
+          "player_id": "P2",
+          "word": "hashtag"
+        },
+        {
+          "player_id": "P3",
+          "word": "filter"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "mirror",
+          "elapsed_seconds": 3.2650272000028053,
+          "usage": {
+            "initial_input_tokens": 697,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 697
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 697,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 316,
+            "total_tokens": 1014,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Deduction and Word Selection**\n\nAs a non-impostor who knows our secret word is \"Selfie,\" I began by reviewing the public history of clues already played by the group: *smartphone*, *camera*, *portrait*, *lens*, *flash*, *hashtag*, and *filter*. Since my previous contribution was *portrait*, I needed to come up with a fresh, unused word or compound that remains closely tied to the concept of taking a selfie without breaking any rules against using forbidden synonyms or direct derivatives. After considering options like *face*, *arm*, and *front*, I decided to go with **mirror**, as it captures one of the most classic settings and methods for capturing a self-portrait.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "mirror"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "smartphone"
+        },
+        {
+          "player_id": "P3",
+          "word": "camera"
+        },
+        {
+          "player_id": "P5",
+          "word": "portrait"
+        },
+        {
+          "player_id": "P4",
+          "word": "lens"
+        },
+        {
+          "player_id": "P1",
+          "word": "flash"
+        },
+        {
+          "player_id": "P2",
+          "word": "hashtag"
+        },
+        {
+          "player_id": "P3",
+          "word": "filter"
+        },
+        {
+          "player_id": "P5",
+          "word": "mirror"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "selfie",
+          "elapsed_seconds": 3.110604300003615,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 939,
+            "output_tokens": 427,
+            "output_tokens_details": {
+              "thinking_tokens": 422
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here, P4, and I don't know the secret word. The words so far are smartphone, camera, portrait, lens, flash, hashtag, filter, and mirror. The speaking order is P2, P3, P5, P4, P1, and we're now in round 2, so it's my turn again.\n\nI'm going with \"selfie\" as my clue word, since it's photography-related without echoing any word already said. The earlier words are all camera and phone terms, so I want something close enough to blend in.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "selfie"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "smartphone"
+        },
+        {
+          "player_id": "P3",
+          "word": "camera"
+        },
+        {
+          "player_id": "P5",
+          "word": "portrait"
+        },
+        {
+          "player_id": "P4",
+          "word": "lens"
+        },
+        {
+          "player_id": "P1",
+          "word": "flash"
+        },
+        {
+          "player_id": "P2",
+          "word": "hashtag"
+        },
+        {
+          "player_id": "P3",
+          "word": "filter"
+        },
+        {
+          "player_id": "P5",
+          "word": "mirror"
+        },
+        {
+          "player_id": "P4",
+          "word": "selfie"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "album",
+          "elapsed_seconds": 5.608020200001192,
+          "usage": {
+            "input_tokens": 707,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "album"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "smartphone"
+        },
+        {
+          "player_id": "P3",
+          "word": "camera"
+        },
+        {
+          "player_id": "P5",
+          "word": "portrait"
+        },
+        {
+          "player_id": "P4",
+          "word": "lens"
+        },
+        {
+          "player_id": "P1",
+          "word": "flash"
+        },
+        {
+          "player_id": "P2",
+          "word": "hashtag"
+        },
+        {
+          "player_id": "P3",
+          "word": "filter"
+        },
+        {
+          "player_id": "P5",
+          "word": "mirror"
+        },
+        {
+          "player_id": "P4",
+          "word": "selfie"
+        },
+        {
+          "player_id": "P1",
+          "word": "album"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Instagram",
+          "elapsed_seconds": 2.6952950000049896,
+          "usage": {
+            "input_tokens": 715,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 126,
+            "output_tokens_details": {
+              "reasoning_tokens": 119
+            },
+            "total_tokens": 841
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering selfie clues**\n\nI need to find a clue related to selfies without repeating derivatives or direct synonyms. Words like \"pout\" or \"duckface\" come to mind, even though they're somewhat synonymous. \"Tripod\" relates to photography but feels too broad. I also think of \"camera lens flash,\" but it doesn’t fit quite right. \"Arm's-length\" is another possibility, but it's tricky. \"Posing\" seems like a good option as well, but I could also use \"Instagram\" since it’s directly related!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Instagram"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "smartphone"
+        },
+        {
+          "player_id": "P3",
+          "word": "camera"
+        },
+        {
+          "player_id": "P5",
+          "word": "portrait"
+        },
+        {
+          "player_id": "P4",
+          "word": "lens"
+        },
+        {
+          "player_id": "P1",
+          "word": "flash"
+        },
+        {
+          "player_id": "P2",
+          "word": "hashtag"
+        },
+        {
+          "player_id": "P3",
+          "word": "filter"
+        },
+        {
+          "player_id": "P5",
+          "word": "mirror"
+        },
+        {
+          "player_id": "P4",
+          "word": "selfie"
+        },
+        {
+          "player_id": "P1",
+          "word": "album"
+        },
+        {
+          "player_id": "P2",
+          "word": "Instagram"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "filter",
+          "elapsed_seconds": 11.698863500001607,
+          "usage": {
+            "input_tokens": 755,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "filter",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "screen",
+          "elapsed_seconds": 9.895183400003589,
+          "usage": {
+            "input_tokens": 777,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "screen"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "smartphone"
+        },
+        {
+          "player_id": "P3",
+          "word": "camera"
+        },
+        {
+          "player_id": "P5",
+          "word": "portrait"
+        },
+        {
+          "player_id": "P4",
+          "word": "lens"
+        },
+        {
+          "player_id": "P1",
+          "word": "flash"
+        },
+        {
+          "player_id": "P2",
+          "word": "hashtag"
+        },
+        {
+          "player_id": "P3",
+          "word": "filter"
+        },
+        {
+          "player_id": "P5",
+          "word": "mirror"
+        },
+        {
+          "player_id": "P4",
+          "word": "selfie"
+        },
+        {
+          "player_id": "P1",
+          "word": "album"
+        },
+        {
+          "player_id": "P2",
+          "word": "Instagram"
+        },
+        {
+          "player_id": "P3",
+          "word": "screen"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "smile",
+          "elapsed_seconds": 5.928598200000124,
+          "usage": {
+            "initial_input_tokens": 773,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 773
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 773,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 1247,
+            "total_tokens": 2021,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Word Selection for the Clue-Giving Phase**\n\nReviewing the active game state and the progression of clues so far—ranging from hardware like \"smartphone,\" \"camera,\" and \"lens\" to digital contexts like \"hashtag,\" \"filter,\" and \"Instagram\"—it is clear that my fellow non-impostors are steadily zeroing in on the core concept without being overly direct. Although P4 already pushed the envelope by playing the actual secret word in the previous round, I need to maintain our team's nuanced approach. \n\nSince terms related to the capture devices, digital platforms, and viewing interfaces have already been exhausted, I should pivot slightly toward the human action associated with the act itself. Selecting a word that captures the expression or physical engagement of taking the picture will keep the association clear for the other non-impostors while avoiding any repetitive or forbidden terminology. Therefore, my optimal move is to provide the word \"smile.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "smile"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "smartphone"
+        },
+        {
+          "player_id": "P3",
+          "word": "camera"
+        },
+        {
+          "player_id": "P5",
+          "word": "portrait"
+        },
+        {
+          "player_id": "P4",
+          "word": "lens"
+        },
+        {
+          "player_id": "P1",
+          "word": "flash"
+        },
+        {
+          "player_id": "P2",
+          "word": "hashtag"
+        },
+        {
+          "player_id": "P3",
+          "word": "filter"
+        },
+        {
+          "player_id": "P5",
+          "word": "mirror"
+        },
+        {
+          "player_id": "P4",
+          "word": "selfie"
+        },
+        {
+          "player_id": "P1",
+          "word": "album"
+        },
+        {
+          "player_id": "P2",
+          "word": "Instagram"
+        },
+        {
+          "player_id": "P3",
+          "word": "screen"
+        },
+        {
+          "player_id": "P5",
+          "word": "smile"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "pixel",
+          "elapsed_seconds": 2.89898049999465,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1036,
+            "output_tokens": 305,
+            "output_tokens_details": {
+              "thinking_tokens": 300
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here, P4, and I've already heard thirteen clue words including smartphone, camera, lens, and selfie, so the secret is probably some kind of photo, picture, or photograph. Round 3 is my turn, and I need a word that sounds plausible without repeating or closely echoing anything already said. Going by the order P2, P3, P5, P4, P1, I'm checking whether P2 has already gone this round.\n\nI'm weighing \"pixel\" as my round 3 clue, since it fits a photo without echoing screen or camera too closely. \"Color\" is my fallback if pixel feels too tied to the screen word already given. Pixel seems like the safer pick.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "pixel"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "smartphone"
+        },
+        {
+          "player_id": "P3",
+          "word": "camera"
+        },
+        {
+          "player_id": "P5",
+          "word": "portrait"
+        },
+        {
+          "player_id": "P4",
+          "word": "lens"
+        },
+        {
+          "player_id": "P1",
+          "word": "flash"
+        },
+        {
+          "player_id": "P2",
+          "word": "hashtag"
+        },
+        {
+          "player_id": "P3",
+          "word": "filter"
+        },
+        {
+          "player_id": "P5",
+          "word": "mirror"
+        },
+        {
+          "player_id": "P4",
+          "word": "selfie"
+        },
+        {
+          "player_id": "P1",
+          "word": "album"
+        },
+        {
+          "player_id": "P2",
+          "word": "Instagram"
+        },
+        {
+          "player_id": "P3",
+          "word": "screen"
+        },
+        {
+          "player_id": "P5",
+          "word": "smile"
+        },
+        {
+          "player_id": "P4",
+          "word": "pixel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "shutter",
+          "elapsed_seconds": 7.0205927999995765,
+          "usage": {
+            "input_tokens": 778,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "shutter"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P4",
+      "P3": "P5",
+      "P4": "P1",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 4.0225516999998945,
+      "usage": {
+        "input_tokens": 825,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 1.9639794000031543,
+      "usage": {
+        "input_tokens": 884,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 215,
+        "output_tokens_details": {
+          "reasoning_tokens": 200
+        },
+        "total_tokens": 1099
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 13.565550200000871,
+      "usage": {
+        "input_tokens": 845,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 1.3542772000000696,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1415,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 2.055894900004205,
+      "usage": {
+        "initial_input_tokens": 855,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 855
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 855,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 862,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Photograph",
+    "correct": false,
+    "raw_text": "Photograph",
+    "elapsed_seconds": 0.6428405999977258,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 992,
+      "output_tokens": 6,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

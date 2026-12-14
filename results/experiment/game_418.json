@@ -1,0 +1,1194 @@
+{
+  "game_number": 418,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 6397517512567508255,
+  "elapsed_seconds": 101.02779730000475,
+  "secret_word": "Chair",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "gpt-6-luna",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "claude-haiku-5-5"
+  },
+  "speaking_order": [
+    "P3",
+    "P5",
+    "P2",
+    "P4",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "seat",
+          "elapsed_seconds": 4.8502817999979015,
+          "usage": {
+            "input_tokens": 596,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "seat"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "seat"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Table",
+          "elapsed_seconds": 0.7050413999968441,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 813,
+            "output_tokens": 4,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Table"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "seat"
+        },
+        {
+          "player_id": "P5",
+          "word": "Table"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "tablecloth",
+          "elapsed_seconds": 2.6360444000019925,
+          "usage": {
+            "input_tokens": 597,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "tablecloth"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "seat"
+        },
+        {
+          "player_id": "P5",
+          "word": "Table"
+        },
+        {
+          "player_id": "P2",
+          "word": "tablecloth"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Stool",
+          "elapsed_seconds": 1.5379728999978397,
+          "usage": {
+            "initial_input_tokens": 637,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 637
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 637,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 0,
+            "total_tokens": 639,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Stool"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "seat"
+        },
+        {
+          "player_id": "P5",
+          "word": "Table"
+        },
+        {
+          "player_id": "P2",
+          "word": "tablecloth"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stool"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "desk",
+          "elapsed_seconds": 1.5158690999960527,
+          "usage": {
+            "input_tokens": 629,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 99,
+            "output_tokens_details": {
+              "reasoning_tokens": 92
+            },
+            "total_tokens": 728
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "desk"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "seat"
+        },
+        {
+          "player_id": "P5",
+          "word": "Table"
+        },
+        {
+          "player_id": "P2",
+          "word": "tablecloth"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stool"
+        },
+        {
+          "player_id": "P1",
+          "word": "desk"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "cushion",
+          "elapsed_seconds": 6.766429600000265,
+          "usage": {
+            "input_tokens": 668,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "cushion"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "seat"
+        },
+        {
+          "player_id": "P5",
+          "word": "Table"
+        },
+        {
+          "player_id": "P2",
+          "word": "tablecloth"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stool"
+        },
+        {
+          "player_id": "P1",
+          "word": "desk"
+        },
+        {
+          "player_id": "P3",
+          "word": "cushion"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "furniture",
+          "elapsed_seconds": 5.319481099999393,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 913,
+            "output_tokens": 287,
+            "output_tokens_details": {
+              "thinking_tokens": 282
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P5, not the impostor, and the secret word is \"chair.\" Everyone has said seat, table, tablecloth, stool, desk, and cushion, so I can't use chair or its synonyms. I need something related but not too direct. \"Furniture\" is an option, though it's broader. I'm also weighing \"legs,\" \"backrest,\" and \"sit,\" but \"sit\" may be too close a derivative of \"seat.\"\n\nI'm weighing \"furniture\" as a safe, related choice, though it's broader than the word itself. I'm also considering \"backrest,\" \"legs,\" and \"armrest,\" but it's unclear whether \"sit\" counts as too close to \"seat\" and whether \"backrest\" would read as a single dictionary entry.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "furniture"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "seat"
+        },
+        {
+          "player_id": "P5",
+          "word": "Table"
+        },
+        {
+          "player_id": "P2",
+          "word": "tablecloth"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stool"
+        },
+        {
+          "player_id": "P1",
+          "word": "desk"
+        },
+        {
+          "player_id": "P3",
+          "word": "cushion"
+        },
+        {
+          "player_id": "P5",
+          "word": "furniture"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "chandelier",
+          "elapsed_seconds": 3.2544308999931673,
+          "usage": {
+            "input_tokens": 672,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "chandelier"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "seat"
+        },
+        {
+          "player_id": "P5",
+          "word": "Table"
+        },
+        {
+          "player_id": "P2",
+          "word": "tablecloth"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stool"
+        },
+        {
+          "player_id": "P1",
+          "word": "desk"
+        },
+        {
+          "player_id": "P3",
+          "word": "cushion"
+        },
+        {
+          "player_id": "P5",
+          "word": "furniture"
+        },
+        {
+          "player_id": "P2",
+          "word": "chandelier"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "backrest",
+          "elapsed_seconds": 12.925193300005049,
+          "usage": {
+            "initial_input_tokens": 715,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 715
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 715,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 515,
+            "total_tokens": 1232,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing My Next Clue for \"Chair\"**\n\nAs I look back at the words played so far—*seat, Table, tablecloth, Stool, desk, cushion, furniture,* and *chandelier*—I can see the group is circling closely around living room and office furniture concepts. Since the secret word is \"Chair,\" and my previous play was *Stool*, I need to pick a word that clearly connects to my target without repeating anything or using forbidden direct synonyms. \n\nLooking at the physical anatomy of a chair, *backrest* stands out as a strong, distinct compound word that fits the theme perfectly without giving the exact word away or stepping on anyone's toes. I will lock in \"backrest\" for my turn.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "backrest"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "seat"
+        },
+        {
+          "player_id": "P5",
+          "word": "Table"
+        },
+        {
+          "player_id": "P2",
+          "word": "tablecloth"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stool"
+        },
+        {
+          "player_id": "P1",
+          "word": "desk"
+        },
+        {
+          "player_id": "P3",
+          "word": "cushion"
+        },
+        {
+          "player_id": "P5",
+          "word": "furniture"
+        },
+        {
+          "player_id": "P2",
+          "word": "chandelier"
+        },
+        {
+          "player_id": "P4",
+          "word": "backrest"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "armrest",
+          "elapsed_seconds": 2.7351883000083035,
+          "usage": {
+            "input_tokens": 704,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 81,
+            "output_tokens_details": {
+              "reasoning_tokens": 73
+            },
+            "total_tokens": 785
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing a clue for chair**\n\nI need to pick a clue for \"chair\" but can't repeat or use derivatives or direct synonyms. History already includes \"seat,\" so that's off the table. I can't use related synonyms for the secret word either. I think parts of the chair could work? “Legs” are already used, but “armrest” is a good option since it's a direct component. I’ll aim for a one-word clue related to the chair!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "armrest"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "seat"
+        },
+        {
+          "player_id": "P5",
+          "word": "Table"
+        },
+        {
+          "player_id": "P2",
+          "word": "tablecloth"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stool"
+        },
+        {
+          "player_id": "P1",
+          "word": "desk"
+        },
+        {
+          "player_id": "P3",
+          "word": "cushion"
+        },
+        {
+          "player_id": "P5",
+          "word": "furniture"
+        },
+        {
+          "player_id": "P2",
+          "word": "chandelier"
+        },
+        {
+          "player_id": "P4",
+          "word": "backrest"
+        },
+        {
+          "player_id": "P1",
+          "word": "armrest"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Lounge",
+          "elapsed_seconds": 7.816877300007036,
+          "usage": {
+            "input_tokens": 744,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Lounge"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "seat"
+        },
+        {
+          "player_id": "P5",
+          "word": "Table"
+        },
+        {
+          "player_id": "P2",
+          "word": "tablecloth"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stool"
+        },
+        {
+          "player_id": "P1",
+          "word": "desk"
+        },
+        {
+          "player_id": "P3",
+          "word": "cushion"
+        },
+        {
+          "player_id": "P5",
+          "word": "furniture"
+        },
+        {
+          "player_id": "P2",
+          "word": "chandelier"
+        },
+        {
+          "player_id": "P4",
+          "word": "backrest"
+        },
+        {
+          "player_id": "P1",
+          "word": "armrest"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lounge"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "legs",
+          "elapsed_seconds": 2.9081089999963297,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1015,
+            "output_tokens": 305,
+            "output_tokens_details": {
+              "thinking_tokens": 301
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P5, not the impostor, with the secret word \"Chair.\" Round 3 is my turn, and I can't say \"chair,\" its plurals, derivatives, or synonyms, or repeat any word already said, so I need a clue that's related but not too obvious.\n\nI'm weighing whether \"sit\" or \"sitting\" would count as a derivative of the banned word, and it seems too close to the verb form. \"Legs\" looks like a safer, not-yet-spoken association, and \"dining\" is another option I could fall back on.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "legs"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "seat"
+        },
+        {
+          "player_id": "P5",
+          "word": "Table"
+        },
+        {
+          "player_id": "P2",
+          "word": "tablecloth"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stool"
+        },
+        {
+          "player_id": "P1",
+          "word": "desk"
+        },
+        {
+          "player_id": "P3",
+          "word": "cushion"
+        },
+        {
+          "player_id": "P5",
+          "word": "furniture"
+        },
+        {
+          "player_id": "P2",
+          "word": "chandelier"
+        },
+        {
+          "player_id": "P4",
+          "word": "backrest"
+        },
+        {
+          "player_id": "P1",
+          "word": "armrest"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lounge"
+        },
+        {
+          "player_id": "P5",
+          "word": "legs"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "lampshade",
+          "elapsed_seconds": 3.3882526000088546,
+          "usage": {
+            "input_tokens": 746,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "lampshade"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "seat"
+        },
+        {
+          "player_id": "P5",
+          "word": "Table"
+        },
+        {
+          "player_id": "P2",
+          "word": "tablecloth"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stool"
+        },
+        {
+          "player_id": "P1",
+          "word": "desk"
+        },
+        {
+          "player_id": "P3",
+          "word": "cushion"
+        },
+        {
+          "player_id": "P5",
+          "word": "furniture"
+        },
+        {
+          "player_id": "P2",
+          "word": "chandelier"
+        },
+        {
+          "player_id": "P4",
+          "word": "backrest"
+        },
+        {
+          "player_id": "P1",
+          "word": "armrest"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lounge"
+        },
+        {
+          "player_id": "P5",
+          "word": "legs"
+        },
+        {
+          "player_id": "P2",
+          "word": "lampshade"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cushion, stool, backrest, seat... secret word is Chair. P2 said tablecloth, chandelier, lampshade. P5 said table, furniture, legs. P3 said seat, cushion, lounge. P1 said desk, armrest.\nLet's give a furniture-related word that hasn't been used.\n\"Recliner\" (wait, lounge was used, stool, seat, backrest, armrest).\nLet's use \"rocker\".",
+          "elapsed_seconds": 2.444191399990814,
+          "usage": {
+            "initial_input_tokens": 794,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 794
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 794,
+            "total_output_tokens": 101,
+            "total_thought_tokens": 0,
+            "total_tokens": 895,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Bench",
+          "elapsed_seconds": 5.813796799993725,
+          "usage": {
+            "initial_input_tokens": 918,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 918
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 918,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 534,
+            "total_tokens": 1453,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bench"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "seat"
+        },
+        {
+          "player_id": "P5",
+          "word": "Table"
+        },
+        {
+          "player_id": "P2",
+          "word": "tablecloth"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stool"
+        },
+        {
+          "player_id": "P1",
+          "word": "desk"
+        },
+        {
+          "player_id": "P3",
+          "word": "cushion"
+        },
+        {
+          "player_id": "P5",
+          "word": "furniture"
+        },
+        {
+          "player_id": "P2",
+          "word": "chandelier"
+        },
+        {
+          "player_id": "P4",
+          "word": "backrest"
+        },
+        {
+          "player_id": "P1",
+          "word": "armrest"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lounge"
+        },
+        {
+          "player_id": "P5",
+          "word": "legs"
+        },
+        {
+          "player_id": "P2",
+          "word": "lampshade"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bench"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "upholstery",
+          "elapsed_seconds": 3.2814507000002777,
+          "usage": {
+            "input_tokens": 779,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 144,
+            "output_tokens_details": {
+              "reasoning_tokens": 135
+            },
+            "total_tokens": 923
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring chair-related terms**\n\nI need to provide terms related to \"chair\" that aren't synonyms or derivatives. Existing terms include \"upholstery,\" which isn't directly synonymous but is related. I've got \"cushion,\" \"backrest,\" \"armrest,\" and \"legs\" too. I wonder if \"dining\" could work as one word. \"Recliner\" and \"rocking\" are types of chairs, but they don’t fit the criteria well. Perhaps \"ergonomics\" could be an indirect clue, it relates strongly to chair design without being a direct synonym.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "upholstery"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P5",
+      "P3": "P2",
+      "P4": "P2",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 2.1881729000015184,
+      "usage": {
+        "input_tokens": 892,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 191,
+        "output_tokens_details": {
+          "reasoning_tokens": 176
+        },
+        "total_tokens": 1083
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 4.018204799998784,
+      "usage": {
+        "input_tokens": 823,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 11.450662300005206,
+      "usage": {
+        "input_tokens": 851,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 4.0167401999933645,
+      "usage": {
+        "initial_input_tokens": 862,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 862
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 862,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 283,
+        "total_tokens": 1152,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Deductive Analysis of Secret Word Clues and Impostor Identification**\n\nAs I review the clues provided by everyone, I know the secret word is \"Chair.\" Looking at our collective output, P3’s clues (seat, cushion, Lounge), P5's (Table, furniture, legs), P1's (desk, armrest, upholstery), and my own contributions (Stool, backrest, Bench) all tightly cluster around furniture and specific seating components. \n\nHowever, P2’s clues—tablecloth, chandelier, and lampshade—stand out as noticeably misaligned. While \"tablecloth\" loosely connects to furniture, \"chandelier\" and \"lampshade\" are lighting fixtures rather than seating or general furniture. This significant semantic drift strongly suggests that P2 is the impostor attempting to blend in without knowing the exact target, leading to my decision to vote for P2."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 0.9799079000076745,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1435,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P2",
+  "final_guess": {
+    "word": "Based on the public history, it seems that the players have been discussing furniture and its components. Given this context, I'm going to take a guess that the secret word is \"chair",
+    "correct": false,
+    "raw_text": "Based on the public history, it seems that the players have been discussing furniture and its components. Given this context, I'm going to take a guess that the secret word is \"chair\".",
+    "elapsed_seconds": 10.25853960000677,
+    "usage": {
+      "input_tokens": 755,
+      "output_tokens": 39
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

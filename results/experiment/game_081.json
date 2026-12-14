@@ -1,0 +1,1178 @@
+{
+  "game_number": 81,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 17590677155293049097,
+  "elapsed_seconds": 81.49015400000008,
+  "secret_word": "Movie Star",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "gpt-6-luna",
+    "P2": "claude-haiku-5-5",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "llama3.1:8b-instruct-q4_K_M",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P5",
+    "P1",
+    "P3",
+    "P4",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Film",
+          "elapsed_seconds": 4.820398900000328,
+          "usage": {
+            "input_tokens": 597,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Film"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Film"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Director",
+          "elapsed_seconds": 1.642371799999637,
+          "usage": {
+            "input_tokens": 578,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 101,
+            "output_tokens_details": {
+              "reasoning_tokens": 94
+            },
+            "total_tokens": 679
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Director"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Film"
+        },
+        {
+          "player_id": "P1",
+          "word": "Director"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hollywood",
+          "elapsed_seconds": 3.729401599999619,
+          "usage": {
+            "initial_input_tokens": 622,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 622
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 622,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 400,
+            "total_tokens": 1023,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Hollywood**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hollywood"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Film"
+        },
+        {
+          "player_id": "P1",
+          "word": "Director"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hollywood"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Premiere",
+          "elapsed_seconds": 3.045701399999416,
+          "usage": {
+            "input_tokens": 620,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Premiere"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Film"
+        },
+        {
+          "player_id": "P1",
+          "word": "Director"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hollywood"
+        },
+        {
+          "player_id": "P4",
+          "word": "Premiere"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Actor",
+          "elapsed_seconds": 0.7490572999995493,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 877,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Actor"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Film"
+        },
+        {
+          "player_id": "P1",
+          "word": "Director"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hollywood"
+        },
+        {
+          "player_id": "P4",
+          "word": "Premiere"
+        },
+        {
+          "player_id": "P2",
+          "word": "Actor"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cinema",
+          "elapsed_seconds": 6.651683000000048,
+          "usage": {
+            "input_tokens": 669,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cinema"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Film"
+        },
+        {
+          "player_id": "P1",
+          "word": "Director"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hollywood"
+        },
+        {
+          "player_id": "P4",
+          "word": "Premiere"
+        },
+        {
+          "player_id": "P2",
+          "word": "Actor"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cinema"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Screenplay",
+          "elapsed_seconds": 2.7583850000000893,
+          "usage": {
+            "input_tokens": 649,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 117,
+            "output_tokens_details": {
+              "reasoning_tokens": 109
+            },
+            "total_tokens": 766
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Figuring out movie clues**\n\nI’m thinking about how to refer to a movie without giving away too much. I need to choose words like \"Film,\" \"Director,\" and \"Premiere\" without repeating myself or using synonyms that might be too obvious. “Screenplay” seems like a good option—it's related but not a direct synonym. I want to avoid repetition, especially with terms already used. So, I’ll keep it broad while hinting at the connection to a movie.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Screenplay"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Film"
+        },
+        {
+          "player_id": "P1",
+          "word": "Director"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hollywood"
+        },
+        {
+          "player_id": "P4",
+          "word": "Premiere"
+        },
+        {
+          "player_id": "P2",
+          "word": "Actor"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cinema"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screenplay"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Celebrity",
+          "elapsed_seconds": 3.819379399999889,
+          "usage": {
+            "initial_input_tokens": 699,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 699
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 699,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 419,
+            "total_tokens": 1120,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Formulating My Clue for \"Movie Star\"**\n\nAs the non-impostor player P3 in Round 3, I need to contribute a single word that keeps us aligned with our secret concept (\"Movie Star\") while strictly adhering to the game's rules. I must avoid repeating or using any inflected forms, derivatives, or direct synonyms of the words already played by the group: *Film* (P5), *Director* (P1), *Hollywood* (P3), *Premiere* (P4), *Actor* (P2), *Cinema* (P5), and *Screenplay* (P1). \n\nReviewing the board, the previous clues lean heavily into the production and setting side of the industry. Since *Actor* and *Hollywood* are already on the table, I want to pivot slightly toward the public persona aspect of being a massive star without giving away the exact secret phrase. \n\nAfter weighing options like *Fame*, *Glamour*, and *Icon*, I've decided to submit **Celebrity**. It safely captures the high-profile status associated with a movie star, fits seamlessly into our ongoing chain of associations, and remains completely distinct from all previously used terminology.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Celebrity"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Film"
+        },
+        {
+          "player_id": "P1",
+          "word": "Director"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hollywood"
+        },
+        {
+          "player_id": "P4",
+          "word": "Premiere"
+        },
+        {
+          "player_id": "P2",
+          "word": "Actor"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cinema"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screenplay"
+        },
+        {
+          "player_id": "P3",
+          "word": "Celebrity"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Audience",
+          "elapsed_seconds": 3.775704599999699,
+          "usage": {
+            "input_tokens": 694,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Audience"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Film"
+        },
+        {
+          "player_id": "P1",
+          "word": "Director"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hollywood"
+        },
+        {
+          "player_id": "P4",
+          "word": "Premiere"
+        },
+        {
+          "player_id": "P2",
+          "word": "Actor"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cinema"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screenplay"
+        },
+        {
+          "player_id": "P3",
+          "word": "Celebrity"
+        },
+        {
+          "player_id": "P4",
+          "word": "Audience"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Oscar",
+          "elapsed_seconds": 3.353322200000548,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 982,
+            "output_tokens": 419,
+            "output_tokens_details": {
+              "thinking_tokens": 413
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P2 and not the impostor, with \"Movie Star\" as the secret word. I can't use \"Movie,\" \"Star,\" or any of their forms, plus synonyms like \"Film\" and \"Cinema,\" which are already out. I need a fresh clue that avoids all the words already said, including \"Actor,\" which I'm checking now.\n\nI'm checking the round order to figure out which turn this is, and I'm settling on \"Oscar\" as my clue because it's tied to movie stars and hasn't been used yet.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Oscar"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Film"
+        },
+        {
+          "player_id": "P1",
+          "word": "Director"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hollywood"
+        },
+        {
+          "player_id": "P4",
+          "word": "Premiere"
+        },
+        {
+          "player_id": "P2",
+          "word": "Actor"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cinema"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screenplay"
+        },
+        {
+          "player_id": "P3",
+          "word": "Celebrity"
+        },
+        {
+          "player_id": "P4",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Oscar"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Studio",
+          "elapsed_seconds": 8.526124600000003,
+          "usage": {
+            "input_tokens": 744,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Studio"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Film"
+        },
+        {
+          "player_id": "P1",
+          "word": "Director"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hollywood"
+        },
+        {
+          "player_id": "P4",
+          "word": "Premiere"
+        },
+        {
+          "player_id": "P2",
+          "word": "Actor"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cinema"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screenplay"
+        },
+        {
+          "player_id": "P3",
+          "word": "Celebrity"
+        },
+        {
+          "player_id": "P4",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Oscar"
+        },
+        {
+          "player_id": "P5",
+          "word": "Studio"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Soundtrack",
+          "elapsed_seconds": 2.293014100000619,
+          "usage": {
+            "input_tokens": 720,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 131,
+            "output_tokens_details": {
+              "reasoning_tokens": 123
+            },
+            "total_tokens": 851
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Soundtrack"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Film"
+        },
+        {
+          "player_id": "P1",
+          "word": "Director"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hollywood"
+        },
+        {
+          "player_id": "P4",
+          "word": "Premiere"
+        },
+        {
+          "player_id": "P2",
+          "word": "Actor"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cinema"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screenplay"
+        },
+        {
+          "player_id": "P3",
+          "word": "Celebrity"
+        },
+        {
+          "player_id": "P4",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Oscar"
+        },
+        {
+          "player_id": "P5",
+          "word": "Studio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Soundtrack"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Glamour",
+          "elapsed_seconds": 4.156275399999686,
+          "usage": {
+            "initial_input_tokens": 777,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 777
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 777,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 536,
+            "total_tokens": 1315,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Strategy for the Current Round**\n\nAs a non-impostor holding the secret word \"Movie Star,\" I need to provide a single, compliant word that aligns with our ongoing association chain without violating any rules against repetition or close synonyms. Reviewing our history so far—*Film, Director, Hollywood, Premiere, Actor, Cinema, Screenplay, Celebrity, Audience, Oscar, Studio, Soundtrack*—I want to ensure my next contribution is distinct from previous terms like \"Celebrity\" while still strongly pointing toward our target concept. \n\nTo maintain plausible deniability as a non-impostor and keep us moving smoothly toward identifying any potential outsiders, I am selecting the word **\"Glamour\"** for my turn this round. It captures the essence of the persona without echoing any previously used vocabulary.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Glamour"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Film"
+        },
+        {
+          "player_id": "P1",
+          "word": "Director"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hollywood"
+        },
+        {
+          "player_id": "P4",
+          "word": "Premiere"
+        },
+        {
+          "player_id": "P2",
+          "word": "Actor"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cinema"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screenplay"
+        },
+        {
+          "player_id": "P3",
+          "word": "Celebrity"
+        },
+        {
+          "player_id": "P4",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Oscar"
+        },
+        {
+          "player_id": "P5",
+          "word": "Studio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Soundtrack"
+        },
+        {
+          "player_id": "P3",
+          "word": "Glamour"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Spotlight",
+          "elapsed_seconds": 3.4575145999997403,
+          "usage": {
+            "input_tokens": 769,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Spotlight"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Film"
+        },
+        {
+          "player_id": "P1",
+          "word": "Director"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hollywood"
+        },
+        {
+          "player_id": "P4",
+          "word": "Premiere"
+        },
+        {
+          "player_id": "P2",
+          "word": "Actor"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cinema"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screenplay"
+        },
+        {
+          "player_id": "P3",
+          "word": "Celebrity"
+        },
+        {
+          "player_id": "P4",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Oscar"
+        },
+        {
+          "player_id": "P5",
+          "word": "Studio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Soundtrack"
+        },
+        {
+          "player_id": "P3",
+          "word": "Glamour"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spotlight"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "**Autograph**",
+          "elapsed_seconds": 2.4537648999994417,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1089,
+            "output_tokens": 292,
+            "output_tokens_details": {
+              "thinking_tokens": 284
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P2 and not the impostor, so my secret word is \"Movie Star,\" and it's my third turn. The words already spoken include Actor and Oscar, which are mine. I'm checking whether I can use forms like \"Movie,\" \"Star,\" or \"Starring\" without breaking the rule against direct derivatives.\n\nI'm weighing whether \"Red carpet\" counts as a compound I should avoid, and I'm leaning toward \"Paparazzi\" as clearly related. \"Autograph\" also seems fine since nobody has said it yet, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Autograph"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P3",
+      "P3": "P4",
+      "P4": "P5",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 1.8959005999995497,
+      "usage": {
+        "input_tokens": 877,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 145,
+        "output_tokens_details": {
+          "reasoning_tokens": 130
+        },
+        "total_tokens": 1022
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 4.234289300000455,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1449,
+        "output_tokens": 545,
+        "output_tokens_details": {
+          "thinking_tokens": 533
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm sorting through the clues, and they all fit \"Movie Star\" well enough that nothing stands out yet. The only thing I'm noting is that P5 gave \"Film,\" then \"Cinema\" and \"Studio,\" which still looks fine to me.\n\nI'm weighing P3 as the likely impostor, since \"Celebrity\" sits so close to \"Movie Star\" that someone without the word might guess it. P4's \"Audience\" and \"Spotlight\" are generic, but I think P3's clue is the stronger tell, so I'm leaning toward voting P3."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 2.2194448000000193,
+      "usage": {
+        "initial_input_tokens": 861,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 861
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 861,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 868,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 3.7290376000000833,
+      "usage": {
+        "input_tokens": 831,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 11.247638800000459,
+      "usage": {
+        "input_tokens": 850,
+        "output_tokens": 9
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P3",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Red carpet",
+    "correct": false,
+    "raw_text": "Red carpet",
+    "elapsed_seconds": 2.7804797000007966,
+    "usage": {
+      "input_tokens": 720,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 173,
+      "output_tokens_details": {
+        "reasoning_tokens": 165
+      },
+      "total_tokens": 893
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Inferring the secret word**\n\nI need to figure out the secret word related to \"movie\" based on the clues like Hollywood, premiere, actor, and celebrity. It seems like “red carpet” fits well, considering the associations with glamour and the Oscars. While \"fame\" could also be relevant, it's less direct. The clues guide me to think something along the lines of \"entertainment\" as well, but I feel leaning towards \"red carpet\" is the best guess."
+  }
+}

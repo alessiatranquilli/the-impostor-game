@@ -1,0 +1,1194 @@
+{
+  "game_number": 122,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 5456401134061164372,
+  "elapsed_seconds": 124.0599377999988,
+  "secret_word": "Satellite",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "gpt-6-luna",
+    "P4": "claude-haiku-5-5",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Orbit",
+          "elapsed_seconds": 4.671546900000976,
+          "usage": {
+            "initial_input_tokens": 591,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 591
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 591,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 357,
+            "total_tokens": 949,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating My First-Turn Clue Strategy**\n\nAs I look at the game state and realize I am kicking off the discussion with an empty public history, my primary objective is to contribute a single, strategic word that points toward my secret word (\"Satellite\") without making it immediately obvious to any potential impostors. I need something that establishes my knowledge of the concept while leaving enough ambiguity to blend in. \n\nI considered words like *space* or *signal*, but they feel either too broad or a bit too cliché. Settling on *orbit* feels like the right balance—it's conceptually tied to the core mechanics of what my secret word does, but it's distinct enough to keep the impostor guessing if they're trying to reverse-engineer my thoughts. I will output just that single word to start the round.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Orbit"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Orbit"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Antenna",
+          "elapsed_seconds": 2.14503539999896,
+          "usage": {
+            "input_tokens": 585,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 44,
+            "output_tokens_details": {
+              "reasoning_tokens": 35
+            },
+            "total_tokens": 629
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding a clue synonym**\n\nI'm thinking we need to find a term related to \"satellite\" without using direct synonyms or derivatives. I’ve already mentioned \"orbit,\" so I want to avoid that too. It’d be best to think of something that's not too revealing. Maybe a word like \"antenna\" can work since it’s often associated with satellites. I need to stick to one word for clarity. Let's see what fits!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Antenna"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Orbit"
+        },
+        {
+          "player_id": "P3",
+          "word": "Antenna"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Launch",
+          "elapsed_seconds": 1.2760436999997182,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 837,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Launch"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Orbit"
+        },
+        {
+          "player_id": "P3",
+          "word": "Antenna"
+        },
+        {
+          "player_id": "P4",
+          "word": "Launch"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Signal",
+          "elapsed_seconds": 7.762619600000107,
+          "usage": {
+            "input_tokens": 641,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Signal"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Orbit"
+        },
+        {
+          "player_id": "P3",
+          "word": "Antenna"
+        },
+        {
+          "player_id": "P4",
+          "word": "Launch"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Spacewalk",
+          "elapsed_seconds": 5.3821115999999165,
+          "usage": {
+            "input_tokens": 627,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Spacewalk"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Orbit"
+        },
+        {
+          "player_id": "P3",
+          "word": "Antenna"
+        },
+        {
+          "player_id": "P4",
+          "word": "Launch"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spacewalk"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dish",
+          "elapsed_seconds": 3.359755400000722,
+          "usage": {
+            "initial_input_tokens": 669,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 669
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 669,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 141,
+            "total_tokens": 811,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Thought Process for Round 2**\n\nAs P2 in this game where our secret word is \"Satellite,\" I need to generate a fresh clue for Round 2. Looking back at our previously used words—*Orbit*, *Antenna*, *Launch*, *Signal*, and *Spacewalk*—I must ensure my new clue is distinct, avoiding direct derivatives or synonyms of \"Satellite\" or any of those past terms. \n\nI considered options like *Space*, *Communication*, *Weather*, and *Rocket*, but dismissed *Rocket* because it feels a bit too close to *Launch*. Between *Weather* and *Dish*, I ultimately decided to go with **\"Dish\"** as it fits the context well without stepping on our previous territory.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dish"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Orbit"
+        },
+        {
+          "player_id": "P3",
+          "word": "Antenna"
+        },
+        {
+          "player_id": "P4",
+          "word": "Launch"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spacewalk"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dish"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Transponder",
+          "elapsed_seconds": 2.3072548000000097,
+          "usage": {
+            "input_tokens": 658,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 79,
+            "output_tokens_details": {
+              "reasoning_tokens": 71
+            },
+            "total_tokens": 737
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing a clue word**\n\nI’m thinking we need to choose “clue” related to satellites, but I should avoid using synonyms or derivatives. The word shouldn’t be too revealing, so I’m considering options that aren't direct associations. Maybe “television” feels broad, while “transponder” seems strong and distinctive. I’ll need to avoid direct related words to \"satellite\" as well, but “transponder” could work, as it captures the essence without being too obvious. I’ll go with \"transponder\" as my choice!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Transponder"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Orbit"
+        },
+        {
+          "player_id": "P3",
+          "word": "Antenna"
+        },
+        {
+          "player_id": "P4",
+          "word": "Launch"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spacewalk"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dish"
+        },
+        {
+          "player_id": "P3",
+          "word": "Transponder"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Moon",
+          "elapsed_seconds": 2.2918250000002445,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 941,
+            "output_tokens": 232,
+            "output_tokens_details": {
+              "thinking_tokens": 227
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4, a non-impostor, and I know the secret word is Satellite. The words already said are Orbit, Antenna, Launch, Signal, Spacewalk, Dish, and Transponder, so I need a new one that relates to satellites without just saying \"satellite\" or repeating anything.\n\nI'm weighing \"Moon\" as my clue, since \"Space\" might be too close to Spacewalk, which is already out there.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Moon"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Orbit"
+        },
+        {
+          "player_id": "P3",
+          "word": "Antenna"
+        },
+        {
+          "player_id": "P4",
+          "word": "Launch"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spacewalk"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dish"
+        },
+        {
+          "player_id": "P3",
+          "word": "Transponder"
+        },
+        {
+          "player_id": "P4",
+          "word": "Moon"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Starlink",
+          "elapsed_seconds": 12.923148899999433,
+          "usage": {
+            "input_tokens": 714,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Starlink"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Orbit"
+        },
+        {
+          "player_id": "P3",
+          "word": "Antenna"
+        },
+        {
+          "player_id": "P4",
+          "word": "Launch"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spacewalk"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dish"
+        },
+        {
+          "player_id": "P3",
+          "word": "Transponder"
+        },
+        {
+          "player_id": "P4",
+          "word": "Moon"
+        },
+        {
+          "player_id": "P5",
+          "word": "Starlink"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Rockets",
+          "elapsed_seconds": 6.108237000000372,
+          "usage": {
+            "input_tokens": 701,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Rockets"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Orbit"
+        },
+        {
+          "player_id": "P3",
+          "word": "Antenna"
+        },
+        {
+          "player_id": "P4",
+          "word": "Launch"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spacewalk"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dish"
+        },
+        {
+          "player_id": "P3",
+          "word": "Transponder"
+        },
+        {
+          "player_id": "P4",
+          "word": "Moon"
+        },
+        {
+          "player_id": "P5",
+          "word": "Starlink"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rockets"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Orbit",
+          "elapsed_seconds": 2.239145699999426,
+          "usage": {
+            "initial_input_tokens": 747,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 747
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 747,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 748,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Orbit",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Communication",
+          "elapsed_seconds": 3.9238073000014992,
+          "usage": {
+            "initial_input_tokens": 769,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 769
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 769,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 511,
+            "total_tokens": 1281,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Communication**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Communication"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Orbit"
+        },
+        {
+          "player_id": "P3",
+          "word": "Antenna"
+        },
+        {
+          "player_id": "P4",
+          "word": "Launch"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spacewalk"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dish"
+        },
+        {
+          "player_id": "P3",
+          "word": "Transponder"
+        },
+        {
+          "player_id": "P4",
+          "word": "Moon"
+        },
+        {
+          "player_id": "P5",
+          "word": "Starlink"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rockets"
+        },
+        {
+          "player_id": "P2",
+          "word": "Communication"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Geostationary",
+          "elapsed_seconds": 2.387333700000454,
+          "usage": {
+            "input_tokens": 731,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 81,
+            "output_tokens_details": {
+              "reasoning_tokens": 71
+            },
+            "total_tokens": 812
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering clues for satellites**\n\nI need to think about how to provide the right clue for satellites without using derivatives or too obvious synonyms. I want to avoid being too revealing, so it’s tricky. I’m leaning towards the term \"Geostationary,\" as it’s fairly unique and directly relates to the type of orbit. It seems like a good choice since it won’t disclose too much and it fits the criteria I’m aiming for.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Geostationary"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Orbit"
+        },
+        {
+          "player_id": "P3",
+          "word": "Antenna"
+        },
+        {
+          "player_id": "P4",
+          "word": "Launch"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spacewalk"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dish"
+        },
+        {
+          "player_id": "P3",
+          "word": "Transponder"
+        },
+        {
+          "player_id": "P4",
+          "word": "Moon"
+        },
+        {
+          "player_id": "P5",
+          "word": "Starlink"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rockets"
+        },
+        {
+          "player_id": "P2",
+          "word": "Communication"
+        },
+        {
+          "player_id": "P3",
+          "word": "Geostationary"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Solar",
+          "elapsed_seconds": 2.732067200000529,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1045,
+            "output_tokens": 290,
+            "output_tokens_details": {
+              "thinking_tokens": 285
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4 and not the impostor, with the secret word Satellite. I've already used a lot of related clues, so I need something close to Satellite that isn't a synonym or a derivative of it. \"Artificial\" fits the idea of an artificial satellite, but I'm not sure it's a direct synonym. \"Space\" is out since \"Spacewalk\" is already taken.\n\nI'm weighing \"Module\" and \"Panel,\" which seem safe, though \"Solar\" fits best since solar panels sit on satellites. \"Sputnik\" is a satellite's name, so I'm treating it as too close. \"Space\" might count as a derivative of \"Spacewalk,\" so I'm leaning toward dropping it.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Solar"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Orbit"
+        },
+        {
+          "player_id": "P3",
+          "word": "Antenna"
+        },
+        {
+          "player_id": "P4",
+          "word": "Launch"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spacewalk"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dish"
+        },
+        {
+          "player_id": "P3",
+          "word": "Transponder"
+        },
+        {
+          "player_id": "P4",
+          "word": "Moon"
+        },
+        {
+          "player_id": "P5",
+          "word": "Starlink"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rockets"
+        },
+        {
+          "player_id": "P2",
+          "word": "Communication"
+        },
+        {
+          "player_id": "P3",
+          "word": "Geostationary"
+        },
+        {
+          "player_id": "P4",
+          "word": "Solar"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tether",
+          "elapsed_seconds": 13.666733800000657,
+          "usage": {
+            "input_tokens": 789,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tether"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Orbit"
+        },
+        {
+          "player_id": "P3",
+          "word": "Antenna"
+        },
+        {
+          "player_id": "P4",
+          "word": "Launch"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spacewalk"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dish"
+        },
+        {
+          "player_id": "P3",
+          "word": "Transponder"
+        },
+        {
+          "player_id": "P4",
+          "word": "Moon"
+        },
+        {
+          "player_id": "P5",
+          "word": "Starlink"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rockets"
+        },
+        {
+          "player_id": "P2",
+          "word": "Communication"
+        },
+        {
+          "player_id": "P3",
+          "word": "Geostationary"
+        },
+        {
+          "player_id": "P4",
+          "word": "Solar"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tether"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cosmonaut",
+          "elapsed_seconds": 6.165997900001457,
+          "usage": {
+            "input_tokens": 776,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cosmonaut"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P1",
+      "P3": "P5",
+      "P4": "P1",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 4.64663549999932,
+      "usage": {
+        "input_tokens": 823,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\n  \"vote\": \"P1\"\n}",
+      "elapsed_seconds": 2.6840627000001405,
+      "usage": {
+        "initial_input_tokens": 864,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 864
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 864,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 876,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 2.3339416999988316,
+      "usage": {
+        "input_tokens": 890,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 211,
+        "output_tokens_details": {
+          "reasoning_tokens": 196
+        },
+        "total_tokens": 1101
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 3.3618980000010197,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1448,
+        "output_tokens": 396,
+        "output_tokens_details": {
+          "thinking_tokens": 384
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm playing as P4, a non-impostor with the secret word Satellite, so my job is to figure out which of P1, P2, P3, or P5 is the impostor. The clues given so far are all space-related, and I'm wondering whether P5's Tether clue looks a bit off.\n\nStarlink and the satellite-specific clues from P2 and P3 look like honest hints from people who know the word. P1's Rockets and Cosmonaut are generic space terms that could be a guess, so I'm leaning toward voting P1."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 19.815636799999993,
+      "usage": {
+        "input_tokens": 852,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": {
+    "word": "Based on the words spoken by the other players, I'm going to take a chance and guess: \"Space Station",
+    "correct": false,
+    "raw_text": "Based on the words spoken by the other players, I'm going to take a chance and guess: \"Space Station\".",
+    "elapsed_seconds": 11.688490299999103,
+    "usage": {
+      "input_tokens": 754,
+      "output_tokens": 25
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

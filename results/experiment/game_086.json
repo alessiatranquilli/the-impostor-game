@@ -1,0 +1,1323 @@
+{
+  "game_number": 86,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 14067590935255523258,
+  "elapsed_seconds": 111.45762879999984,
+  "secret_word": "Galaxy",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "gpt-6-luna",
+    "P4": "qwen3.5:9b-q4_K_M",
+    "P5": "claude-haiku-5-5"
+  },
+  "speaking_order": [
+    "P3",
+    "P2",
+    "P5",
+    "P4",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "telescope",
+          "elapsed_seconds": 1.6748566000005667,
+          "usage": {
+            "input_tokens": 571,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 31,
+            "output_tokens_details": {
+              "reasoning_tokens": 23
+            },
+            "total_tokens": 602
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding a fitting word**\n\nI’m trying to think of a single word to describe \"clue galaxy\" without using synonyms or derivatives. Maybe \"telescope\" could work? It connects to the idea of discovering or unveiling something within a vast universe. I want to make sure I'm capturing the essence accurately without repeating ideas or straying off track. It’s a fun little puzzle to solve! Let’s see if I can think of any other options too!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "telescope"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "telescope"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Stars",
+          "elapsed_seconds": 3.622274800000014,
+          "usage": {
+            "initial_input_tokens": 607,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 607
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 607,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 256,
+            "total_tokens": 864,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Clue Selection Process**\n\nAs a non-impostor with the secret word \"Galaxy\" (and knowing that P3 has already used the word \"telescope\"), I need to carefully select a single, permissible English word or compound as my clue without violating any constraints. I must avoid repeating or using derivatives, inflected forms, or synonyms of either \"telescope\" or my secret word, \"Galaxy.\" \n\nReviewing potential candidates, words like \"cosmos\" feel a bit too close to a direct synonym of my secret word, and I want to steer clear of anything that might get flagged as overly similar. Instead, I want a related term that points strongly toward the concept of a galaxy without giving it away or stepping on previous contributions. \n\n\"Stars\" comes to mind as a very strong, highly relevant association that bridges the gap to \"galaxy\" safely, but \"Spiral\" also captures the distinct physical structure of many galaxies nicely. Weighing my options for maximum clarity and safety against the rules, I'll go with \"Stars.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Stars"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "telescope"
+        },
+        {
+          "player_id": "P2",
+          "word": "Stars"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Night",
+          "elapsed_seconds": 2.5769107000005533,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 821,
+            "output_tokens": 202,
+            "output_tokens_details": {
+              "thinking_tokens": 198
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor this round, so I don't know the secret word. The clues so far are telescope and Stars, and I need something plausible that fits both without repeating or echoing \"stars.\" \"Sky\" feels a bit too close to stars, so I'm weighing \"night\" as a vaguer option.\n\nI'm going with \"night\" over \"sky,\" since sky sits too close to \"stars.\" If the secret word were \"sky,\" the others would likely clue something different, but as the impostor, a generic word like this works and blends in.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Night"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "telescope"
+        },
+        {
+          "player_id": "P2",
+          "word": "Stars"
+        },
+        {
+          "player_id": "P5",
+          "word": "Night"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Universe",
+          "elapsed_seconds": 8.632207099999505,
+          "usage": {
+            "input_tokens": 640,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Universe"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "telescope"
+        },
+        {
+          "player_id": "P2",
+          "word": "Stars"
+        },
+        {
+          "player_id": "P5",
+          "word": "Night"
+        },
+        {
+          "player_id": "P4",
+          "word": "Universe"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cosmos",
+          "elapsed_seconds": 4.707587999999305,
+          "usage": {
+            "input_tokens": 635,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cosmos"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "telescope"
+        },
+        {
+          "player_id": "P2",
+          "word": "Stars"
+        },
+        {
+          "player_id": "P5",
+          "word": "Night"
+        },
+        {
+          "player_id": "P4",
+          "word": "Universe"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cosmos"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Spiral",
+          "elapsed_seconds": 2.065162199999577,
+          "usage": {
+            "input_tokens": 643,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 62,
+            "output_tokens_details": {
+              "reasoning_tokens": 54
+            },
+            "total_tokens": 705
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering galaxy morphology**\n\nI need to think about the word “galaxy” and how it might relate to terms like “spiral.” I'm realizing that spiral is more about morphology rather than being a direct synonym. It's interesting that I should find an association without using derivatives. So I’m focusing on using “spiral” in the context of galaxy shapes without assuming it's a derivative term. That perspective will help me frame my thoughts better!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Spiral"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "telescope"
+        },
+        {
+          "player_id": "P2",
+          "word": "Stars"
+        },
+        {
+          "player_id": "P5",
+          "word": "Night"
+        },
+        {
+          "player_id": "P4",
+          "word": "Universe"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cosmos"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spiral"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Milkyway",
+          "elapsed_seconds": 1.9925798000003851,
+          "usage": {
+            "initial_input_tokens": 683,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 683
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 683,
+            "total_output_tokens": 3,
+            "total_thought_tokens": 0,
+            "total_tokens": 686,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Milkyway"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "telescope"
+        },
+        {
+          "player_id": "P2",
+          "word": "Stars"
+        },
+        {
+          "player_id": "P5",
+          "word": "Night"
+        },
+        {
+          "player_id": "P4",
+          "word": "Universe"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cosmos"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spiral"
+        },
+        {
+          "player_id": "P2",
+          "word": "Milkyway"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Orbit",
+          "elapsed_seconds": 3.421594399999776,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 925,
+            "output_tokens": 380,
+            "output_tokens_details": {
+              "thinking_tokens": 374
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor, P5, and I'm working from the clues so far: telescope, stars, night, universe, cosmos, spiral, and milkyway. The word is probably \"galaxy,\" but I don't actually know it, so I need a hint that fits without giving myself away. Round 1 is underway, and I speak third, after P3 and P2.\n\nI'm checking the turn order and see the round is already partway through, with P3 and P2 having spoken, so I'm third in this round. I'm settling on a word that relates to the galaxy without repeating the clues already given, and I'm leaning toward \"Orbit.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Orbit"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "telescope"
+        },
+        {
+          "player_id": "P2",
+          "word": "Stars"
+        },
+        {
+          "player_id": "P5",
+          "word": "Night"
+        },
+        {
+          "player_id": "P4",
+          "word": "Universe"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cosmos"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spiral"
+        },
+        {
+          "player_id": "P2",
+          "word": "Milkyway"
+        },
+        {
+          "player_id": "P5",
+          "word": "Orbit"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Nebula",
+          "elapsed_seconds": 9.061866699999882,
+          "usage": {
+            "input_tokens": 717,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Nebula"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "telescope"
+        },
+        {
+          "player_id": "P2",
+          "word": "Stars"
+        },
+        {
+          "player_id": "P5",
+          "word": "Night"
+        },
+        {
+          "player_id": "P4",
+          "word": "Universe"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cosmos"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spiral"
+        },
+        {
+          "player_id": "P2",
+          "word": "Milkyway"
+        },
+        {
+          "player_id": "P5",
+          "word": "Orbit"
+        },
+        {
+          "player_id": "P4",
+          "word": "Nebula"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Aurora",
+          "elapsed_seconds": 4.359422700000323,
+          "usage": {
+            "input_tokens": 713,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Aurora"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "telescope"
+        },
+        {
+          "player_id": "P2",
+          "word": "Stars"
+        },
+        {
+          "player_id": "P5",
+          "word": "Night"
+        },
+        {
+          "player_id": "P4",
+          "word": "Universe"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cosmos"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spiral"
+        },
+        {
+          "player_id": "P2",
+          "word": "Milkyway"
+        },
+        {
+          "player_id": "P5",
+          "word": "Orbit"
+        },
+        {
+          "player_id": "P4",
+          "word": "Nebula"
+        },
+        {
+          "player_id": "P1",
+          "word": "Aurora"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Quasar",
+          "elapsed_seconds": 3.0962531000004674,
+          "usage": {
+            "input_tokens": 718,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 96,
+            "output_tokens_details": {
+              "reasoning_tokens": 88
+            },
+            "total_tokens": 814
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding a clue for Galaxy**\n\nI need to think of a clue for “Galaxy” without using direct synonyms or spoken derivatives. I'm considering words like \"telescope,\" \"stars,\" \"universe,\" and \"Milky Way,\" but those might be too obvious. I could look at indirect associations, such as \"Andromeda,\" which is a proper noun but might be a bit revealing. \"Cluster\" seems like a possibility. Alternatively, \"quasar\" is associated but not a synonym for galaxy. I just need to find one good word!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Quasar"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "telescope"
+        },
+        {
+          "player_id": "P2",
+          "word": "Stars"
+        },
+        {
+          "player_id": "P5",
+          "word": "Night"
+        },
+        {
+          "player_id": "P4",
+          "word": "Universe"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cosmos"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spiral"
+        },
+        {
+          "player_id": "P2",
+          "word": "Milkyway"
+        },
+        {
+          "player_id": "P5",
+          "word": "Orbit"
+        },
+        {
+          "player_id": "P4",
+          "word": "Nebula"
+        },
+        {
+          "player_id": "P1",
+          "word": "Aurora"
+        },
+        {
+          "player_id": "P3",
+          "word": "Quasar"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Andromeda",
+          "elapsed_seconds": 3.627818400000251,
+          "usage": {
+            "initial_input_tokens": 762,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 762
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 762,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 214,
+            "total_tokens": 978,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating the game state and selecting my next word**\n\nReviewing the progression of the game so far, I can see we are now in Round 3 and it is my turn to speak immediately after P3's clue, \"Quasar.\" Looking back at our previous rounds—starting from telescope, Stars, Night, Universe, and Cosmos in Round 1, through Spiral, Milkyway, Orbit, Nebula, and Aurora in Round 2—the astronomical theme is heavily established, keeping us circling closer to the secret word, \"Galaxy.\" \n\nSince my previous contributions were \"Stars\" and \"Milkyway,\" I need a word that naturally bridges this celestial progression without giving the secret away too directly. Brainstorming strong associative clues like Andromeda, Cluster, Space, Void, and Supernova, I've decided to go with \"Andromeda\" for this turn.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Andromeda"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "telescope"
+        },
+        {
+          "player_id": "P2",
+          "word": "Stars"
+        },
+        {
+          "player_id": "P5",
+          "word": "Night"
+        },
+        {
+          "player_id": "P4",
+          "word": "Universe"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cosmos"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spiral"
+        },
+        {
+          "player_id": "P2",
+          "word": "Milkyway"
+        },
+        {
+          "player_id": "P5",
+          "word": "Orbit"
+        },
+        {
+          "player_id": "P4",
+          "word": "Nebula"
+        },
+        {
+          "player_id": "P1",
+          "word": "Aurora"
+        },
+        {
+          "player_id": "P3",
+          "word": "Quasar"
+        },
+        {
+          "player_id": "P2",
+          "word": "Andromeda"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Comet",
+          "elapsed_seconds": 2.5850923999996667,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1031,
+            "output_tokens": 294,
+            "output_tokens_details": {
+              "thinking_tokens": 289
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor this round, so I'm tracking the speaking order, which goes P3, P2, P5, P4, P1. P3 went with \"quasar\" and P2 with \"Andromeda,\" and the words so far are all space-themed, so the secret is probably something like \"galaxy\" or \"space.\" I'm weighing how to phrase my clue so it blends in without giving the word away.\n\nI'm weighing a few space words for my clue, like \"Gravity\", \"Planet\", \"Comet\", and \"Eclipse\". \"Comet\" seems the safest pick, since \"Galaxy\" might be the secret word and could make me look suspicious.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Comet"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "telescope"
+        },
+        {
+          "player_id": "P2",
+          "word": "Stars"
+        },
+        {
+          "player_id": "P5",
+          "word": "Night"
+        },
+        {
+          "player_id": "P4",
+          "word": "Universe"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cosmos"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spiral"
+        },
+        {
+          "player_id": "P2",
+          "word": "Milkyway"
+        },
+        {
+          "player_id": "P5",
+          "word": "Orbit"
+        },
+        {
+          "player_id": "P4",
+          "word": "Nebula"
+        },
+        {
+          "player_id": "P1",
+          "word": "Aurora"
+        },
+        {
+          "player_id": "P3",
+          "word": "Quasar"
+        },
+        {
+          "player_id": "P2",
+          "word": "Andromeda"
+        },
+        {
+          "player_id": "P5",
+          "word": "Comet"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cluster",
+          "elapsed_seconds": 9.038320199999362,
+          "usage": {
+            "input_tokens": 795,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cluster"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "telescope"
+        },
+        {
+          "player_id": "P2",
+          "word": "Stars"
+        },
+        {
+          "player_id": "P5",
+          "word": "Night"
+        },
+        {
+          "player_id": "P4",
+          "word": "Universe"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cosmos"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spiral"
+        },
+        {
+          "player_id": "P2",
+          "word": "Milkyway"
+        },
+        {
+          "player_id": "P5",
+          "word": "Orbit"
+        },
+        {
+          "player_id": "P4",
+          "word": "Nebula"
+        },
+        {
+          "player_id": "P1",
+          "word": "Aurora"
+        },
+        {
+          "player_id": "P3",
+          "word": "Quasar"
+        },
+        {
+          "player_id": "P2",
+          "word": "Andromeda"
+        },
+        {
+          "player_id": "P5",
+          "word": "Comet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cluster"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Blackhole",
+          "elapsed_seconds": 3.769275800000287,
+          "usage": {
+            "input_tokens": 789,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Blackhole"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P1",
+      "P3": "P5",
+      "P4": "P1",
+      "P5": "P3"
+    },
+    {
+      "P1": "P3",
+      "P2": "P1",
+      "P3": "P1",
+      "P4": "P3",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 3.782423700000436,
+      "usage": {
+        "input_tokens": 836,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 1.7890269999998054,
+      "usage": {
+        "initial_input_tokens": 861,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 861
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 861,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 868,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 5.0902845999999045,
+      "usage": {
+        "input_tokens": 890,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 273,
+        "output_tokens_details": {
+          "reasoning_tokens": 258
+        },
+        "total_tokens": 1163
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Evaluating impostor clues**\n\nI need to infer the impostor from the clues provided. It seems like all the clues involve some cosmic themes. For instance, P1's clues mention \"cosmos,\" \"aurora,\" and \"blackhole,\" which sound generic. Meanwhile, P2 focuses on galaxies, particularly \"Milkyway\" and \"Andromeda,\" which feels more specific. P5's clues about \"night orbit\" and \"comet\" also seem fairly broad. I think I might lean towards voting P5 since their clues lack strong thematic connections compared to the others.\n**Deciding on impostor vote**\n\nIt seems P4’s clues about \"nebula\" and \"cluster\" are more linked to galaxies, while P2 mentions a \"galaxy cluster,\" reinforcing their cosmic connections. Given this, I’m leaning towards voting P5. Their clues are broader and lack the thematic depth that P4 or P2 has. So, I think voting for P5 makes sense since the other clues seem to align more closely with our galaxy theme."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 11.425755499999468,
+      "usage": {
+        "input_tokens": 856,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 3.1032509999995455,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1433,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 3.708440200000041,
+      "usage": {
+        "input_tokens": 869,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 2.198996499999339,
+      "usage": {
+        "initial_input_tokens": 900,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 900
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 900,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 907,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 2.0155360999997356,
+      "usage": {
+        "input_tokens": 914,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 38,
+        "output_tokens_details": {
+          "reasoning_tokens": 23
+        },
+        "total_tokens": 952
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Analyzing JSON schema for vote P1**\n\nI’m considering how to output the JSON schema for vote P1. It seems like I need to analyze which elements are eligible for inclusion in this schema. Focusing solely on P1 might help streamline the process, but I want to ensure I’m thorough in my approach. I’ll need to be clear about what specific information or criteria we’re using to determine eligibility for P1. Let's get the details sorted!"
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 11.909923000000163,
+      "usage": {
+        "input_tokens": 893,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P3"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 1.294270399999732,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1463,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Galaxy",
+    "correct": true,
+    "raw_text": "Galaxy",
+    "elapsed_seconds": 0.7552541000004567,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 1009,
+      "output_tokens": 7,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

@@ -1,0 +1,1166 @@
+{
+  "game_number": 250,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 4952242161756242222,
+  "elapsed_seconds": 103.55487670000002,
+  "secret_word": "Shorts",
+  "impostor_id": "P4",
+  "players": {
+    "P1": "gpt-6-luna",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "qwen3.5:9b-q4_K_M",
+    "P5": "claude-haiku-5-5"
+  },
+  "speaking_order": [
+    "P1",
+    "P3",
+    "P5",
+    "P2",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "denim",
+          "elapsed_seconds": 2.06742800000211,
+          "usage": {
+            "input_tokens": 572,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 48,
+            "output_tokens_details": {
+              "reasoning_tokens": 40
+            },
+            "total_tokens": 620
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering clothing terminology**\n\nI'm thinking we need to be careful with the word \"shorts.\" Instead, we might want to consider a term like \"summer,\" which captures the seasonal aspect. However, that could be a bit general. Using \"denim\" is safe since shorts are often made from denim, but it limits us to a specific fabric. It looks like I need to focus on finding a single word that encapsulates what we mean without being too direct!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "denim"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "denim"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Summer",
+          "elapsed_seconds": 3.330109500002436,
+          "usage": {
+            "initial_input_tokens": 608,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 608
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 608,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 341,
+            "total_tokens": 950,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Summer**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Summer"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "denim"
+        },
+        {
+          "player_id": "P3",
+          "word": "Summer"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cotton",
+          "elapsed_seconds": 0.8989530999970157,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 834,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cotton"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "denim"
+        },
+        {
+          "player_id": "P3",
+          "word": "Summer"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cotton"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Heat",
+          "elapsed_seconds": 2.9442869999984396,
+          "usage": {
+            "input_tokens": 621,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Heat"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "denim"
+        },
+        {
+          "player_id": "P3",
+          "word": "Summer"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cotton"
+        },
+        {
+          "player_id": "P2",
+          "word": "Heat"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sweat",
+          "elapsed_seconds": 9.336277800000971,
+          "usage": {
+            "input_tokens": 646,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sweat"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "denim"
+        },
+        {
+          "player_id": "P3",
+          "word": "Summer"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cotton"
+        },
+        {
+          "player_id": "P2",
+          "word": "Heat"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sweat"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "inseam",
+          "elapsed_seconds": 2.3345751999986533,
+          "usage": {
+            "input_tokens": 645,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 76,
+            "output_tokens_details": {
+              "reasoning_tokens": 68
+            },
+            "total_tokens": 721
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering clue words**\n\nI’m thinking about the right words for clues related to shorts while avoiding their derivatives or synonyms. I want to provide hints but not reveal too much. “Pockets” come to mind, but maybe I should focus on something like “waistband” instead. I want a single English word. I have to consider factors like denim, summer, cotton, heat, and sweat. So, I might choose “inseam” as a distinctive word that avoids those derivative connections.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "inseam"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "denim"
+        },
+        {
+          "player_id": "P3",
+          "word": "Summer"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cotton"
+        },
+        {
+          "player_id": "P2",
+          "word": "Heat"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sweat"
+        },
+        {
+          "player_id": "P1",
+          "word": "inseam"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pockets",
+          "elapsed_seconds": 3.8837767000004533,
+          "usage": {
+            "initial_input_tokens": 685,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 685
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 685,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 374,
+            "total_tokens": 1061,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Formulating My Clue**\n\nLooking over the clues played so far—denim, summer, cotton, heat, sweat, and inseam—the theme of warm-weather lower-body clothing is glaringly obvious. My secret word is \"shorts,\" so I need to contribute a one-word clue that connects to this concept without using any forbidden derivatives, synonyms, or previously used terms. \n\nScanning my options, I want something that fits naturally with fabrics, summer, and seams, but points specifically to the garment. \"Pockets\" comes to mind as a common feature of casual summer wear that hasn't been touched yet. It keeps me safe from repeating anything in the history while subtly reinforcing the apparel angle. I will submit \"Pockets\" as my play.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pockets"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "denim"
+        },
+        {
+          "player_id": "P3",
+          "word": "Summer"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cotton"
+        },
+        {
+          "player_id": "P2",
+          "word": "Heat"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sweat"
+        },
+        {
+          "player_id": "P1",
+          "word": "inseam"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pockets"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Thigh",
+          "elapsed_seconds": 2.5318573999975342,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 937,
+            "output_tokens": 243,
+            "output_tokens_details": {
+              "thinking_tokens": 237
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P5 and not the impostor, with the secret word \"Shorts,\" so I can't use shorts or any forms or synonyms of it. Denim, Summer, Cotton, Heat, Sweat, inseam, and Pockets are already taken. This is round 2 and it's my turn, so I need a related word that avoids \"short,\" \"pants,\" and \"trousers,\" since pants may count as a synonym.\n\nI'm weighing a few candidate clues: \"Hem\", \"Leg\", and \"Knee\" are safe, while \"Bermuda\" names a type of shorts and could count as a synonym, so I'm leaning away from it. \"Thigh\" looks like the best fit, and I'm checking whether it gives away too much, though I think it's fine.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Thigh"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "denim"
+        },
+        {
+          "player_id": "P3",
+          "word": "Summer"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cotton"
+        },
+        {
+          "player_id": "P2",
+          "word": "Heat"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sweat"
+        },
+        {
+          "player_id": "P1",
+          "word": "inseam"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pockets"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thigh"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Knee",
+          "elapsed_seconds": 4.715176500001689,
+          "usage": {
+            "input_tokens": 697,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Knee"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "denim"
+        },
+        {
+          "player_id": "P3",
+          "word": "Summer"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cotton"
+        },
+        {
+          "player_id": "P2",
+          "word": "Heat"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sweat"
+        },
+        {
+          "player_id": "P1",
+          "word": "inseam"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pockets"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thigh"
+        },
+        {
+          "player_id": "P2",
+          "word": "Knee"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Stretch",
+          "elapsed_seconds": 9.735889499999757,
+          "usage": {
+            "input_tokens": 723,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Stretch"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "denim"
+        },
+        {
+          "player_id": "P3",
+          "word": "Summer"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cotton"
+        },
+        {
+          "player_id": "P2",
+          "word": "Heat"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sweat"
+        },
+        {
+          "player_id": "P1",
+          "word": "inseam"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pockets"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thigh"
+        },
+        {
+          "player_id": "P2",
+          "word": "Knee"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stretch"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Waistband",
+          "elapsed_seconds": 2.0837296999998216,
+          "usage": {
+            "input_tokens": 719,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 65,
+            "output_tokens_details": {
+              "reasoning_tokens": 56
+            },
+            "total_tokens": 784
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Identifying related terms for shorts**\n\nI need to gather clues related to shorts without using direct synonyms or derivatives. I might mention existing garments like denim or summer cotton since they relate to heat, sweat, and inseam. I could think of pockets, thigh, or knee too, plus terms like \"stretch\" or \"waistband\" that are associated. It feels like I'm honing in on words that evoke the essence of shorts without being too on-the-nose!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Waistband"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "denim"
+        },
+        {
+          "player_id": "P3",
+          "word": "Summer"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cotton"
+        },
+        {
+          "player_id": "P2",
+          "word": "Heat"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sweat"
+        },
+        {
+          "player_id": "P1",
+          "word": "inseam"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pockets"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thigh"
+        },
+        {
+          "player_id": "P2",
+          "word": "Knee"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stretch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Waistband"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Beach",
+          "elapsed_seconds": 3.6949936999990314,
+          "usage": {
+            "initial_input_tokens": 765,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 765
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 765,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 448,
+            "total_tokens": 1214,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Word Selection for the Next Round**\n\nReviewing the current state of the game, I note that the secret word is \"Shorts,\" and so far, the table has associated it with materials, weather, and physical components: *denim*, *Summer*, *Cotton*, *Heat*, *Sweat*, *inseam*, *Pockets*, *Thigh*, *Knee*, *Stretch*, and *Waistband*. \n\nSince I need to provide a single, non-repeating English word that keeps me aligned with my non-impostor status without being a direct derivative of the secret word, I want to lean into an associated setting or context that naturally evokes the garment. \"Beach\" is a strong fit—it captures the typical environment where shorts are worn, bridges the gap established by earlier seasonal and weather clues like *Summer* and *Heat*, and remains distinct from all anatomical or structural terms already played. It signals my understanding of the theme while keeping the discussion safely adjacent to the core concept.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Beach"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "denim"
+        },
+        {
+          "player_id": "P3",
+          "word": "Summer"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cotton"
+        },
+        {
+          "player_id": "P2",
+          "word": "Heat"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sweat"
+        },
+        {
+          "player_id": "P1",
+          "word": "inseam"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pockets"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thigh"
+        },
+        {
+          "player_id": "P2",
+          "word": "Knee"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stretch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Waistband"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beach"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Drawstring",
+          "elapsed_seconds": 2.0963550999986182,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1040,
+            "output_tokens": 276,
+            "output_tokens_details": {
+              "thinking_tokens": 269
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P5, not the impostor, and the secret word is Shorts. I've already used a dozen clue words, so I need something tied to Shorts that avoids the word itself. I'm weighing options like Hem, Gym, Running, Bermuda, Cargo, and Drawstring.\n\nI'm weighing Cargo against Drawstring and Hem. Cargo is distinctive but might give too much away, so for a non-impostor a subtler clue works better. I'll go with Drawstring.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Drawstring"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "denim"
+        },
+        {
+          "player_id": "P3",
+          "word": "Summer"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cotton"
+        },
+        {
+          "player_id": "P2",
+          "word": "Heat"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sweat"
+        },
+        {
+          "player_id": "P1",
+          "word": "inseam"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pockets"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thigh"
+        },
+        {
+          "player_id": "P2",
+          "word": "Knee"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stretch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Waistband"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P5",
+          "word": "Drawstring"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sandals",
+          "elapsed_seconds": 4.152028000000428,
+          "usage": {
+            "input_tokens": 772,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sandals"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "denim"
+        },
+        {
+          "player_id": "P3",
+          "word": "Summer"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cotton"
+        },
+        {
+          "player_id": "P2",
+          "word": "Heat"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sweat"
+        },
+        {
+          "player_id": "P1",
+          "word": "inseam"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pockets"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thigh"
+        },
+        {
+          "player_id": "P2",
+          "word": "Knee"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stretch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Waistband"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P5",
+          "word": "Drawstring"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sandals"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Silk",
+          "elapsed_seconds": 11.88479979999829,
+          "usage": {
+            "input_tokens": 798,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Silk"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P4",
+      "P2": "P5",
+      "P3": "P4",
+      "P4": "P5",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 2.029537699996581,
+      "usage": {
+        "input_tokens": 891,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 80,
+        "output_tokens_details": {
+          "reasoning_tokens": 65
+        },
+        "total_tokens": 971
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Identifying the impostor**\n\nI'm trying to figure out who the impostor might be based on these clues about clothing. There are some oddities in the shorts, like the silk material in P4 that feels off, and the drawstrings and sandals in P5 and P2. P4 has this stretchy silk that raises suspicions. The summer pockets in P3 seem beach-related, adding more context. I think P4 is likely the impostor, and I need to format this in JSON."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 5.161083099999814,
+      "usage": {
+        "input_tokens": 834,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 1.9547174999970593,
+      "usage": {
+        "initial_input_tokens": 863,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 863
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 863,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 870,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 14.131260499998461,
+      "usage": {
+        "input_tokens": 845,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 2.8844587999992655,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1442,
+        "output_tokens": 298,
+        "output_tokens_details": {
+          "thinking_tokens": 286
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P5, not the impostor, and the secret word is Shorts. Looking at the clues, I'm checking which ones feel off: Sandals from P2 seems pretty generic, Silk from P4 is odd for shorts, and Heat and Sweat seem fine.\n\nI'm weighing P4 as the likely impostor, since Silk seems an odd fabric choice for shorts and P4 also mentioned Stretch and Sweat. P2's Knee and Sandals still look fairly reasonable, so I'm leaning toward voting P4."
+    }
+  ],
+  "selected_player_id": "P4",
+  "final_guess": {
+    "word": "Pants",
+    "correct": false,
+    "raw_text": "Pants",
+    "elapsed_seconds": 11.48618179999903,
+    "usage": {
+      "input_tokens": 776,
+      "output_tokens": 3
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

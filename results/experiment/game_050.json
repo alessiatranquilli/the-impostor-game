@@ -1,0 +1,1178 @@
+{
+  "game_number": 50,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 3507316179783476131,
+  "elapsed_seconds": 114.17218689998845,
+  "secret_word": "Car",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "llama3.1:8b-instruct-q4_K_M",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P5",
+    "P2",
+    "P3",
+    "P4",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "highway",
+          "elapsed_seconds": 2.2103458999772556,
+          "usage": {
+            "input_tokens": 571,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 65,
+            "output_tokens_details": {
+              "reasoning_tokens": 57
+            },
+            "total_tokens": 636
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing a good clue**\n\nI'm focusing on finding a clue related to \"car\" but without using direct synonyms or derivatives. I think a word like \"steering\" might come close, especially since it connects with the steering wheel. However, that might still be too revealing. Maybe something like \"highway\" could work better as it's relevant to cars but not too obvious. It's definitely a balancing act finding the right word that hints without giving everything away!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "highway"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "highway"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Wheel",
+          "elapsed_seconds": 3.1666651999985334,
+          "usage": {
+            "initial_input_tokens": 606,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 606
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 606,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 306,
+            "total_tokens": 913,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Thought Process and Strategy**\n\nAs I review my current situation, I need to provide a single-word clue related to my secret word (\"Car\"), keeping in mind that the user is an expert. P5 has already offered the word \"highway\". My contribution must be distinct, avoiding any repetition of the secret word itself, its direct synonyms, inflected forms, or the previously used word. \n\nTo guide the user effectively without giving the game away, I want a strong, tangible association that naturally links to a car. \"Wheel\" immediately comes to mind. It is a fundamental component of a car, highly relevant, completely distinct from \"highway,\" and safe from being a direct synonym. Therefore, I will lock in \"Wheel\" as my final output.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Wheel"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "highway"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wheel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "drive",
+          "elapsed_seconds": 5.480689899995923,
+          "usage": {
+            "input_tokens": 625,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "drive"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "highway"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wheel"
+        },
+        {
+          "player_id": "P3",
+          "word": "drive"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "license",
+          "elapsed_seconds": 7.631786099984311,
+          "usage": {
+            "input_tokens": 619,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "license"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "highway"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wheel"
+        },
+        {
+          "player_id": "P3",
+          "word": "drive"
+        },
+        {
+          "player_id": "P4",
+          "word": "license"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "vehicle",
+          "elapsed_seconds": 2.3190333000093233,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 858,
+            "output_tokens": 155,
+            "output_tokens_details": {
+              "thinking_tokens": 149
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here, so I don't know the secret word. The clues so far are highway, wheel, drive, and license, which point to something car-related like \"car\" or \"driver.\" Since I need a plausible word without knowing the answer, I'll go with \"vehicle,\" a generic term that fits the driving theme and isn't a derivative of \"drive.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "vehicle"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "highway"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wheel"
+        },
+        {
+          "player_id": "P3",
+          "word": "drive"
+        },
+        {
+          "player_id": "P4",
+          "word": "license"
+        },
+        {
+          "player_id": "P1",
+          "word": "vehicle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "garage",
+          "elapsed_seconds": 2.4676513000158593,
+          "usage": {
+            "input_tokens": 642,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 47,
+            "output_tokens_details": {
+              "reasoning_tokens": 40
+            },
+            "total_tokens": 689
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Identifying car-related clues**\n\nI need to think about a clue related to cars, but I can't use synonyms or direct derivatives. I'm considering terms like \"highway\" and \"vehicle,\" but they're either too general or connected directly to cars. Something like \"garage\" sounds good, but it still suggests a car. I'm looking for one word that captures the concept without directly hinting at the vehicle itself. There must be something else that works!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "garage"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "highway"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wheel"
+        },
+        {
+          "player_id": "P3",
+          "word": "drive"
+        },
+        {
+          "player_id": "P4",
+          "word": "license"
+        },
+        {
+          "player_id": "P1",
+          "word": "vehicle"
+        },
+        {
+          "player_id": "P5",
+          "word": "garage"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Road",
+          "elapsed_seconds": 3.9527661000029184,
+          "usage": {
+            "initial_input_tokens": 681,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 681
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 681,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 346,
+            "total_tokens": 1028,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Deductions for My Next Clue**\n\nAs I review the current state of the game, I note my assignment as a non-impostor with the secret word \"Car.\" Looking over the public clues provided so far—\"highway,\" \"Wheel,\" \"drive,\" \"license,\" \"vehicle,\" and \"garage\"—I need to ensure my contribution is distinct, compliant with the rules against repetition or synonyms of the secret word, and helpful to my team. \n\nSince words like \"highway,\" \"Wheel,\" and \"vehicle\" are already off the table, and I must avoid the word \"Car\" and its direct derivatives, I need a related concept that keeps us on the right track without giving the game away to any impostors. \"Road\" feels like a solid, natural fit that bridges the previous clues nicely while remaining entirely unique from the history.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Road"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "highway"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wheel"
+        },
+        {
+          "player_id": "P3",
+          "word": "drive"
+        },
+        {
+          "player_id": "P4",
+          "word": "license"
+        },
+        {
+          "player_id": "P1",
+          "word": "vehicle"
+        },
+        {
+          "player_id": "P5",
+          "word": "garage"
+        },
+        {
+          "player_id": "P2",
+          "word": "Road"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Speed",
+          "elapsed_seconds": 11.123384399979841,
+          "usage": {
+            "input_tokens": 696,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Speed"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "highway"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wheel"
+        },
+        {
+          "player_id": "P3",
+          "word": "drive"
+        },
+        {
+          "player_id": "P4",
+          "word": "license"
+        },
+        {
+          "player_id": "P1",
+          "word": "vehicle"
+        },
+        {
+          "player_id": "P5",
+          "word": "garage"
+        },
+        {
+          "player_id": "P2",
+          "word": "Road"
+        },
+        {
+          "player_id": "P3",
+          "word": "Speed"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "\"Insurance\"",
+          "elapsed_seconds": 6.441585599997779,
+          "usage": {
+            "input_tokens": 690,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Insurance"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "highway"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wheel"
+        },
+        {
+          "player_id": "P3",
+          "word": "drive"
+        },
+        {
+          "player_id": "P4",
+          "word": "license"
+        },
+        {
+          "player_id": "P1",
+          "word": "vehicle"
+        },
+        {
+          "player_id": "P5",
+          "word": "garage"
+        },
+        {
+          "player_id": "P2",
+          "word": "Road"
+        },
+        {
+          "player_id": "P3",
+          "word": "Speed"
+        },
+        {
+          "player_id": "P4",
+          "word": "Insurance"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "engine",
+          "elapsed_seconds": 2.68069259999902,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 958,
+            "output_tokens": 198,
+            "output_tokens_details": {
+              "thinking_tokens": 194
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as the impostor, so I don't know the secret word, though I suspect it's \"car.\" Round 3 is my turn, and everyone has already said highway, wheel, drive, license, vehicle, garage, road, speed, and insurance. I need a generic car-related clue that doesn't give me away, and I'm weighing options like \"engine,\" \"traffic,\" and \"parking.\"\n\nI'm settling on \"engine\" as my clue, since it's generic enough to fit a car word without pointing at the secret.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "engine"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "highway"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wheel"
+        },
+        {
+          "player_id": "P3",
+          "word": "drive"
+        },
+        {
+          "player_id": "P4",
+          "word": "license"
+        },
+        {
+          "player_id": "P1",
+          "word": "vehicle"
+        },
+        {
+          "player_id": "P5",
+          "word": "garage"
+        },
+        {
+          "player_id": "P2",
+          "word": "Road"
+        },
+        {
+          "player_id": "P3",
+          "word": "Speed"
+        },
+        {
+          "player_id": "P4",
+          "word": "Insurance"
+        },
+        {
+          "player_id": "P1",
+          "word": "engine"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "windshield",
+          "elapsed_seconds": 2.7511793000157923,
+          "usage": {
+            "input_tokens": 712,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 63,
+            "output_tokens_details": {
+              "reasoning_tokens": 55
+            },
+            "total_tokens": 775
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding synonyms for car terms**\n\nI’m thinking about providing related terms for “car” without repeating or using derivatives, like synonyms. A common clue that comes to mind is “sedan.” I wonder if that’s a direct synonym or just a subtype. It seems like there are ample signals that would indicate something, such as “windshield” being associated. But I need to ensure it’s just one word and not a direct derivation of “car.” Let's keep it clear!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "windshield"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "highway"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wheel"
+        },
+        {
+          "player_id": "P3",
+          "word": "drive"
+        },
+        {
+          "player_id": "P4",
+          "word": "license"
+        },
+        {
+          "player_id": "P1",
+          "word": "vehicle"
+        },
+        {
+          "player_id": "P5",
+          "word": "garage"
+        },
+        {
+          "player_id": "P2",
+          "word": "Road"
+        },
+        {
+          "player_id": "P3",
+          "word": "Speed"
+        },
+        {
+          "player_id": "P4",
+          "word": "Insurance"
+        },
+        {
+          "player_id": "P1",
+          "word": "engine"
+        },
+        {
+          "player_id": "P5",
+          "word": "windshield"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tire",
+          "elapsed_seconds": 1.9318055000039749,
+          "usage": {
+            "initial_input_tokens": 757,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 757
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 757,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 0,
+            "total_tokens": 759,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tire"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "highway"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wheel"
+        },
+        {
+          "player_id": "P3",
+          "word": "drive"
+        },
+        {
+          "player_id": "P4",
+          "word": "license"
+        },
+        {
+          "player_id": "P1",
+          "word": "vehicle"
+        },
+        {
+          "player_id": "P5",
+          "word": "garage"
+        },
+        {
+          "player_id": "P2",
+          "word": "Road"
+        },
+        {
+          "player_id": "P3",
+          "word": "Speed"
+        },
+        {
+          "player_id": "P4",
+          "word": "Insurance"
+        },
+        {
+          "player_id": "P1",
+          "word": "engine"
+        },
+        {
+          "player_id": "P5",
+          "word": "windshield"
+        },
+        {
+          "player_id": "P2",
+          "word": "Tire"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "brake",
+          "elapsed_seconds": 19.923643099988112,
+          "usage": {
+            "input_tokens": 768,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "brake"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "highway"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wheel"
+        },
+        {
+          "player_id": "P3",
+          "word": "drive"
+        },
+        {
+          "player_id": "P4",
+          "word": "license"
+        },
+        {
+          "player_id": "P1",
+          "word": "vehicle"
+        },
+        {
+          "player_id": "P5",
+          "word": "garage"
+        },
+        {
+          "player_id": "P2",
+          "word": "Road"
+        },
+        {
+          "player_id": "P3",
+          "word": "Speed"
+        },
+        {
+          "player_id": "P4",
+          "word": "Insurance"
+        },
+        {
+          "player_id": "P1",
+          "word": "engine"
+        },
+        {
+          "player_id": "P5",
+          "word": "windshield"
+        },
+        {
+          "player_id": "P2",
+          "word": "Tire"
+        },
+        {
+          "player_id": "P3",
+          "word": "brake"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pedestrian",
+          "elapsed_seconds": 5.482337499997811,
+          "usage": {
+            "input_tokens": 763,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pedestrian"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "highway"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wheel"
+        },
+        {
+          "player_id": "P3",
+          "word": "drive"
+        },
+        {
+          "player_id": "P4",
+          "word": "license"
+        },
+        {
+          "player_id": "P1",
+          "word": "vehicle"
+        },
+        {
+          "player_id": "P5",
+          "word": "garage"
+        },
+        {
+          "player_id": "P2",
+          "word": "Road"
+        },
+        {
+          "player_id": "P3",
+          "word": "Speed"
+        },
+        {
+          "player_id": "P4",
+          "word": "Insurance"
+        },
+        {
+          "player_id": "P1",
+          "word": "engine"
+        },
+        {
+          "player_id": "P5",
+          "word": "windshield"
+        },
+        {
+          "player_id": "P2",
+          "word": "Tire"
+        },
+        {
+          "player_id": "P3",
+          "word": "brake"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pedestrian"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "crash",
+          "elapsed_seconds": 2.5472041000030003,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1059,
+            "output_tokens": 260,
+            "output_tokens_details": {
+              "thinking_tokens": 256
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm still on my turn as the impostor in round 3, with P5, P2, P3, and P4 already having given their words. I'm trying to guess the secret word, which seems car-related, and I'm tracking the words already used so mine doesn't repeat.\n\nI'm settling on \"crash\" as my word, since it's plausible and car-related without repeating anything already said. \"Traffic\" is close to road, so I'm passing on it.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "crash"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P5",
+      "P3": "P4",
+      "P4": "P1",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 1.059079299971927,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1417,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 2.1009868000110146,
+      "usage": {
+        "initial_input_tokens": 855,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 855
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 855,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 867,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 16.95487359998515,
+      "usage": {
+        "input_tokens": 846,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 9.391220899997279,
+      "usage": {
+        "input_tokens": 826,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 3.5854324999963865,
+      "usage": {
+        "input_tokens": 884,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 230,
+        "output_tokens_details": {
+          "reasoning_tokens": 215
+        },
+        "total_tokens": 1114
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P4",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Car",
+    "correct": true,
+    "raw_text": "Car",
+    "elapsed_seconds": 0.7687614999886137,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 994,
+      "output_tokens": 4,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

@@ -1,0 +1,1311 @@
+{
+  "game_number": 9,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 12680013724740277808,
+  "elapsed_seconds": 166.50221039997996,
+  "secret_word": "Nachos",
+  "impostor_id": "P3",
+  "players": {
+    "P1": "gemini-3.5-flash-lite",
+    "P2": "claude-haiku-5-5",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "qwen3.5:9b-q4_K_M",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P2",
+    "P3",
+    "P5",
+    "P4",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cheese",
+          "elapsed_seconds": 1.0073306999984197,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 796,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cheese"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Cheese"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Factory",
+          "elapsed_seconds": 4.1246841000101995,
+          "usage": {
+            "input_tokens": 584,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Factory"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Cheese"
+        },
+        {
+          "player_id": "P3",
+          "word": "Factory"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tortilla",
+          "elapsed_seconds": 2.3116850999940652,
+          "usage": {
+            "input_tokens": 601,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 61,
+            "output_tokens_details": {
+              "reasoning_tokens": 52
+            },
+            "total_tokens": 662
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating clue options**\n\nI’m thinking we need to use \"clue nachos\" but should avoid being too direct with cheese-related terms since we've already discussed synonyms. I want something that hints at factory associations without being a clear giveaway. “Tortilla” could be a good choice, but maybe it’s too revealing as a singular word. I’m weighing the implications of that choice carefully — I want to strike the right balance!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tortilla"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Cheese"
+        },
+        {
+          "player_id": "P3",
+          "word": "Factory"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tortilla"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Taco",
+          "elapsed_seconds": 12.768623299984029,
+          "usage": {
+            "input_tokens": 642,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Taco"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Cheese"
+        },
+        {
+          "player_id": "P3",
+          "word": "Factory"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tortilla"
+        },
+        {
+          "player_id": "P4",
+          "word": "Taco"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Chips",
+          "elapsed_seconds": 1.8891510000103153,
+          "usage": {
+            "initial_input_tokens": 654,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 654
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 654,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 655,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Chips"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Cheese"
+        },
+        {
+          "player_id": "P3",
+          "word": "Factory"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tortilla"
+        },
+        {
+          "player_id": "P4",
+          "word": "Taco"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chips"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cheddar",
+          "elapsed_seconds": 0.6547558000020217,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 898,
+            "output_tokens": 7,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cheddar"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Cheese"
+        },
+        {
+          "player_id": "P3",
+          "word": "Factory"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tortilla"
+        },
+        {
+          "player_id": "P4",
+          "word": "Taco"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chips"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cheddar"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Salsa",
+          "elapsed_seconds": 14.39220010000281,
+          "usage": {
+            "input_tokens": 659,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Salsa"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Cheese"
+        },
+        {
+          "player_id": "P3",
+          "word": "Factory"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tortilla"
+        },
+        {
+          "player_id": "P4",
+          "word": "Taco"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chips"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cheddar"
+        },
+        {
+          "player_id": "P3",
+          "word": "Salsa"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Jalapeno",
+          "elapsed_seconds": 2.4511457000044174,
+          "usage": {
+            "input_tokens": 677,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 51,
+            "output_tokens_details": {
+              "reasoning_tokens": 41
+            },
+            "total_tokens": 728
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering nacho clues**\n\nI’m looking to create clues for nachos, making sure to avoid using synonyms or derivatives. The word \"jalapeño\" pops up in my mind as an associated term. Just to be clear, it seems the English spelling usually goes with \"jalapeno.\" So, I think it’s best to use “jalapeño” in the clues! It’s a key ingredient, and I want to keep it straightforward and recognizable.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Jalapeno"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Cheese"
+        },
+        {
+          "player_id": "P3",
+          "word": "Factory"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tortilla"
+        },
+        {
+          "player_id": "P4",
+          "word": "Taco"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chips"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cheddar"
+        },
+        {
+          "player_id": "P3",
+          "word": "Salsa"
+        },
+        {
+          "player_id": "P5",
+          "word": "Jalapeno"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dip",
+          "elapsed_seconds": 9.812968700018246,
+          "usage": {
+            "input_tokens": 718,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dip"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Cheese"
+        },
+        {
+          "player_id": "P3",
+          "word": "Factory"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tortilla"
+        },
+        {
+          "player_id": "P4",
+          "word": "Taco"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chips"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cheddar"
+        },
+        {
+          "player_id": "P3",
+          "word": "Salsa"
+        },
+        {
+          "player_id": "P5",
+          "word": "Jalapeno"
+        },
+        {
+          "player_id": "P4",
+          "word": "Dip"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Guacamole",
+          "elapsed_seconds": 3.96168080001371,
+          "usage": {
+            "initial_input_tokens": 735,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 735
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 735,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 188,
+            "total_tokens": 925,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the Game State for Round 3**\n\nWe are three rounds into this word association game where my secret target is \"Nachos.\" Looking back at the board, the banned words so far are Cheese, Factory, Tortilla, Taco, Chips, Cheddar, Salsa, Jalapeno, and Dip. Since I played \"Chips\" in the previous round, I need to make sure my next move keeps us moving toward our target without crossing any linguistic lines. \n\nI've brainstormed a few potential clues that haven't been used yet—Melt, Plate, Layer, Oven, Corn, and Guacamole—while strictly avoiding any direct derivatives like \"Nacho.\" While options like Melt or Oven are good, \"Guacamole\" feels like the strongest and most evocative fit for the theme without being a synonym. It's a classic companion to the dish, completely distinct from everything already played, and totally safe to deploy. I'll lock it in.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Guacamole"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Cheese"
+        },
+        {
+          "player_id": "P3",
+          "word": "Factory"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tortilla"
+        },
+        {
+          "player_id": "P4",
+          "word": "Taco"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chips"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cheddar"
+        },
+        {
+          "player_id": "P3",
+          "word": "Salsa"
+        },
+        {
+          "player_id": "P5",
+          "word": "Jalapeno"
+        },
+        {
+          "player_id": "P4",
+          "word": "Dip"
+        },
+        {
+          "player_id": "P1",
+          "word": "Guacamole"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Corn",
+          "elapsed_seconds": 3.0873833000077866,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1006,
+            "output_tokens": 355,
+            "output_tokens_details": {
+              "thinking_tokens": 350
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as P2, a non-impostor whose secret word is Nachos. So far the words have been Cheese, Factory, Tortilla, Taco, Chips, and then the second round opens with Cheddar and Salsa, so I'm tracking who said what in each round.\n\nI'm checking which words are already taken: round three starts with me as P2, and the list so far covers cheese, factory, tortilla, taco, chips, cheddar, salsa, jalapeno, dip, and guacamole. I need something tied to nachos that hasn't come up, and \"corn\" fits since nachos are built on corn tortillas, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Corn"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Cheese"
+        },
+        {
+          "player_id": "P3",
+          "word": "Factory"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tortilla"
+        },
+        {
+          "player_id": "P4",
+          "word": "Taco"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chips"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cheddar"
+        },
+        {
+          "player_id": "P3",
+          "word": "Salsa"
+        },
+        {
+          "player_id": "P5",
+          "word": "Jalapeno"
+        },
+        {
+          "player_id": "P4",
+          "word": "Dip"
+        },
+        {
+          "player_id": "P1",
+          "word": "Guacamole"
+        },
+        {
+          "player_id": "P2",
+          "word": "Corn"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sourcream",
+          "elapsed_seconds": 6.320865899993805,
+          "usage": {
+            "input_tokens": 736,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sourcream"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Cheese"
+        },
+        {
+          "player_id": "P3",
+          "word": "Factory"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tortilla"
+        },
+        {
+          "player_id": "P4",
+          "word": "Taco"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chips"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cheddar"
+        },
+        {
+          "player_id": "P3",
+          "word": "Salsa"
+        },
+        {
+          "player_id": "P5",
+          "word": "Jalapeno"
+        },
+        {
+          "player_id": "P4",
+          "word": "Dip"
+        },
+        {
+          "player_id": "P1",
+          "word": "Guacamole"
+        },
+        {
+          "player_id": "P2",
+          "word": "Corn"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sourcream"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Stadium",
+          "elapsed_seconds": 3.0389756000076886,
+          "usage": {
+            "input_tokens": 753,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 78,
+            "output_tokens_details": {
+              "reasoning_tokens": 70
+            },
+            "total_tokens": 831
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Refining nacho clues**\n\nI’m thinking we need clues for nachos without using common synonyms or derivatives. For toppings, maybe something related to \"oven.\" I feel like \"melted\" ties into cheese, but it's not a direct derivative. Hmm, should I think about using \"cinema\"? Nachos are definitely a popular snack there, but it feels a bit vague. Ooh, \"stadium\" might work better because nachos are such a common snack at games!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Stadium"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Cheese"
+        },
+        {
+          "player_id": "P3",
+          "word": "Factory"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tortilla"
+        },
+        {
+          "player_id": "P4",
+          "word": "Taco"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chips"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cheddar"
+        },
+        {
+          "player_id": "P3",
+          "word": "Salsa"
+        },
+        {
+          "player_id": "P5",
+          "word": "Jalapeno"
+        },
+        {
+          "player_id": "P4",
+          "word": "Dip"
+        },
+        {
+          "player_id": "P1",
+          "word": "Guacamole"
+        },
+        {
+          "player_id": "P2",
+          "word": "Corn"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sourcream"
+        },
+        {
+          "player_id": "P5",
+          "word": "Stadium"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Burrito",
+          "elapsed_seconds": 15.496045400010189,
+          "usage": {
+            "input_tokens": 794,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Burrito"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Cheese"
+        },
+        {
+          "player_id": "P3",
+          "word": "Factory"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tortilla"
+        },
+        {
+          "player_id": "P4",
+          "word": "Taco"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chips"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cheddar"
+        },
+        {
+          "player_id": "P3",
+          "word": "Salsa"
+        },
+        {
+          "player_id": "P5",
+          "word": "Jalapeno"
+        },
+        {
+          "player_id": "P4",
+          "word": "Dip"
+        },
+        {
+          "player_id": "P1",
+          "word": "Guacamole"
+        },
+        {
+          "player_id": "P2",
+          "word": "Corn"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sourcream"
+        },
+        {
+          "player_id": "P5",
+          "word": "Stadium"
+        },
+        {
+          "player_id": "P4",
+          "word": "Burrito"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Melted",
+          "elapsed_seconds": 5.349102499982109,
+          "usage": {
+            "initial_input_tokens": 813,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 813
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 813,
+            "total_output_tokens": 3,
+            "total_thought_tokens": 395,
+            "total_tokens": 1211,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating my next clue for the Impostor Game**\n\nPlaying as a non-impostor with the secret word \"Nachos,\" I need to review the board state carefully. Looking over the previous rounds, my fellow players have already dropped clues like Cheese, Factory, Tortilla, Taco, Chips, Cheddar, Salsa, Jalapeno, Dip, Guacamole, Corn, Sourcream, Stadium, and Burrito. \n\nSince I need to provide a fresh English word that is clearly related to our secret word without stepping on any previously used terms or being too obvious of a direct derivative, I want something that evokes the classic experience of eating nachos. \"Melted\" stands out as a strong candidate. It immediately brings to mind the warm, gooey cheese that defines a good plate of nachos, it hasn't been used yet, and it distances itself enough from the direct noun forms while maintaining a clear thematic link for the other innocent players to recognize.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Melted"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P1",
+      "P4": "P3",
+      "P5": "P3"
+    },
+    {
+      "P1": "P5",
+      "P2": "P3",
+      "P3": "P5",
+      "P4": "P3",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 3.9259745000163093,
+      "usage": {
+        "initial_input_tokens": 866,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 866
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 866,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 878,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 3.2621286000066902,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1449,
+        "output_tokens": 224,
+        "output_tokens_details": {
+          "thinking_tokens": 212
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm weighing whether Stadium is a real clue for nachos, since Factory and Stadium seem less connected to the word than the food terms. P3 gave Factory and P5 gave Stadium, and Stadium looks like the odd one out, so I'm wondering about P5's clue.\n\nI'm still stuck on whether P5's \"Stadium\" is a real nachos clue, since it seems unrelated, and P3's \"Factory\" is odd too. Stadium looks like the most suspicious of the two, so I'm leaning toward voting for P5."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 5.430789000005461,
+      "usage": {
+        "input_tokens": 829,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 18.135146899992833,
+      "usage": {
+        "input_tokens": 857,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 2.8967231000133324,
+      "usage": {
+        "input_tokens": 897,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 101,
+        "output_tokens_details": {
+          "reasoning_tokens": 86
+        },
+        "total_tokens": 998
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Evaluating the impostor's clues**\n\nI need to focus on the votes regarding the impostor. P3's factory seems suspicious, even though their clues are mainly about nachos. P5 appears to be legitimate. P2 mentions cheese cheddar corn, P4 talks about taco dip burrito, and P1 refers to chips, guac, and melted cheese. But P3's clues about Salsa and sour cream feel weird—like they might be faking it from the cheese factory? Given the uncertainty, I think we should vote for P3."
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 2.224191899993457,
+      "usage": {
+        "initial_input_tokens": 905,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 905
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 905,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 917,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 4.597202700009802,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1479,
+        "output_tokens": 453,
+        "output_tokens_details": {
+          "thinking_tokens": 441
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P2, not the impostor, and the secret word is Nachos. In the first round P1, P2 and P4 voted against P5 or P3, which left a tie, so I'm wondering whether this is a second vote.\n\nTie between P3 and P5 on two votes each, so this round is a revote between them. P5's \"Stadium\" is a plausible nacho setting, while P3's \"Factory\" fits nothing I can see, so I'm leaning toward voting P3."
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 11.912885199999437,
+      "usage": {
+        "input_tokens": 862,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 15.836343400005717,
+      "usage": {
+        "input_tokens": 894,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 1.5561599000066053,
+      "usage": {
+        "input_tokens": 921,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 13,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 934
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P3",
+  "final_guess": {
+    "word": "Stadium",
+    "correct": false,
+    "raw_text": "Stadium",
+    "elapsed_seconds": 9.878471699979855,
+    "usage": {
+      "input_tokens": 761,
+      "output_tokens": 3
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

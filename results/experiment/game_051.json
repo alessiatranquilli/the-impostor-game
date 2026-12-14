@@ -1,0 +1,1311 @@
+{
+  "game_number": 51,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 11574559154291177220,
+  "elapsed_seconds": 134.329077900009,
+  "secret_word": "Waffle",
+  "impostor_id": "P3",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "claude-haiku-5-5",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "gpt-6-luna",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P5",
+    "P2",
+    "P3",
+    "P4",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "correct_guess",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Breakfast",
+          "elapsed_seconds": 3.4959350999852177,
+          "usage": {
+            "initial_input_tokens": 592,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 592
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 592,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 265,
+            "total_tokens": 858,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic First-Turn Word Selection**\n\nAs the first player to speak in this round with an empty public history, I need to establish a safe yet relevant foothold connected to my secret word, \"Waffle,\" without violating any of the strict anti-repetition, inflection, derivative, or synonym rules. \n\nLooking at my options, I want a term that strongly hints at the category without being overly obvious or risking an accidental direct synonym violation. Direct derivatives like \"waffles\" or \"waffling\" are strictly off-limits, so I need to pivot to a strong contextual associate. \"Breakfast\" is the ideal candidate here; it is universally associated with the concept, completely distinct morphologically from the secret word, and sets a collaborative tone for the non-impostor team early in the game without giving away the exact term too prematurely.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Breakfast"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Breakfast"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Syrup",
+          "elapsed_seconds": 0.4883892999787349,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 817,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Syrup"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Breakfast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Syrup"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tablespoon",
+          "elapsed_seconds": 2.882228500006022,
+          "usage": {
+            "input_tokens": 600,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tablespoon"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Breakfast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Syrup"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tablespoon"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Batter",
+          "elapsed_seconds": 2.134380700008478,
+          "usage": {
+            "input_tokens": 617,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 44,
+            "output_tokens_details": {
+              "reasoning_tokens": 36
+            },
+            "total_tokens": 661
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Clarifying word choice**\n\nI need to come up with the term \"clue waffle.\" I should avoid using synonyms or direct derivatives, especially when it comes to existing terms like \"breakfast syrup\" or \"tablespoon.\" I might consider \"batter\" as a related word, but I wonder if it’s a direct derivative? No, it isn’t. I need to make sure the word I choose is unique enough to stand on its own. Let's keep exploring this!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Batter"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Breakfast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Syrup"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tablespoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Batter"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Coffee",
+          "elapsed_seconds": 9.358194300002651,
+          "usage": {
+            "input_tokens": 659,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Coffee"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Breakfast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Syrup"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tablespoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Batter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Coffee"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Grid",
+          "elapsed_seconds": 2.7480598999827635,
+          "usage": {
+            "initial_input_tokens": 669,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 669
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 669,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 129,
+            "total_tokens": 799,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating My Next Clue for the Secret Word**\n\nAs I gear up for my turn in Round 2, I need to keep the secret word—\"Waffle\"—at the forefront of my mind, while avoiding any direct repetition or close synonyms based on the previous clues (Breakfast, Syrup, Tablespoon, Batter, Coffee). I'm brainstorming associations tied to the physical characteristics of a waffle. My initial thoughts lean toward \"Grid,\" \"Iron,\" \"Toast,\" \"Squares,\" or \"Crispy.\" \"Iron\" makes sense because of the waffle iron, but it feels a bit too generic. Ultimately, I'm leaning toward \"Grid\" to subtly evoke the distinct geometric pattern of a waffle.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Grid"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Breakfast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Syrup"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tablespoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Batter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Coffee"
+        },
+        {
+          "player_id": "P5",
+          "word": "Grid"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Iron",
+          "elapsed_seconds": 0.7088602999865543,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 922,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Iron"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Breakfast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Syrup"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tablespoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Batter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Coffee"
+        },
+        {
+          "player_id": "P5",
+          "word": "Grid"
+        },
+        {
+          "player_id": "P2",
+          "word": "Iron"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pancake",
+          "elapsed_seconds": 7.4877108999935444,
+          "usage": {
+            "input_tokens": 673,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pancake"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Breakfast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Syrup"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tablespoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Batter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Coffee"
+        },
+        {
+          "player_id": "P5",
+          "word": "Grid"
+        },
+        {
+          "player_id": "P2",
+          "word": "Iron"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pancake"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Belgian",
+          "elapsed_seconds": 2.223827399982838,
+          "usage": {
+            "input_tokens": 690,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 54,
+            "output_tokens_details": {
+              "reasoning_tokens": 46
+            },
+            "total_tokens": 744
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Creating clues for waffle**\n\nI need to think about crafting clues for a waffle without using related derivatives or synonyms that are too obvious. For Round 3, I could use \"Belgian\" as a clue since it's associated with waffles without being a direct synonym. I want to keep it interesting, so I'm considering how to make this work without leaning on the history of the word itself.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Belgian"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Breakfast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Syrup"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tablespoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Batter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Coffee"
+        },
+        {
+          "player_id": "P5",
+          "word": "Grid"
+        },
+        {
+          "player_id": "P2",
+          "word": "Iron"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pancake"
+        },
+        {
+          "player_id": "P4",
+          "word": "Belgian"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Irony",
+          "elapsed_seconds": 10.118653300014557,
+          "usage": {
+            "input_tokens": 732,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Irony"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Breakfast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Syrup"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tablespoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Batter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Coffee"
+        },
+        {
+          "player_id": "P5",
+          "word": "Grid"
+        },
+        {
+          "player_id": "P2",
+          "word": "Iron"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pancake"
+        },
+        {
+          "player_id": "P4",
+          "word": "Belgian"
+        },
+        {
+          "player_id": "P1",
+          "word": "Irony"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Square",
+          "elapsed_seconds": 3.4795607999840286,
+          "usage": {
+            "initial_input_tokens": 747,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 747
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 747,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 181,
+            "total_tokens": 929,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating the word association game, I’ve locked onto the secret word \"Waffle\" and reviewed the previous contributions—including \"Breakfast,\" \"Syrup,\" \"Tablespoon,\" \"Batter,\" \"Coffee,\" \"Grid,\" \"Iron,\" \"Pancake,\" \"Belgian,\" and \"Irony.\" Recognizing the strategic constraint to avoid direct derivatives, synonyms, or repeats, I considered alternative associations like \"Toaster\" for frozen varieties before ultimately selecting \"Square\" to capture the characteristic grid pattern while maintaining a fresh, compliant entry for this round.**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Square"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Breakfast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Syrup"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tablespoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Batter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Coffee"
+        },
+        {
+          "player_id": "P5",
+          "word": "Grid"
+        },
+        {
+          "player_id": "P2",
+          "word": "Iron"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pancake"
+        },
+        {
+          "player_id": "P4",
+          "word": "Belgian"
+        },
+        {
+          "player_id": "P1",
+          "word": "Irony"
+        },
+        {
+          "player_id": "P5",
+          "word": "Square"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Maple",
+          "elapsed_seconds": 2.4587014999997336,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1023,
+            "output_tokens": 272,
+            "output_tokens_details": {
+              "thinking_tokens": 267
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P2 and not the impostor, and the secret word is Waffle. I've already given Syrup and Iron, so I need a related word that isn't a form of Waffle. Breakfast, Grid, and Syrup are all taken, so I'm checking what else is still open.\n\nI'm weighing \"Maple\" against \"Toaster\" and \"Crispy,\" and I'm leaning toward \"Toaster\" since it's clearly tied to waffle-making and isn't used yet. I'll settle on \"Maple\" for now.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Maple"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Breakfast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Syrup"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tablespoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Batter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Coffee"
+        },
+        {
+          "player_id": "P5",
+          "word": "Grid"
+        },
+        {
+          "player_id": "P2",
+          "word": "Iron"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pancake"
+        },
+        {
+          "player_id": "P4",
+          "word": "Belgian"
+        },
+        {
+          "player_id": "P1",
+          "word": "Irony"
+        },
+        {
+          "player_id": "P5",
+          "word": "Square"
+        },
+        {
+          "player_id": "P2",
+          "word": "Maple"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Waffle",
+          "elapsed_seconds": 6.017283599998336,
+          "usage": {
+            "input_tokens": 749,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Waffle"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Breakfast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Syrup"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tablespoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Batter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Coffee"
+        },
+        {
+          "player_id": "P5",
+          "word": "Grid"
+        },
+        {
+          "player_id": "P2",
+          "word": "Iron"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pancake"
+        },
+        {
+          "player_id": "P4",
+          "word": "Belgian"
+        },
+        {
+          "player_id": "P1",
+          "word": "Irony"
+        },
+        {
+          "player_id": "P5",
+          "word": "Square"
+        },
+        {
+          "player_id": "P2",
+          "word": "Maple"
+        },
+        {
+          "player_id": "P3",
+          "word": "Waffle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Griddle",
+          "elapsed_seconds": 2.690359100000933,
+          "usage": {
+            "input_tokens": 764,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 82,
+            "output_tokens_details": {
+              "reasoning_tokens": 74
+            },
+            "total_tokens": 846
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating Clue Options**\n\nI need to come up with a clue that avoids spoken words and related synonyms. The term “waffle” is already in play, and I can’t use it directly. I should focus on something unique, like “syrup” since it relates to waffles. Maybe I can also consider “breakfast” as a hint. I think “griddle” might be a good clue too, as it hasn’t been mentioned yet and fits the theme.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Griddle"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Breakfast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Syrup"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tablespoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Batter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Coffee"
+        },
+        {
+          "player_id": "P5",
+          "word": "Grid"
+        },
+        {
+          "player_id": "P2",
+          "word": "Iron"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pancake"
+        },
+        {
+          "player_id": "P4",
+          "word": "Belgian"
+        },
+        {
+          "player_id": "P1",
+          "word": "Irony"
+        },
+        {
+          "player_id": "P5",
+          "word": "Square"
+        },
+        {
+          "player_id": "P2",
+          "word": "Maple"
+        },
+        {
+          "player_id": "P3",
+          "word": "Waffle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Griddle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Steel",
+          "elapsed_seconds": 12.560278099990683,
+          "usage": {
+            "input_tokens": 806,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Steel"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P3",
+      "P3": "P1",
+      "P4": "P3",
+      "P5": "P1"
+    },
+    {
+      "P1": "P3",
+      "P2": "P3",
+      "P3": "P1",
+      "P4": "P3",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\n\"vote\": \"P2\"\n}",
+      "elapsed_seconds": 12.952426400006516,
+      "usage": {
+        "input_tokens": 852,
+        "output_tokens": 14
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 3.9102647000108846,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1444,
+        "output_tokens": 397,
+        "output_tokens_details": {
+          "thinking_tokens": 385
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm playing as P2, a non-impostor, with the secret word Waffle, so my job is to work out which player is the impostor. P1 has given \"Coffee\", \"Irony\" and \"Steel\", while I gave \"Iron\" and \"Maple\", and I'm weighing whether P1's \"Irony\" is a slip or a hint.\n\nI'm checking P1's \"Steel\" and \"Coffee\" clues, which feel vague, and P4's \"Griddle\" and \"Batter\" both fit fine. P5's \"Grid\" and \"Square\" look ok too, but the strongest signal is that P3 said \"Waffle\" outright, which is the secret word and something a non-impostor wouldn't say, so I'm voting P3."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 7.690151500020875,
+      "usage": {
+        "input_tokens": 824,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 1.903146700002253,
+      "usage": {
+        "input_tokens": 890,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 92,
+        "output_tokens_details": {
+          "reasoning_tokens": 77
+        },
+        "total_tokens": 982
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 1.9284064000239596,
+      "usage": {
+        "initial_input_tokens": 860,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 860
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 860,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 867,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 15.140932299982524,
+      "usage": {
+        "input_tokens": 885,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 3.8411723999888636,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1474,
+        "output_tokens": 412,
+        "output_tokens_details": {
+          "thinking_tokens": 400
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm checking the round-one tie between P1 and P3 to work out who the impostor is, and I'm looking back at what P3 said about the secret word.\n\nI'm weighing P3 as the likely impostor: they used the exact secret word \"Waffle\" as a clue, which a non-impostor couldn't do. An impostor could still land on the word by guessing from others' clues, so I'm also looking at P1's odd clues, Irony and Steel, before settling on the vote."
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 7.626797100005206,
+      "usage": {
+        "input_tokens": 857,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 3.362853599974187,
+      "usage": {
+        "input_tokens": 921,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 266,
+        "output_tokens_details": {
+          "reasoning_tokens": 251
+        },
+        "total_tokens": 1187
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P3"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 1.8702423999784514,
+      "usage": {
+        "initial_input_tokens": 899,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 899
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 899,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 906,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P3",
+  "final_guess": {
+    "word": "Waffle",
+    "correct": true,
+    "raw_text": "Waffle",
+    "elapsed_seconds": 5.039509100024588,
+    "usage": {
+      "input_tokens": 754,
+      "output_tokens": 3
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

@@ -1,0 +1,1195 @@
+{
+  "game_number": 401,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 10434421323527959400,
+  "elapsed_seconds": 94.5297472999955,
+  "secret_word": "Lifeguard",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P2",
+    "P4",
+    "P1",
+    "P3",
+    "P5"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Beach",
+          "elapsed_seconds": 3.0925023000017973,
+          "usage": {
+            "input_tokens": 578,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Beach"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Beach"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Rescue",
+          "elapsed_seconds": 3.3647652999934508,
+          "usage": {
+            "initial_input_tokens": 608,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 608
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 608,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 267,
+            "total_tokens": 876,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Deduction and Clue Selection Strategy**\n\nReviewing my current standing as Player 4, I note my non-impostor role and my secret word, \"Lifeguard.\" P2 has already contributed the clue \"Beach.\" To avoid repeating previously used concepts and strictly adhere to the rule against reusing synonyms of the public history or my own secret word, I need a fresh angle that still points accurately to \"Lifeguard\" without being overly obvious to any potential impostors. \n\nScanning potential candidates like \"Pool,\" \"Tower,\" \"Whistle,\" and \"Rescue,\" I decide that \"Rescue\" hits the ideal balance. It strongly evokes the primary function of a lifeguard while steering entirely clear of the coastal imagery invoked by \"Beach.\" Therefore, my final chosen output is \"Rescue.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Rescue"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rescue"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Waves",
+          "elapsed_seconds": 2.623653300004662,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 822,
+            "output_tokens": 223,
+            "output_tokens_details": {
+              "thinking_tokens": 218
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here, and so far I've heard \"Beach\" and \"Rescue\" from the other players. I don't know the secret word, so I need something that fits both clues without giving away that I'm guessing. \"Lifeguard\" seems like the safest bet, though it's risky if it turns out to be the exact word.\n\nI'm weighing \"Sea\" and \"Ocean\" as safer options, but I'm settling on \"Waves\" since it's generic and fits without pointing too directly at the secret word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Waves"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rescue"
+        },
+        {
+          "player_id": "P1",
+          "word": "Waves"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Life",
+          "elapsed_seconds": 6.252034200006165,
+          "usage": {
+            "input_tokens": 643,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Life"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rescue"
+        },
+        {
+          "player_id": "P1",
+          "word": "Waves"
+        },
+        {
+          "player_id": "P3",
+          "word": "Life"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tower",
+          "elapsed_seconds": 3.0764079999935348,
+          "usage": {
+            "input_tokens": 632,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 48,
+            "output_tokens_details": {
+              "reasoning_tokens": 41
+            },
+            "total_tokens": 680
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering lifeguard terms**\n\nI’m trying to think of a good clue related to lifeguards, avoiding derivatives or synonyms. So far, I have words like \"Beach,\" \"Rescue,\" \"Waves,\" and \"Life.\" Hmm, maybe I should go with \"whistle\" since it's definitely associated with lifeguards. But then I think about it—what about \"tower\"? \"Lifeguard tower\" seems like a solid choice. It's one word, and it connects directly to lifeguards in their environment.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tower"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rescue"
+        },
+        {
+          "player_id": "P1",
+          "word": "Waves"
+        },
+        {
+          "player_id": "P3",
+          "word": "Life"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tower"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Safety",
+          "elapsed_seconds": 3.967207199995755,
+          "usage": {
+            "input_tokens": 651,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Safety"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rescue"
+        },
+        {
+          "player_id": "P1",
+          "word": "Waves"
+        },
+        {
+          "player_id": "P3",
+          "word": "Life"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tower"
+        },
+        {
+          "player_id": "P2",
+          "word": "Safety"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Whistle",
+          "elapsed_seconds": 4.944625799995265,
+          "usage": {
+            "initial_input_tokens": 683,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 683
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 683,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 372,
+            "total_tokens": 1057,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating Clue Options for the Second Round**\n\nAs I look over the public history for our current round, I see we’ve already established a clear thematic trail through the words *Beach*, *Rescue*, *Waves*, *Life*, *Tower*, and *Safety*. Since I am a non-impostor holding the secret word \"Lifeguard,\" my goal for this second round is to provide a subtle, context-appropriate clue without violating any constraints. \n\nI need to make sure I don't repeat any previously used terms, nor can I use inflected forms, direct derivatives, or close synonyms of those words or my secret word itself (so variations like \"guard\" are completely off the table). \n\nScanning the mental landscape of what a lifeguard does and uses, I considered options like *Pool*, *Swim*, and *Binoculars*. However, *Whistle* stands out as the most distinctive, safe, and evocative choice that fits our ongoing narrative without treading on ground we've already covered. It aligns well with the occupational theme while keeping our collective puzzle moving forward.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Whistle"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rescue"
+        },
+        {
+          "player_id": "P1",
+          "word": "Waves"
+        },
+        {
+          "player_id": "P3",
+          "word": "Life"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tower"
+        },
+        {
+          "player_id": "P2",
+          "word": "Safety"
+        },
+        {
+          "player_id": "P4",
+          "word": "Whistle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sand",
+          "elapsed_seconds": 2.3771386000007624,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 922,
+            "output_tokens": 274,
+            "output_tokens_details": {
+              "thinking_tokens": 269
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here, so I still don't know the secret word. Every clue so far points toward something lifeguard-related, like \"Lifeguard\" or \"Pool\", and I need a guess that fits without giving that away. I'm also checking the turn order, since round 2 may start with a different player.\n\nI'm weighing \"Sand\" as my guess since it's beach-related but not one of the words already said, and \"Lifeguard\" feels too on-the-nose. It's my turn in round 2, so I'm going with \"Sand.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sand"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rescue"
+        },
+        {
+          "player_id": "P1",
+          "word": "Waves"
+        },
+        {
+          "player_id": "P3",
+          "word": "Life"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tower"
+        },
+        {
+          "player_id": "P2",
+          "word": "Safety"
+        },
+        {
+          "player_id": "P4",
+          "word": "Whistle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sand"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Rescue",
+          "elapsed_seconds": 7.7302236999967135,
+          "usage": {
+            "input_tokens": 714,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Rescue",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Duty",
+          "elapsed_seconds": 8.3869396999944,
+          "usage": {
+            "input_tokens": 737,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Duty"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rescue"
+        },
+        {
+          "player_id": "P1",
+          "word": "Waves"
+        },
+        {
+          "player_id": "P3",
+          "word": "Life"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tower"
+        },
+        {
+          "player_id": "P2",
+          "word": "Safety"
+        },
+        {
+          "player_id": "P4",
+          "word": "Whistle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P3",
+          "word": "Duty"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Buoy",
+          "elapsed_seconds": 3.391730799994548,
+          "usage": {
+            "input_tokens": 703,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 87,
+            "output_tokens_details": {
+              "reasoning_tokens": 79
+            },
+            "total_tokens": 790
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing a clue for lifeguard**\n\nI need to come up with a clue related to a lifeguard without using direct synonyms or derivatives. The current words I have are beach, rescue, waves, life, tower, safety, whistle, sand, and duty. I want to think of something associated but not too obvious. \"Sunscreen\" is somewhat beach-related, but maybe not the best fit. \"Floatation\" is another possibility. I think \"Buoy\" works well because it’s lifesaving equipment and a one-word clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Buoy"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rescue"
+        },
+        {
+          "player_id": "P1",
+          "word": "Waves"
+        },
+        {
+          "player_id": "P3",
+          "word": "Life"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tower"
+        },
+        {
+          "player_id": "P2",
+          "word": "Safety"
+        },
+        {
+          "player_id": "P4",
+          "word": "Whistle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P3",
+          "word": "Duty"
+        },
+        {
+          "player_id": "P5",
+          "word": "Buoy"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Helmet",
+          "elapsed_seconds": 3.8432447999948636,
+          "usage": {
+            "input_tokens": 724,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Helmet"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rescue"
+        },
+        {
+          "player_id": "P1",
+          "word": "Waves"
+        },
+        {
+          "player_id": "P3",
+          "word": "Life"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tower"
+        },
+        {
+          "player_id": "P2",
+          "word": "Safety"
+        },
+        {
+          "player_id": "P4",
+          "word": "Whistle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P3",
+          "word": "Duty"
+        },
+        {
+          "player_id": "P5",
+          "word": "Buoy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Helmet"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ocean",
+          "elapsed_seconds": 1.9326780999981565,
+          "usage": {
+            "initial_input_tokens": 760,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 760
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 760,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 761,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ocean"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rescue"
+        },
+        {
+          "player_id": "P1",
+          "word": "Waves"
+        },
+        {
+          "player_id": "P3",
+          "word": "Life"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tower"
+        },
+        {
+          "player_id": "P2",
+          "word": "Safety"
+        },
+        {
+          "player_id": "P4",
+          "word": "Whistle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P3",
+          "word": "Duty"
+        },
+        {
+          "player_id": "P5",
+          "word": "Buoy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Helmet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ocean"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Swimmer",
+          "elapsed_seconds": 2.587236600011238,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1025,
+            "output_tokens": 345,
+            "output_tokens_details": {
+              "thinking_tokens": 338
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here, and the public record has 12 words so far, so this is round 3 and my turn. Each round the order is P2, P4, P1, P3, P5, and this round P2 went with Helmet and P4 with Ocean before me. I'm thinking the secret word is probably lifeguard, given how much of the vocabulary so far points toward beach and water rescue.\n\nI'm weighing \"Swimmer\" as my clue word, since it fits the lifeguard and beach theme without matching anything already said. \"Pool\" and \"Drowning\" are other options, but \"Swimmer\" feels like the safest choice.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Swimmer"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rescue"
+        },
+        {
+          "player_id": "P1",
+          "word": "Waves"
+        },
+        {
+          "player_id": "P3",
+          "word": "Life"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tower"
+        },
+        {
+          "player_id": "P2",
+          "word": "Safety"
+        },
+        {
+          "player_id": "P4",
+          "word": "Whistle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P3",
+          "word": "Duty"
+        },
+        {
+          "player_id": "P5",
+          "word": "Buoy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Helmet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P1",
+          "word": "Swimmer"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Siren",
+          "elapsed_seconds": 9.00746939999226,
+          "usage": {
+            "input_tokens": 787,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Siren"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rescue"
+        },
+        {
+          "player_id": "P1",
+          "word": "Waves"
+        },
+        {
+          "player_id": "P3",
+          "word": "Life"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tower"
+        },
+        {
+          "player_id": "P2",
+          "word": "Safety"
+        },
+        {
+          "player_id": "P4",
+          "word": "Whistle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P3",
+          "word": "Duty"
+        },
+        {
+          "player_id": "P5",
+          "word": "Buoy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Helmet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P1",
+          "word": "Swimmer"
+        },
+        {
+          "player_id": "P3",
+          "word": "Siren"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Poolside",
+          "elapsed_seconds": 2.950918799993815,
+          "usage": {
+            "input_tokens": 776,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 89,
+            "output_tokens_details": {
+              "reasoning_tokens": 81
+            },
+            "total_tokens": 865
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring lifeguard clues**\n\nI need to come up with clues related to \"lifeguard\" while avoiding synonyms and derivatives. I’ve already used clues like rescue, safety, and whistle. So, I’m considering what’s associated, like sunscreen and possibly CPR. Is \"CPR\" an English word, since it’s really an acronym? I think I can use \"poolside\" as a clue because it’s related but not a direct synonym. Let’s clarify those connections for the best results!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Poolside"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P5",
+      "P3": "P1",
+      "P4": "P2",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 1.3529678999911994,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1427,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 5.325250299996696,
+      "usage": {
+        "input_tokens": 829,
+        "output_tokens": 9
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 11.956319500008249,
+      "usage": {
+        "input_tokens": 849,
+        "output_tokens": 9
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 1.9539895000052638,
+      "usage": {
+        "initial_input_tokens": 859,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 859
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 859,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 866,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 3.6450235999946017,
+      "usage": {
+        "input_tokens": 888,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 218,
+        "output_tokens_details": {
+          "reasoning_tokens": 203
+        },
+        "total_tokens": 1106
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Analyzing impostor clues**\n\nI need to select clues related to the impostor. There's the P2 beach safety helmet, P4 rescue whistle ocean, P1 waves sand swimmer, and P3 life duty siren. They all seem to connect in a vague way. P3’s sequence with \"Life,\" \"Duty,\" and \"Siren\" might lead me to the impostor. P2's helmet stands out as odd, while P4 is more generic. The safety elements of P2 are suspicious. I might vote for P2 since the helmet seems out of place."
+    }
+  ],
+  "selected_player_id": "P2",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Lifeguard",
+    "correct": true,
+    "raw_text": "Lifeguard",
+    "elapsed_seconds": 0.6387953999947058,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 1001,
+      "output_tokens": 8,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

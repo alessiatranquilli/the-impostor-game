@@ -1,0 +1,1246 @@
+{
+  "game_number": 225,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 4564931428622089070,
+  "elapsed_seconds": 149.30599259999872,
+  "secret_word": "Kayaking",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "claude-haiku-5-5",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "llama3.1:8b-instruct-q4_K_M",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P2",
+    "P1",
+    "P5",
+    "P3",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ocean",
+          "elapsed_seconds": 0.5842557999967539,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 781,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ocean"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Water",
+          "elapsed_seconds": 7.6418363000011595,
+          "usage": {
+            "input_tokens": 611,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Water"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P1",
+          "word": "Water"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Paddle",
+          "elapsed_seconds": 2.7599987000030524,
+          "usage": {
+            "input_tokens": 600,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 127,
+            "output_tokens_details": {
+              "reasoning_tokens": 119
+            },
+            "total_tokens": 727
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing words carefully**\n\nI’m thinking about how to provide a clue for kayaking without using derivatives or synonyms. “Paddle” seems related since kayaking uses a paddle, although it might be a direct synonym, it feels okay to include. “Rapids” could work too, but I’ve already mentioned the ocean. “Canoe” is similar, so I want to avoid that. A lifejacket is associated with kayaking, but ultimately, I think I’ll go with “Paddle” since it seems unique enough.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Paddle"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paddle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "River",
+          "elapsed_seconds": 3.4914334999994026,
+          "usage": {
+            "initial_input_tokens": 637,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 637
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 637,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 368,
+            "total_tokens": 1006,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Clue Selection for Kayaking**\n\nAs the non-impostor assigned the secret word \"Kayaking\", I first need to review the clues already given by the other players: P2 said \"Ocean\", P1 said \"Water\", and P5 said \"Paddle\". My task is to provide a single, distinct English word that reinforces our shared understanding of the secret word without violating the rules against repetition, inflections, derivatives, or synonyms of the previously used terms or the secret word itself. \n\nSince \"Ocean\" and \"Water\" establish the aquatic setting, and \"Paddle\" points to the mechanism of movement, I need a word that narrows down the specific activity without using \"Kayak\" or \"Kayaking\". \"River\" is an ideal choice because it evokes the typical environment for the sport, distinct from the vast ocean, and it doesn't overlap with any forbidden synonyms or prior clues. Therefore, I will lock in \"River\" as my clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "River"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paddle"
+        },
+        {
+          "player_id": "P3",
+          "word": "River"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Boat",
+          "elapsed_seconds": 5.251793899999029,
+          "usage": {
+            "input_tokens": 634,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Boat"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paddle"
+        },
+        {
+          "player_id": "P3",
+          "word": "River"
+        },
+        {
+          "player_id": "P4",
+          "word": "Boat"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fish",
+          "elapsed_seconds": 2.7007786000031047,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 880,
+            "output_tokens": 279,
+            "output_tokens_details": {
+              "thinking_tokens": 274
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor this round and don't know the secret word, so I'm looking for something that fits the water theme without giving myself away. Water, Paddle, River, and Boat are already on the table, so I'm guessing the word is water-related and maybe something like a canoe.\n\nI'm weighing \"Fish\" as a safe guess, since \"Wave\" and \"Sea\" look too close to the ocean theme already on the table, and \"sea\" could count as a synonym of \"Ocean.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fish"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paddle"
+        },
+        {
+          "player_id": "P3",
+          "word": "River"
+        },
+        {
+          "player_id": "P4",
+          "word": "Boat"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fish"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Paddling",
+          "elapsed_seconds": 10.064400399998704,
+          "usage": {
+            "input_tokens": 683,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Paddle",
+          "rejection_reason": "repeated_lemma"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Kayak",
+          "elapsed_seconds": 9.70752309999807,
+          "usage": {
+            "input_tokens": 713,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Kayaking",
+          "rejection_reason": "secret_word_inflection"
+        },
+        {
+          "attempt": 3,
+          "raw_text": "Canoe",
+          "elapsed_seconds": 9.830054900001414,
+          "usage": {
+            "input_tokens": 708,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Canoe"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paddle"
+        },
+        {
+          "player_id": "P3",
+          "word": "River"
+        },
+        {
+          "player_id": "P4",
+          "word": "Boat"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fish"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canoe"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Rapids",
+          "elapsed_seconds": 2.3328252999999677,
+          "usage": {
+            "input_tokens": 673,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 61,
+            "output_tokens_details": {
+              "reasoning_tokens": 53
+            },
+            "total_tokens": 734
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing clues wisely**\n\nI’m thinking about how to create a clue for kayaking without repeating related words or synonyms too much. I want to steer clear of things like \"ocean,\" \"water,\" or \"paddle.\" The word “Rapids” might be a good choice, but I wonder if it’s too direct or obvious. Still, it’s a single word that’s not a synonym but definitely related. I think I’m on the right track here!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Rapids"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paddle"
+        },
+        {
+          "player_id": "P3",
+          "word": "River"
+        },
+        {
+          "player_id": "P4",
+          "word": "Boat"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fish"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canoe"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rapids"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Stream",
+          "elapsed_seconds": 4.062924699999712,
+          "usage": {
+            "initial_input_tokens": 715,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 715
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 715,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 418,
+            "total_tokens": 1134,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Clue Selection for the Hidden Word**\n\nReviewing the progression of clues so far—Ocean, Water, Paddle, River, Boat, Fish, Canoe, and Rapids—the group is clearly zeroed in on moving water and small watercraft, which confirms to me that my fellow non-impostors are on the right track without having guessed the exact secret word yet. I need to contribute a word that maintains our alignment, proves I know the theme intimately, but avoids repeating anything already said or breaking the taboo against using direct synonyms. Since terms like \"river\" and \"rapids\" have already been dropped, I'll go with \"Stream\" to steer the association nicely toward moving inland waterways where one might typically engage in this specific activity.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Stream"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paddle"
+        },
+        {
+          "player_id": "P3",
+          "word": "River"
+        },
+        {
+          "player_id": "P4",
+          "word": "Boat"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fish"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canoe"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rapids"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stream"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tide",
+          "elapsed_seconds": 6.807823999999528,
+          "usage": {
+            "input_tokens": 708,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tide"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paddle"
+        },
+        {
+          "player_id": "P3",
+          "word": "River"
+        },
+        {
+          "player_id": "P4",
+          "word": "Boat"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fish"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canoe"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rapids"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stream"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tide"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Wave",
+          "elapsed_seconds": 2.707513800000015,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 982,
+            "output_tokens": 238,
+            "output_tokens_details": {
+              "thinking_tokens": 233
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P2 and I'm the impostor this round, so I don't know the secret word. I'm going through the earlier clues from both rounds and looking for a word that fits generally: something water-related and boat-related, while avoiding the words already used like Ocean, Water, Paddle, and River.\n\nI'm checking the words already used this round, including Boat, Fish, Canoe, Rapids, Stream, and Tide. \"Wave\" still feels vague enough to work and close to the water theme, so I'm settling on it.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Wave"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paddle"
+        },
+        {
+          "player_id": "P3",
+          "word": "River"
+        },
+        {
+          "player_id": "P4",
+          "word": "Boat"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fish"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canoe"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rapids"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stream"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tide"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wave"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Paddle",
+          "elapsed_seconds": 13.04110010000295,
+          "usage": {
+            "input_tokens": 756,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Paddle",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Canoe",
+          "elapsed_seconds": 12.257501000000047,
+          "usage": {
+            "input_tokens": 779,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Canoe",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 3,
+          "raw_text": "Slope",
+          "elapsed_seconds": 11.076182299999346,
+          "usage": {
+            "input_tokens": 779,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Slope"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paddle"
+        },
+        {
+          "player_id": "P3",
+          "word": "River"
+        },
+        {
+          "player_id": "P4",
+          "word": "Boat"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fish"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canoe"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rapids"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stream"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tide"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wave"
+        },
+        {
+          "player_id": "P1",
+          "word": "Slope"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Helmet",
+          "elapsed_seconds": 2.450670700000046,
+          "usage": {
+            "input_tokens": 745,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 76,
+            "output_tokens_details": {
+              "reasoning_tokens": 69
+            },
+            "total_tokens": 821
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering kayaking clues**\n\nI’m thinking about clues related to kayaking. I want to avoid spoken phrases and synonyms. \"Oar\" is related, but I’ve already got \"paddle.\" Perhaps \"PFD,\" which stands for personal flotation device, could be a clue in English? I’m also considering \"whitewater\" as a compound word. It’s important to pick related terms and not synonyms. \"Helmet\" could work well as a distinct clue for kayaking too!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Helmet"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paddle"
+        },
+        {
+          "player_id": "P3",
+          "word": "River"
+        },
+        {
+          "player_id": "P4",
+          "word": "Boat"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fish"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canoe"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rapids"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stream"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tide"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wave"
+        },
+        {
+          "player_id": "P1",
+          "word": "Slope"
+        },
+        {
+          "player_id": "P5",
+          "word": "Helmet"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Current",
+          "elapsed_seconds": 6.24910109999837,
+          "usage": {
+            "initial_input_tokens": 791,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 791
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 791,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 516,
+            "total_tokens": 1308,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the game state and selecting my next word**\n\nAs player P3, I know my secret word is \"Kayaking\" and that I am a non-impostor. Reviewing the board history, my opponents and allies have already contributed: *Ocean, Water, Paddle, River, Boat, Fish, Canoe, Rapids, Stream, Tide, Wave, Slope,* and *Helmet*. \n\nI need to offer a word that subtly proves I know the secret without being a forbidden direct derivative (like \"kayak\" or \"kayaker\") or repeating anything already on the board. The progression has heavily leaned toward water bodies, motion, and gear. Since recent contributions like *Slope* and *Helmet* lean into the adventurous, white-water aspect of the sport, I want to bridge the fluid movement of the water with the environment. \"Current\" fits this perfectly—it's relevant to the activity, distinct from everything previously guessed, and keeps my cover secure while guiding the other non-impostors.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Current"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paddle"
+        },
+        {
+          "player_id": "P3",
+          "word": "River"
+        },
+        {
+          "player_id": "P4",
+          "word": "Boat"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fish"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canoe"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rapids"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stream"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tide"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wave"
+        },
+        {
+          "player_id": "P1",
+          "word": "Slope"
+        },
+        {
+          "player_id": "P5",
+          "word": "Helmet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Current"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Paddleboard",
+          "elapsed_seconds": 5.885967799997161,
+          "usage": {
+            "input_tokens": 780,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Paddleboard"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P4",
+      "P2": "P5",
+      "P3": "P1",
+      "P4": "P1",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 17.139071699999477,
+      "usage": {
+        "input_tokens": 847,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 1.4802067000018724,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1424,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 1.8791160000000673,
+      "usage": {
+        "initial_input_tokens": 858,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 858
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 858,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 865,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 5.350574099997175,
+      "usage": {
+        "input_tokens": 828,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 3.6375559999978577,
+      "usage": {
+        "input_tokens": 886,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 305,
+        "output_tokens_details": {
+          "reasoning_tokens": 290
+        },
+        "total_tokens": 1191
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Evaluating choices for voting**\n\nI'm analyzing the choices in front of me. P2 made connections with Ocean, Fish, and Wave, which seem a bit secretive. Fish and Wave are a bit too generic, making me think it's more likely an impostor. On the other hand, P4 mentioned tide and paddleboard; while that sounds plausible, tide doesn't really match well with kayaking in a river. So, based on everything, I'm leaning towards voting for P2."
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Kayak",
+    "correct": false,
+    "raw_text": "Kayak",
+    "elapsed_seconds": 0.7297058000003744,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 999,
+      "output_tokens": 6,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

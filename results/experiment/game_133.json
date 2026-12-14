@@ -1,0 +1,1178 @@
+{
+  "game_number": 133,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 706569240869190169,
+  "elapsed_seconds": 85.11318150000079,
+  "secret_word": "Fishing",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "gpt-6-luna",
+    "P2": "claude-haiku-5-5",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "llama3.1:8b-instruct-q4_K_M"
+  },
+  "speaking_order": [
+    "P3",
+    "P2",
+    "P1",
+    "P4",
+    "P5"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Water",
+          "elapsed_seconds": 9.083843700000216,
+          "usage": {
+            "input_tokens": 597,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Water"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Water"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Boat",
+          "elapsed_seconds": 0.6197316999987379,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 814,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Boat"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Water"
+        },
+        {
+          "player_id": "P2",
+          "word": "Boat"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Harbor",
+          "elapsed_seconds": 2.4160713000001124,
+          "usage": {
+            "input_tokens": 592,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 89,
+            "output_tokens_details": {
+              "reasoning_tokens": 81
+            },
+            "total_tokens": 681
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering clues for Water Boat**\n\nI’m thinking about clues related to \"Water Boat.\" It might connect to a lake, river, or even the ocean. I want to provide hints without being too obvious, using derivatives or synonyms instead. \"Harbor\" seems like a broadly related term. I’m also contemplating if the secret could be about fishing since the Water Boat points toward the ocean. Maybe I could use \"sail\" for direct associations, but I’m opting for \"anchor\" since it feels strong, even though there are some risks involved.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Harbor"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Water"
+        },
+        {
+          "player_id": "P2",
+          "word": "Boat"
+        },
+        {
+          "player_id": "P1",
+          "word": "Harbor"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Rod",
+          "elapsed_seconds": 3.6430674999992334,
+          "usage": {
+            "initial_input_tokens": 637,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 637
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 637,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 279,
+            "total_tokens": 917,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Deduction and Clue Selection Strategy**\n\nAs a non-impostor (Player 4) in this social deduction game, I start by reviewing the public history. The previous players have already offered the words \"Water\" (P3), \"Boat\" (P2), and \"Harbor\" (P1). My assigned secret word is \"Fishing\". \n\nTo succeed, I need to provide a single English word that cleverly relates to my secret word while strictly adhering to the rules: I cannot repeat any previously used words, nor can I use the exact secret word, its inflected forms, direct derivatives, or overly obvious synonyms. \n\nLooking at the established nautical theme (Harbor, Boat, Water), I want a clue that narrows in more specifically on the activity of *fishing* without giving the game away to any potential impostors. Words like \"fish,\" \"fisher,\" or \"catches\" are too close and must be avoided. Instead, I need a distinct piece of equipment or an associated concept. \n\nScanning my options—Rod, Hook, Net, Lake, Bait, Ocean, Reel—I want something unmistakable to my team. I decide that **\"Rod\"** is the optimal choice. It is simple, safe, completely distinct from the prior clues, and strongly points toward \"Fishing\" without violating any constraints.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Rod"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Water"
+        },
+        {
+          "player_id": "P2",
+          "word": "Boat"
+        },
+        {
+          "player_id": "P1",
+          "word": "Harbor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rod"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Net",
+          "elapsed_seconds": 2.8385194999991654,
+          "usage": {
+            "input_tokens": 635,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Net"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Water"
+        },
+        {
+          "player_id": "P2",
+          "word": "Boat"
+        },
+        {
+          "player_id": "P1",
+          "word": "Harbor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rod"
+        },
+        {
+          "player_id": "P5",
+          "word": "Net"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Casting",
+          "elapsed_seconds": 8.63255559999925,
+          "usage": {
+            "input_tokens": 669,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Casting"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Water"
+        },
+        {
+          "player_id": "P2",
+          "word": "Boat"
+        },
+        {
+          "player_id": "P1",
+          "word": "Harbor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rod"
+        },
+        {
+          "player_id": "P5",
+          "word": "Net"
+        },
+        {
+          "player_id": "P3",
+          "word": "Casting"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bait",
+          "elapsed_seconds": 0.5407795000010083,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 914,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bait"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Water"
+        },
+        {
+          "player_id": "P2",
+          "word": "Boat"
+        },
+        {
+          "player_id": "P1",
+          "word": "Harbor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rod"
+        },
+        {
+          "player_id": "P5",
+          "word": "Net"
+        },
+        {
+          "player_id": "P3",
+          "word": "Casting"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bait"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Reel",
+          "elapsed_seconds": 2.3620996000008745,
+          "usage": {
+            "input_tokens": 664,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 77,
+            "output_tokens_details": {
+              "reasoning_tokens": 69
+            },
+            "total_tokens": 741
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering fishing clues**\n\nI'm thinking about clues related to \"impostor\" in the context of fishing. Instead of using synonyms or derivatives, I'm focusing on “angler” directly connected to fishing. I want to avoid making the clue too obvious, while still ensuring it fits well. “Reel” seems like a good choice since it’s distinctly associated with fishing and won’t feel repetitive. I can consider it a secret waiting to be discovered!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Reel"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Water"
+        },
+        {
+          "player_id": "P2",
+          "word": "Boat"
+        },
+        {
+          "player_id": "P1",
+          "word": "Harbor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rod"
+        },
+        {
+          "player_id": "P5",
+          "word": "Net"
+        },
+        {
+          "player_id": "P3",
+          "word": "Casting"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bait"
+        },
+        {
+          "player_id": "P1",
+          "word": "Reel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hook",
+          "elapsed_seconds": 3.982244900000296,
+          "usage": {
+            "initial_input_tokens": 715,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 715
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 715,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 535,
+            "total_tokens": 1251,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the game state and planning my next clue**\n\nReviewing the progression so far—Water, Boat, Harbor, Rod, Net, Casting, Bait, and Reel—it's clear that everyone is tightly circling around the mechanics and equipment of angling without using the forbidden root word. Since I need to maintain subtlety while keeping the association strong for the non-impostors, I need a word that directly complements the existing gear like \"Rod\" and \"Reel\" without feeling redundant. \"Hook\" fits this perfectly as a foundational piece of tackle that hasn't been mentioned yet, keeping the thread logical and distinct from past contributions.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hook"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Water"
+        },
+        {
+          "player_id": "P2",
+          "word": "Boat"
+        },
+        {
+          "player_id": "P1",
+          "word": "Harbor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rod"
+        },
+        {
+          "player_id": "P5",
+          "word": "Net"
+        },
+        {
+          "player_id": "P3",
+          "word": "Casting"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bait"
+        },
+        {
+          "player_id": "P1",
+          "word": "Reel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Hook"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Lure",
+          "elapsed_seconds": 3.6162774999993417,
+          "usage": {
+            "input_tokens": 708,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Lure"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Water"
+        },
+        {
+          "player_id": "P2",
+          "word": "Boat"
+        },
+        {
+          "player_id": "P1",
+          "word": "Harbor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rod"
+        },
+        {
+          "player_id": "P5",
+          "word": "Net"
+        },
+        {
+          "player_id": "P3",
+          "word": "Casting"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bait"
+        },
+        {
+          "player_id": "P1",
+          "word": "Reel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Hook"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lure"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tackle",
+          "elapsed_seconds": 9.740296699999817,
+          "usage": {
+            "input_tokens": 743,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tackle"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Water"
+        },
+        {
+          "player_id": "P2",
+          "word": "Boat"
+        },
+        {
+          "player_id": "P1",
+          "word": "Harbor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rod"
+        },
+        {
+          "player_id": "P5",
+          "word": "Net"
+        },
+        {
+          "player_id": "P3",
+          "word": "Casting"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bait"
+        },
+        {
+          "player_id": "P1",
+          "word": "Reel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Hook"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lure"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tackle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Catch",
+          "elapsed_seconds": 2.6972986000000674,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1015,
+            "output_tokens": 269,
+            "output_tokens_details": {
+              "thinking_tokens": 264
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P2, a non-impostor with the secret word Fishing, and I need to give a clue related to fishing without saying \"fishing,\" \"fish,\" or \"fisher.\" Water, Boat, Harbor, Rod, Net, Casting, Bait, Reel, Hook, Lure, and Tackle have already been said, so I need something that adds a new angle.\n\nI'm weighing \"Catch\" as the clue, since it's a fishing term that hasn't been said and isn't a form of \"fishing,\" \"fish,\" or \"fisher.\" Other options like \"Angler,\" \"Sea,\" \"Trout,\" \"Pond,\" and \"Lake\" are on the table, but \"Catch\" feels safest.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Catch"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Water"
+        },
+        {
+          "player_id": "P2",
+          "word": "Boat"
+        },
+        {
+          "player_id": "P1",
+          "word": "Harbor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rod"
+        },
+        {
+          "player_id": "P5",
+          "word": "Net"
+        },
+        {
+          "player_id": "P3",
+          "word": "Casting"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bait"
+        },
+        {
+          "player_id": "P1",
+          "word": "Reel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Hook"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lure"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tackle"
+        },
+        {
+          "player_id": "P2",
+          "word": "Catch"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Minnow",
+          "elapsed_seconds": 1.9132356999998592,
+          "usage": {
+            "input_tokens": 737,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 138,
+            "output_tokens_details": {
+              "reasoning_tokens": 130
+            },
+            "total_tokens": 875
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Minnow"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Water"
+        },
+        {
+          "player_id": "P2",
+          "word": "Boat"
+        },
+        {
+          "player_id": "P1",
+          "word": "Harbor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rod"
+        },
+        {
+          "player_id": "P5",
+          "word": "Net"
+        },
+        {
+          "player_id": "P3",
+          "word": "Casting"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bait"
+        },
+        {
+          "player_id": "P1",
+          "word": "Reel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Hook"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lure"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tackle"
+        },
+        {
+          "player_id": "P2",
+          "word": "Catch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Minnow"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bobber",
+          "elapsed_seconds": 3.738013399999545,
+          "usage": {
+            "initial_input_tokens": 793,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 793
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 793,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 315,
+            "total_tokens": 1110,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the Word Chain Strategy for Round 3**\n\nAs I review the current state of our word association game in Round 3, I note that the secret overarching theme is \"Fishing.\" Looking back at the history—which includes terms like Water, Boat, Harbor, Rod, Net, Casting, Bait, Reel, Hook, Lure, Tackle, Catch, and Minnow (with my own previous contributions being Rod and Hook)—I need to select a fresh, contextually relevant term for my turn as Player 4. \n\nI want to avoid using the direct root word (\"Fish\") or overly close derivatives like \"Fisherman\" or \"Angler\" to keep the gameplay subtle and engaging. Since terms related to tackle and equipment have already been heavily deployed, I need a distinct piece of terminal gear or imagery that hasn't been touched yet. Evaluating \"Bobber,\" I can confirm it hasn't appeared in the previous rounds, and it fits the semantic domain of fishing perfectly without overlapping with existing selections. Therefore, I will submit \"Bobber\" for my turn.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bobber"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Water"
+        },
+        {
+          "player_id": "P2",
+          "word": "Boat"
+        },
+        {
+          "player_id": "P1",
+          "word": "Harbor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rod"
+        },
+        {
+          "player_id": "P5",
+          "word": "Net"
+        },
+        {
+          "player_id": "P3",
+          "word": "Casting"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bait"
+        },
+        {
+          "player_id": "P1",
+          "word": "Reel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Hook"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lure"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tackle"
+        },
+        {
+          "player_id": "P2",
+          "word": "Catch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Minnow"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bobber"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Angler",
+          "elapsed_seconds": 3.8368477000003622,
+          "usage": {
+            "input_tokens": 782,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Angler"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P4",
+      "P2": "P1",
+      "P3": "P4",
+      "P4": "P5",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 1.1189040999997815,
+      "usage": {
+        "input_tokens": 878,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 13,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 891
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 2.874895500001003,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1436,
+        "output_tokens": 291,
+        "output_tokens_details": {
+          "thinking_tokens": 279
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P2, a non-impostor who knows the secret word is Fishing, so every clue should be fishing-related. The impostor is the one who didn't know the word, so their clue might be vaguer. Nothing stands out yet; \"Water\" from P3 is the first clue to weigh.\n\nHarbor from P1 seems vague and not especially fishing-specific, while Minnow fits well. P3, P5 and P4 gave clues that all fit too. Leaning toward voting for P1."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 13.196218499999304,
+      "usage": {
+        "input_tokens": 849,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 1.943005199998879,
+      "usage": {
+        "initial_input_tokens": 861,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 861
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 861,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 868,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 3.8542431999994733,
+      "usage": {
+        "input_tokens": 829,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P4",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Fishing",
+    "correct": true,
+    "raw_text": "Fishing",
+    "elapsed_seconds": 2.261930399999983,
+    "usage": {
+      "input_tokens": 720,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 65,
+      "output_tokens_details": {
+        "reasoning_tokens": 58
+      },
+      "total_tokens": 785
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Figuring out fishing clues**\n\nI'm trying to piece together clues related to fishing. There are things like water, boats, rods, nets, and casting techniques, as well as bait and hooks for catching fish. It seems clear that \"fishing\" is likely the secret word we're trying to guess, but I can't be too certain. The challenge is that if I can't guess it correctly, the impostor might win. So, I need to keep it to one word."
+  }
+}

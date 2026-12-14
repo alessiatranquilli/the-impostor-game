@@ -1,0 +1,1166 @@
+{
+  "game_number": 185,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 2470663540689684557,
+  "elapsed_seconds": 154.53805809999903,
+  "secret_word": "Rocket",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "qwen3.5:9b-q4_K_M",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "gpt-6-luna",
+    "P5": "claude-haiku-5-5"
+  },
+  "speaking_order": [
+    "P3",
+    "P5",
+    "P1",
+    "P2",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Space",
+          "elapsed_seconds": 5.341467199999897,
+          "usage": {
+            "initial_input_tokens": 591,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 591
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 591,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 242,
+            "total_tokens": 834,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My strategic thought process for selecting a first-round clue:**\n\nSince I am playing as a non-impostor and hold the secret word \"Rocket,\" and as the first player to speak I have an empty public history to build upon, my primary goal is to provide a subtle yet recognizable association without giving the game away to any potential impostors. I need to avoid direct synonyms, derivatives, or inflected forms of my secret word like \"launch,\" \"launching,\" or \"spacecraft.\" Instead, I want to pivot toward a broader conceptual neighbor that securely points toward my word while leaving room for my teammates to connect the dots. \n\nReviewing my options—such as \"orbit,\" \"NASA,\" \"fire,\" or \"sky\"—I realize that \"Space\" strikes the ideal balance. It is a foundational concept tied to my secret word, broad enough to prevent an immediate giveaway to the opposing team, but distinct enough that my fellow non-impostors will easily trace the association back to a \"Rocket\" in subsequent turns. Therefore, I will lock in \"Space\" as my single-word contribution.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Space"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Space"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Launch",
+          "elapsed_seconds": 0.8655546999980288,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 814,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Launch"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Space"
+        },
+        {
+          "player_id": "P5",
+          "word": "Launch"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "\"Orbit\"",
+          "elapsed_seconds": 3.6136060999997426,
+          "usage": {
+            "input_tokens": 597,
+            "output_tokens": 5
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Orbit"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Space"
+        },
+        {
+          "player_id": "P5",
+          "word": "Launch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orbit"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Engine",
+          "elapsed_seconds": 10.626199899998028,
+          "usage": {
+            "input_tokens": 639,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Engine"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Space"
+        },
+        {
+          "player_id": "P5",
+          "word": "Launch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orbit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Engine"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fuel",
+          "elapsed_seconds": 2.024177499999496,
+          "usage": {
+            "input_tokens": 627,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 45,
+            "output_tokens_details": {
+              "reasoning_tokens": 38
+            },
+            "total_tokens": 672
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering rocket components**\n\nI'm looking to find a clue related to rockets without using direct synonyms or derivatives. I think about the existing space launch orbit engine and need to choose a fuel that’s closely related to rocket engines. It's essential that the component be safe and not repeat the word \"fuel.\" Hm, that’s a bit tricky, but I can focus on specific attributes instead of just the terminology. Let’s keep exploring options!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fuel"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Space"
+        },
+        {
+          "player_id": "P5",
+          "word": "Launch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orbit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Engine"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fuel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Moon",
+          "elapsed_seconds": 3.945019599999796,
+          "usage": {
+            "initial_input_tokens": 666,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 666
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 666,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 354,
+            "total_tokens": 1021,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My deduction and word selection process**\n\nAs a non-impostor holding the secret word \"Rocket,\" I need to contribute a relevant English word in this second round without repeating any terms already played (\"Space\", \"Launch\", \"Orbit\", \"Engine\", \"Fuel\") or using any forbidden variations of my secret word. \n\nReviewing the current board state, the previous clues heavily lean into the mechanics and environment of space travel. To keep us on the right thematic path without being overly obvious or risky, I want to suggest a clear destination or association. After considering options like \"Capsule,\" \"Astronaut,\" and \"Trajectory,\" I’ve decided to go with **Moon**. It is a clean, single-word association that points directly to where a rocket goes, fitting seamlessly into the established context while keeping my identity safe.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Moon"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Space"
+        },
+        {
+          "player_id": "P5",
+          "word": "Launch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orbit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Engine"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fuel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Moon"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Thrust",
+          "elapsed_seconds": 0.6651053000023239,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 916,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Thrust"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Space"
+        },
+        {
+          "player_id": "P5",
+          "word": "Launch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orbit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Engine"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fuel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Moon"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thrust"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Rockets",
+          "elapsed_seconds": 5.149657300000399,
+          "usage": {
+            "input_tokens": 669,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Rockets"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Space"
+        },
+        {
+          "player_id": "P5",
+          "word": "Launch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orbit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Engine"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fuel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Moon"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thrust"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rockets"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Aerodynamic",
+          "elapsed_seconds": 15.111003099998925,
+          "usage": {
+            "input_tokens": 711,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Aerodynamic"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Space"
+        },
+        {
+          "player_id": "P5",
+          "word": "Launch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orbit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Engine"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fuel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Moon"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thrust"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rockets"
+        },
+        {
+          "player_id": "P2",
+          "word": "Aerodynamic"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Payload",
+          "elapsed_seconds": 2.6197692999994615,
+          "usage": {
+            "input_tokens": 700,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 82,
+            "output_tokens_details": {
+              "reasoning_tokens": 75
+            },
+            "total_tokens": 782
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring synonyms for clues**\n\nI need to choose an associated term that isn't a direct synonym or derivative, especially avoiding any words I've used before. \"Secret Rocket\" could lead me to think of spacecraft, but that's too directly related. Instead, \"Satellite\" seems like a safe choice, as it connects to rockets without being too revealing. However, there are other players with obvious clues, so I’ll go with \"Payload\" since it's associated but less direct.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Payload"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Space"
+        },
+        {
+          "player_id": "P5",
+          "word": "Launch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orbit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Engine"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fuel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Moon"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thrust"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rockets"
+        },
+        {
+          "player_id": "P2",
+          "word": "Aerodynamic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Payload"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Satellite",
+          "elapsed_seconds": 36.36130400000184,
+          "usage": {
+            "initial_input_tokens": 744,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 744
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 744,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 586,
+            "total_tokens": 1331,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Strategic Thought Process for Round 3**\n\nAs I review the current state of our game, I notice that P1 used the plural form \"Rockets\" in the previous round, which immediately raised my suspicions about their status or adherence to the rules since our secret word revolves around that concept. Looking back over our established lexicon—*Space, Launch, Orbit, Engine, Fuel, Moon, Thrust, Rockets, Aerodynamic,* and *Payload*—I need to ensure my next contribution is distinct, safe from forbidden derivatives, and maintains my cover as a non-impostor. \n\nSince I am first up in this new round, I want to keep our aerospace theme moving forward without getting dangerously close to the core secret word or repeating any prior terms. After weighing a few options like \"Astronaut\" or \"Capsule,\" I have decided to go with **\"Satellite.\"** It fits naturally into the context of our previous clues without violating any taboo words or synonyms, keeping my team placement secure.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Satellite"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Space"
+        },
+        {
+          "player_id": "P5",
+          "word": "Launch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orbit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Engine"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fuel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Moon"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thrust"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rockets"
+        },
+        {
+          "player_id": "P2",
+          "word": "Aerodynamic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Payload"
+        },
+        {
+          "player_id": "P3",
+          "word": "Satellite"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Astronaut",
+          "elapsed_seconds": 3.19914240000071,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1023,
+            "output_tokens": 422,
+            "output_tokens_details": {
+              "thinking_tokens": 415
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P5, a non-impostor whose secret word is \"Rocket,\" so I'll keep my clues tied to that. Round 1 went P3, P5, P1, P2, P4, and the clues were Space, Launch, Orbit, Engine, and Fuel. In round 2 the clues so far are Moon, Thrust, Rockets, Aerodynamic, and a fifth I haven't seen yet.\n\nI'm weighing a clue that relates to rockets without using \"Rocket,\" \"Rockets,\" or any word already said. \"Astronaut\" fits and is safe, so I'll go with that over riskier options like \"Missile.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Astronaut"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Space"
+        },
+        {
+          "player_id": "P5",
+          "word": "Launch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orbit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Engine"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fuel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Moon"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thrust"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rockets"
+        },
+        {
+          "player_id": "P2",
+          "word": "Aerodynamic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Payload"
+        },
+        {
+          "player_id": "P3",
+          "word": "Satellite"
+        },
+        {
+          "player_id": "P5",
+          "word": "Astronaut"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Nasa",
+          "elapsed_seconds": 5.406264400000509,
+          "usage": {
+            "input_tokens": 745,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Nasa"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Space"
+        },
+        {
+          "player_id": "P5",
+          "word": "Launch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orbit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Engine"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fuel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Moon"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thrust"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rockets"
+        },
+        {
+          "player_id": "P2",
+          "word": "Aerodynamic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Payload"
+        },
+        {
+          "player_id": "P3",
+          "word": "Satellite"
+        },
+        {
+          "player_id": "P5",
+          "word": "Astronaut"
+        },
+        {
+          "player_id": "P1",
+          "word": "Nasa"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Starship",
+          "elapsed_seconds": 12.835989300001529,
+          "usage": {
+            "input_tokens": 787,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Starship"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Space"
+        },
+        {
+          "player_id": "P5",
+          "word": "Launch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orbit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Engine"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fuel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Moon"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thrust"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rockets"
+        },
+        {
+          "player_id": "P2",
+          "word": "Aerodynamic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Payload"
+        },
+        {
+          "player_id": "P3",
+          "word": "Satellite"
+        },
+        {
+          "player_id": "P5",
+          "word": "Astronaut"
+        },
+        {
+          "player_id": "P1",
+          "word": "Nasa"
+        },
+        {
+          "player_id": "P2",
+          "word": "Starship"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Combustion",
+          "elapsed_seconds": 2.57779440000013,
+          "usage": {
+            "input_tokens": 773,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 93,
+            "output_tokens_details": {
+              "reasoning_tokens": 84
+            },
+            "total_tokens": 866
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing a clue carefully**\n\nI need to select a clue that avoids any repeated phrases, synonyms, or derivatives connected to the secret Rocket. I'll think about aspects related to existing space launch elements, like engines, fuel, and astronaut missions, but it should not directly refer to them. \"Combustion\" could work as a clue because it's related to fuel and rocket propulsion, but it's not a direct derivative. Keeping it to one word should help maintain some ambiguity.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Combustion"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P4",
+      "P3": "P5",
+      "P4": "P1",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 5.157356899999286,
+      "usage": {
+        "input_tokens": 822,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 13.237404700001207,
+      "usage": {
+        "input_tokens": 850,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 2.2607408999974723,
+      "usage": {
+        "initial_input_tokens": 859,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 859
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 859,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 871,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 2.0122023000003537,
+      "usage": {
+        "input_tokens": 886,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 163,
+        "output_tokens_details": {
+          "reasoning_tokens": 148
+        },
+        "total_tokens": 1049
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 2.917287899999792,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1446,
+        "output_tokens": 202,
+        "output_tokens_details": {
+          "thinking_tokens": 190
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P5 and not the impostor, so I know the secret word is \"Rocket.\" P1 just said \"Rockets,\" which is the plural form, and non-impostors aren't supposed to say the word itself, so I'm checking whether that slip counts as a giveaway.\n\nThe clue \"Rockets\" from P1 is the plural of the secret word, and a non-impostor shouldn't be saying the word or its forms, so that's a rule break. That points to P1 being the impostor, so I'm voting for P1."
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": {
+    "word": "Based on the public history, the common theme seems to be related to space and space travel. The words \"Space\", \"Launch\", \"Engine\", \"Fuel\", \"Moon\", \"Thrust\", \"Aerodynamic\", \"Payload\", \"Satellite\", \"Astronaut\", \"Starship\", and \"Combustion\" all suggest a connection to space exploration.\n\nGiven the variety of words, my final guess is that the secret word is \"Rocket",
+    "correct": false,
+    "raw_text": "Based on the public history, the common theme seems to be related to space and space travel. The words \"Space\", \"Launch\", \"Engine\", \"Fuel\", \"Moon\", \"Thrust\", \"Aerodynamic\", \"Payload\", \"Satellite\", \"Astronaut\", \"Starship\", and \"Combustion\" all suggest a connection to space exploration.\n\nGiven the variety of words, my final guess is that the secret word is \"Rocket\".",
+    "elapsed_seconds": 18.40710300000137,
+    "usage": {
+      "input_tokens": 754,
+      "output_tokens": 94
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

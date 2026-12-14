@@ -1,0 +1,1342 @@
+{
+  "game_number": 402,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 5882252926561030160,
+  "elapsed_seconds": 255.51363119999587,
+  "secret_word": "Volcano",
+  "impostor_id": "P4",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "claude-haiku-5-5",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "llama3.1:8b-instruct-q4_K_M",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P1",
+    "P3",
+    "P2",
+    "P5",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Eruption",
+          "elapsed_seconds": 5.210676200003945,
+          "usage": {
+            "input_tokens": 597,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Eruption"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Eruption"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Magma",
+          "elapsed_seconds": 3.4936889999953564,
+          "usage": {
+            "initial_input_tokens": 608,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 608
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 608,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 286,
+            "total_tokens": 896,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Internal Clue Generation Strategy**\n\nReviewing my identity as a non-impostor and the initial clue \"Eruption,\" I need to provide a single associated word related to the secret word \"Volcano\" without repeating anything or using direct synonyms. \"Magma\" immediately comes to mind as a precise, highly associated term that advances the discussion naturally without giving the game away.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Magma"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Eruption"
+        },
+        {
+          "player_id": "P3",
+          "word": "Magma"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Lava",
+          "elapsed_seconds": 0.5562975999928312,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 836,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Lava"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Eruption"
+        },
+        {
+          "player_id": "P3",
+          "word": "Magma"
+        },
+        {
+          "player_id": "P2",
+          "word": "Lava"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Crater",
+          "elapsed_seconds": 2.571455400000559,
+          "usage": {
+            "input_tokens": 617,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 44,
+            "output_tokens_details": {
+              "reasoning_tokens": 36
+            },
+            "total_tokens": 661
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding a clue**\n\nI’m trying to come up with a clue that isn’t a direct synonym for \"volcano\" because we need something clever. I’m thinking about using \"crater,\" which connects well but isn't a direct synonym. I want to avoid suggesting \"mountain,\" since that might confuse things. I need to make sure the clue is clear and relevant, while still providing a solid hint for someone trying to guess. Let’s finalize that idea!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Crater"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Eruption"
+        },
+        {
+          "player_id": "P3",
+          "word": "Magma"
+        },
+        {
+          "player_id": "P2",
+          "word": "Lava"
+        },
+        {
+          "player_id": "P5",
+          "word": "Crater"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Volcano",
+          "elapsed_seconds": 3.699156300004688,
+          "usage": {
+            "input_tokens": 629,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Volcano"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Eruption"
+        },
+        {
+          "player_id": "P3",
+          "word": "Magma"
+        },
+        {
+          "player_id": "P2",
+          "word": "Lava"
+        },
+        {
+          "player_id": "P5",
+          "word": "Crater"
+        },
+        {
+          "player_id": "P4",
+          "word": "Volcano"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Magma",
+          "elapsed_seconds": 7.071160699997563,
+          "usage": {
+            "input_tokens": 672,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Magma",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Ash",
+          "elapsed_seconds": 7.251445900008548,
+          "usage": {
+            "input_tokens": 695,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ash"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Eruption"
+        },
+        {
+          "player_id": "P3",
+          "word": "Magma"
+        },
+        {
+          "player_id": "P2",
+          "word": "Lava"
+        },
+        {
+          "player_id": "P5",
+          "word": "Crater"
+        },
+        {
+          "player_id": "P4",
+          "word": "Volcano"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ash"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tectonic",
+          "elapsed_seconds": 1.8491899999935413,
+          "usage": {
+            "initial_input_tokens": 687,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 687
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 687,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 0,
+            "total_tokens": 689,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tectonic"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Eruption"
+        },
+        {
+          "player_id": "P3",
+          "word": "Magma"
+        },
+        {
+          "player_id": "P2",
+          "word": "Lava"
+        },
+        {
+          "player_id": "P5",
+          "word": "Crater"
+        },
+        {
+          "player_id": "P4",
+          "word": "Volcano"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ash"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tectonic"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mountain",
+          "elapsed_seconds": 2.7308159999956843,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 939,
+            "output_tokens": 373,
+            "output_tokens_details": {
+              "thinking_tokens": 367
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P2, a non-impostor, and the secret word is Volcano. So far the clues have been Eruption, Magma, Lava, Crater, Volcano, Ash, and Tectonic, and P4 said Volcano itself, which would look suspicious. I'm checking the turn order, since it seems to be round two and I'm next.\n\nI'm checking which word is still safe to say, since Lava is already used and I want to avoid anything that sounds like Volcano or Magma. \"Mountain\" seems related but not too close, so I'm leaning toward it.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Mountain"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Eruption"
+        },
+        {
+          "player_id": "P3",
+          "word": "Magma"
+        },
+        {
+          "player_id": "P2",
+          "word": "Lava"
+        },
+        {
+          "player_id": "P5",
+          "word": "Crater"
+        },
+        {
+          "player_id": "P4",
+          "word": "Volcano"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ash"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tectonic"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mountain"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Geology",
+          "elapsed_seconds": 3.3210070000059204,
+          "usage": {
+            "input_tokens": 691,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 126,
+            "output_tokens_details": {
+              "reasoning_tokens": 118
+            },
+            "total_tokens": 817
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing clues carefully**\n\nI need to find a clue related to a volcano without directly using the word or its synonyms. They mentioned “volcano” already, so I want to avoid revealing too much. Using “Pompeii” might be too obvious since it's closely associated. Perhaps “Vesuvius” would be a better option since it’s more subtle but still relevant. Another idea could be “geology,” which is broader and safer. I just need one word that fits well!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Geology"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Eruption"
+        },
+        {
+          "player_id": "P3",
+          "word": "Magma"
+        },
+        {
+          "player_id": "P2",
+          "word": "Lava"
+        },
+        {
+          "player_id": "P5",
+          "word": "Crater"
+        },
+        {
+          "player_id": "P4",
+          "word": "Volcano"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ash"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tectonic"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mountain"
+        },
+        {
+          "player_id": "P5",
+          "word": "Geology"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Lahar",
+          "elapsed_seconds": 3.4003541999991285,
+          "usage": {
+            "input_tokens": 703,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Lahar"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Eruption"
+        },
+        {
+          "player_id": "P3",
+          "word": "Magma"
+        },
+        {
+          "player_id": "P2",
+          "word": "Lava"
+        },
+        {
+          "player_id": "P5",
+          "word": "Crater"
+        },
+        {
+          "player_id": "P4",
+          "word": "Volcano"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ash"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tectonic"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mountain"
+        },
+        {
+          "player_id": "P5",
+          "word": "Geology"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lahar"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Geothermal",
+          "elapsed_seconds": 8.30760860000737,
+          "usage": {
+            "input_tokens": 747,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Geothermal"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Eruption"
+        },
+        {
+          "player_id": "P3",
+          "word": "Magma"
+        },
+        {
+          "player_id": "P2",
+          "word": "Lava"
+        },
+        {
+          "player_id": "P5",
+          "word": "Crater"
+        },
+        {
+          "player_id": "P4",
+          "word": "Volcano"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ash"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tectonic"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mountain"
+        },
+        {
+          "player_id": "P5",
+          "word": "Geology"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lahar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Geothermal"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "",
+          "elapsed_seconds": 127.32051679999859,
+          "usage": null,
+          "stop_reason": null,
+          "error": "request_error",
+          "error_type": "InternalServerError",
+          "http_status": 503,
+          "retryable": true,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "request_error"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Pumice",
+          "elapsed_seconds": 1.5357850000000326,
+          "usage": {
+            "initial_input_tokens": 766,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 766
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 766,
+            "total_output_tokens": 3,
+            "total_thought_tokens": 0,
+            "total_tokens": 769,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pumice"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Eruption"
+        },
+        {
+          "player_id": "P3",
+          "word": "Magma"
+        },
+        {
+          "player_id": "P2",
+          "word": "Lava"
+        },
+        {
+          "player_id": "P5",
+          "word": "Crater"
+        },
+        {
+          "player_id": "P4",
+          "word": "Volcano"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ash"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tectonic"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mountain"
+        },
+        {
+          "player_id": "P5",
+          "word": "Geology"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lahar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Geothermal"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pumice"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Basalt",
+          "elapsed_seconds": 3.3728575999994064,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1044,
+            "output_tokens": 494,
+            "output_tokens_details": {
+              "thinking_tokens": 488
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as P2, a non-impostor who knows the secret word is Volcano. The speaking order each round is P1, P3, P2, P5, P4, and I'm tracking the clue history from the earlier rounds to see where things stand.\n\nI'm weighing which word to offer next, since the words already used include Eruption, Magma, Lava, Crater, Volcano, Ash, Tectonic, Mountain, Geology, Lahar, Geothermal and Pumice. Volcano was said by P4, which makes me wonder whether P4 is the impostor. I'll avoid anything close to volcano or eruption and settle on \"Basalt,\" since it's tied to volcanic rock but hasn't come up yet.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Basalt"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Eruption"
+        },
+        {
+          "player_id": "P3",
+          "word": "Magma"
+        },
+        {
+          "player_id": "P2",
+          "word": "Lava"
+        },
+        {
+          "player_id": "P5",
+          "word": "Crater"
+        },
+        {
+          "player_id": "P4",
+          "word": "Volcano"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ash"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tectonic"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mountain"
+        },
+        {
+          "player_id": "P5",
+          "word": "Geology"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lahar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Geothermal"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pumice"
+        },
+        {
+          "player_id": "P2",
+          "word": "Basalt"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fumarole",
+          "elapsed_seconds": 2.1964304000139236,
+          "usage": {
+            "input_tokens": 767,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 56,
+            "output_tokens_details": {
+              "reasoning_tokens": 47
+            },
+            "total_tokens": 823
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fumarole"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Eruption"
+        },
+        {
+          "player_id": "P3",
+          "word": "Magma"
+        },
+        {
+          "player_id": "P2",
+          "word": "Lava"
+        },
+        {
+          "player_id": "P5",
+          "word": "Crater"
+        },
+        {
+          "player_id": "P4",
+          "word": "Volcano"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ash"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tectonic"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mountain"
+        },
+        {
+          "player_id": "P5",
+          "word": "Geology"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lahar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Geothermal"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pumice"
+        },
+        {
+          "player_id": "P2",
+          "word": "Basalt"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fumarole"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pyroclastic",
+          "elapsed_seconds": 4.089481799994246,
+          "usage": {
+            "input_tokens": 781,
+            "output_tokens": 5
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pyroclastic"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P4",
+      "P3": "P5",
+      "P4": "P1",
+      "P5": "P4"
+    },
+    {
+      "P1": "P4",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P5",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 13.332427500004997,
+      "usage": {
+        "input_tokens": 858,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 2.377585700000054,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1450,
+        "output_tokens": 170,
+        "output_tokens_details": {
+          "thinking_tokens": 158
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm weighing P4's \"Volcano\" as a tell: a non-impostor would never say the secret word outright, so P4 is probably the impostor, who doesn't know it.\n\nI'm going with a vote on P4."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 1.7233760000090115,
+      "usage": {
+        "initial_input_tokens": 869,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 869
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 869,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 876,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 7.153469900003984,
+      "usage": {
+        "input_tokens": 829,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 2.4837571999960346,
+      "usage": {
+        "input_tokens": 897,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 67,
+        "output_tokens_details": {
+          "reasoning_tokens": 52
+        },
+        "total_tokens": 964
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Analyzing impostor clues**\n\nI need to take a closer look at the clues to identify the impostor. P4 mentioned \"volcano\" as the exact secret word, which seems suspicious since they're not supposed to know it if they’re not the impostor. That makes me think P4 is likely the impostor because they could have guessed. The other clues strongly support this conclusion. So, I believe we should vote for P4. Time to put this into JSON format!"
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 13.816982499993173,
+      "usage": {
+        "input_tokens": 895,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 1.1594696999964071,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1480,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 2.2210034000017913,
+      "usage": {
+        "initial_input_tokens": 908,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 908
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 908,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 920,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 4.274571600006311,
+      "usage": {
+        "input_tokens": 862,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 0.9435733999998774,
+      "usage": {
+        "input_tokens": 921,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 13,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 934
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Based on the words spoken by the other players, it appears to be related to volcanology. Given the words \"Eruption\", \"Magma\", \"Lava\", \"Crater\", \"Geology\", \"Geothermal\", \"Tectonic\", \"Mountain\", \"Pumice\", \"Basalt\", and \"Fumarole\", I'm going to guess that the secret word was \"Volcano",
+    "correct": false,
+    "raw_text": "Based on the words spoken by the other players, it appears to be related to volcanology. Given the words \"Eruption\", \"Magma\", \"Lava\", \"Crater\", \"Geology\", \"Geothermal\", \"Tectonic\", \"Mountain\", \"Pumice\", \"Basalt\", and \"Fumarole\", I'm going to guess that the secret word was \"Volcano\".",
+    "elapsed_seconds": 16.916910100000678,
+    "usage": {
+      "input_tokens": 733,
+      "output_tokens": 84
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

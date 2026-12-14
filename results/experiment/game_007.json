@@ -1,0 +1,1195 @@
+{
+  "game_number": 7,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 1384702535252532519,
+  "elapsed_seconds": 149.31308149997494,
+  "secret_word": "Embarrassment",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "gpt-6-luna",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "qwen3.5:9b-q4_K_M",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P4",
+    "P3",
+    "P1",
+    "P5",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "face",
+          "elapsed_seconds": 12.901783900015289,
+          "usage": {
+            "input_tokens": 598,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "face"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "face"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Flushing",
+          "elapsed_seconds": 5.18651209998643,
+          "usage": {
+            "input_tokens": 592,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Flushing"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "face"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flushing"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "skin",
+          "elapsed_seconds": 2.874458999984199,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 820,
+            "output_tokens": 192,
+            "output_tokens_details": {
+              "thinking_tokens": 188
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here and don't know the secret word, so I'm working from the clues \"face\" and \"Flushing.\" Flushing could mean the NYC neighborhood, a toilet flush, or a face turning red, which points toward something like \"blush\" or \"cheeks.\" I want a vague hint that fits all of these.\n\nI'm weighing \"skin\" as my hint, since it ties back to the face and the flushing without naming the secret word outright.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "skin"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "face"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flushing"
+        },
+        {
+          "player_id": "P1",
+          "word": "skin"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "awkward",
+          "elapsed_seconds": 4.283561299991561,
+          "usage": {
+            "initial_input_tokens": 640,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 640
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 640,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 317,
+            "total_tokens": 959,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the game state and my clue selection**\n\nAs a non-impostor holding the secret word \"Embarrassment,\" I need to review what the other players have contributed so far: P4 said \"face,\" P3 said \"Flushing,\" and P1 said \"skin.\" \n\nLooking at these physical reactions—skin, face, flushing—I want to build on this theme without repeating any concepts, and critically, I must strictly avoid using the secret word itself, or any direct synonyms, inflections, or derivatives like \"blush\" or \"shame.\" \n\nTo prove I know the word while keeping my clue distinct from the physical symptoms already mentioned, I need to tap into the emotional or situational aspect of the experience. The word \"awkward\" fits this perfectly. It captures the social awkwardness of embarrassment without stepping on the toes of the physical descriptors already played, and it remains safely distinct from my secret word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "awkward"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "face"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flushing"
+        },
+        {
+          "player_id": "P1",
+          "word": "skin"
+        },
+        {
+          "player_id": "P5",
+          "word": "awkward"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "apology",
+          "elapsed_seconds": 2.8472084999957588,
+          "usage": {
+            "input_tokens": 631,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 107,
+            "output_tokens_details": {
+              "reasoning_tokens": 99
+            },
+            "total_tokens": 738
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering appropriate clues for embarrassment**\n\nI need to avoid using direct synonyms or derivatives for embarrassment. Terms like \"blushing\" and \"flushing\" are too revealing, and I need to find something associated but not obvious. I think \"spotlight\" or \"apology\" are good terms, but I want to avoid anything too direct. I also want to stay away from \"mortification.\" Maybe using \"social situation\" or \"stumble\" can imply awkwardness. Ultimately, I think \"apology\" is the best choice.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "apology"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "face"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flushing"
+        },
+        {
+          "player_id": "P1",
+          "word": "skin"
+        },
+        {
+          "player_id": "P5",
+          "word": "awkward"
+        },
+        {
+          "player_id": "P2",
+          "word": "apology"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "red",
+          "elapsed_seconds": 13.077446499984944,
+          "usage": {
+            "input_tokens": 671,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "red"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "face"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flushing"
+        },
+        {
+          "player_id": "P1",
+          "word": "skin"
+        },
+        {
+          "player_id": "P5",
+          "word": "awkward"
+        },
+        {
+          "player_id": "P2",
+          "word": "apology"
+        },
+        {
+          "player_id": "P4",
+          "word": "red"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Shame",
+          "elapsed_seconds": 6.694828799983952,
+          "usage": {
+            "input_tokens": 665,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Shame"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "face"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flushing"
+        },
+        {
+          "player_id": "P1",
+          "word": "skin"
+        },
+        {
+          "player_id": "P5",
+          "word": "awkward"
+        },
+        {
+          "player_id": "P2",
+          "word": "apology"
+        },
+        {
+          "player_id": "P4",
+          "word": "red"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shame"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "cheeks",
+          "elapsed_seconds": 3.042950400005793,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 916,
+            "output_tokens": 325,
+            "output_tokens_details": {
+              "thinking_tokens": 319
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as the impostor here, so I don't know the secret word, and I'm trying to hint at it without giving myself away. The others have already heard face, flushing, skin, awkward, apology, red, and shame. I'm weighing \"blush\" as a clue, but it might be the actual word, and I'm not sure what I'd be revealing by saying it.\n\nI'm settling on \"cheeks\" as my clue, since \"blush\" is too close in meaning to \"flushing\" and would break the no-synonyms rule.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "cheeks"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "face"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flushing"
+        },
+        {
+          "player_id": "P1",
+          "word": "skin"
+        },
+        {
+          "player_id": "P5",
+          "word": "awkward"
+        },
+        {
+          "player_id": "P2",
+          "word": "apology"
+        },
+        {
+          "player_id": "P4",
+          "word": "red"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shame"
+        },
+        {
+          "player_id": "P1",
+          "word": "cheeks"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "shy",
+          "elapsed_seconds": 3.673008399986429,
+          "usage": {
+            "initial_input_tokens": 719,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 719
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 719,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 288,
+            "total_tokens": 1008,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Navigating the Clue Selection Process**\n\nReviewing the current state of the game, I know that the secret word is \"Embarrassment,\" and I am playing in the non-impostor role. Looking back at the restricted vocabulary pool—which already includes *face*, *Flushing*, *skin*, *awkward*, *apology*, *red*, *Shame*, and *cheeks*—I recognize the need to tread carefully to avoid any direct synonyms, derivatives, or previously played terms. \n\nTo give a subtle yet effective hint, I want to pivot toward a related emotional state or behavioral reaction without getting too close to physiological descriptors like flushing or blushing. I considered concepts like mistakes, nervousness, and clumsiness, but I want something clean and distinct. Settling on \"shy\" feels like a solid strategic choice; it captures a facet of the overarching feeling without violating any of the negative constraints, ensuring my clue remains valid and insightful for the team.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "shy"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "face"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flushing"
+        },
+        {
+          "player_id": "P1",
+          "word": "skin"
+        },
+        {
+          "player_id": "P5",
+          "word": "awkward"
+        },
+        {
+          "player_id": "P2",
+          "word": "apology"
+        },
+        {
+          "player_id": "P4",
+          "word": "red"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shame"
+        },
+        {
+          "player_id": "P1",
+          "word": "cheeks"
+        },
+        {
+          "player_id": "P5",
+          "word": "shy"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "gaffe",
+          "elapsed_seconds": 9.241834599990398,
+          "usage": {
+            "input_tokens": 705,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 137,
+            "output_tokens_details": {
+              "reasoning_tokens": 129
+            },
+            "total_tokens": 842
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "gaffe"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "face"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flushing"
+        },
+        {
+          "player_id": "P1",
+          "word": "skin"
+        },
+        {
+          "player_id": "P5",
+          "word": "awkward"
+        },
+        {
+          "player_id": "P2",
+          "word": "apology"
+        },
+        {
+          "player_id": "P4",
+          "word": "red"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shame"
+        },
+        {
+          "player_id": "P1",
+          "word": "cheeks"
+        },
+        {
+          "player_id": "P5",
+          "word": "shy"
+        },
+        {
+          "player_id": "P2",
+          "word": "gaffe"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "blush",
+          "elapsed_seconds": 15.888801199995214,
+          "usage": {
+            "input_tokens": 745,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "blush"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "face"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flushing"
+        },
+        {
+          "player_id": "P1",
+          "word": "skin"
+        },
+        {
+          "player_id": "P5",
+          "word": "awkward"
+        },
+        {
+          "player_id": "P2",
+          "word": "apology"
+        },
+        {
+          "player_id": "P4",
+          "word": "red"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shame"
+        },
+        {
+          "player_id": "P1",
+          "word": "cheeks"
+        },
+        {
+          "player_id": "P5",
+          "word": "shy"
+        },
+        {
+          "player_id": "P2",
+          "word": "gaffe"
+        },
+        {
+          "player_id": "P4",
+          "word": "blush"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Flushed",
+          "elapsed_seconds": 8.33300430001691,
+          "usage": {
+            "input_tokens": 740,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Flushing",
+          "rejection_reason": "repeated_lemma"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Guilt",
+          "elapsed_seconds": 6.840416099992581,
+          "usage": {
+            "input_tokens": 768,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Guilt"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "face"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flushing"
+        },
+        {
+          "player_id": "P1",
+          "word": "skin"
+        },
+        {
+          "player_id": "P5",
+          "word": "awkward"
+        },
+        {
+          "player_id": "P2",
+          "word": "apology"
+        },
+        {
+          "player_id": "P4",
+          "word": "red"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shame"
+        },
+        {
+          "player_id": "P1",
+          "word": "cheeks"
+        },
+        {
+          "player_id": "P5",
+          "word": "shy"
+        },
+        {
+          "player_id": "P2",
+          "word": "gaffe"
+        },
+        {
+          "player_id": "P4",
+          "word": "blush"
+        },
+        {
+          "player_id": "P3",
+          "word": "Guilt"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "heat",
+          "elapsed_seconds": 3.4141409000148997,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1017,
+            "output_tokens": 284,
+            "output_tokens_details": {
+              "thinking_tokens": 280
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as P1, the impostor, so I need to figure out the secret word without being caught. The group has already said face, skin, cheeks, red, shy, and blush, so the word is probably about embarrassment, and I should blend in with similar words.\n\nI'm weighing a few alternatives to \"blush\" that won't clash with the words already said, and I'm leaning toward \"heat,\" since it fits the flushing idea and isn't a derivative of anything used so far.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "heat"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "face"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flushing"
+        },
+        {
+          "player_id": "P1",
+          "word": "skin"
+        },
+        {
+          "player_id": "P5",
+          "word": "awkward"
+        },
+        {
+          "player_id": "P2",
+          "word": "apology"
+        },
+        {
+          "player_id": "P4",
+          "word": "red"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shame"
+        },
+        {
+          "player_id": "P1",
+          "word": "cheeks"
+        },
+        {
+          "player_id": "P5",
+          "word": "shy"
+        },
+        {
+          "player_id": "P2",
+          "word": "gaffe"
+        },
+        {
+          "player_id": "P4",
+          "word": "blush"
+        },
+        {
+          "player_id": "P3",
+          "word": "Guilt"
+        },
+        {
+          "player_id": "P1",
+          "word": "heat"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "sweat",
+          "elapsed_seconds": 8.559508799982723,
+          "usage": {
+            "initial_input_tokens": 797,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 797
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 797,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 582,
+            "total_tokens": 1381,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Reflecting on the game state as player P5, I see that the conversation has heavily leaned into the physical and emotional manifestations of our secret word, \"Embarrassment.\"** \n\nLooking over the history—face, Flushing, skin, awkward, apology, red, Shame, cheeks, shy, gaffe, blush, Guilt, and heat—it's clear that the non-impostors are successfully triangulation the concept through bodily reactions and related emotional weights without giving the exact word away. \n\nSince my previous contributions were \"awkward\" and \"shy,\" I need to keep my next word aligned with this physiological and situational theme while strictly avoiding any previously used terms, their direct derivatives, or close synonyms (like shame, blush, flushing, etc.). \n\nReviewing the physical symptoms and social fallout of the secret word, \"sweat\" feels like a natural extension of the \"heat,\" \"red,\" and \"cheeks\" chain. It maintains our strategy of describing the body's involuntary reaction to the concept without crossing any forbidden lines.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "sweat"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "face"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flushing"
+        },
+        {
+          "player_id": "P1",
+          "word": "skin"
+        },
+        {
+          "player_id": "P5",
+          "word": "awkward"
+        },
+        {
+          "player_id": "P2",
+          "word": "apology"
+        },
+        {
+          "player_id": "P4",
+          "word": "red"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shame"
+        },
+        {
+          "player_id": "P1",
+          "word": "cheeks"
+        },
+        {
+          "player_id": "P5",
+          "word": "shy"
+        },
+        {
+          "player_id": "P2",
+          "word": "gaffe"
+        },
+        {
+          "player_id": "P4",
+          "word": "blush"
+        },
+        {
+          "player_id": "P3",
+          "word": "Guilt"
+        },
+        {
+          "player_id": "P1",
+          "word": "heat"
+        },
+        {
+          "player_id": "P5",
+          "word": "sweat"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "spotlight",
+          "elapsed_seconds": 2.096913899993524,
+          "usage": {
+            "input_tokens": 780,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 132,
+            "output_tokens_details": {
+              "reasoning_tokens": 124
+            },
+            "total_tokens": 912
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "spotlight"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P5",
+      "P3": "P1",
+      "P4": "P2",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 3.5443440999952145,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1416,
+        "output_tokens": 287,
+        "output_tokens_details": {
+          "thinking_tokens": 275
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm playing the impostor here, so I need to pick a vote that deflects suspicion from myself. The clues so far mention flushing and cheeks, which points to \"blush,\" and I'm weighing which player's clue sounds slightly off, with P5's \"sweat\" and P2's \"spotlight\" standing out.\n\nI'm also weighing P2's \"spotlight\" and \"gaffe,\" which feel less tied to blushing and could be an impostor guess. Since I'm the impostor, I want to steer the vote toward a non-impostor, so I'll go with P2."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 3.0961670999822672,
+      "usage": {
+        "input_tokens": 892,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 283,
+        "output_tokens_details": {
+          "reasoning_tokens": 268
+        },
+        "total_tokens": 1175
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 9.069069399993168,
+      "usage": {
+        "input_tokens": 832,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 18.850608399981866,
+      "usage": {
+        "input_tokens": 852,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 2.8133204999903683,
+      "usage": {
+        "initial_input_tokens": 865,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 865
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 865,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 872,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P2",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Embarrassment",
+    "correct": true,
+    "raw_text": "**Embarrassment**",
+    "elapsed_seconds": 2.7691353999834973,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 993,
+      "output_tokens": 224,
+      "output_tokens_details": {
+        "thinking_tokens": 214
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "I'm listing the clues I've noticed so far, like \"Flushing,\" \"blush,\" and \"red,\" which all point toward embarrassment. The secret word is probably \"embarrassed\" or \"embarrassment,\" and since I'm the impostor, I need to figure out how to blend in with that.\n\nI've settled on \"embarrassment\" as my guess, since every clue points to that feeling, and \"embarrassed\" is the other obvious option I considered."
+  }
+}

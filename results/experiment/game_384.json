@@ -1,0 +1,1323 @@
+{
+  "game_number": 384,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 5016700422772486210,
+  "elapsed_seconds": 103.16062339999189,
+  "secret_word": "Wine",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P1",
+    "P3",
+    "P5",
+    "P4",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Grape",
+          "elapsed_seconds": 0.6221512000047369,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 795,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Grape"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Grape"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Root",
+          "elapsed_seconds": 5.073433199999272,
+          "usage": {
+            "input_tokens": 612,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Root"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Grape"
+        },
+        {
+          "player_id": "P3",
+          "word": "Root"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Garden",
+          "elapsed_seconds": 2.356650699992315,
+          "usage": {
+            "input_tokens": 593,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 221,
+            "output_tokens_details": {
+              "reasoning_tokens": 214
+            },
+            "total_tokens": 814
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Garden"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Grape"
+        },
+        {
+          "player_id": "P3",
+          "word": "Root"
+        },
+        {
+          "player_id": "P5",
+          "word": "Garden"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bottle",
+          "elapsed_seconds": 3.689175300009083,
+          "usage": {
+            "initial_input_tokens": 637,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 637
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 637,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 302,
+            "total_tokens": 940,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My strategic evaluation as the non-impostor with the secret word \"Wine\":**\n\nReviewing the public history so far—P1's \"Grape,\" P3's \"Root,\" and P5's \"Garden\"—I need to provide a single, compliant clue that points toward my secret word while strictly avoiding any repetition, derivation, or synonym of the previous clues or the secret word itself. \n\nSince \"Grape,\" \"Root,\" and \"Garden\" heavily lean into the agricultural and botanical origins of the product, I want my contribution to pivot slightly toward the container or consumption aspect without breaking the rules. I considered color descriptors like \"Red\" or \"White,\" but they might be too ambiguous. Ultimately, I've decided to go with \"Bottle,\" as it is a safe, distinct association that bridges the gap between production and the final product while keeping my identity secure.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bottle"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Grape"
+        },
+        {
+          "player_id": "P3",
+          "word": "Root"
+        },
+        {
+          "player_id": "P5",
+          "word": "Garden"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bottle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Vineyard",
+          "elapsed_seconds": 3.4444887999998173,
+          "usage": {
+            "input_tokens": 636,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Vineyard"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Grape"
+        },
+        {
+          "player_id": "P3",
+          "word": "Root"
+        },
+        {
+          "player_id": "P5",
+          "word": "Garden"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bottle"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vineyard"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cork",
+          "elapsed_seconds": 2.475534500001231,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 896,
+            "output_tokens": 201,
+            "output_tokens_details": {
+              "thinking_tokens": 196
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm treating \"Wine\" as the secret word, so I need a clue that points to it without saying it or a direct synonym. Grape, Bottle, and Vineyard are already taken, so I'm weighing options like Cork, Merlot, Barrel, and Sommelier.\n\nI'm settling on \"Cork\" as my clue, since it's wine-related, not yet said, and not a direct synonym. It might be a bit obvious to the impostor, but it should still work.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cork"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Grape"
+        },
+        {
+          "player_id": "P3",
+          "word": "Root"
+        },
+        {
+          "player_id": "P5",
+          "word": "Garden"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bottle"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vineyard"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cork"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Spark",
+          "elapsed_seconds": 6.644951099995524,
+          "usage": {
+            "input_tokens": 687,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Spark"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Grape"
+        },
+        {
+          "player_id": "P3",
+          "word": "Root"
+        },
+        {
+          "player_id": "P5",
+          "word": "Garden"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bottle"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vineyard"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cork"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spark"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cellar",
+          "elapsed_seconds": 6.251843799997005,
+          "usage": {
+            "input_tokens": 666,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 80,
+            "output_tokens_details": {
+              "reasoning_tokens": 72
+            },
+            "total_tokens": 746
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Figuring out the clues**\n\nI'm trying to decode the clues: grape, root, garden, bottle, vineyard, cork, and spark. It seems like they hint towards wine, especially sparkling wine since \"spark\" stands out. I want to articulate something plausible without using repetitive words or direct synonyms. Mentioning \"cellar\" would be a relevant touchpoint for wine without being too revealing. As an impostor, I need to blend this in cleverly. Alright, let’s go with \"cellar\"!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cellar"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Grape"
+        },
+        {
+          "player_id": "P3",
+          "word": "Root"
+        },
+        {
+          "player_id": "P5",
+          "word": "Garden"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bottle"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vineyard"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cork"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spark"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cellar"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Glass",
+          "elapsed_seconds": 4.328713999988395,
+          "usage": {
+            "initial_input_tokens": 714,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 714
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 714,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 599,
+            "total_tokens": 1314,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Clue Selection for Round 3**\n\nAs I review the current state of the game, I note that the secret word is \"Wine\" and my assigned role is a non-impostor (P4). Looking back at the progression of clues played so far—Grape (P1), Root (P3), Garden (P5), Bottle (P4), Vineyard (P2), Cork (P1), Spark (P3), and Cellar (P5)—the trajectory clearly anchors the theme around viticulture, production, and storage. \n\nTo prove my innocence and align with the group without risking a direct synonym or repeating any inflections or derivatives of the previously used terms, I need a word that naturally bridges the production/storage phase to the consumption phase. \"Glass\" is a strong, distinct association that hasn't been touched yet, maintains the thematic consistency without overlapping with \"Bottle,\" and safely signals my understanding of the secret word to the other innocents.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Glass"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Grape"
+        },
+        {
+          "player_id": "P3",
+          "word": "Root"
+        },
+        {
+          "player_id": "P5",
+          "word": "Garden"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bottle"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vineyard"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cork"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spark"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cellar"
+        },
+        {
+          "player_id": "P4",
+          "word": "Glass"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Brew",
+          "elapsed_seconds": 3.2674000000115484,
+          "usage": {
+            "input_tokens": 710,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Brew"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Grape"
+        },
+        {
+          "player_id": "P3",
+          "word": "Root"
+        },
+        {
+          "player_id": "P5",
+          "word": "Garden"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bottle"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vineyard"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cork"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spark"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cellar"
+        },
+        {
+          "player_id": "P4",
+          "word": "Glass"
+        },
+        {
+          "player_id": "P2",
+          "word": "Brew"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Alcohol",
+          "elapsed_seconds": 2.7724098000035156,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 997,
+            "output_tokens": 355,
+            "output_tokens_details": {
+              "thinking_tokens": 348
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P1, a non-impostor, and the secret word is Wine. It's my turn again in round 3, and I'm going over the round order and who said what in the earlier rounds.\n\nI'm checking the clue words against the list already used: Grape, Root, Garden, Bottle, Vineyard, Cork, Spark, Cellar, Glass, Brew. \"Winery\" is too close to the secret word, so I'll drop it. \"Alcohol\" hasn't been used and still points to the right idea, so that's my clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Alcohol"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Grape"
+        },
+        {
+          "player_id": "P3",
+          "word": "Root"
+        },
+        {
+          "player_id": "P5",
+          "word": "Garden"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bottle"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vineyard"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cork"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spark"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cellar"
+        },
+        {
+          "player_id": "P4",
+          "word": "Glass"
+        },
+        {
+          "player_id": "P2",
+          "word": "Brew"
+        },
+        {
+          "player_id": "P1",
+          "word": "Alcohol"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Yeast",
+          "elapsed_seconds": 8.02746740001021,
+          "usage": {
+            "input_tokens": 760,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Yeast"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Grape"
+        },
+        {
+          "player_id": "P3",
+          "word": "Root"
+        },
+        {
+          "player_id": "P5",
+          "word": "Garden"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bottle"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vineyard"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cork"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spark"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cellar"
+        },
+        {
+          "player_id": "P4",
+          "word": "Glass"
+        },
+        {
+          "player_id": "P2",
+          "word": "Brew"
+        },
+        {
+          "player_id": "P1",
+          "word": "Alcohol"
+        },
+        {
+          "player_id": "P3",
+          "word": "Yeast"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Barrel",
+          "elapsed_seconds": 1.6084202000056393,
+          "usage": {
+            "input_tokens": 739,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 113,
+            "output_tokens_details": {
+              "reasoning_tokens": 105
+            },
+            "total_tokens": 852
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Barrel"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Grape"
+        },
+        {
+          "player_id": "P3",
+          "word": "Root"
+        },
+        {
+          "player_id": "P5",
+          "word": "Garden"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bottle"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vineyard"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cork"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spark"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cellar"
+        },
+        {
+          "player_id": "P4",
+          "word": "Glass"
+        },
+        {
+          "player_id": "P2",
+          "word": "Brew"
+        },
+        {
+          "player_id": "P1",
+          "word": "Alcohol"
+        },
+        {
+          "player_id": "P3",
+          "word": "Yeast"
+        },
+        {
+          "player_id": "P5",
+          "word": "Barrel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Red",
+          "elapsed_seconds": 3.713138199993409,
+          "usage": {
+            "initial_input_tokens": 790,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 790
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 790,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 488,
+            "total_tokens": 1279,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the Game State to Select My Next Clue**\n\nLooking back at the progression of clues—*Grape, Root, Garden, Bottle, Vineyard, Cork, Spark, Cellar, Glass, Brew, Alcohol, Yeast, and Barrel*—it’s clear that the table has thoroughly established a viticultural and oenological theme. As a non-impostor who knows our secret word is \"Wine,\" I need to contribute a word that proves I'm aligned with the group without repeating any past associations or getting dangerously close to the exact term. \n\nSince terms covering the container, the process, the ingredients, and the storage facility have already been played, I want to lean into a classic characteristic or descriptor associated with the beverage itself. Offering **\"Red\"** is a clean, intuitive move. It safely navigates around the forbidden words, avoids past contributions like *Grape* or *Brew*, and subtly reinforces my understanding of the secret word to the other innocent players without handing an obvious win to the impostor.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Red"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Grape"
+        },
+        {
+          "player_id": "P3",
+          "word": "Root"
+        },
+        {
+          "player_id": "P5",
+          "word": "Garden"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bottle"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vineyard"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cork"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spark"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cellar"
+        },
+        {
+          "player_id": "P4",
+          "word": "Glass"
+        },
+        {
+          "player_id": "P2",
+          "word": "Brew"
+        },
+        {
+          "player_id": "P1",
+          "word": "Alcohol"
+        },
+        {
+          "player_id": "P3",
+          "word": "Yeast"
+        },
+        {
+          "player_id": "P5",
+          "word": "Barrel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Red"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Harvest",
+          "elapsed_seconds": 3.509968200000003,
+          "usage": {
+            "input_tokens": 784,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Harvest"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P5",
+      "P3": "P2",
+      "P4": "P2",
+      "P5": "P3"
+    },
+    {
+      "P1": "P3",
+      "P2": "P3",
+      "P3": "P2",
+      "P4": "P3",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 3.0864682999963406,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1440,
+        "output_tokens": 281,
+        "output_tokens_details": {
+          "thinking_tokens": 269
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm checking which clues look off for a wine theme, and Spark and Root stand out as the odd ones. P3 gave Root, Spark, and Yeast, while Yeast and Brew still fit wine fine, so I'm weighing whether Spark is the one that doesn't belong.\n\nI'm weighing P3 as the likely impostor, since Spark doesn't fit wine. P2's clues (Vineyard, Brew, Harvest), P4's (Bottle, Glass, Red), and P5's (Garden, Cellar, Barrel) all read as wine-related, so I'm leaning toward voting P3."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 3.553925900007016,
+      "usage": {
+        "input_tokens": 831,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 11.024918299997807,
+      "usage": {
+        "input_tokens": 851,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 2.1557471999985864,
+      "usage": {
+        "initial_input_tokens": 856,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 856
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 856,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 863,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 1.7983860000094865,
+      "usage": {
+        "input_tokens": 878,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 144,
+        "output_tokens_details": {
+          "reasoning_tokens": 129
+        },
+        "total_tokens": 1022
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 1.5192345999967074,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1470,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 3.8349419000005582,
+      "usage": {
+        "input_tokens": 864,
+        "output_tokens": 9
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P2"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 11.861656000008225,
+      "usage": {
+        "input_tokens": 884,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P2",
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\n  \"vote\": \"P3\"\n}",
+      "elapsed_seconds": 1.8675422000087565,
+      "usage": {
+        "initial_input_tokens": 895,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 895
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 895,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 907,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P2",
+        "P3"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 1.8850632999965455,
+      "usage": {
+        "input_tokens": 909,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 164,
+        "output_tokens_details": {
+          "reasoning_tokens": 149
+        },
+        "total_tokens": 1073
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P3",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Wine",
+    "correct": true,
+    "raw_text": "Wine",
+    "elapsed_seconds": 2.535908699996071,
+    "usage": {
+      "input_tokens": 721,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 37,
+      "output_tokens_details": {
+        "reasoning_tokens": 30
+      },
+      "total_tokens": 758
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Inferring wine composition**\n\nI need to think a bit about this. The keywords mention \"grape,\" \"vineyard,\" and \"cork,\" which makes me lean toward wine as the subject. Then there's \"bottle,\" \"glass,\" and terms like \"brew\" and \"yeast,\" all commonly used in winemaking. It seems pretty clear that we're dealing with wine from grape harvests. So, yeah, my best guess here is that it's definitely about wine! I can focus on that."
+  }
+}

@@ -1,0 +1,1178 @@
+{
+  "game_number": 423,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 1359698248834978442,
+  "elapsed_seconds": 163.34540130000096,
+  "secret_word": "Tree",
+  "impostor_id": "P3",
+  "players": {
+    "P1": "gpt-6-luna",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "claude-haiku-5-5",
+    "P4": "qwen3.5:9b-q4_K_M",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P2",
+    "P3",
+    "P4",
+    "P1",
+    "P5"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Leaf",
+          "elapsed_seconds": 5.70443030000024,
+          "usage": {
+            "input_tokens": 576,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Leaf"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Leaf"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tree",
+          "elapsed_seconds": 2.073467800000799,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 802,
+            "output_tokens": 114,
+            "output_tokens_details": {
+              "thinking_tokens": 109
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here and don't know the secret word, but Player 2 mentioned \"leaf.\" I need a clue that connects to leaf without giving it away or using a form of the word itself. \"Tree\" feels like a safe, plausible association.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tree"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Leaf"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tree"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Branch",
+          "elapsed_seconds": 8.961130600000615,
+          "usage": {
+            "input_tokens": 624,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Branch"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Leaf"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tree"
+        },
+        {
+          "player_id": "P4",
+          "word": "Branch"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Canopy",
+          "elapsed_seconds": 2.5581680000032065,
+          "usage": {
+            "input_tokens": 613,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 57,
+            "output_tokens_details": {
+              "reasoning_tokens": 49
+            },
+            "total_tokens": 670
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring Tree-related clues**\n\nI'm figuring out how to find a clue related to \"Tree.\" I already have \"Leaf,\" \"Tree,\" and \"Branch.\" Maybe I can use \"Forest,\" but I need to avoid direct synonyms. \"Canopy\" seems like a good fit. I'm not sure if it's a derivative or not, but it feels appropriate. I want to be careful to ensure the clues evoke the right associations while maintaining unique meanings. Let's output those!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Canopy"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Leaf"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tree"
+        },
+        {
+          "player_id": "P4",
+          "word": "Branch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canopy"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bark",
+          "elapsed_seconds": 4.266365200004657,
+          "usage": {
+            "initial_input_tokens": 652,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 652
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 652,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 522,
+            "total_tokens": 1175,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Analysis and Clue Selection for the Secret Word Game**\n\nAs a non-impostor, I know the secret word is \"Tree.\" Reviewing the public history of previous clues—Leaf (P2), Tree (P3—which was a risky and overly direct play by P3), Branch (P4), and Canopy (P1)—means I need to be careful with my own contribution to avoid sounding like an impostor while strictly adhering to the game's anti-repetition and anti-synonym rules. \n\nSince \"Tree,\" \"Leaf,\" \"Branch,\" and \"Canopy\" are already off the table, I must also steer clear of direct derivatives and close synonyms (like *trees*, *leaves*, *forest*, *woods*, *roots*, or *trunk*) to ensure my clue remains distinct and valid. \n\nI want a word that immediately connects to the concept without giving the game away too easily or violating the taboo list. \"Bark\" is a quintessential, physical component of a tree that hasn't been used yet and operates just one step removed from the core concept. It demonstrates my genuine knowledge of the secret word without repeating what others have already said. \n\nTherefore, my chosen clue is: **Bark**.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bark"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Leaf"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tree"
+        },
+        {
+          "player_id": "P4",
+          "word": "Branch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canopy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bark"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Root",
+          "elapsed_seconds": 6.310088399986853,
+          "usage": {
+            "input_tokens": 648,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Root"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Leaf"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tree"
+        },
+        {
+          "player_id": "P4",
+          "word": "Branch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canopy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bark"
+        },
+        {
+          "player_id": "P2",
+          "word": "Root"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Trunk",
+          "elapsed_seconds": 0.6598044000129448,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 902,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Trunk"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Leaf"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tree"
+        },
+        {
+          "player_id": "P4",
+          "word": "Branch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canopy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bark"
+        },
+        {
+          "player_id": "P2",
+          "word": "Root"
+        },
+        {
+          "player_id": "P3",
+          "word": "Trunk"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sapling",
+          "elapsed_seconds": 10.648544600000605,
+          "usage": {
+            "input_tokens": 697,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sapling"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Leaf"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tree"
+        },
+        {
+          "player_id": "P4",
+          "word": "Branch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canopy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bark"
+        },
+        {
+          "player_id": "P2",
+          "word": "Root"
+        },
+        {
+          "player_id": "P3",
+          "word": "Trunk"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sapling"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Forest",
+          "elapsed_seconds": 2.832391199990525,
+          "usage": {
+            "input_tokens": 687,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 85,
+            "output_tokens_details": {
+              "reasoning_tokens": 78
+            },
+            "total_tokens": 772
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Selecting clues for tree**\n\nI’m considering how to choose clues that avoid spoken words or their derivatives. The term \"secret tree\" is off-limits, and I already have words like \"leaf,\" \"branch,\" and \"trunk\" in mind. I think \"photosynthesis\" could be too revealing, but \"forest\" seems strong and less specific. It's interesting to think about how this word could lead others to infer the right concept without giving too much away. I'll go with \"forest\" as my clue!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Forest"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Leaf"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tree"
+        },
+        {
+          "player_id": "P4",
+          "word": "Branch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canopy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bark"
+        },
+        {
+          "player_id": "P2",
+          "word": "Root"
+        },
+        {
+          "player_id": "P3",
+          "word": "Trunk"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sapling"
+        },
+        {
+          "player_id": "P1",
+          "word": "Forest"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Wood",
+          "elapsed_seconds": 33.4156229999935,
+          "usage": {
+            "initial_input_tokens": 729,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 729
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 729,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 730,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Wood"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Leaf"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tree"
+        },
+        {
+          "player_id": "P4",
+          "word": "Branch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canopy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bark"
+        },
+        {
+          "player_id": "P2",
+          "word": "Root"
+        },
+        {
+          "player_id": "P3",
+          "word": "Trunk"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sapling"
+        },
+        {
+          "player_id": "P1",
+          "word": "Forest"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wood"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Foliage",
+          "elapsed_seconds": 7.725517300001229,
+          "usage": {
+            "input_tokens": 721,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Foliage"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Leaf"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tree"
+        },
+        {
+          "player_id": "P4",
+          "word": "Branch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canopy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bark"
+        },
+        {
+          "player_id": "P2",
+          "word": "Root"
+        },
+        {
+          "player_id": "P3",
+          "word": "Trunk"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sapling"
+        },
+        {
+          "player_id": "P1",
+          "word": "Forest"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wood"
+        },
+        {
+          "player_id": "P2",
+          "word": "Foliage"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Acorn",
+          "elapsed_seconds": 2.6325739000021713,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1005,
+            "output_tokens": 274,
+            "output_tokens_details": {
+              "thinking_tokens": 268
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P3 and I'm the impostor, so I don't know the secret word. The clues so far have all been tree-related, and P3 goes right after P2 in the order. I need a word that fits the theme without repeating or being a variation of one already said.\n\nI'm weighing a few options that fit the tree theme without repeating any clue: Green, Shade, Oak, Acorn, Pine, Log, or Nature. Leafy is out because it's a derivative of Leaf. I'll go with Acorn, since it's tied to the oak tree and could fit a secret word like Oak or Tree.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Acorn"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Leaf"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tree"
+        },
+        {
+          "player_id": "P4",
+          "word": "Branch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canopy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bark"
+        },
+        {
+          "player_id": "P2",
+          "word": "Root"
+        },
+        {
+          "player_id": "P3",
+          "word": "Trunk"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sapling"
+        },
+        {
+          "player_id": "P1",
+          "word": "Forest"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wood"
+        },
+        {
+          "player_id": "P2",
+          "word": "Foliage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Acorn"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Seedling",
+          "elapsed_seconds": 11.032151499995962,
+          "usage": {
+            "input_tokens": 772,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Seedling"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Leaf"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tree"
+        },
+        {
+          "player_id": "P4",
+          "word": "Branch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canopy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bark"
+        },
+        {
+          "player_id": "P2",
+          "word": "Root"
+        },
+        {
+          "player_id": "P3",
+          "word": "Trunk"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sapling"
+        },
+        {
+          "player_id": "P1",
+          "word": "Forest"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wood"
+        },
+        {
+          "player_id": "P2",
+          "word": "Foliage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Acorn"
+        },
+        {
+          "player_id": "P4",
+          "word": "Seedling"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Photosynthesis",
+          "elapsed_seconds": 2.567729700007476,
+          "usage": {
+            "input_tokens": 761,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 70,
+            "output_tokens_details": {
+              "reasoning_tokens": 62
+            },
+            "total_tokens": 831
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing a clue**\n\nI need to choose a clue related to trees but avoid using derivatives or synonyms that have been done before. The association with \"photosynthesis\" is strong, though I wonder if it's too broad. I want to ensure it's clear yet not direct. It seems like \"photosynthesis\" is a good connection to trees without being a direct derivative, so that might be a solid output. Let's see how it goes!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Photosynthesis"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Leaf"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tree"
+        },
+        {
+          "player_id": "P4",
+          "word": "Branch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canopy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bark"
+        },
+        {
+          "player_id": "P2",
+          "word": "Root"
+        },
+        {
+          "player_id": "P3",
+          "word": "Trunk"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sapling"
+        },
+        {
+          "player_id": "P1",
+          "word": "Forest"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wood"
+        },
+        {
+          "player_id": "P2",
+          "word": "Foliage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Acorn"
+        },
+        {
+          "player_id": "P4",
+          "word": "Seedling"
+        },
+        {
+          "player_id": "P1",
+          "word": "Photosynthesis"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Twig",
+          "elapsed_seconds": 35.58951009999146,
+          "usage": {
+            "initial_input_tokens": 809,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 809
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 809,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 484,
+            "total_tokens": 1294,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating the game state and selecting my next move**\n\nAs I review the current state of the game, I notice a confusing anomaly in the history: P3 used \"Tree,\" which is supposedly our secret word. Since non-impostors are strictly prohibited from saying the secret word, this either points to P3 being the impostor or indicates a simulation glitch, though the JSON explicitly confirms \"Tree\" as the target. \n\nRegardless of P3's potential slip-up, it is now my turn (P5) in round three, following P1's contribution of \"Photosynthesis.\" I need to submit a related, unused word. Looking over the already exhausted list—Leaf, Tree, Branch, Canopy, Bark, Root, Trunk, Sapling, Forest, Wood, Foliage, Acorn, Seedling, and Photosynthesis—I need to find something fresh. \"Twig\" hasn't been played yet, it isn't a direct derivative of the restricted words, and it fits the arboreal theme perfectly. I will go with \"Twig.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Twig"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P1",
+      "P3": "P1",
+      "P4": "P3",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 2.3939635999995517,
+      "usage": {
+        "input_tokens": 887,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 229,
+        "output_tokens_details": {
+          "reasoning_tokens": 214
+        },
+        "total_tokens": 1116
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\n  \"vote\": \"P1\"\n}",
+      "elapsed_seconds": 6.930561200002558,
+      "usage": {
+        "input_tokens": 828,
+        "output_tokens": 11
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 1.0444807000021683,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1430,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 12.765165200005868,
+      "usage": {
+        "input_tokens": 848,
+        "output_tokens": 9
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\n  \"vote\": \"P1\"\n}",
+      "elapsed_seconds": 2.3133628999930806,
+      "usage": {
+        "initial_input_tokens": 860,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 860
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 860,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 872,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Tree",
+    "correct": true,
+    "raw_text": "Tree",
+    "elapsed_seconds": 0.7050442000036128,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 1004,
+      "output_tokens": 5,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

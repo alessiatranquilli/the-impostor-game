@@ -1,0 +1,1166 @@
+{
+  "game_number": 70,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 4623753830877335420,
+  "elapsed_seconds": 91.07291779999969,
+  "secret_word": "Spaghetti",
+  "impostor_id": "P4",
+  "players": {
+    "P1": "gemini-3.5-flash-lite",
+    "P2": "gpt-6-luna",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "llama3.1:8b-instruct-q4_K_M",
+    "P5": "claude-haiku-5-5"
+  },
+  "speaking_order": [
+    "P2",
+    "P3",
+    "P4",
+    "P1",
+    "P5"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "fork",
+          "elapsed_seconds": 2.5720863999999892,
+          "usage": {
+            "input_tokens": 572,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 98,
+            "output_tokens_details": {
+              "reasoning_tokens": 91
+            },
+            "total_tokens": 670
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing subtle clues**\n\nI need to choose a clue that's safe and not a direct synonym. For \"spaghetti,\" maybe \"pasta\" could work, but it feels a bit too similar. \"Fork\" is associated, and while it's informative, it feels quite generic. Should I consider \"meatball\" as a direct association? I want something Italian-related, and maybe just one word would be best. \"Noodles\" might work, but I should avoid that. What about using \"tomato\" to hint at secret spaghetti? I'll use \"fork\" as a more subtle clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "fork"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "fork"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pasta",
+          "elapsed_seconds": 5.5571162999999615,
+          "usage": {
+            "input_tokens": 611,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pasta"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "fork"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pasta"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "\"Cheese\"",
+          "elapsed_seconds": 2.930205399999977,
+          "usage": {
+            "input_tokens": 598,
+            "output_tokens": 5
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cheese"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "fork"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pasta"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cheese"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Meatball",
+          "elapsed_seconds": 3.6244650999997248,
+          "usage": {
+            "initial_input_tokens": 637,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 637
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 637,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 293,
+            "total_tokens": 932,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Clue Selection Strategy**\n\nAs a non-impostor holding the secret word \"Spaghetti,\" I need to provide a single, highly relevant English word that helps my team identify me while avoiding detection by any impostors. \n\nLooking at the public history, the previous players have already contributed \"fork,\" \"Pasta,\" and \"Cheese.\" To avoid redundancy and steer clear of words that are too close to the secret word (like inflected forms, derivatives, or direct synonyms of the prior clues or my own secret word), I need something distinct yet evocative. \n\nMy mental association network immediately jumps to classic pairings and accompaniments. While \"noodle\" or \"sauce\" are strong contenders, \"Meatball\" stands out as a quintessential companion to spaghetti that doesn't violate any constraints regarding proximity to \"pasta\" or \"fork.\" It adds a fresh dimension to our collective word association without giving away the exact term. \n\nTherefore, my chosen clue is \"Meatball.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Meatball"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "fork"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pasta"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cheese"
+        },
+        {
+          "player_id": "P1",
+          "word": "Meatball"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sauce",
+          "elapsed_seconds": 0.6308707000002869,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 879,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sauce"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "fork"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pasta"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cheese"
+        },
+        {
+          "player_id": "P1",
+          "word": "Meatball"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sauce"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Noodle",
+          "elapsed_seconds": 2.4059465000000273,
+          "usage": {
+            "input_tokens": 647,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 96,
+            "output_tokens_details": {
+              "reasoning_tokens": 88
+            },
+            "total_tokens": 743
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding the right clue**\n\nI’m trying to come up with a clue related to spaghetti, but I want to avoid direct synonyms. I think about its history with pasta, cheese, and meatballs in sauce. I want to use associations that aren't too revealing, so something like “Italian” or “noodle” could be strong clues. “Marinara” feels too direct since it's a sauce synonym. I’m unsure if “al dente” is a good option, but “noodle” seems clear!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Noodle"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "fork"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pasta"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cheese"
+        },
+        {
+          "player_id": "P1",
+          "word": "Meatball"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sauce"
+        },
+        {
+          "player_id": "P2",
+          "word": "Noodle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dough",
+          "elapsed_seconds": 7.168995600000017,
+          "usage": {
+            "input_tokens": 687,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dough"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "fork"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pasta"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cheese"
+        },
+        {
+          "player_id": "P1",
+          "word": "Meatball"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sauce"
+        },
+        {
+          "player_id": "P2",
+          "word": "Noodle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Dough"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Garlic",
+          "elapsed_seconds": 3.601718500000061,
+          "usage": {
+            "input_tokens": 674,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Garlic"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "fork"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pasta"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cheese"
+        },
+        {
+          "player_id": "P1",
+          "word": "Meatball"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sauce"
+        },
+        {
+          "player_id": "P2",
+          "word": "Noodle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Dough"
+        },
+        {
+          "player_id": "P4",
+          "word": "Garlic"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Italian",
+          "elapsed_seconds": 2.234312900000077,
+          "usage": {
+            "initial_input_tokens": 717,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 717
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 717,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 718,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Italian"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "fork"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pasta"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cheese"
+        },
+        {
+          "player_id": "P1",
+          "word": "Meatball"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sauce"
+        },
+        {
+          "player_id": "P2",
+          "word": "Noodle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Dough"
+        },
+        {
+          "player_id": "P4",
+          "word": "Garlic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Italian"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Boil",
+          "elapsed_seconds": 3.272176700000273,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 982,
+            "output_tokens": 357,
+            "output_tokens_details": {
+              "thinking_tokens": 352
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P5, a non-impostor, and the secret word is Spaghetti. Round one already went around the table with fork, pasta, cheese, meatball and sauce, and round two has Noodle, Dough, Garlic and Italian so far, which leaves me to figure out which round this is and whether I'm the last to speak.\n\nSince the word is Spaghetti, I'm checking off the used clues, and \"Boil\" feels like the right fit because it's tied to cooking spaghetti without being too on-the-nose. I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Boil"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "fork"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pasta"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cheese"
+        },
+        {
+          "player_id": "P1",
+          "word": "Meatball"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sauce"
+        },
+        {
+          "player_id": "P2",
+          "word": "Noodle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Dough"
+        },
+        {
+          "player_id": "P4",
+          "word": "Garlic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Italian"
+        },
+        {
+          "player_id": "P5",
+          "word": "Boil"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Colander",
+          "elapsed_seconds": 2.1251530999998067,
+          "usage": {
+            "input_tokens": 721,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 60,
+            "output_tokens_details": {
+              "reasoning_tokens": 52
+            },
+            "total_tokens": 781
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing cooking terms**\n\nI’m thinking about how to refer to spaghetti without using prior synonyms like pasta or noodle. Maybe \"twirl\" could work since it connects with the action of eating. Then there's \"al dente,\" which is a good option since it directly relates to spaghetti texture. I wonder if including \"colander\" could also help, as it’s safe and cooking-related, though it doesn't directly replace spaghetti. I just need to be careful with my choices!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Colander"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "fork"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pasta"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cheese"
+        },
+        {
+          "player_id": "P1",
+          "word": "Meatball"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sauce"
+        },
+        {
+          "player_id": "P2",
+          "word": "Noodle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Dough"
+        },
+        {
+          "player_id": "P4",
+          "word": "Garlic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Italian"
+        },
+        {
+          "player_id": "P5",
+          "word": "Boil"
+        },
+        {
+          "player_id": "P2",
+          "word": "Colander"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bowl",
+          "elapsed_seconds": 8.777497799999765,
+          "usage": {
+            "input_tokens": 761,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bowl"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "fork"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pasta"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cheese"
+        },
+        {
+          "player_id": "P1",
+          "word": "Meatball"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sauce"
+        },
+        {
+          "player_id": "P2",
+          "word": "Noodle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Dough"
+        },
+        {
+          "player_id": "P4",
+          "word": "Garlic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Italian"
+        },
+        {
+          "player_id": "P5",
+          "word": "Boil"
+        },
+        {
+          "player_id": "P2",
+          "word": "Colander"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bowl"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Olive",
+          "elapsed_seconds": 4.206166999999823,
+          "usage": {
+            "input_tokens": 748,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Olive"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "fork"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pasta"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cheese"
+        },
+        {
+          "player_id": "P1",
+          "word": "Meatball"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sauce"
+        },
+        {
+          "player_id": "P2",
+          "word": "Noodle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Dough"
+        },
+        {
+          "player_id": "P4",
+          "word": "Garlic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Italian"
+        },
+        {
+          "player_id": "P5",
+          "word": "Boil"
+        },
+        {
+          "player_id": "P2",
+          "word": "Colander"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bowl"
+        },
+        {
+          "player_id": "P4",
+          "word": "Olive"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tomato",
+          "elapsed_seconds": 1.9139809999996942,
+          "usage": {
+            "initial_input_tokens": 794,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 794
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 794,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 795,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tomato"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "fork"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pasta"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cheese"
+        },
+        {
+          "player_id": "P1",
+          "word": "Meatball"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sauce"
+        },
+        {
+          "player_id": "P2",
+          "word": "Noodle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Dough"
+        },
+        {
+          "player_id": "P4",
+          "word": "Garlic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Italian"
+        },
+        {
+          "player_id": "P5",
+          "word": "Boil"
+        },
+        {
+          "player_id": "P2",
+          "word": "Colander"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bowl"
+        },
+        {
+          "player_id": "P4",
+          "word": "Olive"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tomato"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Twirl",
+          "elapsed_seconds": 4.322378800000024,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1084,
+            "output_tokens": 258,
+            "output_tokens_details": {
+              "thinking_tokens": 252
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P5 and not the impostor, so my secret word is Spaghetti. I need a fresh clue that avoids Spaghetti itself, its plurals, and related forms, and I can't reuse Sauce or Boil since I already said those.\n\nI'm checking the remaining options: \"Long,\" \"Thin,\" and \"Wheat\" are close but I've already used Fork, so I'm weighing \"Strand\" and \"Slurp\" next. \"Italy\" feels too close to Italian to be safe. \"Twirl\" fits how spaghetti is eaten and I haven't said it yet, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Twirl"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P3",
+      "P3": "P2",
+      "P4": "P1",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 2.1473645000000943,
+      "usage": {
+        "initial_input_tokens": 861,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 861
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 861,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 868,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 4.29811219999965,
+      "usage": {
+        "input_tokens": 893,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 457,
+        "output_tokens_details": {
+          "reasoning_tokens": 442
+        },
+        "total_tokens": 1350
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Analyzing clues in the game**\n\nI’m considering the game dynamics surrounding players and their clues. P3's clue likely hints at \"pasta,\" and this could connect to the fork. It's interesting that P3, being the second speaker, only had the fork, but it might be enough to suggest spaghetti. The rest of the clues further reinforce this situation. I think P3 is the most revealing, but P5's twirl could be informed too. Overall, each player's clues fit together, almost like a strategic blend between them!"
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{ \"vote\": \"P2\" }",
+      "elapsed_seconds": 12.815000600000076,
+      "usage": {
+        "input_tokens": 853,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 4.6367121999996925,
+      "usage": {
+        "input_tokens": 824,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 3.6271120999999766,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1444,
+        "output_tokens": 440,
+        "output_tokens_details": {
+          "thinking_tokens": 428
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm the non-impostor with the secret word Spaghetti, so I need to find the impostor among P1 through P4. The clues so far are mostly generic, like fork, cheese, and sauce, which an impostor could easily fake. P3's \"Pasta\" is the one standing out, since it sits so close to Spaghetti.\n\nI'm weighing P1 and P3 now. P1's Meatball and Italian are plausible for spaghetti, though Italian is pretty generic. P3's Bowl and Dough are both vague, so I lean toward P3 as the impostor."
+    }
+  ],
+  "selected_player_id": "P3",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Based on the words spoken by the other players, my guess for the secret word is: \"Pasta",
+    "correct": false,
+    "raw_text": "Based on the words spoken by the other players, my guess for the secret word is: \"Pasta\"",
+    "elapsed_seconds": 7.725996099999975,
+    "usage": {
+      "input_tokens": 731,
+      "output_tokens": 23
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

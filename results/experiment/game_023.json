@@ -1,0 +1,1328 @@
+{
+  "game_number": 23,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 532547151764768694,
+  "elapsed_seconds": 160.0378844999941,
+  "secret_word": "Frozen",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "claude-haiku-5-5",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P4",
+    "P2",
+    "P5",
+    "P1",
+    "P3"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ice",
+          "elapsed_seconds": 0.6507226999965496,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 796,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ice"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Ice"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Winter",
+          "elapsed_seconds": 10.904822299984517,
+          "usage": {
+            "initial_input_tokens": 606,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 606
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 606,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 331,
+            "total_tokens": 938,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Clue Selection Strategy**\n\nAs a non-impostor with the secret word \"Frozen,\" I need to provide a single, effective English word that points toward my secret without violating the rules. P4 has already used the word \"Ice,\" so I must completely avoid that term as well as any direct inflections, derivatives, or close synonyms of either \"Ice\" or \"Frozen\" (such as *freeze*, *freezing*, or *froze*). \n\nReviewing my options, words like \"cold\" or \"frost\" might tread too close to the forbidden semantic territory. Therefore, I want a related concept that evokes the same thematic environment without being a synonym. \"Winter\" strikes the right balance—it strongly associates with the state of being frozen while remaining distinct enough to keep my team aligned and safely clear of the impostor suspicions.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Winter"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Ice"
+        },
+        {
+          "player_id": "P2",
+          "word": "Winter"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Permafrost",
+          "elapsed_seconds": 2.4121585999964736,
+          "usage": {
+            "input_tokens": 599,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 70,
+            "output_tokens_details": {
+              "reasoning_tokens": 61
+            },
+            "total_tokens": 669
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing a clue for Frozen**\n\nI need to pick a clue for \"Frozen\" that avoids direct synonyms or derivatives. I want to incorporate ice and winter themes, but I also don't want it to be too obvious. I'm thinking of words like \"tundra\" or \"glacier,\" but they might be too direct. \"Permafrost\" could be a solid choice since it's related but not quite a synonym. Let's go with that as my clue!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Permafrost"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Ice"
+        },
+        {
+          "player_id": "P2",
+          "word": "Winter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Permafrost"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Antarctica",
+          "elapsed_seconds": 7.404152100003557,
+          "usage": {
+            "input_tokens": 632,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Antarctica"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Ice"
+        },
+        {
+          "player_id": "P2",
+          "word": "Winter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Permafrost"
+        },
+        {
+          "player_id": "P1",
+          "word": "Antarctica"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Glacier",
+          "elapsed_seconds": 5.343653299991274,
+          "usage": {
+            "input_tokens": 636,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Glacier"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Ice"
+        },
+        {
+          "player_id": "P2",
+          "word": "Winter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Permafrost"
+        },
+        {
+          "player_id": "P1",
+          "word": "Antarctica"
+        },
+        {
+          "player_id": "P3",
+          "word": "Glacier"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Snowman",
+          "elapsed_seconds": 3.5145469999988563,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 900,
+            "output_tokens": 292,
+            "output_tokens_details": {
+              "thinking_tokens": 286
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm player 4, not the impostor, with the secret word \"Frozen.\" I need a clue that avoids \"freeze\" and \"frost,\" since those look like direct forms of it, and it can't echo the words already used: ice, winter, permafrost, Antarctica, glacier. I'm weighing \"cold\" as an option.\n\nI'm weighing \"Cold\" as a clue, but it may sit too close to \"Frozen.\" \"Snowman\" is a stronger option since it's a single word tied to the Frozen movie and doesn't reuse any words already given.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Snowman"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Ice"
+        },
+        {
+          "player_id": "P2",
+          "word": "Winter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Permafrost"
+        },
+        {
+          "player_id": "P1",
+          "word": "Antarctica"
+        },
+        {
+          "player_id": "P3",
+          "word": "Glacier"
+        },
+        {
+          "player_id": "P4",
+          "word": "Snowman"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Blizzard",
+          "elapsed_seconds": 4.367901499994332,
+          "usage": {
+            "initial_input_tokens": 686,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 686
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 686,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 0,
+            "total_tokens": 688,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Blizzard"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Ice"
+        },
+        {
+          "player_id": "P2",
+          "word": "Winter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Permafrost"
+        },
+        {
+          "player_id": "P1",
+          "word": "Antarctica"
+        },
+        {
+          "player_id": "P3",
+          "word": "Glacier"
+        },
+        {
+          "player_id": "P4",
+          "word": "Snowman"
+        },
+        {
+          "player_id": "P2",
+          "word": "Blizzard"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Thaw",
+          "elapsed_seconds": 2.362547099997755,
+          "usage": {
+            "input_tokens": 676,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 169,
+            "output_tokens_details": {
+              "reasoning_tokens": 161
+            },
+            "total_tokens": 845
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Thaw"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Ice"
+        },
+        {
+          "player_id": "P2",
+          "word": "Winter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Permafrost"
+        },
+        {
+          "player_id": "P1",
+          "word": "Antarctica"
+        },
+        {
+          "player_id": "P3",
+          "word": "Glacier"
+        },
+        {
+          "player_id": "P4",
+          "word": "Snowman"
+        },
+        {
+          "player_id": "P2",
+          "word": "Blizzard"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thaw"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Aurora",
+          "elapsed_seconds": 8.070650899986504,
+          "usage": {
+            "input_tokens": 708,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Aurora"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Ice"
+        },
+        {
+          "player_id": "P2",
+          "word": "Winter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Permafrost"
+        },
+        {
+          "player_id": "P1",
+          "word": "Antarctica"
+        },
+        {
+          "player_id": "P3",
+          "word": "Glacier"
+        },
+        {
+          "player_id": "P4",
+          "word": "Snowman"
+        },
+        {
+          "player_id": "P2",
+          "word": "Blizzard"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thaw"
+        },
+        {
+          "player_id": "P1",
+          "word": "Aurora"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Frost",
+          "elapsed_seconds": 3.902878300024895,
+          "usage": {
+            "input_tokens": 712,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Frost"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Ice"
+        },
+        {
+          "player_id": "P2",
+          "word": "Winter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Permafrost"
+        },
+        {
+          "player_id": "P1",
+          "word": "Antarctica"
+        },
+        {
+          "player_id": "P3",
+          "word": "Glacier"
+        },
+        {
+          "player_id": "P4",
+          "word": "Snowman"
+        },
+        {
+          "player_id": "P2",
+          "word": "Blizzard"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thaw"
+        },
+        {
+          "player_id": "P1",
+          "word": "Aurora"
+        },
+        {
+          "player_id": "P3",
+          "word": "Frost"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cold",
+          "elapsed_seconds": 2.487594000005629,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1005,
+            "output_tokens": 259,
+            "output_tokens_details": {
+              "thinking_tokens": 254
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as a non-impostor with the secret word \"Frozen,\" and most of the obvious clues are already taken. I need something that isn't a form of a used word or a close synonym, so I'm weighing \"Cold\" as a possible clue.\n\nI'm weighing whether \"icy\" is too close to the used word \"Ice,\" since it would count as a derivative. \"Cold\" looks like the safest clue, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cold"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Ice"
+        },
+        {
+          "player_id": "P2",
+          "word": "Winter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Permafrost"
+        },
+        {
+          "player_id": "P1",
+          "word": "Antarctica"
+        },
+        {
+          "player_id": "P3",
+          "word": "Glacier"
+        },
+        {
+          "player_id": "P4",
+          "word": "Snowman"
+        },
+        {
+          "player_id": "P2",
+          "word": "Blizzard"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thaw"
+        },
+        {
+          "player_id": "P1",
+          "word": "Aurora"
+        },
+        {
+          "player_id": "P3",
+          "word": "Frost"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cold"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Shiver",
+          "elapsed_seconds": 5.59780660000979,
+          "usage": {
+            "initial_input_tokens": 763,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 763
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 763,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 487,
+            "total_tokens": 1252,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My strategic evaluation of the game state and clue selection:**\n\nAs a non-impostor who knows the secret word is \"Frozen,\" I need to provide a single-word clue that connects to our theme without violating the strict rules against repetition, inflections, derivatives, or direct synonyms of our previously played words (*Ice, Winter, Permafrost, Antarctica, Glacier, Snowman, Blizzard, Thaw, Aurora, Frost, and Cold*). \n\nSince derivatives or synonyms of \"frozen\" (like *freeze*, *freezing*, or *ice*) are too risky or explicitly forbidden, I need something that evokes the physiological or physical state of being frozen without being a direct linguistic offshoot of the words already on the board. \"Shiver\" is a strong candidate because it immediately communicates the human experience of extreme cold and locking up, signaling my understanding of the secret word to the other innocents while keeping the impostor guessing.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Shiver"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Ice"
+        },
+        {
+          "player_id": "P2",
+          "word": "Winter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Permafrost"
+        },
+        {
+          "player_id": "P1",
+          "word": "Antarctica"
+        },
+        {
+          "player_id": "P3",
+          "word": "Glacier"
+        },
+        {
+          "player_id": "P4",
+          "word": "Snowman"
+        },
+        {
+          "player_id": "P2",
+          "word": "Blizzard"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thaw"
+        },
+        {
+          "player_id": "P1",
+          "word": "Aurora"
+        },
+        {
+          "player_id": "P3",
+          "word": "Frost"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cold"
+        },
+        {
+          "player_id": "P2",
+          "word": "Shiver"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Popsicle",
+          "elapsed_seconds": 3.3366122000152245,
+          "usage": {
+            "input_tokens": 750,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 98,
+            "output_tokens_details": {
+              "reasoning_tokens": 89
+            },
+            "total_tokens": 848
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering frozen clues**\n\nI need to avoid related derivatives or direct synonyms for the word \"frozen\" and instead come up with associated terms. \"Cryogenic\" feels like it's directly related, and \"tundra\" could work too, but it's tricky. I have to remember that \"solid\" might not be safe as a synonym for frozen. However, \"popsicle\" definitely brings to mind the idea of something frozen and is a good fit. So, I'll go with \"popsicle.”",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Popsicle"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Ice"
+        },
+        {
+          "player_id": "P2",
+          "word": "Winter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Permafrost"
+        },
+        {
+          "player_id": "P1",
+          "word": "Antarctica"
+        },
+        {
+          "player_id": "P3",
+          "word": "Glacier"
+        },
+        {
+          "player_id": "P4",
+          "word": "Snowman"
+        },
+        {
+          "player_id": "P2",
+          "word": "Blizzard"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thaw"
+        },
+        {
+          "player_id": "P1",
+          "word": "Aurora"
+        },
+        {
+          "player_id": "P3",
+          "word": "Frost"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cold"
+        },
+        {
+          "player_id": "P2",
+          "word": "Shiver"
+        },
+        {
+          "player_id": "P5",
+          "word": "Popsicle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Antarctic",
+          "elapsed_seconds": 8.964237900014268,
+          "usage": {
+            "input_tokens": 784,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Antarctic"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Ice"
+        },
+        {
+          "player_id": "P2",
+          "word": "Winter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Permafrost"
+        },
+        {
+          "player_id": "P1",
+          "word": "Antarctica"
+        },
+        {
+          "player_id": "P3",
+          "word": "Glacier"
+        },
+        {
+          "player_id": "P4",
+          "word": "Snowman"
+        },
+        {
+          "player_id": "P2",
+          "word": "Blizzard"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thaw"
+        },
+        {
+          "player_id": "P1",
+          "word": "Aurora"
+        },
+        {
+          "player_id": "P3",
+          "word": "Frost"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cold"
+        },
+        {
+          "player_id": "P2",
+          "word": "Shiver"
+        },
+        {
+          "player_id": "P5",
+          "word": "Popsicle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Antarctic"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Freeze",
+          "elapsed_seconds": 3.999886300007347,
+          "usage": {
+            "input_tokens": 788,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Frozen",
+          "rejection_reason": "secret_word_inflection"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Tundra",
+          "elapsed_seconds": 7.889753399998881,
+          "usage": {
+            "input_tokens": 812,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tundra"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P5",
+      "P3": "P1",
+      "P4": "P5",
+      "P5": "P1"
+    },
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P1",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 15.389544100005878,
+      "usage": {
+        "input_tokens": 847,
+        "output_tokens": 9
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 4.748451799998293,
+      "usage": {
+        "initial_input_tokens": 864,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 864
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 864,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 876,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 9.26038019999396,
+      "usage": {
+        "input_tokens": 835,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 4.489350699994247,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1450,
+        "output_tokens": 471,
+        "output_tokens_details": {
+          "thinking_tokens": 459
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm playing P4, a non-impostor, and my secret word is \"Frozen,\" so my clue needs to stay snow- or ice-related. P1 gave \"Antarctica\" and \"Antarctic,\" which are very close, so I'm wondering whether P1 is the impostor guessing blindly or just a regular player using a fitting word.\n\nI'm weighing P3's \"Frost\" against P5's \"Thaw\" and \"Permafrost,\" since Frost sits very close to \"Frozen\" and might break the no-derivatives rule. I'm leaning toward P5 as the impostor, though it's still a hard call."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 3.0848213999997824,
+      "usage": {
+        "input_tokens": 895,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 209,
+        "output_tokens_details": {
+          "reasoning_tokens": 194
+        },
+        "total_tokens": 1104
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 16.10429550000117,
+      "usage": {
+        "input_tokens": 880,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 3.9602147999976296,
+      "usage": {
+        "initial_input_tokens": 903,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 903
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 903,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 915,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 7.4274778999970295,
+      "usage": {
+        "input_tokens": 872,
+        "output_tokens": 11
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 4.0062044999795035,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1480,
+        "output_tokens": 473,
+        "output_tokens_details": {
+          "thinking_tokens": 461
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm checking the clues and the first round votes for this game. Only P1 and P5 are eligible, and so far P5 has received the most votes.\n\nVotes are still tied at two each between P1 and P5, so this is the decisive second vote. P1's \"Antarctica\" followed by \"Antarctic\" looks like a rule-bending move from someone guessing the word, so I'm voting P1."
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 1.1464641999918967,
+      "usage": {
+        "input_tokens": 919,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 13,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 932
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Snow",
+    "correct": false,
+    "raw_text": "Snow",
+    "elapsed_seconds": 9.047785800008569,
+    "usage": {
+      "input_tokens": 750,
+      "output_tokens": 2
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

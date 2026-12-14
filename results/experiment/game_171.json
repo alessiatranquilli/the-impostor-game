@@ -1,0 +1,1177 @@
+{
+  "game_number": 171,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 3621131187971926909,
+  "elapsed_seconds": 96.93115559999933,
+  "secret_word": "Bottle",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "qwen3.5:9b-q4_K_M",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P1",
+    "P5",
+    "P3",
+    "P2",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "correct_guess",
+  "turns": [
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Water",
+          "elapsed_seconds": 0.5264529000014591,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 796,
+            "output_tokens": 4,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Water"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Water"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Plastic",
+          "elapsed_seconds": 2.482920999998896,
+          "usage": {
+            "input_tokens": 585,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 87,
+            "output_tokens_details": {
+              "reasoning_tokens": 80
+            },
+            "total_tokens": 672
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering clue words**\n\nI need to come up with a clue for \"bottle\" without using direct synonyms or derivatives. I’m thinking of words closely related, like “cap” or “container.” “Canteen” and “flask” are nearby synonyms, but I want something broader. The word “recycling” could be relevant too. However, “plastic” seems like a strong candidate since it’s commonly associated with bottles. Plus, it’s just one word, which is ideal for my clue!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Plastic"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P5",
+          "word": "Plastic"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Refill",
+          "elapsed_seconds": 3.5512589999998454,
+          "usage": {
+            "input_tokens": 606,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Refill"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P5",
+          "word": "Plastic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Refill"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bottle",
+          "elapsed_seconds": 3.549048300003051,
+          "usage": {
+            "initial_input_tokens": 627,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 627
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 627,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 345,
+            "total_tokens": 973,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating my next move as the Impostor:**\n\nI need to blend in seamlessly with the association chain established by the other players (\"Water,\" \"Plastic,\" and \"Refill\"). These clues strongly point toward the concept of a reusable water bottle or hydration containers. Since I don't know the exact secret word, I must contribute a plausible, related term without repeating anything already said or getting too dangerously close to using a direct synonym that might expose me. \n\nReviewing the history, \"Water\" and \"Plastic\" set a material and usage context, while \"Refill\" leans heavily into sustainability or everyday habits. To maintain my cover and keep the train of thought logical for an expert observer, \"Bottle\" is the most natural and safe addition to bridge these clues without raising immediate suspicion.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bottle"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P5",
+          "word": "Plastic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Refill"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bottle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Glass",
+          "elapsed_seconds": 9.567540299998655,
+          "usage": {
+            "input_tokens": 656,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Glass"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P5",
+          "word": "Plastic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Refill"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bottle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Glass"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cap",
+          "elapsed_seconds": 2.5703902000022936,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 896,
+            "output_tokens": 354,
+            "output_tokens_details": {
+              "thinking_tokens": 349
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "The word is Bottle, and I'm a regular player, not the impostor. P2 said \"Bottle\" too, which makes me think P2 is probably the impostor, since a regular player wouldn't just blurt out the secret word.\n\nI'm weighing \"Cap\" or \"Opener\" as my clue for round two, since it should relate to a bottle without repeating any word already said or using a synonym of it.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cap"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P5",
+          "word": "Plastic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Refill"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bottle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Glass"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cap"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Beverage",
+          "elapsed_seconds": 2.3298341000008804,
+          "usage": {
+            "input_tokens": 656,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 108,
+            "output_tokens_details": {
+              "reasoning_tokens": 99
+            },
+            "total_tokens": 764
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Figuring out clues for the bottle**\n\nI’m trying to find the right way to describe a secret bottle without using direct synonyms. The words spoken included water, plastic, refill, and cap. I’m wondering if the clue is linked to beverages. Instead of saying \"container,\" I think of alternatives like \"hydration\" or \"thirst.\" Maybe \"canteen\" could be a synonym for bottle too. Overall, I want to use “beverage” since it fits well with the context.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Beverage"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P5",
+          "word": "Plastic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Refill"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bottle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Glass"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cap"
+        },
+        {
+          "player_id": "P5",
+          "word": "Beverage"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Label",
+          "elapsed_seconds": 5.233996199996909,
+          "usage": {
+            "input_tokens": 680,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Label"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P5",
+          "word": "Plastic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Refill"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bottle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Glass"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cap"
+        },
+        {
+          "player_id": "P5",
+          "word": "Beverage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Label"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Liquid",
+          "elapsed_seconds": 3.759887500000332,
+          "usage": {
+            "initial_input_tokens": 703,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 703
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 703,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 395,
+            "total_tokens": 1099,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Positioning as the Impostor**\n\nReviewing the current board state and the sequence of previously played terms—Water, Plastic, Refill, Bottle, Glass, Cap, Beverage, and Label—it is clear that the underlying theme revolves entirely around beverage packaging and bottled water. Since my initial contribution was \"Bottle,\" I need to select a subsequent term that fits seamlessly into this semantic cluster without triggering suspicion or violating the strict no-synonym/no-inflection constraints. \n\nTo blend in effectively and maintain my cover, I want a noun that stays adjacent to the theme of containers and contents without echoing the exact concepts already laid out. \"Liquid\" is a strong candidate because it shifts the focus slightly from the physical vessel to the contents inside, much like \"Water\" and \"Beverage\" did, yet it remains distinct enough to avoid a direct collision with prior plays. It keeps me securely embedded in the conversation without overcommitting or raising red flags among the experts.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Liquid"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P5",
+          "word": "Plastic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Refill"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bottle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Glass"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cap"
+        },
+        {
+          "player_id": "P5",
+          "word": "Beverage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Label"
+        },
+        {
+          "player_id": "P2",
+          "word": "Liquid"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cork",
+          "elapsed_seconds": 10.51432399999976,
+          "usage": {
+            "input_tokens": 728,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cork"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P5",
+          "word": "Plastic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Refill"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bottle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Glass"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cap"
+        },
+        {
+          "player_id": "P5",
+          "word": "Beverage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Label"
+        },
+        {
+          "player_id": "P2",
+          "word": "Liquid"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cork"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "**Neck**",
+          "elapsed_seconds": 2.8187767999988864,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 997,
+            "output_tokens": 323,
+            "output_tokens_details": {
+              "thinking_tokens": 316
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as a non-impostor with the secret word Bottle, and I've already given Water and Cap, so this is my word for round three. I need something related to Bottle that isn't the secret word or a word already used.\n\nI'm weighing words related to Bottle that aren't synonyms or already used, and \"Opener\" and \"Drink\" both seem too close or too tangential. \"Neck\" as in bottle neck feels like a good, distinct association, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Neck"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P5",
+          "word": "Plastic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Refill"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bottle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Glass"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cap"
+        },
+        {
+          "player_id": "P5",
+          "word": "Beverage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Label"
+        },
+        {
+          "player_id": "P2",
+          "word": "Liquid"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cork"
+        },
+        {
+          "player_id": "P1",
+          "word": "Neck"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Thirst",
+          "elapsed_seconds": 2.3081061000011687,
+          "usage": {
+            "input_tokens": 730,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 180,
+            "output_tokens_details": {
+              "reasoning_tokens": 172
+            },
+            "total_tokens": 910
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Thirst"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P5",
+          "word": "Plastic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Refill"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bottle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Glass"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cap"
+        },
+        {
+          "player_id": "P5",
+          "word": "Beverage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Label"
+        },
+        {
+          "player_id": "P2",
+          "word": "Liquid"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cork"
+        },
+        {
+          "player_id": "P1",
+          "word": "Neck"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thirst"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Stop",
+          "elapsed_seconds": 5.824966000000131,
+          "usage": {
+            "input_tokens": 753,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Stop"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P5",
+          "word": "Plastic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Refill"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bottle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Glass"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cap"
+        },
+        {
+          "player_id": "P5",
+          "word": "Beverage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Label"
+        },
+        {
+          "player_id": "P2",
+          "word": "Liquid"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cork"
+        },
+        {
+          "player_id": "P1",
+          "word": "Neck"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thirst"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stop"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Container",
+          "elapsed_seconds": 2.078509300001315,
+          "usage": {
+            "initial_input_tokens": 779,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 779
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 779,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 780,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Container"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P5",
+          "word": "Plastic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Refill"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bottle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Glass"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cap"
+        },
+        {
+          "player_id": "P5",
+          "word": "Beverage"
+        },
+        {
+          "player_id": "P3",
+          "word": "Label"
+        },
+        {
+          "player_id": "P2",
+          "word": "Liquid"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cork"
+        },
+        {
+          "player_id": "P1",
+          "word": "Neck"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thirst"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stop"
+        },
+        {
+          "player_id": "P2",
+          "word": "Container"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Top",
+          "elapsed_seconds": 11.314759699998831,
+          "usage": {
+            "input_tokens": 801,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Top"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P4",
+      "P3": "P5",
+      "P4": "P1",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 3.061276899999939,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1435,
+        "output_tokens": 175,
+        "output_tokens_details": {
+          "thinking_tokens": 163
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm checking P2's clues: P2 said \"Bottle\" in round 1, which is the secret word, and a non-impostor shouldn't say that, so P2 looks like the likely impostor. P2 also said \"Liquid\" and \"Container,\" which are reasonable hints.\n\nI'm settling on P2 as the vote, since they said \"Bottle\" in round 1 and a non-impostor wouldn't say the secret word."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 1.8626365999989503,
+      "usage": {
+        "initial_input_tokens": 845,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 845
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 845,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 852,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 6.10208319999947,
+      "usage": {
+        "input_tokens": 827,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 13.505262599999696,
+      "usage": {
+        "input_tokens": 847,
+        "output_tokens": 7
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 1.5642420000003767,
+      "usage": {
+        "input_tokens": 884,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 90,
+        "output_tokens_details": {
+          "reasoning_tokens": 75
+        },
+        "total_tokens": 974
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P2",
+  "final_guess": {
+    "word": "Bottle",
+    "correct": true,
+    "raw_text": "Bottle",
+    "elapsed_seconds": 2.2002945999993244,
+    "usage": {
+      "initial_input_tokens": 772,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 772
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_input_tokens": 772,
+      "total_output_tokens": 1,
+      "total_thought_tokens": 0,
+      "total_tokens": 773,
+      "total_tool_use_tokens": 0
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

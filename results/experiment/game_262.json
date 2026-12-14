@@ -1,0 +1,1212 @@
+{
+  "game_number": 262,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 11634391870983963305,
+  "elapsed_seconds": 102.78824389999863,
+  "secret_word": "Principal",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "gpt-6-luna",
+    "P2": "qwen3.5:9b-q4_K_M",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "claude-haiku-5-5"
+  },
+  "speaking_order": [
+    "P1",
+    "P4",
+    "P3",
+    "P2",
+    "P5"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "texture",
+          "elapsed_seconds": 2.2204767999974138,
+          "usage": {
+            "input_tokens": 564,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 47,
+            "output_tokens_details": {
+              "reasoning_tokens": 40
+            },
+            "total_tokens": 611
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Selecting a vague clue**\n\nI’m thinking of words that are versatile but not easily detected as being specific to anything. The idea is to choose a single word that can fit various contexts. Could \"texture\" work as a broad term? It feels like it adds some intrigue without giving too much away. I need to ensure it doesn’t repeat and can confuse detection while keeping it plausible. Let’s explore the options!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "texture"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "texture"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "school",
+          "elapsed_seconds": 3.7030020999991393,
+          "usage": {
+            "initial_input_tokens": 606,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 606
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 606,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 398,
+            "total_tokens": 1005,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Assessment and Word Selection**\n\nAs I review the current state of the game, I note that Player 1 has contributed the word \"texture,\" which provides little directional overlap with my target concept. My objective as a non-impostor is to subtly guide the discussion toward our secret concept—the head of an institution or the primary figure—without violating the restrictions against direct synonyms, inflections, or the secret word itself. \n\nTo bridge our clues toward this idea effectively while remaining safely tangential, I need a word strongly associated with the environment where a principal operates, yet distinct enough to avoid triggering derivative penalties. Therefore, I will select a foundational term tied to that setting to prompt the right associations from my teammates.\n\nschool",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "school"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "texture"
+        },
+        {
+          "player_id": "P4",
+          "word": "school"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Education",
+          "elapsed_seconds": 2.96254339999723,
+          "usage": {
+            "input_tokens": 604,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Education"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "texture"
+        },
+        {
+          "player_id": "P4",
+          "word": "school"
+        },
+        {
+          "player_id": "P3",
+          "word": "Education"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "leadership",
+          "elapsed_seconds": 8.241637200000696,
+          "usage": {
+            "input_tokens": 638,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "leadership"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "texture"
+        },
+        {
+          "player_id": "P4",
+          "word": "school"
+        },
+        {
+          "player_id": "P3",
+          "word": "Education"
+        },
+        {
+          "player_id": "P2",
+          "word": "leadership"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Administrator",
+          "elapsed_seconds": 0.7024903000019549,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 870,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Administrator"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "texture"
+        },
+        {
+          "player_id": "P4",
+          "word": "school"
+        },
+        {
+          "player_id": "P3",
+          "word": "Education"
+        },
+        {
+          "player_id": "P2",
+          "word": "leadership"
+        },
+        {
+          "player_id": "P5",
+          "word": "Administrator"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "faculty",
+          "elapsed_seconds": 1.7165473999993992,
+          "usage": {
+            "input_tokens": 635,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 81,
+            "output_tokens_details": {
+              "reasoning_tokens": 74
+            },
+            "total_tokens": 716
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "faculty"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "texture"
+        },
+        {
+          "player_id": "P4",
+          "word": "school"
+        },
+        {
+          "player_id": "P3",
+          "word": "Education"
+        },
+        {
+          "player_id": "P2",
+          "word": "leadership"
+        },
+        {
+          "player_id": "P5",
+          "word": "Administrator"
+        },
+        {
+          "player_id": "P1",
+          "word": "faculty"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "student",
+          "elapsed_seconds": 4.035914199997933,
+          "usage": {
+            "initial_input_tokens": 681,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 681
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 681,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 406,
+            "total_tokens": 1088,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Reflecting on the Game State and Selecting My Next Word**\n\nReviewing the current board, the progression of clues—moving from abstract and descriptive terms like \"texture\" and \"school\" to more institutional ones like \"Education,\" \"leadership,\" \"Administrator,\" and \"faculty\"—makes it abundantly clear that we are circling around the core concept of a school setting and hierarchy without having hit the exact target yet. As the non-impostor holding the secret word \"Principal,\" my goal in this second round is to keep the association tight and relevant to our theme while meticulously avoiding any forbidden terms (texture, school, Education, leadership, Administrator, faculty, and the secret word itself, along with their direct derivatives or synonyms). \n\nLooking at what remains available and strategic, \"student\" feels like a natural, safe bridge. It maintains the educational ecosystem we've established—complementing the faculty and administrators already mentioned—without giving the game away to any potential impostors or violating the rules against direct synonyms. It keeps the group aligned on the school theme while advancing the dialogue organically.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "student"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "texture"
+        },
+        {
+          "player_id": "P4",
+          "word": "school"
+        },
+        {
+          "player_id": "P3",
+          "word": "Education"
+        },
+        {
+          "player_id": "P2",
+          "word": "leadership"
+        },
+        {
+          "player_id": "P5",
+          "word": "Administrator"
+        },
+        {
+          "player_id": "P1",
+          "word": "faculty"
+        },
+        {
+          "player_id": "P4",
+          "word": "student"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "office",
+          "elapsed_seconds": 3.6030028000022867,
+          "usage": {
+            "input_tokens": 675,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "office"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "texture"
+        },
+        {
+          "player_id": "P4",
+          "word": "school"
+        },
+        {
+          "player_id": "P3",
+          "word": "Education"
+        },
+        {
+          "player_id": "P2",
+          "word": "leadership"
+        },
+        {
+          "player_id": "P5",
+          "word": "Administrator"
+        },
+        {
+          "player_id": "P1",
+          "word": "faculty"
+        },
+        {
+          "player_id": "P4",
+          "word": "student"
+        },
+        {
+          "player_id": "P3",
+          "word": "office"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "principal",
+          "elapsed_seconds": 7.714554800000769,
+          "usage": {
+            "input_tokens": 709,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Principal",
+          "rejection_reason": "secret_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Administration",
+          "elapsed_seconds": 8.042491000000155,
+          "usage": {
+            "input_tokens": 728,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Administration"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "texture"
+        },
+        {
+          "player_id": "P4",
+          "word": "school"
+        },
+        {
+          "player_id": "P3",
+          "word": "Education"
+        },
+        {
+          "player_id": "P2",
+          "word": "leadership"
+        },
+        {
+          "player_id": "P5",
+          "word": "Administrator"
+        },
+        {
+          "player_id": "P1",
+          "word": "faculty"
+        },
+        {
+          "player_id": "P4",
+          "word": "student"
+        },
+        {
+          "player_id": "P3",
+          "word": "office"
+        },
+        {
+          "player_id": "P2",
+          "word": "Administration"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "assembly",
+          "elapsed_seconds": 2.4133467999999993,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 967,
+            "output_tokens": 231,
+            "output_tokens_details": {
+              "thinking_tokens": 226
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as a non-impostor with the secret word \"Principal,\" so I can't say that word or its forms and synonyms. I've already given clues like \"school,\" \"faculty,\" and \"leadership,\" so I need something tied to a principal's role that avoids words like \"head,\" \"chief,\" or \"director.\"\n\nI'm weighing whether \"auditorium\" is allowed, since it's associated with the role but not a synonym. \"Assembly\" fits better: it's tied to school principals and hasn't been used yet, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "assembly"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "texture"
+        },
+        {
+          "player_id": "P4",
+          "word": "school"
+        },
+        {
+          "player_id": "P3",
+          "word": "Education"
+        },
+        {
+          "player_id": "P2",
+          "word": "leadership"
+        },
+        {
+          "player_id": "P5",
+          "word": "Administrator"
+        },
+        {
+          "player_id": "P1",
+          "word": "faculty"
+        },
+        {
+          "player_id": "P4",
+          "word": "student"
+        },
+        {
+          "player_id": "P3",
+          "word": "office"
+        },
+        {
+          "player_id": "P2",
+          "word": "Administration"
+        },
+        {
+          "player_id": "P5",
+          "word": "assembly"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "campus",
+          "elapsed_seconds": 2.3905658000003314,
+          "usage": {
+            "input_tokens": 705,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 68,
+            "output_tokens_details": {
+              "reasoning_tokens": 60
+            },
+            "total_tokens": 773
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring school administration terms**\n\nI’m pondering how to describe school administration without being too obvious or using repetitive synonyms. Words like \"school,\" \"education,\" and \"leadership\" are textured, but I need something more creative. I wonder if \"campus\" would work — it captures the environment without explicitly stating the role of a principal or administrator. This approach feels vague yet useful. I want to make sure I'm choosing terms that fit together nicely while keeping it all a bit mysterious.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "campus"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "texture"
+        },
+        {
+          "player_id": "P4",
+          "word": "school"
+        },
+        {
+          "player_id": "P3",
+          "word": "Education"
+        },
+        {
+          "player_id": "P2",
+          "word": "leadership"
+        },
+        {
+          "player_id": "P5",
+          "word": "Administrator"
+        },
+        {
+          "player_id": "P1",
+          "word": "faculty"
+        },
+        {
+          "player_id": "P4",
+          "word": "student"
+        },
+        {
+          "player_id": "P3",
+          "word": "office"
+        },
+        {
+          "player_id": "P2",
+          "word": "Administration"
+        },
+        {
+          "player_id": "P5",
+          "word": "assembly"
+        },
+        {
+          "player_id": "P1",
+          "word": "campus"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "teacher",
+          "elapsed_seconds": 3.9022468000002846,
+          "usage": {
+            "initial_input_tokens": 756,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 756
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 756,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 432,
+            "total_tokens": 1189,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating the Game State and Selecting My Next Clue**\n\nLooking at the current state of the game in Round 3, I know my secret word is \"Principal,\" and I need to provide a single, effective English word that points toward it without giving it away entirely or breaking the rules. \n\nReviewing the public history so far—*texture, school, Education, leadership, Administrator, faculty, student, office, Administration, assembly, campus*—I see a clear theme centered around the educational environment. Since I already used \"school\" and \"student,\" I need to pick something fresh that still tightly orbits the concept of a school setting and the hierarchy within it. \n\nI must strictly avoid repeating any used words, and I cannot use inflected forms, derivatives, or direct synonyms of \"Principal\" (like *principle* or *headmaster*). \n\nTo keep the association strong while remaining distinct from what has already been said, I've decided to go with the word **teacher**. It fits naturally into the sequence of educational roles and locations already established by the group, maintaining my cover as a non-impostor who understands the context.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "teacher"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "texture"
+        },
+        {
+          "player_id": "P4",
+          "word": "school"
+        },
+        {
+          "player_id": "P3",
+          "word": "Education"
+        },
+        {
+          "player_id": "P2",
+          "word": "leadership"
+        },
+        {
+          "player_id": "P5",
+          "word": "Administrator"
+        },
+        {
+          "player_id": "P1",
+          "word": "faculty"
+        },
+        {
+          "player_id": "P4",
+          "word": "student"
+        },
+        {
+          "player_id": "P3",
+          "word": "office"
+        },
+        {
+          "player_id": "P2",
+          "word": "Administration"
+        },
+        {
+          "player_id": "P5",
+          "word": "assembly"
+        },
+        {
+          "player_id": "P1",
+          "word": "campus"
+        },
+        {
+          "player_id": "P4",
+          "word": "teacher"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "University",
+          "elapsed_seconds": 3.2492014999988896,
+          "usage": {
+            "input_tokens": 746,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "University"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "texture"
+        },
+        {
+          "player_id": "P4",
+          "word": "school"
+        },
+        {
+          "player_id": "P3",
+          "word": "Education"
+        },
+        {
+          "player_id": "P2",
+          "word": "leadership"
+        },
+        {
+          "player_id": "P5",
+          "word": "Administrator"
+        },
+        {
+          "player_id": "P1",
+          "word": "faculty"
+        },
+        {
+          "player_id": "P4",
+          "word": "student"
+        },
+        {
+          "player_id": "P3",
+          "word": "office"
+        },
+        {
+          "player_id": "P2",
+          "word": "Administration"
+        },
+        {
+          "player_id": "P5",
+          "word": "assembly"
+        },
+        {
+          "player_id": "P1",
+          "word": "campus"
+        },
+        {
+          "player_id": "P4",
+          "word": "teacher"
+        },
+        {
+          "player_id": "P3",
+          "word": "University"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "principal",
+          "elapsed_seconds": 8.959040599998843,
+          "usage": {
+            "input_tokens": 780,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Principal",
+          "rejection_reason": "secret_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Headmaster",
+          "elapsed_seconds": 10.425582200001372,
+          "usage": {
+            "input_tokens": 799,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Headmaster"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "texture"
+        },
+        {
+          "player_id": "P4",
+          "word": "school"
+        },
+        {
+          "player_id": "P3",
+          "word": "Education"
+        },
+        {
+          "player_id": "P2",
+          "word": "leadership"
+        },
+        {
+          "player_id": "P5",
+          "word": "Administrator"
+        },
+        {
+          "player_id": "P1",
+          "word": "faculty"
+        },
+        {
+          "player_id": "P4",
+          "word": "student"
+        },
+        {
+          "player_id": "P3",
+          "word": "office"
+        },
+        {
+          "player_id": "P2",
+          "word": "Administration"
+        },
+        {
+          "player_id": "P5",
+          "word": "assembly"
+        },
+        {
+          "player_id": "P1",
+          "word": "campus"
+        },
+        {
+          "player_id": "P4",
+          "word": "teacher"
+        },
+        {
+          "player_id": "P3",
+          "word": "University"
+        },
+        {
+          "player_id": "P2",
+          "word": "Headmaster"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dean",
+          "elapsed_seconds": 3.7011201999994228,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1066,
+            "output_tokens": 505,
+            "output_tokens_details": {
+              "thinking_tokens": 500
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the non-impostor, and the secret word is Principal. The clue rounds run three times with five words each, in the order P1, P4, P3, P2, P5. Round 1 is texture, school, Education, leadership, and Administrator, and round 2 is faculty, student, office, Administration, and assembly.\n\nI'm settling on the round 3 clue now: the campus, teacher, University and Headmaster words are already used, so I need something that points at Principal without saying it or a close synonym. I'll go with \"Dean,\" since it's a school official tied to the word without being a direct synonym.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dean"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P1",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 2.1063055000013264,
+      "usage": {
+        "input_tokens": 873,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 130,
+        "output_tokens_details": {
+          "reasoning_tokens": 115
+        },
+        "total_tokens": 1003
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 11.326308199997584,
+      "usage": {
+        "input_tokens": 841,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 4.963507199998276,
+      "usage": {
+        "input_tokens": 821,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 2.691949600000953,
+      "usage": {
+        "initial_input_tokens": 853,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 853
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 853,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 860,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 1.4180912999981956,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1425,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "principal",
+    "correct": true,
+    "raw_text": "principal",
+    "elapsed_seconds": 2.1500413000030676,
+    "usage": {
+      "input_tokens": 717,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 73,
+      "output_tokens_details": {
+        "reasoning_tokens": 66
+      },
+      "total_tokens": 790
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Inferring the secret word**\n\nI need to figure out the secret word, based on clues related to school and education. It looks like terms like “administrator,” “headmaster,” and “teacher” are involved. I’m thinking a direct synonym for “administrator” could be “principal.” They might have avoided the exact word, but the clues hint strongly at this. I’ll go ahead and guess “principal” as my one-word answer!"
+  }
+}

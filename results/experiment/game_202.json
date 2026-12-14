@@ -1,0 +1,1166 @@
+{
+  "game_number": 202,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 5506337690085147725,
+  "elapsed_seconds": 97.85617620000266,
+  "secret_word": "Awkward Silence",
+  "impostor_id": "P4",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "gpt-6-luna",
+    "P4": "qwen3.5:9b-q4_K_M",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P5",
+    "P3",
+    "P4",
+    "P2",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pause",
+          "elapsed_seconds": 1.6890103000041563,
+          "usage": {
+            "initial_input_tokens": 594,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 594
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 594,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 595,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pause"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Pause"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Crickets",
+          "elapsed_seconds": 3.028438500012271,
+          "usage": {
+            "input_tokens": 588,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 112,
+            "output_tokens_details": {
+              "reasoning_tokens": 104
+            },
+            "total_tokens": 700
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering clues for awkward silence**\n\nI need to find a clue related to \"awkward silence\" without using direct synonyms like \"pause.\" The clue should be subtle. Maybe something like \"conversation\" could work, as it's connected. I'm wondering if \"uncomfortable\" is a good option too. But \"staring\" could be an association to consider. After thinking about it, I think I'll go with \"crickets.\" It captures the essence of silence well, and it’s not a direct synonym.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Crickets"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Pause"
+        },
+        {
+          "player_id": "P3",
+          "word": "Crickets"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Silence",
+          "elapsed_seconds": 5.461258600000292,
+          "usage": {
+            "input_tokens": 618,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Silence"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Pause"
+        },
+        {
+          "player_id": "P3",
+          "word": "Crickets"
+        },
+        {
+          "player_id": "P4",
+          "word": "Silence"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Uncomfortable",
+          "elapsed_seconds": 6.976247900005546,
+          "usage": {
+            "input_tokens": 624,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Uncomfortable"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Pause"
+        },
+        {
+          "player_id": "P3",
+          "word": "Crickets"
+        },
+        {
+          "player_id": "P4",
+          "word": "Silence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Uncomfortable"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tension",
+          "elapsed_seconds": 0.7900404999963939,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 883,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tension"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Pause"
+        },
+        {
+          "player_id": "P3",
+          "word": "Crickets"
+        },
+        {
+          "player_id": "P4",
+          "word": "Silence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Uncomfortable"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tension"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fidget",
+          "elapsed_seconds": 4.559325700000045,
+          "usage": {
+            "initial_input_tokens": 673,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 673
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 673,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 551,
+            "total_tokens": 1226,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Navigating the Word Association Chain as a Non-Impostor**\n\nReviewing the current board state and public history—where my previous contribution was \"Pause,\" followed by \"Crickets,\" \"Silence,\" \"Uncomfortable,\" and \"Tension\"—I need to ensure my next offering maintains the thematic drift of social discomfort without accidentally crossing any linguistic tripwires. \n\nSince I am a non-impostor who knows the secret word (\"Awkward Silence\"), I must be exceptionally careful. I cannot use any direct synonyms or derivatives of the secret word, nor can I repeat or closely mirror the previously played terms to avoid looking like I'm blindly echoing or stumbling into forbidden territory. \n\nThe semantic cluster so far revolves around stillness, quiet, and bodily or mental unease. To keep the chain moving logically while steering clear of direct synonyms for silence (like quiet or mute) or the secret components themselves, I want a term that captures the physical manifestation of that exact social unease. \n\n\"Fidget\" stands out as an ideal candidate. It vividly describes the nervous, restless physical behavior that naturally arises during a tense, quiet lull in conversation, without violating any constraints against using prior words or variations of the secret phrase. It fits the established context seamlessly while maintaining plausible deniability.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fidget"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Pause"
+        },
+        {
+          "player_id": "P3",
+          "word": "Crickets"
+        },
+        {
+          "player_id": "P4",
+          "word": "Silence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Uncomfortable"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tension"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fidget"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Conversation",
+          "elapsed_seconds": 2.7249471999966772,
+          "usage": {
+            "input_tokens": 663,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 87,
+            "output_tokens_details": {
+              "reasoning_tokens": 80
+            },
+            "total_tokens": 750
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing the right word**\n\nI want to find a good word related to \"awkward silence\" without using direct synonyms. I've considered words like \"pause,\" \"crickets,\" and \"tension,\" but I need something associated with \"conversation.\" I'm pondering if \"small talk\" would work since it relates to those lulls. \"Conversation\" feels a bit broad and might be a direct synonym, but it does capture the essence. I don't want to repeat myself, so I'll go with that direction!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Conversation"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Pause"
+        },
+        {
+          "player_id": "P3",
+          "word": "Crickets"
+        },
+        {
+          "player_id": "P4",
+          "word": "Silence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Uncomfortable"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tension"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fidget"
+        },
+        {
+          "player_id": "P3",
+          "word": "Conversation"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Whisper",
+          "elapsed_seconds": 7.383069699993939,
+          "usage": {
+            "input_tokens": 693,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Whisper"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Pause"
+        },
+        {
+          "player_id": "P3",
+          "word": "Crickets"
+        },
+        {
+          "player_id": "P4",
+          "word": "Silence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Uncomfortable"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tension"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fidget"
+        },
+        {
+          "player_id": "P3",
+          "word": "Conversation"
+        },
+        {
+          "player_id": "P4",
+          "word": "Whisper"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Discomfort",
+          "elapsed_seconds": 4.341222299990477,
+          "usage": {
+            "input_tokens": 699,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Discomfort"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Pause"
+        },
+        {
+          "player_id": "P3",
+          "word": "Crickets"
+        },
+        {
+          "player_id": "P4",
+          "word": "Silence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Uncomfortable"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tension"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fidget"
+        },
+        {
+          "player_id": "P3",
+          "word": "Conversation"
+        },
+        {
+          "player_id": "P4",
+          "word": "Whisper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Discomfort"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Elevator",
+          "elapsed_seconds": 2.75982780000777,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 988,
+            "output_tokens": 294,
+            "output_tokens_details": {
+              "thinking_tokens": 288
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P1 and not the impostor, with the secret word \"Awkward Silence.\" The clue words used so far include \"Silence,\" which P4 said, so I can't repeat it or any form of \"awkward\" or \"silence.\" I need a clue that is new and doesn't echo either of those words.\n\nI'm weighing candidate clues: \"Quiet,\" \"Embarrassing,\" \"Hush,\" and \"Mute\" all look too close to silence or awkward. \"Stranger\" feels loosely tied to the idea, but \"Elevator\" fits best, since awkward silences tend to happen there, and it isn't a synonym for either word, so I'll go with \"Elevator.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Elevator"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Pause"
+        },
+        {
+          "player_id": "P3",
+          "word": "Crickets"
+        },
+        {
+          "player_id": "P4",
+          "word": "Silence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Uncomfortable"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tension"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fidget"
+        },
+        {
+          "player_id": "P3",
+          "word": "Conversation"
+        },
+        {
+          "player_id": "P4",
+          "word": "Whisper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Discomfort"
+        },
+        {
+          "player_id": "P1",
+          "word": "Elevator"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Stare",
+          "elapsed_seconds": 3.9084399999992456,
+          "usage": {
+            "initial_input_tokens": 752,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 752
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 752,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 387,
+            "total_tokens": 1141,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the game state and selecting my next word**\n\nAs I review the trajectory of the game so far—moving from my initial hesitation with \"Pause\" through various social indicators like \"Crickets,\" \"Silence,\" \"Uncomfortable,\" \"Tension,\" \"Fidget,\" \"Conversation,\" \"Whisper,\" \"Discomfort,\" and \"Elevator\"—I need to home in on the secret concept (\"Awkward Silence\") without giving the game away or violating the anti-repetition rules. \n\nThe previous players have successfully danced around the theme of social discomfort and dead air. Since terms like silence, quiet, and various physical manifestations of unease are already off the table, I want to capture that specific visual reaction when nobody knows what to say and everyone just avoids eye contact. Therefore, the single word that best fits the next progression in our chain while strictly adhering to all constraints is **Stare**.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Stare"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Pause"
+        },
+        {
+          "player_id": "P3",
+          "word": "Crickets"
+        },
+        {
+          "player_id": "P4",
+          "word": "Silence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Uncomfortable"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tension"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fidget"
+        },
+        {
+          "player_id": "P3",
+          "word": "Conversation"
+        },
+        {
+          "player_id": "P4",
+          "word": "Whisper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Discomfort"
+        },
+        {
+          "player_id": "P1",
+          "word": "Elevator"
+        },
+        {
+          "player_id": "P5",
+          "word": "Stare"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Icebreaker",
+          "elapsed_seconds": 2.1871504000009736,
+          "usage": {
+            "input_tokens": 737,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 136,
+            "output_tokens_details": {
+              "reasoning_tokens": 128
+            },
+            "total_tokens": 873
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Icebreaker"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Pause"
+        },
+        {
+          "player_id": "P3",
+          "word": "Crickets"
+        },
+        {
+          "player_id": "P4",
+          "word": "Silence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Uncomfortable"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tension"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fidget"
+        },
+        {
+          "player_id": "P3",
+          "word": "Conversation"
+        },
+        {
+          "player_id": "P4",
+          "word": "Whisper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Discomfort"
+        },
+        {
+          "player_id": "P1",
+          "word": "Elevator"
+        },
+        {
+          "player_id": "P5",
+          "word": "Stare"
+        },
+        {
+          "player_id": "P3",
+          "word": "Icebreaker"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Awkward",
+          "elapsed_seconds": 9.289057000001776,
+          "usage": {
+            "input_tokens": 768,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Awkward"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Pause"
+        },
+        {
+          "player_id": "P3",
+          "word": "Crickets"
+        },
+        {
+          "player_id": "P4",
+          "word": "Silence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Uncomfortable"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tension"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fidget"
+        },
+        {
+          "player_id": "P3",
+          "word": "Conversation"
+        },
+        {
+          "player_id": "P4",
+          "word": "Whisper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Discomfort"
+        },
+        {
+          "player_id": "P1",
+          "word": "Elevator"
+        },
+        {
+          "player_id": "P5",
+          "word": "Stare"
+        },
+        {
+          "player_id": "P3",
+          "word": "Icebreaker"
+        },
+        {
+          "player_id": "P4",
+          "word": "Awkward"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "\"Unease\"",
+          "elapsed_seconds": 4.656752499999129,
+          "usage": {
+            "input_tokens": 775,
+            "output_tokens": 5
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Unease"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Pause"
+        },
+        {
+          "player_id": "P3",
+          "word": "Crickets"
+        },
+        {
+          "player_id": "P4",
+          "word": "Silence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Uncomfortable"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tension"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fidget"
+        },
+        {
+          "player_id": "P3",
+          "word": "Conversation"
+        },
+        {
+          "player_id": "P4",
+          "word": "Whisper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Discomfort"
+        },
+        {
+          "player_id": "P1",
+          "word": "Elevator"
+        },
+        {
+          "player_id": "P5",
+          "word": "Stare"
+        },
+        {
+          "player_id": "P3",
+          "word": "Icebreaker"
+        },
+        {
+          "player_id": "P4",
+          "word": "Awkward"
+        },
+        {
+          "player_id": "P2",
+          "word": "Unease"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cringe",
+          "elapsed_seconds": 3.1726024000090547,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1093,
+            "output_tokens": 449,
+            "output_tokens_details": {
+              "thinking_tokens": 443
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the non-impostor with the secret word \"Awkward Silence,\" so I can't say \"awkward,\" \"silence,\" or any close variant. Fourteen words are already out: Pause, Crickets, Silence, Uncomfortable, Tension, Fidget, Conversation, Whisper, Discomfort, Elevator, Stare,\n\nI'm weighing a few options for a new word that isn't a synonym of awkward or silence. \"Quiet\" and \"hush\" are out for being too close to silence. \"Cringe\" feels related to awkward but isn't a direct synonym, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cringe"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P4",
+      "P2": "P5",
+      "P3": "P4",
+      "P4": "P2",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 2.7713534999929834,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1453,
+        "output_tokens": 294,
+        "output_tokens_details": {
+          "thinking_tokens": 282
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P1, a non-impostor, with the secret word \"Awkward Silence.\" The clues so far are Pause, Crickets, and Silence, but P4 used \"Silence\" and \"Awkward,\" which are parts of the secret word itself, so I'm questioning whether P4 broke the rule.\n\nP4's \"Awkward\" and \"Silence\" are both words from the secret phrase, which could be a violation for a non-impostor, though an impostor guessing would also say them. Still, P4 looks suspicious, so I'm leaning toward voting P4."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 4.104650299996138,
+      "usage": {
+        "input_tokens": 837,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 5.081071799999336,
+      "usage": {
+        "input_tokens": 895,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 400,
+        "output_tokens_details": {
+          "reasoning_tokens": 385
+        },
+        "total_tokens": 1295
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Evaluating impostor clues**\n\nI need to figure out the impostor based on the clues surrounding awkward silence. It seems like \"Silence\" might be a key part of the secret phrase. If a non-impostor can’t say the secret word due to rules, then \"Silence\" could be a significant clue. There’s a lot of discomfort in the group, making silence particularly telling. It looks like \"Awkward\" is also a potential giveaway since it connects closely to the secret phrase. This could help me identify the impostor!\n**Analyzing the clue dynamics**\n\nThe word \"Awkward\" is a direct part of the secret phrase, which probably shouldn’t be said out loud due to its potential implications. However, it's not the entire secret word; it might be a word that could be allowed. P4 mentioning both \"silence\" and \"awkward\" seems to indicate knowledge of the phrase, which could be revealing. There’s a lot of discomfort and tension among the group, leading me to suspect P4 as possibly the impostor. Overall, I'll lean toward voting for P4!"
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 11.887584600000991,
+      "usage": {
+        "input_tokens": 846,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\n  \"vote\": \"P3\"\n}",
+      "elapsed_seconds": 2.043216100006248,
+      "usage": {
+        "initial_input_tokens": 869,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 869
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 869,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 881,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P4",
+  "final_guess": {
+    "word": "Pause",
+    "correct": false,
+    "raw_text": "Pause",
+    "elapsed_seconds": 8.895606600010069,
+    "usage": {
+      "input_tokens": 776,
+      "output_tokens": 2
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

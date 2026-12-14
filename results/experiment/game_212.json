@@ -1,0 +1,1339 @@
+{
+  "game_number": 212,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 16998137641180949586,
+  "elapsed_seconds": 113.62757509999938,
+  "secret_word": "Playlist",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "gpt-6-luna",
+    "P2": "qwen3.5:9b-q4_K_M",
+    "P3": "claude-haiku-5-5",
+    "P4": "llama3.1:8b-instruct-q4_K_M",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P3",
+    "P4",
+    "P1",
+    "P5",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Music",
+          "elapsed_seconds": 0.584812500001135,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 796,
+            "output_tokens": 4,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Music"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Music"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Album",
+          "elapsed_seconds": 2.4665330999996513,
+          "usage": {
+            "input_tokens": 590,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Album"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Album"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Shuffle",
+          "elapsed_seconds": 2.3619703999975172,
+          "usage": {
+            "input_tokens": 599,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 52,
+            "output_tokens_details": {
+              "reasoning_tokens": 45
+            },
+            "total_tokens": 651
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding related music terms**\n\nI want to create a playlist that doesn't rely on direct synonyms. I think of words like music and album. Maybe I can include associated terms like shuffle, queue, streaming, or tracks. While \"shuffle\" describes a related function, it's not exactly a synonym. I need to fine-tune these terms to better fit the context I'm working with, so I can generate a well-rounded playlist without being too repetitive.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Shuffle"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Album"
+        },
+        {
+          "player_id": "P1",
+          "word": "Shuffle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Track",
+          "elapsed_seconds": 2.673223500001768,
+          "usage": {
+            "initial_input_tokens": 626,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 626
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 626,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 258,
+            "total_tokens": 885,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Track**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Track"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Album"
+        },
+        {
+          "player_id": "P1",
+          "word": "Shuffle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Track"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Playlist",
+          "elapsed_seconds": 6.068187299999408,
+          "usage": {
+            "input_tokens": 653,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Playlist",
+          "rejection_reason": "secret_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Library",
+          "elapsed_seconds": 6.667609700001776,
+          "usage": {
+            "input_tokens": 672,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Library"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Album"
+        },
+        {
+          "player_id": "P1",
+          "word": "Shuffle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Track"
+        },
+        {
+          "player_id": "P2",
+          "word": "Library"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Queue",
+          "elapsed_seconds": 0.7084763999991992,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 893,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Queue"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Album"
+        },
+        {
+          "player_id": "P1",
+          "word": "Shuffle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Track"
+        },
+        {
+          "player_id": "P2",
+          "word": "Library"
+        },
+        {
+          "player_id": "P3",
+          "word": "Queue"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mixtape",
+          "elapsed_seconds": 3.6049397999995563,
+          "usage": {
+            "input_tokens": 661,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Mixtape"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Album"
+        },
+        {
+          "player_id": "P1",
+          "word": "Shuffle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Track"
+        },
+        {
+          "player_id": "P2",
+          "word": "Library"
+        },
+        {
+          "player_id": "P3",
+          "word": "Queue"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mixtape"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Spotify",
+          "elapsed_seconds": 2.692774399998598,
+          "usage": {
+            "input_tokens": 671,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 69,
+            "output_tokens_details": {
+              "reasoning_tokens": 62
+            },
+            "total_tokens": 740
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing a clue for playlist**\n\nI need to pick a good clue for the playlist without using words like 'history' or sticking to derivatives or synonyms. The brand \"Spotify\" is associated with streaming, so using just “Streaming” could work as a clue. It's a safe choice since it relates directly to the platform without being a synonym. Using just one word seems like the right way to go here. Let's go with that!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Spotify"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Album"
+        },
+        {
+          "player_id": "P1",
+          "word": "Shuffle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Track"
+        },
+        {
+          "player_id": "P2",
+          "word": "Library"
+        },
+        {
+          "player_id": "P3",
+          "word": "Queue"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mixtape"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spotify"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Playlist",
+          "elapsed_seconds": 2.82414350000181,
+          "usage": {
+            "initial_input_tokens": 703,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 703
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 703,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 704,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Playlist"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Album"
+        },
+        {
+          "player_id": "P1",
+          "word": "Shuffle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Track"
+        },
+        {
+          "player_id": "P2",
+          "word": "Library"
+        },
+        {
+          "player_id": "P3",
+          "word": "Queue"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mixtape"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spotify"
+        },
+        {
+          "player_id": "P5",
+          "word": "Playlist"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Songs",
+          "elapsed_seconds": 7.577194400000735,
+          "usage": {
+            "input_tokens": 725,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Songs"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Album"
+        },
+        {
+          "player_id": "P1",
+          "word": "Shuffle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Track"
+        },
+        {
+          "player_id": "P2",
+          "word": "Library"
+        },
+        {
+          "player_id": "P3",
+          "word": "Queue"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mixtape"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spotify"
+        },
+        {
+          "player_id": "P5",
+          "word": "Playlist"
+        },
+        {
+          "player_id": "P2",
+          "word": "Songs"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Genre",
+          "elapsed_seconds": 3.276851999999053,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 997,
+            "output_tokens": 450,
+            "output_tokens_details": {
+              "thinking_tokens": 445
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm going through the words that have been said so far, and P5's \"Playlist\" matches the secret word I already know, so I'm wondering whether P5 is the impostor. I'm also trying to work out where we are in the turn order, since it's unclear whether P3 is in the third round.\n\nI'm working out a clue word for round three that relates to \"Playlist\" without using it or any close variant, and I'm ruling out \"Mix\" since it's too close to the used \"Mixtape.\" \"Genre\" seems like a safe association, so I'm leaning toward that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Genre"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Album"
+        },
+        {
+          "player_id": "P1",
+          "word": "Shuffle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Track"
+        },
+        {
+          "player_id": "P2",
+          "word": "Library"
+        },
+        {
+          "player_id": "P3",
+          "word": "Queue"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mixtape"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spotify"
+        },
+        {
+          "player_id": "P5",
+          "word": "Playlist"
+        },
+        {
+          "player_id": "P2",
+          "word": "Songs"
+        },
+        {
+          "player_id": "P3",
+          "word": "Genre"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Artist",
+          "elapsed_seconds": 3.4025303999987955,
+          "usage": {
+            "input_tokens": 733,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Artist"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Album"
+        },
+        {
+          "player_id": "P1",
+          "word": "Shuffle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Track"
+        },
+        {
+          "player_id": "P2",
+          "word": "Library"
+        },
+        {
+          "player_id": "P3",
+          "word": "Queue"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mixtape"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spotify"
+        },
+        {
+          "player_id": "P5",
+          "word": "Playlist"
+        },
+        {
+          "player_id": "P2",
+          "word": "Songs"
+        },
+        {
+          "player_id": "P3",
+          "word": "Genre"
+        },
+        {
+          "player_id": "P4",
+          "word": "Artist"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Streaming",
+          "elapsed_seconds": 2.0069677000028605,
+          "usage": {
+            "input_tokens": 741,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 75,
+            "output_tokens_details": {
+              "reasoning_tokens": 68
+            },
+            "total_tokens": 816
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing playlist terms**\n\nI’m looking for a word related to playlist that isn’t a direct synonym or derivative. I have \"curation\" in mind, as it connects well with the idea of organizing music albums, shuffle tracks, and mixtapes. “Streaming” is also a possibility, though Spotify is tied to it. I want to ensure all words I choose fit correctly without overlapping too much with the term playlist itself. I'll keep it to one word!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Streaming"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Album"
+        },
+        {
+          "player_id": "P1",
+          "word": "Shuffle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Track"
+        },
+        {
+          "player_id": "P2",
+          "word": "Library"
+        },
+        {
+          "player_id": "P3",
+          "word": "Queue"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mixtape"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spotify"
+        },
+        {
+          "player_id": "P5",
+          "word": "Playlist"
+        },
+        {
+          "player_id": "P2",
+          "word": "Songs"
+        },
+        {
+          "player_id": "P3",
+          "word": "Genre"
+        },
+        {
+          "player_id": "P4",
+          "word": "Artist"
+        },
+        {
+          "player_id": "P1",
+          "word": "Streaming"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Radio",
+          "elapsed_seconds": 4.0419752999987395,
+          "usage": {
+            "initial_input_tokens": 778,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 778
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 778,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 219,
+            "total_tokens": 998,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Deductions and Final Word Selection**\n\nAnalyzing the game state, I know the secret word revolves around music and audio streaming (with candidates like album, shuffle, track, library, queue, mixtape, spotify, playlist, songs, genre, artist, and streaming). I’ve also deduced that P5 is the impostor, especially given their previous word choices of \"Track\" and \"Playlist.\" Reviewing the word history—spanning P3's \"Music,\" P4's \"Album,\" P1's \"Shuffle,\" P5's \"Track,\" P2's \"Library,\" P3's \"Queue,\" P4's \"Mixtape,\" P1's \"Spotify,\" P5's \"Playlist,\" P2's \"Songs,\" P3's \"Genre,\" P4's \"Artist,\" and P1's \"Streaming\"—I need to contribute a fresh, plausible music-related term. After considering options like \"Volume,\" \"Headphones,\" and \"Speaker,\" I've confirmed that \"Radio\" is still available in the history and fits the theme perfectly, making it my final choice to output.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Radio"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Album"
+        },
+        {
+          "player_id": "P1",
+          "word": "Shuffle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Track"
+        },
+        {
+          "player_id": "P2",
+          "word": "Library"
+        },
+        {
+          "player_id": "P3",
+          "word": "Queue"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mixtape"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spotify"
+        },
+        {
+          "player_id": "P5",
+          "word": "Playlist"
+        },
+        {
+          "player_id": "P2",
+          "word": "Songs"
+        },
+        {
+          "player_id": "P3",
+          "word": "Genre"
+        },
+        {
+          "player_id": "P4",
+          "word": "Artist"
+        },
+        {
+          "player_id": "P1",
+          "word": "Streaming"
+        },
+        {
+          "player_id": "P5",
+          "word": "Radio"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Podcast",
+          "elapsed_seconds": 9.370186199997988,
+          "usage": {
+            "input_tokens": 795,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Podcast"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P4",
+      "P3": "P5",
+      "P4": "P1",
+      "P5": "P1"
+    },
+    {
+      "P1": "P5",
+      "P2": "P1",
+      "P3": "P5",
+      "P4": "P1",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 2.0647852000001876,
+      "usage": {
+        "input_tokens": 880,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 167,
+        "output_tokens_details": {
+          "reasoning_tokens": 152
+        },
+        "total_tokens": 1047
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 11.283552000000782,
+      "usage": {
+        "input_tokens": 842,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 2.949420500000997,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1438,
+        "output_tokens": 210,
+        "output_tokens_details": {
+          "thinking_tokens": 198
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm weighing whether P5 is the impostor, since saying the secret word outright looks like a slip a non-impostor wouldn't make, and an impostor would have to guess at it.\n\nThe clue \"Playlist\" is the secret word itself, and P5 said it outright, which a non-impostor wouldn't do, so P5 looks like the impostor. I'll vote for P5."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 4.644769600003201,
+      "usage": {
+        "input_tokens": 822,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\n  \"vote\": \"P1\"\n}",
+      "elapsed_seconds": 2.212143799999467,
+      "usage": {
+        "initial_input_tokens": 844,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 844
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 844,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 856,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 1.0953617999985,
+      "usage": {
+        "input_tokens": 904,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 13,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 917
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 13.024160999997548,
+      "usage": {
+        "input_tokens": 879,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 3.6231221000016376,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1468,
+        "output_tokens": 249,
+        "output_tokens_details": {
+          "thinking_tokens": 237
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm noting that the secret word is Playlist and that the two tied players are P1 and P5. P5 is the one who said \"Playlist\" aloud, which would mean P5 is not the impostor.\n\nI've reasoned that P5 has to be the impostor, since non-impostors can't say the secret word, and P5 is the one who said it. P5 also said \"Track\" and \"Radio\" along with \"Playlist,\" so my vote goes to P5."
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 4.325720400000137,
+      "usage": {
+        "input_tokens": 859,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1"
+      ],
+      "vote": "P1",
+      "raw_text": "{\n  \"vote\": \"P1\"\n}",
+      "elapsed_seconds": 3.0343635999997787,
+      "usage": {
+        "initial_input_tokens": 879,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 879
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 879,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 891,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Playlist",
+    "correct": true,
+    "raw_text": "Playlist",
+    "elapsed_seconds": 4.899531300001399,
+    "usage": {
+      "initial_input_tokens": 746,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 746
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_input_tokens": 746,
+      "total_output_tokens": 1,
+      "total_thought_tokens": 284,
+      "total_tokens": 1031,
+      "total_tool_use_tokens": 0
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Deductive Analysis of the Secret Word**\n\nReviewing the game state now that it has concluded and recognizing that I was operating as the impostor (P5), I needed to reverse-engineer the underlying linguistic theme from the preceding rounds. Analyzing the contributions of all players—P3 (\"Music\"), P4 (\"Album\"), P1 (\"Shuffle\"), P2 (\"Library\"), P3 (\"Queue\"), P4 (\"Mixtape\"), P1 (\"Spotify\"), P2 (\"Songs\"), P3 (\"Genre\"), P4 (\"Artist\"), P1 (\"Streaming\"), and P2 (\"Podcast\")—it was immediately apparent that the overarching conceptual domain centered entirely on music and digital audio consumption. \n\nHaving noted that broad umbrella terms like \"Music\" and \"Songs\" had already been deployed early in the sequence, I systematically evaluated the remaining unsaid cluster terms that tied together mechanics like \"Shuffle\" and \"Queue\" with curated collections such as \"Mixtape\" and \"Library.\" Synthesizing these directional clues, I deduced that the most accurate unifying target encompassing the operational features of modern audio platforms was \"Playlist.\""
+  }
+}

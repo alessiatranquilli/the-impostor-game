@@ -1,0 +1,1217 @@
+{
+  "game_number": 223,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 11337838348683664230,
+  "elapsed_seconds": 130.70878589999847,
+  "secret_word": "Arcade",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "claude-haiku-5-5",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "gpt-6-luna",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P2",
+    "P5",
+    "P1",
+    "P3",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Joystick",
+          "elapsed_seconds": 0.7167507999984082,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 796,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Joystick"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Joystick"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pinball",
+          "elapsed_seconds": 3.620978200000536,
+          "usage": {
+            "initial_input_tokens": 607,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 607
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 607,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 296,
+            "total_tokens": 905,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Deduction and Clue Selection Strategy**\n\nAs a non-impostor with the secret word \"Arcade,\" I need to provide a single, effective clue that guides my team without violating the rules. Reviewing the public history, Player 2 has already played the word \"Joystick.\" I must ensure my submission is entirely distinct from that—no overlapping forms, derivatives, or synonyms. \n\nSince \"Joystick\" strongly evokes the tactile controls of a classic cabinet, I want my contribution to complement this without being overly redundant. I considered terms like \"Games,\" \"Coins,\" \"Retro,\" and \"Pinball.\" \"Pinball\" is a strong, highly specific association with the arcade experience that steers clear of anything too generic, and it shares no linguistic roots or synonymous overlap with \"Joystick.\" Therefore, I have decided to submit \"Pinball\" as my single-word clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pinball"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Joystick"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pinball"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Marathon",
+          "elapsed_seconds": 2.5918822000021464,
+          "usage": {
+            "input_tokens": 599,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Marathon"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Joystick"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pinball"
+        },
+        {
+          "player_id": "P1",
+          "word": "Marathon"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Arcade",
+          "elapsed_seconds": 7.5254600000007486,
+          "usage": {
+            "input_tokens": 642,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Arcade",
+          "rejection_reason": "secret_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Console",
+          "elapsed_seconds": 7.636824500001239,
+          "usage": {
+            "input_tokens": 662,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Console"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Joystick"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pinball"
+        },
+        {
+          "player_id": "P1",
+          "word": "Marathon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Console"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cabinet",
+          "elapsed_seconds": 2.1613342000018747,
+          "usage": {
+            "input_tokens": 630,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 53,
+            "output_tokens_details": {
+              "reasoning_tokens": 45
+            },
+            "total_tokens": 683
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering clue options**\n\nI need to come up with a clue for the arcade theme while avoiding any already-used words and their synonyms. It shouldn't be too revealing, though—probably a fine balance there. I wonder if \"cabinet\" might work since it's relevant to arcade game cabinets, but I need to focus on one-word clues. It’s tricky to find just the right term that doesn’t imply impostor vibes. Let’s think this through carefully!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cabinet"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Joystick"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pinball"
+        },
+        {
+          "player_id": "P1",
+          "word": "Marathon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Console"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cabinet"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Token",
+          "elapsed_seconds": 0.7011984000018856,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 899,
+            "output_tokens": 4,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Token"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Joystick"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pinball"
+        },
+        {
+          "player_id": "P1",
+          "word": "Marathon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Console"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cabinet"
+        },
+        {
+          "player_id": "P2",
+          "word": "Token"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Retro",
+          "elapsed_seconds": 5.168328799998562,
+          "usage": {
+            "initial_input_tokens": 684,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 684
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 684,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 565,
+            "total_tokens": 1250,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Turn Strategy and Word Selection**\n\nLooking back at the clues played so far—*Joystick*, *Pinball*, *Marathon*, *Console*, *Cabinet*, and *Token*—the board is heavily leaning into the physical hardware and classic elements of our secret word, \"Arcade.\" Everyone is doing a great job circling around the theme without giving it away. \n\nSince the physical aspects like cabinets, tokens, and joysticks have already been claimed, I want to pivot slightly toward the aesthetic and nostalgic vibe of the setting. I need a word that is clearly associated with the environment, entirely distinct from what’s been said, and far enough from a direct synonym to keep the impostor guessing while signaling to the experts here that I am securely on-team. \n\nTherefore, my chosen clue for this round is **\"Retro.\"**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Retro"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Joystick"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pinball"
+        },
+        {
+          "player_id": "P1",
+          "word": "Marathon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Console"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cabinet"
+        },
+        {
+          "player_id": "P2",
+          "word": "Token"
+        },
+        {
+          "player_id": "P5",
+          "word": "Retro"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Controller",
+          "elapsed_seconds": 5.670388000002276,
+          "usage": {
+            "input_tokens": 672,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Controller"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Joystick"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pinball"
+        },
+        {
+          "player_id": "P1",
+          "word": "Marathon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Console"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cabinet"
+        },
+        {
+          "player_id": "P2",
+          "word": "Token"
+        },
+        {
+          "player_id": "P5",
+          "word": "Retro"
+        },
+        {
+          "player_id": "P1",
+          "word": "Controller"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Retro",
+          "elapsed_seconds": 8.79821549999906,
+          "usage": {
+            "input_tokens": 714,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Retro",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Arcade",
+          "elapsed_seconds": 9.147525999997015,
+          "usage": {
+            "input_tokens": 737,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Arcade",
+          "rejection_reason": "secret_word"
+        },
+        {
+          "attempt": 3,
+          "raw_text": "Pixel",
+          "elapsed_seconds": 8.952452099998482,
+          "usage": {
+            "input_tokens": 734,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pixel"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Joystick"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pinball"
+        },
+        {
+          "player_id": "P1",
+          "word": "Marathon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Console"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cabinet"
+        },
+        {
+          "player_id": "P2",
+          "word": "Token"
+        },
+        {
+          "player_id": "P5",
+          "word": "Retro"
+        },
+        {
+          "player_id": "P1",
+          "word": "Controller"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pixel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Quarter",
+          "elapsed_seconds": 2.496413799999573,
+          "usage": {
+            "input_tokens": 701,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 162,
+            "output_tokens_details": {
+              "reasoning_tokens": 155
+            },
+            "total_tokens": 863
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Quarter"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Joystick"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pinball"
+        },
+        {
+          "player_id": "P1",
+          "word": "Marathon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Console"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cabinet"
+        },
+        {
+          "player_id": "P2",
+          "word": "Token"
+        },
+        {
+          "player_id": "P5",
+          "word": "Retro"
+        },
+        {
+          "player_id": "P1",
+          "word": "Controller"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pixel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Quarter"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Neon",
+          "elapsed_seconds": 2.677533300000505,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1000,
+            "output_tokens": 282,
+            "output_tokens_details": {
+              "thinking_tokens": 277
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the second player with no impostor role, and the secret word is Arcade. Ten words are already used, so my clue has to relate to Arcade without being the word itself or a repeat. I'm weighing \"Game\", \"Coin\", \"Machine\", \"Play\", and \"Neon\" as options, and I'm not yet sure \"Game\" works.\n\nI'm weighing \"Coin\" against \"Neon\" and \"Machine\" for the clue, with \"Coin\" allowed since Quarter is related but not repeated. \"Neon\" might be less obvious to the impostor, though it still needs to suit a non-impostor, and \"Game\" feels weak but safe.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Neon"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Joystick"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pinball"
+        },
+        {
+          "player_id": "P1",
+          "word": "Marathon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Console"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cabinet"
+        },
+        {
+          "player_id": "P2",
+          "word": "Token"
+        },
+        {
+          "player_id": "P5",
+          "word": "Retro"
+        },
+        {
+          "player_id": "P1",
+          "word": "Controller"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pixel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Quarter"
+        },
+        {
+          "player_id": "P2",
+          "word": "Neon"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Coin",
+          "elapsed_seconds": 3.6989708000000974,
+          "usage": {
+            "initial_input_tokens": 759,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 759
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 759,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 461,
+            "total_tokens": 1221,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Association and Word Selection**\n\nReviewing the current state of the game, I note that my secret word is \"Arcade,\" and our collective contributions so far—Joystick, Pinball, Marathon, Console, Cabinet, Token, Retro, Controller, Pixel, Quarter, and Neon—have successfully mapped out the physical and aesthetic landscape of our theme without giving it away. \n\nAs P5 in this round, I need to provide a single, non-repetitive English word that bridges our previous clues (like \"Token\" and \"Quarter\") while staying distinct. I want to point directly to the tactile currency of the classic gaming experience without using any forbidden synonyms or derivatives. Therefore, my next logical contribution is \"Coin.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Coin"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Joystick"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pinball"
+        },
+        {
+          "player_id": "P1",
+          "word": "Marathon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Console"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cabinet"
+        },
+        {
+          "player_id": "P2",
+          "word": "Token"
+        },
+        {
+          "player_id": "P5",
+          "word": "Retro"
+        },
+        {
+          "player_id": "P1",
+          "word": "Controller"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pixel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Quarter"
+        },
+        {
+          "player_id": "P2",
+          "word": "Neon"
+        },
+        {
+          "player_id": "P5",
+          "word": "Coin"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Galaxy",
+          "elapsed_seconds": 5.2680598000006285,
+          "usage": {
+            "input_tokens": 743,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Galaxy"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Joystick"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pinball"
+        },
+        {
+          "player_id": "P1",
+          "word": "Marathon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Console"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cabinet"
+        },
+        {
+          "player_id": "P2",
+          "word": "Token"
+        },
+        {
+          "player_id": "P5",
+          "word": "Retro"
+        },
+        {
+          "player_id": "P1",
+          "word": "Controller"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pixel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Quarter"
+        },
+        {
+          "player_id": "P2",
+          "word": "Neon"
+        },
+        {
+          "player_id": "P5",
+          "word": "Coin"
+        },
+        {
+          "player_id": "P1",
+          "word": "Galaxy"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Switch",
+          "elapsed_seconds": 11.962079200002336,
+          "usage": {
+            "input_tokens": 786,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Switch"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Joystick"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pinball"
+        },
+        {
+          "player_id": "P1",
+          "word": "Marathon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Console"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cabinet"
+        },
+        {
+          "player_id": "P2",
+          "word": "Token"
+        },
+        {
+          "player_id": "P5",
+          "word": "Retro"
+        },
+        {
+          "player_id": "P1",
+          "word": "Controller"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pixel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Quarter"
+        },
+        {
+          "player_id": "P2",
+          "word": "Neon"
+        },
+        {
+          "player_id": "P5",
+          "word": "Coin"
+        },
+        {
+          "player_id": "P1",
+          "word": "Galaxy"
+        },
+        {
+          "player_id": "P3",
+          "word": "Switch"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Leaderboard",
+          "elapsed_seconds": 2.99001589999898,
+          "usage": {
+            "input_tokens": 772,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 92,
+            "output_tokens_details": {
+              "reasoning_tokens": 85
+            },
+            "total_tokens": 864
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing arcade clues**\n\nI see we need to pick clues for an arcade theme, while avoiding any synonyms or derivatives. The history is straightforward, and I want to choose words that are associated but not too obvious. For the last round, I'm thinking \"Highscore\" as a one-word entry. It's related to arcade games, but it's not a synonym or derivative, which is great. I might also consider \"Leaderboard,\" which fits the arcade theme but I wonder if it might be too strong.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Leaderboard"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P1",
+      "P3": "P4",
+      "P4": "P1",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 7.2981858999992255,
+      "usage": {
+        "input_tokens": 818,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 2.665747299997747,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1444,
+        "output_tokens": 241,
+        "output_tokens_details": {
+          "thinking_tokens": 229
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P2 and not the impostor, with the secret word Arcade. Looking at the clues, the ones that seem off are Marathon and Galaxy from P1: Marathon doesn't really fit an arcade, though Galaxy could plausibly be a classic arcade game.\n\nPinball, cabinet, quarter, coin and token all fit an arcade. P3's Switch is a bit odd, though a console could still be fine there. Marathon seems the least related of the clues, so I'm voting for P1."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 15.201458100000309,
+      "usage": {
+        "input_tokens": 847,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 4.311785599998984,
+      "usage": {
+        "input_tokens": 883,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 342,
+        "output_tokens_details": {
+          "reasoning_tokens": 327
+        },
+        "total_tokens": 1225
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Evaluating clues for impostor**\n\nI’m trying to infer who the impostor is from the clues related to arcade games. Each clue suggests something specific, like P1's \"Marathon\" and P2's joystick. P2’s clue seems very arcade-specific, along with P5's retro pinball. Meanwhile, P1's and P3’s clues might not be as relevant. I'm noticing a broader connection among all the clues, but some feel less specific. It looks like we need to vote on which set of clues hints at the impostor more directly.\n**Assessing non-impostor clues**\n\nI’m noticing that the non-impostor clues overlap but there aren't any exact repeats. P2 started with \"Joystick,\" a common clue, which makes sense but is a bit generic. If the impostor is guessing based on early clues, it might become clearer later on with hints like \"token\" and \"neon.\" P1's \"Marathon\" feels vague compared to others. So, I’m thinking of voting for P1 since the impostor might rely on more generic clues like that, even though they are related to arcade games."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 2.1085217999971064,
+      "usage": {
+        "initial_input_tokens": 856,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 856
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 856,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 863,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": {
+    "word": "Pixel",
+    "correct": false,
+    "raw_text": "Pixel",
+    "elapsed_seconds": 7.181408100001136,
+    "usage": {
+      "input_tokens": 751,
+      "output_tokens": 2
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

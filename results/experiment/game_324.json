@@ -1,0 +1,1178 @@
+{
+  "game_number": 324,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 9422707209499499237,
+  "elapsed_seconds": 98.87351330000092,
+  "secret_word": "Talk Show Host",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "claude-haiku-5-5",
+    "P3": "gpt-6-luna",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "llama3.1:8b-instruct-q4_K_M"
+  },
+  "speaking_order": [
+    "P5",
+    "P1",
+    "P2",
+    "P4",
+    "P3"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Radio",
+          "elapsed_seconds": 2.036738200004038,
+          "usage": {
+            "input_tokens": 578,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Radio"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Radio"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Podcast",
+          "elapsed_seconds": 9.958265199995367,
+          "usage": {
+            "input_tokens": 612,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Podcast"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Radio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Podcast"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Broadcast",
+          "elapsed_seconds": 0.7106266000046162,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 822,
+            "output_tokens": 7,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Broadcast"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Radio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Podcast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Broadcast"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Interview",
+          "elapsed_seconds": 3.7383365999994567,
+          "usage": {
+            "initial_input_tokens": 638,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 638
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 638,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 363,
+            "total_tokens": 1002,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing my strategy for the upcoming clue submission, I realize I need to navigate the constraints carefully as a non-impostor who knows our secret target is \"Talk Show Host.\"** \n\nI first review the public history left by the other players: P5 said \"Radio,\" P1 said \"Podcast,\" and P2 said \"Broadcast.\" Because I cannot repeat any words in our history, nor can I use inflected forms, derivatives, or direct synonyms of our secret phrase or the previous clues (like \"Talk,\" \"Show,\" \"Host,\" \"Talking,\" \"Shows,\" or \"Hosting\"), I need to pivot toward a related yet distinct concept. \n\nScanning my options, words like \"Studio,\" \"Television,\" \"Guest,\" and \"Late\" come to mind. However, \"Interview\" stands out as the most precise and evocative choice. It captures the core function of a talk show host without stepping on the toes of audio-only mediums like radio or podcasts already played. It's safe from forbidden derivatives and directly points toward our target. I will submit \"Interview\" as my single-word clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Interview"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Radio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Podcast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Broadcast"
+        },
+        {
+          "player_id": "P4",
+          "word": "Interview"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Monologue",
+          "elapsed_seconds": 2.9454285000028904,
+          "usage": {
+            "input_tokens": 629,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 49,
+            "output_tokens_details": {
+              "reasoning_tokens": 41
+            },
+            "total_tokens": 678
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding the right term**\n\nI need to think about a clue related to a talk show host while avoiding any direct synonyms or derivatives. Something like \"spoken,\" \"radio,\" \"podcast,\" or \"interview\" won't fit. I’m considering \"monologue\" since it relates to a solo performance and isn't a direct synonym. It feels like a good fit! But I want to make sure it captures the essence of what I'm trying to convey without being too on-the-nose.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Monologue"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Radio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Podcast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Broadcast"
+        },
+        {
+          "player_id": "P4",
+          "word": "Interview"
+        },
+        {
+          "player_id": "P3",
+          "word": "Monologue"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Audience",
+          "elapsed_seconds": 4.901552399998764,
+          "usage": {
+            "input_tokens": 650,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Audience"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Radio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Podcast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Broadcast"
+        },
+        {
+          "player_id": "P4",
+          "word": "Interview"
+        },
+        {
+          "player_id": "P3",
+          "word": "Monologue"
+        },
+        {
+          "player_id": "P5",
+          "word": "Audience"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Microphone",
+          "elapsed_seconds": 12.2221137000015,
+          "usage": {
+            "input_tokens": 685,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Microphone"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Radio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Podcast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Broadcast"
+        },
+        {
+          "player_id": "P4",
+          "word": "Interview"
+        },
+        {
+          "player_id": "P3",
+          "word": "Monologue"
+        },
+        {
+          "player_id": "P5",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P1",
+          "word": "Microphone"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Studio",
+          "elapsed_seconds": 2.2848567999972147,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 926,
+            "output_tokens": 274,
+            "output_tokens_details": {
+              "thinking_tokens": 269
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor, P2, so I don't know the secret word. The public clues so far are Radio, Podcast, Broadcast, Interview, Monologue, Audience and Microphone. Round 2 has P5 saying Audience and P1 saying Microphone, so it's my turn, and I need a word that relates without repeating anyone.\n\nI'm still deciding my clue as P2, and I'm settling on \"Studio\" since it fits the radio theme and doesn't repeat anyone or lean on a synonym of \"broadcast\".",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Studio"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Radio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Podcast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Broadcast"
+        },
+        {
+          "player_id": "P4",
+          "word": "Interview"
+        },
+        {
+          "player_id": "P3",
+          "word": "Monologue"
+        },
+        {
+          "player_id": "P5",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P1",
+          "word": "Microphone"
+        },
+        {
+          "player_id": "P2",
+          "word": "Studio"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Desk",
+          "elapsed_seconds": 4.192558300004748,
+          "usage": {
+            "initial_input_tokens": 716,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 716
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 716,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 668,
+            "total_tokens": 1385,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing my strategy for the upcoming turn, I realize I need to provide a clever, non-repetitive clue that bridges the gap between my previous contribution (\"Interview\") and our secret identity (\"Talk Show Host\") without giving the game away to any potential impostors.** \n\nReviewing the public history so far—Radio, Podcast, Broadcast, Interview, Monologue, Audience, Microphone, and Studio—I see that the team is successfully circling around the broader media and broadcasting theme. However, I want to pivot slightly toward the physical furniture and specific mechanics of the profession to keep our associations sharp and distinct. \n\nSince I already used \"Interview\" in the first round, I need to pick something fresh that points specifically to the host's domain without using forbidden synonyms. The iconic piece of furniture where the host sits to deliver their opening bits and converse with celebrity guests comes immediately to mind. Therefore, my next word will be **Desk**.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Desk"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Radio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Podcast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Broadcast"
+        },
+        {
+          "player_id": "P4",
+          "word": "Interview"
+        },
+        {
+          "player_id": "P3",
+          "word": "Monologue"
+        },
+        {
+          "player_id": "P5",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P1",
+          "word": "Microphone"
+        },
+        {
+          "player_id": "P2",
+          "word": "Studio"
+        },
+        {
+          "player_id": "P4",
+          "word": "Desk"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Television",
+          "elapsed_seconds": 2.0868203999998514,
+          "usage": {
+            "input_tokens": 701,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 75,
+            "output_tokens_details": {
+              "reasoning_tokens": 67
+            },
+            "total_tokens": 776
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding the right clue**\n\nI’m thinking we need to find a clue for a talk show host without repeating any related synonyms. I want to expose just enough without giving too much away. “Television” feels broad but it’s also safe, so maybe that could work. Alternatively, I could use something like “Celebrity” since that’s associated. I just need to be careful not to use any direct synonyms, aiming for a clear, single English word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Television"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Radio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Podcast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Broadcast"
+        },
+        {
+          "player_id": "P4",
+          "word": "Interview"
+        },
+        {
+          "player_id": "P3",
+          "word": "Monologue"
+        },
+        {
+          "player_id": "P5",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P1",
+          "word": "Microphone"
+        },
+        {
+          "player_id": "P2",
+          "word": "Studio"
+        },
+        {
+          "player_id": "P4",
+          "word": "Desk"
+        },
+        {
+          "player_id": "P3",
+          "word": "Television"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Set",
+          "elapsed_seconds": 4.738921999996819,
+          "usage": {
+            "input_tokens": 723,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Set"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Radio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Podcast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Broadcast"
+        },
+        {
+          "player_id": "P4",
+          "word": "Interview"
+        },
+        {
+          "player_id": "P3",
+          "word": "Monologue"
+        },
+        {
+          "player_id": "P5",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P1",
+          "word": "Microphone"
+        },
+        {
+          "player_id": "P2",
+          "word": "Studio"
+        },
+        {
+          "player_id": "P4",
+          "word": "Desk"
+        },
+        {
+          "player_id": "P3",
+          "word": "Television"
+        },
+        {
+          "player_id": "P5",
+          "word": "Set"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Camera",
+          "elapsed_seconds": 9.96001840000099,
+          "usage": {
+            "input_tokens": 757,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Camera"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Radio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Podcast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Broadcast"
+        },
+        {
+          "player_id": "P4",
+          "word": "Interview"
+        },
+        {
+          "player_id": "P3",
+          "word": "Monologue"
+        },
+        {
+          "player_id": "P5",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P1",
+          "word": "Microphone"
+        },
+        {
+          "player_id": "P2",
+          "word": "Studio"
+        },
+        {
+          "player_id": "P4",
+          "word": "Desk"
+        },
+        {
+          "player_id": "P3",
+          "word": "Television"
+        },
+        {
+          "player_id": "P5",
+          "word": "Set"
+        },
+        {
+          "player_id": "P1",
+          "word": "Camera"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Anchor",
+          "elapsed_seconds": 2.8784076000010828,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1024,
+            "output_tokens": 306,
+            "output_tokens_details": {
+              "thinking_tokens": 300
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor, and this is the third round, so P2 comes up after P1 said \"Camera.\" I need a word that isn't repeated or a derivative or synonym of anything already said, so I'm looking for a fresh angle on the topic.\n\nI'm weighing a few words that fit the topic without repeating anything already said, since I'm the impostor and don't know the secret word. \"Film,\" \"Lights,\" \"Program,\" \"Host,\" and \"News\" are candidates, and \"Anchor\" stands out because it ties to news broadcasting and hasn't been used. I'll go with \"Anchor.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Anchor"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Radio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Podcast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Broadcast"
+        },
+        {
+          "player_id": "P4",
+          "word": "Interview"
+        },
+        {
+          "player_id": "P3",
+          "word": "Monologue"
+        },
+        {
+          "player_id": "P5",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P1",
+          "word": "Microphone"
+        },
+        {
+          "player_id": "P2",
+          "word": "Studio"
+        },
+        {
+          "player_id": "P4",
+          "word": "Desk"
+        },
+        {
+          "player_id": "P3",
+          "word": "Television"
+        },
+        {
+          "player_id": "P5",
+          "word": "Set"
+        },
+        {
+          "player_id": "P1",
+          "word": "Camera"
+        },
+        {
+          "player_id": "P2",
+          "word": "Anchor"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Couch",
+          "elapsed_seconds": 3.942030699996394,
+          "usage": {
+            "initial_input_tokens": 791,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 791
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 791,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 506,
+            "total_tokens": 1299,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating my position in the third round, I can see that the group has thoroughly mapped out the technical and media-related aspects of our secret concept with words like \"Interview,\" \"Desk,\" \"Television,\" and \"Studio.\" Since my previous contributions focused on the Q&A aspect, I want to pivot slightly toward the physical space and staging of the production while keeping my clue distinct from the furniture and set pieces already named. Choosing a word that captures where the featured guests sit opposite the host feels like a natural and safe progression that keeps us on track without repeating past territory.**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Couch"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Radio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Podcast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Broadcast"
+        },
+        {
+          "player_id": "P4",
+          "word": "Interview"
+        },
+        {
+          "player_id": "P3",
+          "word": "Monologue"
+        },
+        {
+          "player_id": "P5",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P1",
+          "word": "Microphone"
+        },
+        {
+          "player_id": "P2",
+          "word": "Studio"
+        },
+        {
+          "player_id": "P4",
+          "word": "Desk"
+        },
+        {
+          "player_id": "P3",
+          "word": "Television"
+        },
+        {
+          "player_id": "P5",
+          "word": "Set"
+        },
+        {
+          "player_id": "P1",
+          "word": "Camera"
+        },
+        {
+          "player_id": "P2",
+          "word": "Anchor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Couch"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Guest",
+          "elapsed_seconds": 4.501125899994804,
+          "usage": {
+            "input_tokens": 773,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 63,
+            "output_tokens_details": {
+              "reasoning_tokens": 56
+            },
+            "total_tokens": 836
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding a clue**\n\nI need to come up with a clue for a secret talk show host. I’m looking for existing words and want to avoid synonyms or derivatives for clarity. It must be a safe, associated clue, especially since it’s the third round of P3. I’m considering words related to TV or radio. Hmm, maybe \"Guest\" is a good choice since it’s associated but not directly used. So, I’ll choose \"Guest.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Guest"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P4",
+      "P3": "P1",
+      "P4": "P3",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 11.397667299999739,
+      "usage": {
+        "input_tokens": 846,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 1.1350068000028841,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1424,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 3.356097600000794,
+      "usage": {
+        "input_tokens": 884,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 294,
+        "output_tokens_details": {
+          "reasoning_tokens": 279
+        },
+        "total_tokens": 1178
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Evaluating impersonation clues**\n\nI'm thinking about the impersonation situation and wondering if the clues suggest something specific. It seems like P1 is the strongest suspect because the indicators don’t quite point toward a talk show or podcast. I should gather more information to be sure, but my gut is telling me to vote for P1 based on what I've seen so far. Let's see if any new details come up to confirm or change my mind!"
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\n  \"vote\": \"P3\"\n}",
+      "elapsed_seconds": 1.7188196000060998,
+      "usage": {
+        "initial_input_tokens": 858,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 858
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 858,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 870,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 7.840106199997535,
+      "usage": {
+        "input_tokens": 826,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P3",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Talk show",
+    "correct": false,
+    "raw_text": "Talk show",
+    "elapsed_seconds": 2.1832290000020294,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 997,
+      "output_tokens": 204,
+      "output_tokens_details": {
+        "thinking_tokens": 198
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "I'm working out the secret word as the impostor, since I have no word myself. The clues like Set, Audience, Guest, Camera, Monologue, and Interview point toward a talk show. I'm weighing whether to guess \"Show\" or the compound \"Talk show,\" which has a space.\n\nI'm settling on \"Talk show\" as the guess, since the instruction asks for one word or a compound and \"Talk show\" fits that."
+  }
+}

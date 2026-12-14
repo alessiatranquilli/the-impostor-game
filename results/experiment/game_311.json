@@ -1,0 +1,1340 @@
+{
+  "game_number": 311,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 7923851356674891857,
+  "elapsed_seconds": 177.27528149999853,
+  "secret_word": "Poker",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "qwen3.5:9b-q4_K_M",
+    "P3": "gpt-6-luna",
+    "P4": "claude-haiku-5-5",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P3",
+    "P4",
+    "P5",
+    "P1",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "ante",
+          "elapsed_seconds": 2.5890221999943606,
+          "usage": {
+            "input_tokens": 571,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 69,
+            "output_tokens_details": {
+              "reasoning_tokens": 62
+            },
+            "total_tokens": 640
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing poker terms**\n\nI need to come up with a word for clue poker that avoids direct synonyms. I’m thinking about terms associated with poker, but not exact synonyms. The word \"casino\" seems safe but a bit broad. \"Bluff\" is core to poker but might be too obvious. Instead, I’ll go with \"ante,\" which has a strong association with poker and is unique enough. Let’s output that word!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "ante"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "ante"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Chips",
+          "elapsed_seconds": 0.6757801000057952,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 813,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Chips"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "ante"
+        },
+        {
+          "player_id": "P4",
+          "word": "Chips"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cards",
+          "elapsed_seconds": 2.6856217000022298,
+          "usage": {
+            "initial_input_tokens": 621,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 621
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 621,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 108,
+            "total_tokens": 730,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Strategy as the Fifth Player**\n\nSince the secret word is \"Poker\" and I know my previous teammates have already introduced the clues \"ante\" (P3) and \"Chips\" (P4), my role as the fifth player—and a non-impostor—is to provide a clear, related clue without violating the rules. I must strictly avoid using the word \"Poker,\" any of its inflected forms, derivatives, synonyms, or the previously played words. \n\nReviewing my options among strong associated terms—such as \"Table,\" \"Dealer,\" \"Bluff,\" \"Hand,\" \"Casino,\" and \"Cards\"—I've decided that \"Cards\" is the most effective and distinct contribution to keep our team's communication on track without drawing suspicion.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cards"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "ante"
+        },
+        {
+          "player_id": "P4",
+          "word": "Chips"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cards"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Rake",
+          "elapsed_seconds": 5.145724100002553,
+          "usage": {
+            "input_tokens": 612,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Rake"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "ante"
+        },
+        {
+          "player_id": "P4",
+          "word": "Chips"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cards"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rake"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Table",
+          "elapsed_seconds": 7.609996600003797,
+          "usage": {
+            "input_tokens": 655,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Table"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "ante"
+        },
+        {
+          "player_id": "P4",
+          "word": "Chips"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cards"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rake"
+        },
+        {
+          "player_id": "P2",
+          "word": "Table"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tournament",
+          "elapsed_seconds": 2.893609099999594,
+          "usage": {
+            "input_tokens": 643,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 144,
+            "output_tokens_details": {
+              "reasoning_tokens": 137
+            },
+            "total_tokens": 787
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding poker clues**\n\nI need to come up with words related to poker without directly using synonyms or terms like “poker.” I’m thinking about the casino context — that’s associated but not a direct synonym. The impostor already knows the clues, so I have to be subtle. Using “tournament” might work since it's broad enough and not directly linked to poker. “Bluff” could be strong as a related concept, but it may help the impostor guess too easily. I'm trying to balance clarity and subtlety!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tournament"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "ante"
+        },
+        {
+          "player_id": "P4",
+          "word": "Chips"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cards"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rake"
+        },
+        {
+          "player_id": "P2",
+          "word": "Table"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tournament"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bluff",
+          "elapsed_seconds": 2.196333100000629,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 913,
+            "output_tokens": 183,
+            "output_tokens_details": {
+              "thinking_tokens": 177
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm weighing \"Bluff\" as a clue for Poker, since it isn't among the words spoken yet and it's closely tied to the game.\n\nI'm settling on \"Bluff\" as the clue, since it fits the game and hasn't been said yet.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bluff"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "ante"
+        },
+        {
+          "player_id": "P4",
+          "word": "Chips"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cards"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rake"
+        },
+        {
+          "player_id": "P2",
+          "word": "Table"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tournament"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bluff"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dealer",
+          "elapsed_seconds": 3.893126700000721,
+          "usage": {
+            "initial_input_tokens": 698,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 698
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 698,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 397,
+            "total_tokens": 1096,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Strategic Deduction and Word Selection**\n\nAs I review the current state of the game in this third round as Player 5, I see that the groundwork laid by the previous players—P3, P4, P1, and P2—has thoroughly established a clear gambling and card-playing theme with terms like \"ante,\" \"Chips,\" \"Cards,\" \"Rake,\" \"Table,\" \"Tournament,\" and \"Bluff.\" Knowing my secret word is \"Poker,\" I need to contribute a word that fits seamlessly into this context without violating any rules against using synonyms, derivatives, or previously spoken terms. \n\nScanning my options, words like \"Pot,\" \"Fold,\" \"Raise,\" and \"Dealer\" all come to mind as strong candidates that are distinct from the exact terms already played and separate from the root secret word itself. To maintain the flow and keep my status as a non-impostor secure while guiding the association naturally, I've decided to submit the word \"Dealer.\" It firmly reinforces the table game atmosphere without treading on any forbidden linguistic territory.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dealer"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "ante"
+        },
+        {
+          "player_id": "P4",
+          "word": "Chips"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cards"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rake"
+        },
+        {
+          "player_id": "P2",
+          "word": "Table"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tournament"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bluff"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dealer"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "I am P2, a non-impostor. \n\nBased on the public word history, I can see that other players have already spoken the words \"ante\", \"Chips\", \"Cards\", \"Rake\", \"Table\", \"Tournament\", \"Bluff\", and \"Dealer\".\n\nI will speak a word related to the secret word that is not already in the public history. \n\nMy next word is \"Poker\".",
+          "elapsed_seconds": 20.521540999994613,
+          "usage": {
+            "input_tokens": 685,
+            "output_tokens": 88
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Hand",
+          "elapsed_seconds": 8.592072499995993,
+          "usage": {
+            "input_tokens": 801,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hand"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "ante"
+        },
+        {
+          "player_id": "P4",
+          "word": "Chips"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cards"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rake"
+        },
+        {
+          "player_id": "P2",
+          "word": "Table"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tournament"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bluff"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dealer"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hand"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Draw",
+          "elapsed_seconds": 12.887657899998885,
+          "usage": {
+            "input_tokens": 727,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Draw"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "ante"
+        },
+        {
+          "player_id": "P4",
+          "word": "Chips"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cards"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rake"
+        },
+        {
+          "player_id": "P2",
+          "word": "Table"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tournament"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bluff"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dealer"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hand"
+        },
+        {
+          "player_id": "P2",
+          "word": "Draw"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Casino",
+          "elapsed_seconds": 2.29510609999852,
+          "usage": {
+            "input_tokens": 714,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 51,
+            "output_tokens_details": {
+              "reasoning_tokens": 44
+            },
+            "total_tokens": 765
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding related terms for poker**\n\nI’m considering words related to poker that aren't just synonyms. I want clues that evoke the spirit of the game without being too straightforward. Words like \"casino\" resonate well since they connect to the whole poker experience. I'm also considering terms like \"chips,\" \"bluff,\" \"dealer,\" and \"tournament.\" It's all about capturing the essence without just saying the obvious. Let’s keep this engaging and fun!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Casino"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "ante"
+        },
+        {
+          "player_id": "P4",
+          "word": "Chips"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cards"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rake"
+        },
+        {
+          "player_id": "P2",
+          "word": "Table"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tournament"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bluff"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dealer"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hand"
+        },
+        {
+          "player_id": "P2",
+          "word": "Draw"
+        },
+        {
+          "player_id": "P3",
+          "word": "Casino"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Flush",
+          "elapsed_seconds": 2.4596392000021297,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1015,
+            "output_tokens": 226,
+            "output_tokens_details": {
+              "thinking_tokens": 221
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4, a non-impostor, and my secret word is Poker. I can't say poker or any form of it, and I need a related word that isn't a synonym. This is my last turn in round 3. \"Flush\" is a poker term, so I'm leaving it out and considering \"Royal\" or \"Face\" instead.\n\nI'm weighing \"Flush\" as a possible clue, though it might be ambiguous. I'm also considering \"Betting,\" since it's a derivative of \"bet\" and \"bet\" hasn't been used, so it's allowed. I'll go with \"Flush.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Flush"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "ante"
+        },
+        {
+          "player_id": "P4",
+          "word": "Chips"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cards"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rake"
+        },
+        {
+          "player_id": "P2",
+          "word": "Table"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tournament"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bluff"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dealer"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hand"
+        },
+        {
+          "player_id": "P2",
+          "word": "Draw"
+        },
+        {
+          "player_id": "P3",
+          "word": "Casino"
+        },
+        {
+          "player_id": "P4",
+          "word": "Flush"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pot",
+          "elapsed_seconds": 3.567349999997532,
+          "usage": {
+            "initial_input_tokens": 773,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 773
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 773,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 455,
+            "total_tokens": 1229,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Clue Selection for Round 3**\n\nAs I evaluate my options for this third round, I need to provide a single, effective English clue connected to my secret word, \"Poker,\" while strictly avoiding all terms already played—ante, chips, cards, rake, table, tournament, bluff, dealer, hand, draw, casino, and flush—as well as the secret word itself and its direct synonyms. Reviewing the board state and the progression of clues from the other players, I want something distinct yet undeniably tied to the game. I've decided on the word **Pot**, as it perfectly captures a fundamental element of the experience without overlapping with any prior contributions.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pot"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "ante"
+        },
+        {
+          "player_id": "P4",
+          "word": "Chips"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cards"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rake"
+        },
+        {
+          "player_id": "P2",
+          "word": "Table"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tournament"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bluff"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dealer"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hand"
+        },
+        {
+          "player_id": "P2",
+          "word": "Draw"
+        },
+        {
+          "player_id": "P3",
+          "word": "Casino"
+        },
+        {
+          "player_id": "P4",
+          "word": "Flush"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pot"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "\"Win\"",
+          "elapsed_seconds": 10.455244500000845,
+          "usage": {
+            "input_tokens": 756,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Win"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "ante"
+        },
+        {
+          "player_id": "P4",
+          "word": "Chips"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cards"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rake"
+        },
+        {
+          "player_id": "P2",
+          "word": "Table"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tournament"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bluff"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dealer"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hand"
+        },
+        {
+          "player_id": "P2",
+          "word": "Draw"
+        },
+        {
+          "player_id": "P3",
+          "word": "Casino"
+        },
+        {
+          "player_id": "P4",
+          "word": "Flush"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pot"
+        },
+        {
+          "player_id": "P1",
+          "word": "Win"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hold",
+          "elapsed_seconds": 12.719086600001901,
+          "usage": {
+            "input_tokens": 798,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hold"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P4",
+      "P2": "P5",
+      "P3": "P2",
+      "P4": "P3",
+      "P5": "P1"
+    },
+    {
+      "P1": "P2",
+      "P2": "P3",
+      "P3": "P2",
+      "P4": "P2",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 8.3471744999988,
+      "usage": {
+        "input_tokens": 815,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 17.273527999997896,
+      "usage": {
+        "input_tokens": 844,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 1.7077557000011439,
+      "usage": {
+        "input_tokens": 881,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 130,
+        "output_tokens_details": {
+          "reasoning_tokens": 115
+        },
+        "total_tokens": 1011
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 3.4576928000024054,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1433,
+        "output_tokens": 403,
+        "output_tokens_details": {
+          "thinking_tokens": 391
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm playing as P4, a non-impostor, and the secret word is Poker. Every clue so far reads as poker-related, though a few seem slightly off, like P3's \"ante\" going first and the generic \"Casino,\" so I'm trying to spot the impostor from those.\n\nI'm going through the remaining clues, P2's \"Draw\" and \"Hold\" and P5's \"Dealer,\" \"Pot,\" and \"Cards.\" P2's \"Table\" and \"Hold\" and P1's \"Win\" seem generic, and P3's \"Casino\" looks slightly off-target too. I'll lean toward P3 as the impostor, since Casino is a generic gambling word, even though \"Tournament\" is also fairly poker-related."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 1.6628112999969744,
+      "usage": {
+        "initial_input_tokens": 854,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 854
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 854,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 861,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 7.908237999996345,
+      "usage": {
+        "input_tokens": 860,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{ \"vote\": \"P3\" }",
+      "elapsed_seconds": 16.127155099995434,
+      "usage": {
+        "input_tokens": 889,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 1.8576751000000513,
+      "usage": {
+        "input_tokens": 926,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 150,
+        "output_tokens_details": {
+          "reasoning_tokens": 135
+        },
+        "total_tokens": 1076
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 4.094503200001782,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1483,
+        "output_tokens": 585,
+        "output_tokens_details": {
+          "thinking_tokens": 573
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P4 and not the impostor, and the secret word is Poker. Looking at the clues so far, the impostor's clues seem off, but it's hard to say who. P1's \"Rake,\" \"Hand,\" and \"Win\" look plausible, and so do P2's \"Table,\" \"Draw,\" and \"Hold.\"\n\nI'm weighing which of the other players might be the impostor. P3's \"Casino\" feels a bit generic, and P5's \"Dealer\" and \"Pot\" sound solidly poker, but nothing stands out as decisive yet. I'll go with P2, even though the votes don't really point anywhere."
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\n  \"vote\": \"P1\"\n}",
+      "elapsed_seconds": 2.2110983000020497,
+      "usage": {
+        "initial_input_tokens": 901,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 901
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 901,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 913,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P2",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Based on the words spoken, I'm going to guess that the secret word was \"Poker",
+    "correct": false,
+    "raw_text": "Based on the words spoken, I'm going to guess that the secret word was \"Poker\".",
+    "elapsed_seconds": 11.134306100000686,
+    "usage": {
+      "input_tokens": 724,
+      "output_tokens": 21
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

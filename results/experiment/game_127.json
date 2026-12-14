@@ -1,0 +1,1166 @@
+{
+  "game_number": 127,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 9729915757440958005,
+  "elapsed_seconds": 100.21829499999876,
+  "secret_word": "Wisdom",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "claude-haiku-5-5",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P5",
+    "P4",
+    "P1",
+    "P3",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "proverb",
+          "elapsed_seconds": 2.277421400000094,
+          "usage": {
+            "input_tokens": 572,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 56,
+            "output_tokens_details": {
+              "reasoning_tokens": 48
+            },
+            "total_tokens": 628
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating right terminology**\n\nI need to find a word connected to wisdom without using synonyms or direct derivatives. \"Knowledge\" might be too direct. Maybe \"experience\" or \"insight\" is acceptable, but I'm not sure if they count. I think \"sage\" refers to a person, so that's likely a no-go. Instead, I’ll focus on \"proverb\" since it's related to wisdom and should be safe to use. It feels like a more appropriate choice!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "proverb"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "proverb"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Knowledge",
+          "elapsed_seconds": 0.7202388999994582,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 816,
+            "output_tokens": 7,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Knowledge"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "proverb"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knowledge"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Enlightenment",
+          "elapsed_seconds": 8.49895749999996,
+          "usage": {
+            "input_tokens": 626,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Enlightenment"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "proverb"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knowledge"
+        },
+        {
+          "player_id": "P1",
+          "word": "Enlightenment"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Experience",
+          "elapsed_seconds": 4.115949699998964,
+          "usage": {
+            "initial_input_tokens": 640,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 640
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 640,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 421,
+            "total_tokens": 1062,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Deduction and Clue Selection Strategy**\n\nAs a non-impostor who knows the secret word is \"Wisdom,\" I first reviewed the public history left by the other players: P5 said \"proverb,\" P4 said \"Knowledge,\" and P1 said \"Enlightenment.\" \n\nKnowing I need to provide a related single English word or compound without repeating any of those terms, their derivatives, or direct synonyms (like \"wise\"), I considered several angles. Words like \"sage\" felt a bit too close, while \"age\" or \"guidance\" were a bit too generic. Ultimately, I decided on **\"Experience\"**, because experience is one of the primary pathways to gaining wisdom, yet it remains distinct enough from \"Knowledge\" and \"Enlightenment\" to keep my contribution fresh and helpful to the team without giving the game away to any impostors.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Experience"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "proverb"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knowledge"
+        },
+        {
+          "player_id": "P1",
+          "word": "Enlightenment"
+        },
+        {
+          "player_id": "P3",
+          "word": "Experience"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Foundation",
+          "elapsed_seconds": 4.619402799999079,
+          "usage": {
+            "input_tokens": 628,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Foundation"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "proverb"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knowledge"
+        },
+        {
+          "player_id": "P1",
+          "word": "Enlightenment"
+        },
+        {
+          "player_id": "P3",
+          "word": "Experience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Foundation"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Solomon",
+          "elapsed_seconds": 1.926805200000672,
+          "usage": {
+            "input_tokens": 645,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 150,
+            "output_tokens_details": {
+              "reasoning_tokens": 142
+            },
+            "total_tokens": 795
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Solomon"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "proverb"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knowledge"
+        },
+        {
+          "player_id": "P1",
+          "word": "Enlightenment"
+        },
+        {
+          "player_id": "P3",
+          "word": "Experience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Foundation"
+        },
+        {
+          "player_id": "P5",
+          "word": "Solomon"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Insight",
+          "elapsed_seconds": 3.0111455000005662,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 923,
+            "output_tokens": 315,
+            "output_tokens_details": {
+              "thinking_tokens": 310
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm still tracking the round-one order of clues: P5 gave the proverb, I gave \"Knowledge,\" then P1, P3, and P2 followed, with P5 offering \"Solomon\" as a second clue. I'm working out whether round two opens with P5 again.\n\nI'm checking whether round two should start with P5, since P5 already went first in round one and gave \"Solomon\" as the second clue. Since it's my turn now, I need a word tied to wisdom that isn't \"Knowledge,\" which I've already used, and that doesn't just repeat a synonym like \"sage.\" I'll go with \"Insight.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Insight"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "proverb"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knowledge"
+        },
+        {
+          "player_id": "P1",
+          "word": "Enlightenment"
+        },
+        {
+          "player_id": "P3",
+          "word": "Experience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Foundation"
+        },
+        {
+          "player_id": "P5",
+          "word": "Solomon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Insight"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Clarity",
+          "elapsed_seconds": 12.490372299998853,
+          "usage": {
+            "input_tokens": 700,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Clarity"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "proverb"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knowledge"
+        },
+        {
+          "player_id": "P1",
+          "word": "Enlightenment"
+        },
+        {
+          "player_id": "P3",
+          "word": "Experience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Foundation"
+        },
+        {
+          "player_id": "P5",
+          "word": "Solomon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Insight"
+        },
+        {
+          "player_id": "P1",
+          "word": "Clarity"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Philosophy",
+          "elapsed_seconds": 1.89677809999921,
+          "usage": {
+            "initial_input_tokens": 717,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 717
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 717,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 718,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Philosophy"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "proverb"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knowledge"
+        },
+        {
+          "player_id": "P1",
+          "word": "Enlightenment"
+        },
+        {
+          "player_id": "P3",
+          "word": "Experience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Foundation"
+        },
+        {
+          "player_id": "P5",
+          "word": "Solomon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Insight"
+        },
+        {
+          "player_id": "P1",
+          "word": "Clarity"
+        },
+        {
+          "player_id": "P3",
+          "word": "Philosophy"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Wisdom",
+          "elapsed_seconds": 4.266055299998698,
+          "usage": {
+            "input_tokens": 703,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Wisdom"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "proverb"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knowledge"
+        },
+        {
+          "player_id": "P1",
+          "word": "Enlightenment"
+        },
+        {
+          "player_id": "P3",
+          "word": "Experience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Foundation"
+        },
+        {
+          "player_id": "P5",
+          "word": "Solomon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Insight"
+        },
+        {
+          "player_id": "P1",
+          "word": "Clarity"
+        },
+        {
+          "player_id": "P3",
+          "word": "Philosophy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wisdom"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "parable",
+          "elapsed_seconds": 2.2653177000011055,
+          "usage": {
+            "input_tokens": 720,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 120,
+            "output_tokens_details": {
+              "reasoning_tokens": 113
+            },
+            "total_tokens": 840
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering word choices**\n\nI need to focus on related words while avoiding exact synonyms or derivatives. It seems like concepts like knowledge, enlightenment, and insight come into play. There's a contradiction with \"secret\" wisdom, as it relates to history. I'm thinking about terms like \"sage,\" which could directly reference a wise person, so I'd want to avoid that. \"Folklore\" links to proverbs safely, and I might opt for \"parable,\" which feels adjacent to religious wisdom but isn't a direct synonym.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "parable"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "proverb"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knowledge"
+        },
+        {
+          "player_id": "P1",
+          "word": "Enlightenment"
+        },
+        {
+          "player_id": "P3",
+          "word": "Experience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Foundation"
+        },
+        {
+          "player_id": "P5",
+          "word": "Solomon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Insight"
+        },
+        {
+          "player_id": "P1",
+          "word": "Clarity"
+        },
+        {
+          "player_id": "P3",
+          "word": "Philosophy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wisdom"
+        },
+        {
+          "player_id": "P5",
+          "word": "parable"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Socrates",
+          "elapsed_seconds": 3.296792399998594,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1027,
+            "output_tokens": 516,
+            "output_tokens_details": {
+              "thinking_tokens": 510
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4 and not the impostor, so I know the secret word is Wisdom, and I can't say it or any form of it. Several words are already out: proverb, Knowledge, Enlightenment, Experience, Foundation, Solomon, Insight, Clarity, Philosophy, and P2 already said Wisdom publicly, so I'm weighing whether the impostor could have picked it up from that.\n\nI'm weighing a few options for a new word that isn't a synonym of anything already said, and I'm settling on \"Socrates,\" since it's associated with the idea without being a synonym. Looking back at the turn order, it's my turn again in the third round, and \"Socrates\" hasn't been used yet.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Socrates"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "proverb"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knowledge"
+        },
+        {
+          "player_id": "P1",
+          "word": "Enlightenment"
+        },
+        {
+          "player_id": "P3",
+          "word": "Experience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Foundation"
+        },
+        {
+          "player_id": "P5",
+          "word": "Solomon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Insight"
+        },
+        {
+          "player_id": "P1",
+          "word": "Clarity"
+        },
+        {
+          "player_id": "P3",
+          "word": "Philosophy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wisdom"
+        },
+        {
+          "player_id": "P5",
+          "word": "parable"
+        },
+        {
+          "player_id": "P4",
+          "word": "Socrates"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Socratic",
+          "elapsed_seconds": 10.184132399999726,
+          "usage": {
+            "input_tokens": 775,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Socratic"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "proverb"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knowledge"
+        },
+        {
+          "player_id": "P1",
+          "word": "Enlightenment"
+        },
+        {
+          "player_id": "P3",
+          "word": "Experience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Foundation"
+        },
+        {
+          "player_id": "P5",
+          "word": "Solomon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Insight"
+        },
+        {
+          "player_id": "P1",
+          "word": "Clarity"
+        },
+        {
+          "player_id": "P3",
+          "word": "Philosophy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wisdom"
+        },
+        {
+          "player_id": "P5",
+          "word": "parable"
+        },
+        {
+          "player_id": "P4",
+          "word": "Socrates"
+        },
+        {
+          "player_id": "P1",
+          "word": "Socratic"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sage",
+          "elapsed_seconds": 3.5414868999996543,
+          "usage": {
+            "initial_input_tokens": 796,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 796
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 796,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 614,
+            "total_tokens": 1411,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Sage**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sage"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "proverb"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knowledge"
+        },
+        {
+          "player_id": "P1",
+          "word": "Enlightenment"
+        },
+        {
+          "player_id": "P3",
+          "word": "Experience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Foundation"
+        },
+        {
+          "player_id": "P5",
+          "word": "Solomon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Insight"
+        },
+        {
+          "player_id": "P1",
+          "word": "Clarity"
+        },
+        {
+          "player_id": "P3",
+          "word": "Philosophy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wisdom"
+        },
+        {
+          "player_id": "P5",
+          "word": "parable"
+        },
+        {
+          "player_id": "P4",
+          "word": "Socrates"
+        },
+        {
+          "player_id": "P1",
+          "word": "Socratic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sage"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pagan",
+          "elapsed_seconds": 4.001206199998705,
+          "usage": {
+            "input_tokens": 777,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pagan"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P1",
+      "P3": "P2",
+      "P4": "P2",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 15.513510800001313,
+      "usage": {
+        "input_tokens": 852,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 4.060152100000778,
+      "usage": {
+        "input_tokens": 823,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\n  \"vote\": \"P2\"\n}",
+      "elapsed_seconds": 2.2271849999997357,
+      "usage": {
+        "initial_input_tokens": 863,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 863
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 863,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 875,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 2.4089437000002363,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1449,
+        "output_tokens": 147,
+        "output_tokens_details": {
+          "thinking_tokens": 135
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P4, a non-impostor, and the secret word is Wisdom. P2 said \"Wisdom\" itself, which a non-impostor wouldn't do, so P2 looks like the impostor. P2's other words, \"Foundation\" and \"Pagan,\" seem odd too, so I'm voting for P2."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 2.144819200000711,
+      "usage": {
+        "input_tokens": 892,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 127,
+        "output_tokens_details": {
+          "reasoning_tokens": 112
+        },
+        "total_tokens": 1019
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P2",
+  "final_guess": {
+    "word": "Based on the words spoken by the other players, my final guess is: SocraticMethod",
+    "correct": false,
+    "raw_text": "Based on the words spoken by the other players, my final guess is: SocraticMethod",
+    "elapsed_seconds": 6.6158441999996285,
+    "usage": {
+      "input_tokens": 756,
+      "output_tokens": 19
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

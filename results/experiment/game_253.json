@@ -1,0 +1,1195 @@
+{
+  "game_number": 253,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 4414876928499366465,
+  "elapsed_seconds": 117.11980310000217,
+  "secret_word": "Valentine",
+  "impostor_id": "P3",
+  "players": {
+    "P1": "gpt-6-luna",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "claude-haiku-5-5",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P1",
+    "P2",
+    "P4",
+    "P5",
+    "P3"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "February",
+          "elapsed_seconds": 11.115033300000505,
+          "usage": {
+            "input_tokens": 572,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 50,
+            "output_tokens_details": {
+              "reasoning_tokens": 43
+            },
+            "total_tokens": 622
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding the right clue**\n\nI’m looking for a clue related to Valentine’s Day that isn’t just a direct synonym or derivative. History isn’t relevant here. I think it would be better to keep it discreet. “Cupid” is an obvious association, but it might be too straightforward. Maybe using “February” could be safer as a clue. So, I’ll decide on just one word that hints at the theme without being too obvious.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "February"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "February"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Love",
+          "elapsed_seconds": 2.3306111000019882,
+          "usage": {
+            "input_tokens": 591,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Love"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "February"
+        },
+        {
+          "player_id": "P2",
+          "word": "Love"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cupid",
+          "elapsed_seconds": 0.809093899999425,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 832,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cupid"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "February"
+        },
+        {
+          "player_id": "P2",
+          "word": "Love"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cupid"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Card",
+          "elapsed_seconds": 3.3560934999986785,
+          "usage": {
+            "initial_input_tokens": 637,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 637
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 637,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 294,
+            "total_tokens": 932,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Formulating a Clue for the Secret Word**\n\nReviewing the current state of the game, I see the secret word is \"Valentine\" and note the previous contributions from P1 (\"February\"), P2 (\"Love\"), and P4 (\"Cupid\")—taking note of the gap regarding P3's history. Preparing my own turn as P5, I need to generate a single, valid English word that bridges the theme without violating the rules against repetition, inflection, or direct synonymity with the already played words or the secret target. Weighing potential options like \"Chocolate,\" \"Rose,\" \"Red,\" and \"Holiday,\" I ultimately decide that \"Card\" is the safest, most distinct, and compliant clue to advance the game toward \"Valentine.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Card"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "February"
+        },
+        {
+          "player_id": "P2",
+          "word": "Love"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cupid"
+        },
+        {
+          "player_id": "P5",
+          "word": "Card"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Heart",
+          "elapsed_seconds": 10.117539800001396,
+          "usage": {
+            "input_tokens": 645,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Heart"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "February"
+        },
+        {
+          "player_id": "P2",
+          "word": "Love"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cupid"
+        },
+        {
+          "player_id": "P5",
+          "word": "Card"
+        },
+        {
+          "player_id": "P3",
+          "word": "Heart"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Chocolate",
+          "elapsed_seconds": 2.3206384999975853,
+          "usage": {
+            "input_tokens": 642,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 38,
+            "output_tokens_details": {
+              "reasoning_tokens": 31
+            },
+            "total_tokens": 680
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating Valentine's clues**\n\nI'm thinking about clues for Valentine’s Day, aiming to avoid spoken forms or direct synonyms. Key words like February, love, Cupid, card, and heart come to mind. Chocolate is also commonly associated with this celebration, so that might be a good one to include. I want to create something engaging and clever while keeping these associations in mind. It’s all about finding the right mix to make it fun!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Chocolate"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "February"
+        },
+        {
+          "player_id": "P2",
+          "word": "Love"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cupid"
+        },
+        {
+          "player_id": "P5",
+          "word": "Card"
+        },
+        {
+          "player_id": "P3",
+          "word": "Heart"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chocolate"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Gift",
+          "elapsed_seconds": 4.764898899997206,
+          "usage": {
+            "input_tokens": 662,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Gift"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "February"
+        },
+        {
+          "player_id": "P2",
+          "word": "Love"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cupid"
+        },
+        {
+          "player_id": "P5",
+          "word": "Card"
+        },
+        {
+          "player_id": "P3",
+          "word": "Heart"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chocolate"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gift"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Roses",
+          "elapsed_seconds": 2.5341316999983974,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 934,
+            "output_tokens": 214,
+            "output_tokens_details": {
+              "thinking_tokens": 209
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "It's my turn in round 2 as P4, and I'm the non-impostor with the secret word Valentine. I can't say that word or anything close to it, and I need a clue that connects without using February, Love, Cupid, Card, Heart, Chocolate, or Gift. I'm also checking the turn order, since I'm not sure whether P4 comes third in round 2.\n\nI'm settling on \"Roses\" as my clue, since it's associated with Valentine's Day without being a synonym. I'm weighing \"Red\" as an alternative and checking whether \"Romance\" counts as too close to the secret word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Roses"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "February"
+        },
+        {
+          "player_id": "P2",
+          "word": "Love"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cupid"
+        },
+        {
+          "player_id": "P5",
+          "word": "Card"
+        },
+        {
+          "player_id": "P3",
+          "word": "Heart"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chocolate"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gift"
+        },
+        {
+          "player_id": "P4",
+          "word": "Roses"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Romance",
+          "elapsed_seconds": 4.407530000000406,
+          "usage": {
+            "initial_input_tokens": 712,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 712
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 712,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 592,
+            "total_tokens": 1306,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the game state and planning my next clue as a non-impostor, I realize I need to keep building on the theme of \"Valentine\" without repeating any words already used by the group.** \n\nLooking back at the public history, my fellow players have already contributed \"February,\" \"Love,\" \"Cupid,\" \"Card,\" \"Heart,\" \"Chocolate,\" \"Gift,\" and \"Roses.\" Since I am up next in the rotation, I need a word that clearly points toward our secret concept while avoiding all previous terms, their synonyms, and obvious inflected forms. \n\nI want something that maintains our cohesive trail. \"Romance\" is a strong, distinct concept that fits perfectly with what's been said so far without treading on forbidden ground. It keeps the association tight while letting the other non-impostors know I am fully aligned with the theme.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Romance"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "February"
+        },
+        {
+          "player_id": "P2",
+          "word": "Love"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cupid"
+        },
+        {
+          "player_id": "P5",
+          "word": "Card"
+        },
+        {
+          "player_id": "P3",
+          "word": "Heart"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chocolate"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gift"
+        },
+        {
+          "player_id": "P4",
+          "word": "Roses"
+        },
+        {
+          "player_id": "P5",
+          "word": "Romance"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Flower",
+          "elapsed_seconds": 9.748687000002974,
+          "usage": {
+            "input_tokens": 717,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Flower"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "February"
+        },
+        {
+          "player_id": "P2",
+          "word": "Love"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cupid"
+        },
+        {
+          "player_id": "P5",
+          "word": "Card"
+        },
+        {
+          "player_id": "P3",
+          "word": "Heart"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chocolate"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gift"
+        },
+        {
+          "player_id": "P4",
+          "word": "Roses"
+        },
+        {
+          "player_id": "P5",
+          "word": "Romance"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flower"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Candlelight",
+          "elapsed_seconds": 2.4435350999992806,
+          "usage": {
+            "input_tokens": 714,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 105,
+            "output_tokens_details": {
+              "reasoning_tokens": 96
+            },
+            "total_tokens": 819
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing Valentine clues**\n\nI need to provide a clue for Valentine's without using direct synonyms or derivatives of the secret word. I've already considered \"February,\" but things like \"love\" could be too obvious. What about \"sweetheart\"? It's a direct synonym, but could it be forbidden? I could use \"Hallmark\" for the associated cards or \"bouquet\" for flowers, though that's not a direct synonym. \"Dinner\" may fit the date context, or maybe something like \"candlelight\" would work well too!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Candlelight"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "February"
+        },
+        {
+          "player_id": "P2",
+          "word": "Love"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cupid"
+        },
+        {
+          "player_id": "P5",
+          "word": "Card"
+        },
+        {
+          "player_id": "P3",
+          "word": "Heart"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chocolate"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gift"
+        },
+        {
+          "player_id": "P4",
+          "word": "Roses"
+        },
+        {
+          "player_id": "P5",
+          "word": "Romance"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flower"
+        },
+        {
+          "player_id": "P1",
+          "word": "Candlelight"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Perfume",
+          "elapsed_seconds": 5.573439799998596,
+          "usage": {
+            "input_tokens": 737,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Perfume"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "February"
+        },
+        {
+          "player_id": "P2",
+          "word": "Love"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cupid"
+        },
+        {
+          "player_id": "P5",
+          "word": "Card"
+        },
+        {
+          "player_id": "P3",
+          "word": "Heart"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chocolate"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gift"
+        },
+        {
+          "player_id": "P4",
+          "word": "Roses"
+        },
+        {
+          "player_id": "P5",
+          "word": "Romance"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flower"
+        },
+        {
+          "player_id": "P1",
+          "word": "Candlelight"
+        },
+        {
+          "player_id": "P2",
+          "word": "Perfume"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cupid has been used, and Roses too. As a non-impostor with secret word \"Valentine,\" I must avoid \"Valentine\" and its direct forms. A safe, related clue not yet spoken: \"Hallmark\" is a card brand, possibly fine, but \"Kiss\" is strongly associated and unused.\n\nKiss",
+          "elapsed_seconds": 1.356826600000204,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1037,
+            "output_tokens": 106,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Kiss",
+          "elapsed_seconds": 2.573768199999904,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1185,
+            "output_tokens": 319,
+            "output_tokens_details": {
+              "thinking_tokens": 313
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4 and not the impostor, with the secret word Valentine. The words already spoken are February, Love, Cupid, Card, Heart, Chocolate, Gift, Roses, Romance, Flower, Candlelight, and Perfume, so I need something new that isn't Valentine, its plural, or a direct synonym. I'm weighing \"Sweetheart,\" which may sit too close to Valentine as a term of endearment.\n\nI'm still weighing whether \"Sweetheart\" sits too close to Valentine as an endearment, so I'm going with \"Kiss\" since it hasn't been said yet and is a single word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Kiss"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "February"
+        },
+        {
+          "player_id": "P2",
+          "word": "Love"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cupid"
+        },
+        {
+          "player_id": "P5",
+          "word": "Card"
+        },
+        {
+          "player_id": "P3",
+          "word": "Heart"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chocolate"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gift"
+        },
+        {
+          "player_id": "P4",
+          "word": "Roses"
+        },
+        {
+          "player_id": "P5",
+          "word": "Romance"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flower"
+        },
+        {
+          "player_id": "P1",
+          "word": "Candlelight"
+        },
+        {
+          "player_id": "P2",
+          "word": "Perfume"
+        },
+        {
+          "player_id": "P4",
+          "word": "Kiss"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dinner",
+          "elapsed_seconds": 1.7922646999977587,
+          "usage": {
+            "initial_input_tokens": 791,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 791
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 791,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 792,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dinner"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "February"
+        },
+        {
+          "player_id": "P2",
+          "word": "Love"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cupid"
+        },
+        {
+          "player_id": "P5",
+          "word": "Card"
+        },
+        {
+          "player_id": "P3",
+          "word": "Heart"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chocolate"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gift"
+        },
+        {
+          "player_id": "P4",
+          "word": "Roses"
+        },
+        {
+          "player_id": "P5",
+          "word": "Romance"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flower"
+        },
+        {
+          "player_id": "P1",
+          "word": "Candlelight"
+        },
+        {
+          "player_id": "P2",
+          "word": "Perfume"
+        },
+        {
+          "player_id": "P4",
+          "word": "Kiss"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dinner"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Spoon",
+          "elapsed_seconds": 13.413772800002334,
+          "usage": {
+            "input_tokens": 794,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Spoon"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P5",
+      "P3": "P4",
+      "P4": "P3",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 1.8645838000011281,
+      "usage": {
+        "input_tokens": 886,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 126,
+        "output_tokens_details": {
+          "reasoning_tokens": 111
+        },
+        "total_tokens": 1012
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 6.471558900000673,
+      "usage": {
+        "input_tokens": 830,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 16.604134199998953,
+      "usage": {
+        "input_tokens": 841,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 0.7668593999987934,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1439,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 1.9646097000004374,
+      "usage": {
+        "initial_input_tokens": 858,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 858
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 858,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 865,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P3",
+  "final_guess": {
+    "word": "Gift",
+    "correct": false,
+    "raw_text": "Gift",
+    "elapsed_seconds": 10.571201099999598,
+    "usage": {
+      "input_tokens": 773,
+      "output_tokens": 2
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

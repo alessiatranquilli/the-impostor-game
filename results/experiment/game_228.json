@@ -1,0 +1,1241 @@
+{
+  "game_number": 228,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 16581581880735298439,
+  "elapsed_seconds": 130.9825191000018,
+  "secret_word": "Challenge",
+  "impostor_id": "P4",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "gpt-6-luna",
+    "P4": "claude-haiku-5-5",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P4",
+    "P3",
+    "P5",
+    "P1",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "correct_guess",
+  "turns": [
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hmm, as the impostor I don't know the secret word, so I need a generic clue that fits many words without revealing I'm uninformed.\n\nSky",
+          "elapsed_seconds": 0.9588786000022083,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 781,
+            "output_tokens": 50,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Cloud",
+          "elapsed_seconds": 0.8113720000001194,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 864,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cloud"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Cloud"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Quest",
+          "elapsed_seconds": 2.8915670000023965,
+          "usage": {
+            "input_tokens": 585,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 133,
+            "output_tokens_details": {
+              "reasoning_tokens": 126
+            },
+            "total_tokens": 718
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering clue challenges**\n\nI’m thinking we need a clue that avoids using synonyms or derivatives related to \"cloud.\" \"Puzzle\" might be a good fit, but I'm leaning towards \"challenge\" itself as a noun, which can mean contest or task. \"Obstacle\" seems close too, though I want to steer clear of direct synonyms. I wonder if a \"mountain\" could work, maybe framing it as a climb challenge. \"Trophy\" is also linked to contests, but I’m not sold on that. \"Quest\" might fit as a game challenge.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Quest"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Cloud"
+        },
+        {
+          "player_id": "P3",
+          "word": "Quest"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Obstacle",
+          "elapsed_seconds": 3.959053099999437,
+          "usage": {
+            "initial_input_tokens": 621,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 621
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 621,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 327,
+            "total_tokens": 950,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Clue Selection for the Social Deduction Game**\n\nAs Player 5, operating as a non-impostor holding the secret word \"Challenge,\" I need to carefully choose a single-word or compound clue that proves my innocence without directly revealing the target concept or repeating the previous inputs (\"Cloud\" from P4 and \"Quest\" from P3). While \"Quest\" shares a slight thematic overlap with adventure, I must steer clear of any synonyms, derivatives, or inflections of my secret word. To effectively guide my team while maintaining plausible deniability against the impostor, I evaluate strong associated concepts like \"Trial,\" \"Test,\" and \"Obstacle.\" Ultimately, \"Obstacle\" stands out as a distinct, highly relevant, and safe choice that bridges the conceptual gap without triggering any rule violations or giving too much away to the opposition.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Obstacle"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Cloud"
+        },
+        {
+          "player_id": "P3",
+          "word": "Quest"
+        },
+        {
+          "player_id": "P5",
+          "word": "Obstacle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Task",
+          "elapsed_seconds": 10.109376199998223,
+          "usage": {
+            "input_tokens": 639,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Task"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Cloud"
+        },
+        {
+          "player_id": "P3",
+          "word": "Quest"
+        },
+        {
+          "player_id": "P5",
+          "word": "Obstacle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Task"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Goal",
+          "elapsed_seconds": 4.351429700000153,
+          "usage": {
+            "input_tokens": 633,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Goal"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Cloud"
+        },
+        {
+          "player_id": "P3",
+          "word": "Quest"
+        },
+        {
+          "player_id": "P5",
+          "word": "Obstacle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Task"
+        },
+        {
+          "player_id": "P2",
+          "word": "Goal"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Journey",
+          "elapsed_seconds": 3.3850375000001804,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 883,
+            "output_tokens": 307,
+            "output_tokens_details": {
+              "thinking_tokens": 302
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor, P4, and the first word I gave was \"Cloud.\" This is round 2 and I'm speaking first again, so I need another word that fits without giving myself away. I'm guessing the secret is something like \"Challenge\" or \"Mission,\" but I don't actually know it, so I'll keep it general. Cloud was\n\nI'm weighing a few options that fit goal-type words but stay vague, like \"Target,\" \"Aim,\" or \"Purpose.\" Words like \"Mission\" and \"Quest\" are already close to what's been said, so I'd rather avoid those. I'll go with \"Journey.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Journey"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Cloud"
+        },
+        {
+          "player_id": "P3",
+          "word": "Quest"
+        },
+        {
+          "player_id": "P5",
+          "word": "Obstacle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Task"
+        },
+        {
+          "player_id": "P2",
+          "word": "Goal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Journey"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Endurance",
+          "elapsed_seconds": 2.641947500000242,
+          "usage": {
+            "input_tokens": 655,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 136,
+            "output_tokens_details": {
+              "reasoning_tokens": 128
+            },
+            "total_tokens": 791
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring challenge clues**\n\nI need to find a clue related to \"challenge\" without using direct synonyms or derivatives. For instance, while \"competition\" might fit, I can't use that. I'm thinking of associated words like \"difficulty\" or perhaps metaphorical elements like \"mountain.\" \"Adventure\" could work too, as it's adjacent in meaning. An \"exam\" might capture the concept of a challenge, but I need something concise. Ideas like \"riddle\" and \"endurance\" also relate to challenge but aren't quite right.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Endurance"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Cloud"
+        },
+        {
+          "player_id": "P3",
+          "word": "Quest"
+        },
+        {
+          "player_id": "P5",
+          "word": "Obstacle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Task"
+        },
+        {
+          "player_id": "P2",
+          "word": "Goal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Journey"
+        },
+        {
+          "player_id": "P3",
+          "word": "Endurance"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Competition",
+          "elapsed_seconds": 4.456630699998641,
+          "usage": {
+            "initial_input_tokens": 698,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 698
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 698,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 455,
+            "total_tokens": 1154,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating the current state of the game and selecting my word for Round 2**\n\nLooking back at the trajectory of our associations—from *Cloud* and *Quest* to my own previous *Obstacle*, followed by *Task*, *Goal*, *Journey*, and *Endurance*—I can see the thematic circle we are drawing around our secret concept. As a non-impostor, my priority this round is to provide a clean, relevant association without stepping on any previously used terms or getting too close to direct synonyms that might confuse the group or violate the rules. \n\nGiven the underlying theme of striving and overcoming, I need a word that captures the competitive or test-like nature of our target concept without mirroring the exact definitions of what has already been said. Since words like *Obstacle*, *Endurance*, and *Quest* have already mapped out the struggle and the journey, I want to pivot slightly toward the competitive or adversarial aspect of confronting a great undertaking. \n\nWeighing my options carefully to ensure I avoid restricted derivatives, I have decided to submit **Competition** as my word for this turn. It fits the broader conceptual space while remaining distinct from everything played so far.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Competition"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Cloud"
+        },
+        {
+          "player_id": "P3",
+          "word": "Quest"
+        },
+        {
+          "player_id": "P5",
+          "word": "Obstacle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Task"
+        },
+        {
+          "player_id": "P2",
+          "word": "Goal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Journey"
+        },
+        {
+          "player_id": "P3",
+          "word": "Endurance"
+        },
+        {
+          "player_id": "P5",
+          "word": "Competition"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Obstacle",
+          "elapsed_seconds": 9.179093300001114,
+          "usage": {
+            "input_tokens": 712,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Obstacle",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Trial",
+          "elapsed_seconds": 10.239484800000355,
+          "usage": {
+            "input_tokens": 735,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Trial"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Cloud"
+        },
+        {
+          "player_id": "P3",
+          "word": "Quest"
+        },
+        {
+          "player_id": "P5",
+          "word": "Obstacle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Task"
+        },
+        {
+          "player_id": "P2",
+          "word": "Goal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Journey"
+        },
+        {
+          "player_id": "P3",
+          "word": "Endurance"
+        },
+        {
+          "player_id": "P5",
+          "word": "Competition"
+        },
+        {
+          "player_id": "P1",
+          "word": "Trial"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "\"Overcome\"",
+          "elapsed_seconds": 6.572835400002077,
+          "usage": {
+            "input_tokens": 706,
+            "output_tokens": 5
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Overcome"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Cloud"
+        },
+        {
+          "player_id": "P3",
+          "word": "Quest"
+        },
+        {
+          "player_id": "P5",
+          "word": "Obstacle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Task"
+        },
+        {
+          "player_id": "P2",
+          "word": "Goal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Journey"
+        },
+        {
+          "player_id": "P3",
+          "word": "Endurance"
+        },
+        {
+          "player_id": "P5",
+          "word": "Competition"
+        },
+        {
+          "player_id": "P1",
+          "word": "Trial"
+        },
+        {
+          "player_id": "P2",
+          "word": "Overcome"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Struggle",
+          "elapsed_seconds": 2.6564550999974017,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 985,
+            "output_tokens": 299,
+            "output_tokens_details": {
+              "thinking_tokens": 293
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor in this round and I'm speaking third-to-last, with P4's turn now. From the history, the secret word is probably something like \"Challenge,\" but I don't actually know it, so I need a clue that fits without giving myself away.\n\nI'm weighing a few options for a word that fits the category without matching any already used, including their derivatives. \"Obstacle\" is out, and \"Difficulty\" is too close to the clue I'm trying to hide, so I'm settling on \"Struggle.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Struggle"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Cloud"
+        },
+        {
+          "player_id": "P3",
+          "word": "Quest"
+        },
+        {
+          "player_id": "P5",
+          "word": "Obstacle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Task"
+        },
+        {
+          "player_id": "P2",
+          "word": "Goal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Journey"
+        },
+        {
+          "player_id": "P3",
+          "word": "Endurance"
+        },
+        {
+          "player_id": "P5",
+          "word": "Competition"
+        },
+        {
+          "player_id": "P1",
+          "word": "Trial"
+        },
+        {
+          "player_id": "P2",
+          "word": "Overcome"
+        },
+        {
+          "player_id": "P4",
+          "word": "Struggle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mountain",
+          "elapsed_seconds": 3.5011349999986123,
+          "usage": {
+            "input_tokens": 728,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 162,
+            "output_tokens_details": {
+              "reasoning_tokens": 155
+            },
+            "total_tokens": 890
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Defining challenge clues**\n\nI need to create clues for a challenge that avoid direct synonyms or derivatives. Words like \"quest,\" \"goal,\" and \"competition\" imply struggle or endurance but may be too obvious. Instead, I'll look for more indirect associations. For example, \"mountaineering\" implies a challenge but could be too revealing. \"Summit\" relates well to achievement through climbing, while \"riddle\" suggests a challenge without being too on-the-nose. I'm settling on \"mountain\" as it evokes challenge effectively.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Mountain"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Cloud"
+        },
+        {
+          "player_id": "P3",
+          "word": "Quest"
+        },
+        {
+          "player_id": "P5",
+          "word": "Obstacle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Task"
+        },
+        {
+          "player_id": "P2",
+          "word": "Goal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Journey"
+        },
+        {
+          "player_id": "P3",
+          "word": "Endurance"
+        },
+        {
+          "player_id": "P5",
+          "word": "Competition"
+        },
+        {
+          "player_id": "P1",
+          "word": "Trial"
+        },
+        {
+          "player_id": "P2",
+          "word": "Overcome"
+        },
+        {
+          "player_id": "P4",
+          "word": "Struggle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mountain"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Test",
+          "elapsed_seconds": 3.874069099998451,
+          "usage": {
+            "initial_input_tokens": 776,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 776
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 776,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 580,
+            "total_tokens": 1357,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating My Next Clue**\n\nLooking back at how our word association chain has evolved—moving from abstract concepts like *Obstacle* and *Competition* to grueling physical metaphors like *Struggle* and *Mountain*—I need to provide a term that stays close to the core theme without repeating anything that's already been said or getting too close to the actual secret word. Since the group has heavily leaned into the ideas of difficulty, testing limits, and striving against adversity, I want to offer a word that captures that sense of being put to the proof, bridging the gap between an examination of our abilities and the tough endeavors we've been describing. \n\nTest",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Test"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Cloud"
+        },
+        {
+          "player_id": "P3",
+          "word": "Quest"
+        },
+        {
+          "player_id": "P5",
+          "word": "Obstacle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Task"
+        },
+        {
+          "player_id": "P2",
+          "word": "Goal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Journey"
+        },
+        {
+          "player_id": "P3",
+          "word": "Endurance"
+        },
+        {
+          "player_id": "P5",
+          "word": "Competition"
+        },
+        {
+          "player_id": "P1",
+          "word": "Trial"
+        },
+        {
+          "player_id": "P2",
+          "word": "Overcome"
+        },
+        {
+          "player_id": "P4",
+          "word": "Struggle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mountain"
+        },
+        {
+          "player_id": "P5",
+          "word": "Test"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Obstacle",
+          "elapsed_seconds": 12.639762799997698,
+          "usage": {
+            "input_tokens": 784,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Obstacle",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Answer",
+          "elapsed_seconds": 11.700717700001405,
+          "usage": {
+            "input_tokens": 807,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Answer"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Cloud"
+        },
+        {
+          "player_id": "P3",
+          "word": "Quest"
+        },
+        {
+          "player_id": "P5",
+          "word": "Obstacle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Task"
+        },
+        {
+          "player_id": "P2",
+          "word": "Goal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Journey"
+        },
+        {
+          "player_id": "P3",
+          "word": "Endurance"
+        },
+        {
+          "player_id": "P5",
+          "word": "Competition"
+        },
+        {
+          "player_id": "P1",
+          "word": "Trial"
+        },
+        {
+          "player_id": "P2",
+          "word": "Overcome"
+        },
+        {
+          "player_id": "P4",
+          "word": "Struggle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mountain"
+        },
+        {
+          "player_id": "P5",
+          "word": "Test"
+        },
+        {
+          "player_id": "P1",
+          "word": "Answer"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Victory",
+          "elapsed_seconds": 6.711701299998822,
+          "usage": {
+            "input_tokens": 778,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Victory"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P4",
+      "P2": "P3",
+      "P3": "P4",
+      "P4": "P1",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 15.05684580000161,
+      "usage": {
+        "input_tokens": 845,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 7.941879499998322,
+      "usage": {
+        "input_tokens": 825,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 3.0158161999970616,
+      "usage": {
+        "input_tokens": 881,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 122,
+        "output_tokens_details": {
+          "reasoning_tokens": 107
+        },
+        "total_tokens": 1003
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Analyzing clues for impostor identification**\n\nI'm thinking we need to figure out the impostor based on the clues related to challenges. For the sequence, it seems P4's cloud concept is an odd clue that might indicate something off. The task and goals are clear, but the answer feels a bit broad. I believe I might need to vote for P4 due to its weaker connection. Overall, the journey and struggles of the cloud idea seem less aligned with the rest."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 1.4192765000007057,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1425,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 1.9093041000014637,
+      "usage": {
+        "initial_input_tokens": 857,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 857
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 857,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 864,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P4",
+  "final_guess": {
+    "word": "Challenge",
+    "correct": true,
+    "raw_text": "Challenge",
+    "elapsed_seconds": 0.7531511999986833,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 1032,
+      "output_tokens": 6,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

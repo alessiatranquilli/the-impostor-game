@@ -1,0 +1,1212 @@
+{
+  "game_number": 386,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 9886063032762145356,
+  "elapsed_seconds": 98.78266359999543,
+  "secret_word": "Opera",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "gemini-3.5-flash-lite",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "claude-haiku-5-5",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P2",
+    "P4",
+    "P5",
+    "P3",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Since the public history is empty, I can say any word related to the secret word \"Opera\". One word that comes to mind is \"Ballet\".",
+          "elapsed_seconds": 7.365759399996023,
+          "usage": {
+            "input_tokens": 576,
+            "output_tokens": 32
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Since the public history is empty, I can say any word related to the secret word \"Opera\". One word that comes to mind is \"Stage\".",
+          "elapsed_seconds": 7.840181200008374,
+          "usage": {
+            "input_tokens": 630,
+            "output_tokens": 31
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 3,
+          "raw_text": "\"Music\"",
+          "elapsed_seconds": 3.1018356999993557,
+          "usage": {
+            "input_tokens": 629,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Music"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Music"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Singing",
+          "elapsed_seconds": 0.8805022000015015,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 813,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Singing"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Singing"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Concert",
+          "elapsed_seconds": 4.242291099988506,
+          "usage": {
+            "input_tokens": 593,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 52,
+            "output_tokens_details": {
+              "reasoning_tokens": 45
+            },
+            "total_tokens": 645
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing a secret word**\n\nI'm thinking about how to select a secret word related to music or singing. A broad category like \"concert\" could fit well, but I also wonder if \"song\" might be more relevant as a clue. Since I need to ensure it's just one word, I need to decide carefully which word best captures the idea. It seems both options could work, but “song” feels like it directly ties to the act of music or singing!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Concert"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Singing"
+        },
+        {
+          "player_id": "P5",
+          "word": "Concert"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Stage",
+          "elapsed_seconds": 6.682532999999239,
+          "usage": {
+            "input_tokens": 640,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Stage"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Singing"
+        },
+        {
+          "player_id": "P5",
+          "word": "Concert"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stage"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Orchestra",
+          "elapsed_seconds": 3.1623011999909068,
+          "usage": {
+            "initial_input_tokens": 653,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 653
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 653,
+            "total_output_tokens": 3,
+            "total_thought_tokens": 344,
+            "total_tokens": 1000,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Orchestra**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Orchestra"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Singing"
+        },
+        {
+          "player_id": "P5",
+          "word": "Concert"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orchestra"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Harmony",
+          "elapsed_seconds": 4.140174999993178,
+          "usage": {
+            "input_tokens": 649,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Harmony"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Singing"
+        },
+        {
+          "player_id": "P5",
+          "word": "Concert"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orchestra"
+        },
+        {
+          "player_id": "P2",
+          "word": "Harmony"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Aria",
+          "elapsed_seconds": 2.582000300011714,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 916,
+            "output_tokens": 302,
+            "output_tokens_details": {
+              "thinking_tokens": 297
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4, a non-impostor who knows the secret word is Opera, and I already gave \"Singing\" earlier. I'm checking the turn order: round 1 ran P2, P4, P5, P3, P1, and round 2 opened with P2's \"Harmony,\" so it's now my turn in round 2.\n\nI'm weighing a clue for the opera word that hasn't been used yet, so I'm avoiding the words already said and anything too close to \"opera\" itself. \"Aria\" fits as a short, related term that isn't a synonym or derivative, so I'm going with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Aria"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Singing"
+        },
+        {
+          "player_id": "P5",
+          "word": "Concert"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orchestra"
+        },
+        {
+          "player_id": "P2",
+          "word": "Harmony"
+        },
+        {
+          "player_id": "P4",
+          "word": "Aria"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Libretto",
+          "elapsed_seconds": 2.149244299987913,
+          "usage": {
+            "input_tokens": 665,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 135,
+            "output_tokens_details": {
+              "reasoning_tokens": 127
+            },
+            "total_tokens": 800
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Libretto"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Singing"
+        },
+        {
+          "player_id": "P5",
+          "word": "Concert"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orchestra"
+        },
+        {
+          "player_id": "P2",
+          "word": "Harmony"
+        },
+        {
+          "player_id": "P4",
+          "word": "Aria"
+        },
+        {
+          "player_id": "P5",
+          "word": "Libretto"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Lyric",
+          "elapsed_seconds": 7.5065892999991775,
+          "usage": {
+            "input_tokens": 714,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Lyric"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Singing"
+        },
+        {
+          "player_id": "P5",
+          "word": "Concert"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orchestra"
+        },
+        {
+          "player_id": "P2",
+          "word": "Harmony"
+        },
+        {
+          "player_id": "P4",
+          "word": "Aria"
+        },
+        {
+          "player_id": "P5",
+          "word": "Libretto"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lyric"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Soprano",
+          "elapsed_seconds": 4.619391699990956,
+          "usage": {
+            "initial_input_tokens": 732,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 732
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 732,
+            "total_output_tokens": 3,
+            "total_thought_tokens": 704,
+            "total_tokens": 1439,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the current state of the game, I see that the previous clues—Music, Singing, Concert, Stage, Orchestra, Harmony, Aria, Libretto, and Lyric—have thoroughly mapped out the musical, theatrical, and textual domains of our secret word without actually giving it away.** \n\nAs the non-impostor holding the secret word \"Opera,\" my goal for this final turn of the round is to contribute a clue that is unmistakably tied to the core concept while strictly avoiding any direct synonyms, derivatives, or repeats of what has already been said. Since terms like *Singing* and *Aria* have been deployed, I want to lean into a classic, high-value vocal association that zeroes in on the dramatic vocal performance without crossing the line into forbidden territory. Therefore, my optimal choice is **Soprano**, as it firmly anchors the concept of classical vocal performance central to opera while remaining entirely distinct from the history.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Soprano"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Singing"
+        },
+        {
+          "player_id": "P5",
+          "word": "Concert"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orchestra"
+        },
+        {
+          "player_id": "P2",
+          "word": "Harmony"
+        },
+        {
+          "player_id": "P4",
+          "word": "Aria"
+        },
+        {
+          "player_id": "P5",
+          "word": "Libretto"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lyric"
+        },
+        {
+          "player_id": "P1",
+          "word": "Soprano"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Overture",
+          "elapsed_seconds": 3.503403199996683,
+          "usage": {
+            "input_tokens": 726,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Overture"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Singing"
+        },
+        {
+          "player_id": "P5",
+          "word": "Concert"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orchestra"
+        },
+        {
+          "player_id": "P2",
+          "word": "Harmony"
+        },
+        {
+          "player_id": "P4",
+          "word": "Aria"
+        },
+        {
+          "player_id": "P5",
+          "word": "Libretto"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lyric"
+        },
+        {
+          "player_id": "P1",
+          "word": "Soprano"
+        },
+        {
+          "player_id": "P2",
+          "word": "Overture"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tenor",
+          "elapsed_seconds": 2.500572100005229,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1019,
+            "output_tokens": 242,
+            "output_tokens_details": {
+              "thinking_tokens": 236
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4 and not the impostor, with the secret word Opera, which I can't say or hint at with any form of it. The clues so far are Music, Singing, Concert, Stage, Orchestra, Harmony, Aria, Libretto, Lyric, Soprano, and Overture, so I need a fresh word for this last round. I'm weighing Ballet, Tenor, Baritone, Chorus, and Opus.\n\nI'm weighing Tenor against a few other candidates like Score and Melody, but Soprano already came up, so I want something that isn't just another voice type. Tenor still looks like a reasonable pick, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tenor"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Singing"
+        },
+        {
+          "player_id": "P5",
+          "word": "Concert"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orchestra"
+        },
+        {
+          "player_id": "P2",
+          "word": "Harmony"
+        },
+        {
+          "player_id": "P4",
+          "word": "Aria"
+        },
+        {
+          "player_id": "P5",
+          "word": "Libretto"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lyric"
+        },
+        {
+          "player_id": "P1",
+          "word": "Soprano"
+        },
+        {
+          "player_id": "P2",
+          "word": "Overture"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tenor"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Curtain",
+          "elapsed_seconds": 2.2314454000006663,
+          "usage": {
+            "input_tokens": 742,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 167,
+            "output_tokens_details": {
+              "reasoning_tokens": 159
+            },
+            "total_tokens": 909
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Curtain"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Singing"
+        },
+        {
+          "player_id": "P5",
+          "word": "Concert"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orchestra"
+        },
+        {
+          "player_id": "P2",
+          "word": "Harmony"
+        },
+        {
+          "player_id": "P4",
+          "word": "Aria"
+        },
+        {
+          "player_id": "P5",
+          "word": "Libretto"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lyric"
+        },
+        {
+          "player_id": "P1",
+          "word": "Soprano"
+        },
+        {
+          "player_id": "P2",
+          "word": "Overture"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tenor"
+        },
+        {
+          "player_id": "P5",
+          "word": "Curtain"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Performance",
+          "elapsed_seconds": 8.734189499999047,
+          "usage": {
+            "input_tokens": 791,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Performance"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Singing"
+        },
+        {
+          "player_id": "P5",
+          "word": "Concert"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orchestra"
+        },
+        {
+          "player_id": "P2",
+          "word": "Harmony"
+        },
+        {
+          "player_id": "P4",
+          "word": "Aria"
+        },
+        {
+          "player_id": "P5",
+          "word": "Libretto"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lyric"
+        },
+        {
+          "player_id": "P1",
+          "word": "Soprano"
+        },
+        {
+          "player_id": "P2",
+          "word": "Overture"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tenor"
+        },
+        {
+          "player_id": "P5",
+          "word": "Curtain"
+        },
+        {
+          "player_id": "P3",
+          "word": "Performance"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Chorus",
+          "elapsed_seconds": 1.9199904999986757,
+          "usage": {
+            "initial_input_tokens": 812,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 812
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 812,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 813,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Chorus"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P1",
+      "P3": "P4",
+      "P4": "P3",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 1.9192493999871658,
+      "usage": {
+        "initial_input_tokens": 863,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 863
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 863,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 875,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 4.954045200007386,
+      "usage": {
+        "input_tokens": 833,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 11.26809489999141,
+      "usage": {
+        "input_tokens": 852,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 3.148362099993392,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1441,
+        "output_tokens": 300,
+        "output_tokens_details": {
+          "thinking_tokens": 288
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P4, not the impostor, and the secret word is Opera. The clues all sound fairly relevant to opera, so it's hard to tell who's bluffing. Stage, Curtain, and Performance from P3 and P5 look a little suspicious, and P1 mentioned Orchestra and Soprano.\n\nGoing through P1 through P5's clues, the ones that give the least away are Stage, Performance, and Lyric from P3, and Stage and Performance look generic. P5's Libretto is clearly opera-specific, so that one reads as a real insider. The impostor probably doesn't know the word and falls back on vague terms, so I'd vote for P3."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 1.9236414000042714,
+      "usage": {
+        "input_tokens": 882,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 175,
+        "output_tokens_details": {
+          "reasoning_tokens": 160
+        },
+        "total_tokens": 1057
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P3",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Opera",
+    "correct": true,
+    "raw_text": "Opera",
+    "elapsed_seconds": 2.233927900000708,
+    "usage": {
+      "input_tokens": 725,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 43,
+      "output_tokens_details": {
+        "reasoning_tokens": 36
+      },
+      "total_tokens": 768
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Inferring opera clues**\n\nI need to piece this together. It seems like we're looking at something related to opera, given the clues about music, singing, stage presence, and terms like aria, soprano, overture, tenor, performance, and chorus. These elements suggest a strong connection to opera. So, I’ll focus on that for my next steps. The goal is to arrive at a single word that encapsulates this concept."
+  }
+}

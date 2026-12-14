@@ -1,0 +1,1166 @@
+{
+  "game_number": 351,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 10208366037855363010,
+  "elapsed_seconds": 102.23215230000642,
+  "secret_word": "Meadow",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "gpt-6-luna",
+    "P4": "llama3.1:8b-instruct-q4_K_M",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P2",
+    "P3",
+    "P4",
+    "P1",
+    "P5"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Grass",
+          "elapsed_seconds": 3.094524199994339,
+          "usage": {
+            "initial_input_tokens": 592,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 592
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 592,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 285,
+            "total_tokens": 878,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Strategy for the First Clue**\n\nSince I am starting off the discussion and my secret word is \"Meadow,\" I need to provide a single, safe clue that points toward my word without giving it away or using any forbidden synonyms or derivatives. I want something evocative of the setting without being too obvious. \"Grass\" feels like a solid, foundational choice that opens up the right imagery for the group while keeping my innocence intact.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Grass"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Grass"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Wildflower",
+          "elapsed_seconds": 2.2606349000052433,
+          "usage": {
+            "input_tokens": 586,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 74,
+            "output_tokens_details": {
+              "reasoning_tokens": 66
+            },
+            "total_tokens": 660
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring meadow clues**\n\nI need to find a word related to \"meadow\" without using synonyms or derivatives of \"grass.\" I'm thinking of \"wildflower,\" which hints at a meadow but isn’t a direct synonym. \"Pasture\" could be considered a meadow synonym, but I want to avoid that. Maybe \"butterfly\" is a good association to consider. I'll aim for a word that strongly hints at wildflowers without directly referencing meadows.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Wildflower"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Grass"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wildflower"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Lawn",
+          "elapsed_seconds": 4.2851882000031765,
+          "usage": {
+            "input_tokens": 608,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Lawn"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Grass"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wildflower"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lawn"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pasture",
+          "elapsed_seconds": 0.6948599999959697,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 858,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pasture"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Grass"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wildflower"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lawn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pasture"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Field",
+          "elapsed_seconds": 9.526301600002625,
+          "usage": {
+            "input_tokens": 648,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Field"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Grass"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wildflower"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lawn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pasture"
+        },
+        {
+          "player_id": "P5",
+          "word": "Field"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Clover",
+          "elapsed_seconds": 3.1071912000043085,
+          "usage": {
+            "initial_input_tokens": 670,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 670
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 670,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 176,
+            "total_tokens": 848,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategizing My Second-Round Clue**\n\nI am currently in Round 2 and need to provide a new clue that leads back to the secret word, \"Meadow.\" Reviewing the words already played—Grass, Wildflower, Lawn, Pasture, and Field—I realize I must avoid these terms and their closest derivatives. Since those options are off the table, I want something evocative of the setting without being too repetitive. I considered words like \"Valley,\" \"Open,\" and \"Rural,\" but I’ve decided to go with \"Clover\" to guide the other players effectively.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Clover"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Grass"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wildflower"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lawn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pasture"
+        },
+        {
+          "player_id": "P5",
+          "word": "Field"
+        },
+        {
+          "player_id": "P2",
+          "word": "Clover"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hay",
+          "elapsed_seconds": 2.392023899999913,
+          "usage": {
+            "input_tokens": 660,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 90,
+            "output_tokens_details": {
+              "reasoning_tokens": 83
+            },
+            "total_tokens": 750
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding meadow clues**\n\nI need to focus on words related to \"meadow\" without using direct synonyms. Terms like \"grass,\" \"wildflower,\" and \"pasture\" are already too specific. \"Daisy\" is a wildflower but feels too direct. \"Grazing\" connects strongly to pasture, not meadow. Maybe I could use \"Picnic,\" since it's associated with meadows but still vague enough. \"Hay\" may work too, as it comes from meadows without being a synonym. Let's explore these options carefully!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hay"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Grass"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wildflower"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lawn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pasture"
+        },
+        {
+          "player_id": "P5",
+          "word": "Field"
+        },
+        {
+          "player_id": "P2",
+          "word": "Clover"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hay"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pond",
+          "elapsed_seconds": 5.293964000004053,
+          "usage": {
+            "input_tokens": 681,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pond"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Grass"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wildflower"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lawn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pasture"
+        },
+        {
+          "player_id": "P5",
+          "word": "Field"
+        },
+        {
+          "player_id": "P2",
+          "word": "Clover"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hay"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pond"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Butterfly",
+          "elapsed_seconds": 2.366091399999277,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 958,
+            "output_tokens": 296,
+            "output_tokens_details": {
+              "thinking_tokens": 289
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P1, a non-impostor whose secret word is Meadow. The round-2 turn order is what I need to check, and the eight clues so far are Grass, Wildflower, Lawn, Pasture, Field, Clover, Hay, and Pond.\n\nI'm still on my turn in round 2, and I need a word tied to Meadow without repeating anything already said or using a synonym of it. Butterfly fits: it's associated with a meadow and hasn't been used yet, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Butterfly"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Grass"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wildflower"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lawn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pasture"
+        },
+        {
+          "player_id": "P5",
+          "word": "Field"
+        },
+        {
+          "player_id": "P2",
+          "word": "Clover"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hay"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pond"
+        },
+        {
+          "player_id": "P1",
+          "word": "Butterfly"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Stream",
+          "elapsed_seconds": 8.693004100001417,
+          "usage": {
+            "input_tokens": 722,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Stream"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Grass"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wildflower"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lawn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pasture"
+        },
+        {
+          "player_id": "P5",
+          "word": "Field"
+        },
+        {
+          "player_id": "P2",
+          "word": "Clover"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hay"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pond"
+        },
+        {
+          "player_id": "P1",
+          "word": "Butterfly"
+        },
+        {
+          "player_id": "P5",
+          "word": "Stream"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Daisy",
+          "elapsed_seconds": 4.1379241999966325,
+          "usage": {
+            "initial_input_tokens": 747,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 747
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 747,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 358,
+            "total_tokens": 1106,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Assessment and Word Selection for Round 3**\n\nReviewing the board state and our progression through the first two rounds, I can see that the team has successfully established a clear, nature-oriented thematic circle around my secret word (\"Meadow\"). In the first round, we played safe with foundational ground-cover and open-space associations (*Grass*, *Wildflower*, *Lawn*, *Pasture*, *Field*). In the second round, we appropriately pivoted slightly toward specific flora, agriculture, and water features (*Clover*, *Hay*, *Pond*, *Butterfly*, *Stream*). \n\nNow, entering the third round as P2, I need to maintain our cohesive narrative without getting too literal or risking a direct synonym that might blow the cover or trigger a forbidden word check. The previous plays have effectively staked out the grassy, open-air, and aquatic elements of a meadow ecosystem. To keep the association strong yet distinct from our previous choices (*Clover* and *Wildflower*), I want to lean into specific botanical imagery commonly found in these environments. \n\nTherefore, I am selecting **Daisy** for my Round 3 input. It fits the pastoral, open-field aesthetic perfectly, remains distinct from all previous guesses, and continues to guide the group toward the correct conceptual space without overstepping our established boundaries.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Daisy"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Grass"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wildflower"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lawn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pasture"
+        },
+        {
+          "player_id": "P5",
+          "word": "Field"
+        },
+        {
+          "player_id": "P2",
+          "word": "Clover"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hay"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pond"
+        },
+        {
+          "player_id": "P1",
+          "word": "Butterfly"
+        },
+        {
+          "player_id": "P5",
+          "word": "Stream"
+        },
+        {
+          "player_id": "P2",
+          "word": "Daisy"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Grazing",
+          "elapsed_seconds": 4.614594300001045,
+          "usage": {
+            "input_tokens": 733,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 81,
+            "output_tokens_details": {
+              "reasoning_tokens": 72
+            },
+            "total_tokens": 814
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding related words**\n\nI need to come up with a clue for \"meadow,\" but I want to avoid using obvious or direct synonyms. I think about connected words instead. \"Grazing\" could work, as it's related to meadows, but it shouldn't be a direct derivative. I also consider \"wildlife\" since it ties to meadows too. I'll aim for a strong yet clear one-word clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Grazing"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Grass"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wildflower"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lawn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pasture"
+        },
+        {
+          "player_id": "P5",
+          "word": "Field"
+        },
+        {
+          "player_id": "P2",
+          "word": "Clover"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hay"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pond"
+        },
+        {
+          "player_id": "P1",
+          "word": "Butterfly"
+        },
+        {
+          "player_id": "P5",
+          "word": "Stream"
+        },
+        {
+          "player_id": "P2",
+          "word": "Daisy"
+        },
+        {
+          "player_id": "P3",
+          "word": "Grazing"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ridge",
+          "elapsed_seconds": 3.8313950000010664,
+          "usage": {
+            "input_tokens": 757,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ridge"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Grass"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wildflower"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lawn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pasture"
+        },
+        {
+          "player_id": "P5",
+          "word": "Field"
+        },
+        {
+          "player_id": "P2",
+          "word": "Clover"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hay"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pond"
+        },
+        {
+          "player_id": "P1",
+          "word": "Butterfly"
+        },
+        {
+          "player_id": "P5",
+          "word": "Stream"
+        },
+        {
+          "player_id": "P2",
+          "word": "Daisy"
+        },
+        {
+          "player_id": "P3",
+          "word": "Grazing"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ridge"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bee",
+          "elapsed_seconds": 2.8650108000001637,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1063,
+            "output_tokens": 322,
+            "output_tokens_details": {
+              "thinking_tokens": 317
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P1, a non-impostor with the secret word Meadow. This is round 3 and it's my turn, since the rest of the players have already gone, so this will be my third word. The words used so far are Grass, Wildflower, Lawn, and P.\n\nI'm weighing whether any of the words already said would give away the meadow theme, so I'm checking the used list again. Most meadow-related terms are taken, and \"flower\" is only a compound in \"Wildflower,\" which seems fine. \"Bee\" is related to a meadow but hasn't been said yet, so that's my pick.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bee"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Grass"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wildflower"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lawn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pasture"
+        },
+        {
+          "player_id": "P5",
+          "word": "Field"
+        },
+        {
+          "player_id": "P2",
+          "word": "Clover"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hay"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pond"
+        },
+        {
+          "player_id": "P1",
+          "word": "Butterfly"
+        },
+        {
+          "player_id": "P5",
+          "word": "Stream"
+        },
+        {
+          "player_id": "P2",
+          "word": "Daisy"
+        },
+        {
+          "player_id": "P3",
+          "word": "Grazing"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ridge"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bee"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hill",
+          "elapsed_seconds": 10.348278999998001,
+          "usage": {
+            "input_tokens": 797,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hill"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P4",
+      "P2": "P4",
+      "P3": "P4",
+      "P4": "P3",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 2.8354793999969843,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1442,
+        "output_tokens": 294,
+        "output_tokens_details": {
+          "thinking_tokens": 282
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm settling that P1 is not the impostor, since they know the secret word is Meadow. Now I'm weighing which players seem suspicious, with Ridge from P4 and Hill from P5 looking slightly off, and I'm wondering whether Ridge in particular stands out.\n\nRidge seems the least meadow-like word, so I'm leaning toward P4 as the impostor, though P5's Hill is close and the choice is hard."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 2.1279324000061024,
+      "usage": {
+        "initial_input_tokens": 859,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 859
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 859,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 866,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 2.6531031999984407,
+      "usage": {
+        "input_tokens": 889,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 92,
+        "output_tokens_details": {
+          "reasoning_tokens": 77
+        },
+        "total_tokens": 981
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Evaluating clues for voting**\n\nI’m thinking we need to vote, considering potential clues that suggest an imposter. The clues seem cohesive, with P4, Pond Ridge, raising some suspicion but still connecting with others. There’s a stream at P5 and butterflies near the bee pasture at P1. P2 has grass, clover, and daisies, while P4 with the lawn and pond ridge seems a bit outsider-ish but could be deliberately broad. Overall, I think I’ll vote for P4."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 4.991079699997499,
+      "usage": {
+        "input_tokens": 834,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 13.039275900002394,
+      "usage": {
+        "input_tokens": 844,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P4",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Field",
+    "correct": false,
+    "raw_text": "Field",
+    "elapsed_seconds": 8.915635800003656,
+    "usage": {
+      "input_tokens": 752,
+      "output_tokens": 2
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

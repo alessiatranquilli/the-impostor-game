@@ -1,0 +1,1339 @@
+{
+  "game_number": 318,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 3426550942362518795,
+  "elapsed_seconds": 141.12114169999404,
+  "secret_word": "Crocodile",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "gemini-3.5-flash-lite",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "gpt-6-luna",
+    "P5": "claude-haiku-5-5"
+  },
+  "speaking_order": [
+    "P4",
+    "P5",
+    "P2",
+    "P1",
+    "P3"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "swamp",
+          "elapsed_seconds": 2.26340689999779,
+          "usage": {
+            "input_tokens": 574,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 38,
+            "output_tokens_details": {
+              "reasoning_tokens": 30
+            },
+            "total_tokens": 612
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing descriptive clues**\n\nI need to focus on providing a clue related to a crocodile, rather than using synonyms or derivatives. The essential aspects seem to be \"reptile,\" \"swamp,\" and \"teeth.\" I’m thinking that \"swamp\" might be a solid choice because it captures where crocodiles are commonly found. Maybe I'll go with \"broad\" to further describe their habitat or appearance. I want to ensure the clues are helpful and engaging!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "swamp"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "swamp"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Reptile",
+          "elapsed_seconds": 0.6320420999982161,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 816,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Reptile"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "swamp"
+        },
+        {
+          "player_id": "P5",
+          "word": "Reptile"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fangs",
+          "elapsed_seconds": 4.999759400001494,
+          "usage": {
+            "input_tokens": 608,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fangs"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "swamp"
+        },
+        {
+          "player_id": "P5",
+          "word": "Reptile"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fangs"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Venom",
+          "elapsed_seconds": 1.71753770000214,
+          "usage": {
+            "initial_input_tokens": 630,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 630
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 630,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 0,
+            "total_tokens": 632,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Venom"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "swamp"
+        },
+        {
+          "player_id": "P5",
+          "word": "Reptile"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fangs"
+        },
+        {
+          "player_id": "P1",
+          "word": "Venom"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Scales",
+          "elapsed_seconds": 9.114037799998187,
+          "usage": {
+            "input_tokens": 658,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Scales"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "swamp"
+        },
+        {
+          "player_id": "P5",
+          "word": "Reptile"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fangs"
+        },
+        {
+          "player_id": "P1",
+          "word": "Venom"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scales"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "snout",
+          "elapsed_seconds": 2.8271988999986206,
+          "usage": {
+            "input_tokens": 650,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 82,
+            "output_tokens_details": {
+              "reasoning_tokens": 74
+            },
+            "total_tokens": 732
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing a clue**\n\nI need to pick a clue related to crocodiles while avoiding any repeats or synonyms that might be too similar. \"River\" works well, but since \"swamp\" is already taken, I want to steer clear of that. I think \"basking\" fits as it’s associated with reptiles, but I should consider if it has a direct connection. Then, the word \"snout\" feels strong and distinct. I think I'll go with \"snout\" for the clue!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "snout"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "swamp"
+        },
+        {
+          "player_id": "P5",
+          "word": "Reptile"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fangs"
+        },
+        {
+          "player_id": "P1",
+          "word": "Venom"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scales"
+        },
+        {
+          "player_id": "P4",
+          "word": "snout"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Predator",
+          "elapsed_seconds": 2.57742679999501,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 917,
+            "output_tokens": 283,
+            "output_tokens_details": {
+              "thinking_tokens": 278
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P5, a non-impostor, and the secret word is Crocodile. Swamp, Reptile, Fangs, Venom, Scales and snout are already taken, so I need a fresh clue that's tied to crocodiles without repeating or deriving from the secret word. I'm weighing options like \"Teeth\" and \"Jaws\" and leaning toward one that doesn't echo \"reptile.\"\n\nI'm weighing \"Nile\" and \"Predator\" as clue words, with \"Predator\" looking safer since it fits a crocodile without giving it away too directly. \"Jaws\" feels too close to shark, so I'm leaning toward \"Predator.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Predator"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "swamp"
+        },
+        {
+          "player_id": "P5",
+          "word": "Reptile"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fangs"
+        },
+        {
+          "player_id": "P1",
+          "word": "Venom"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scales"
+        },
+        {
+          "player_id": "P4",
+          "word": "snout"
+        },
+        {
+          "player_id": "P5",
+          "word": "Predator"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tongue",
+          "elapsed_seconds": 5.218998600001214,
+          "usage": {
+            "input_tokens": 683,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tongue"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "swamp"
+        },
+        {
+          "player_id": "P5",
+          "word": "Reptile"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fangs"
+        },
+        {
+          "player_id": "P1",
+          "word": "Venom"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scales"
+        },
+        {
+          "player_id": "P4",
+          "word": "snout"
+        },
+        {
+          "player_id": "P5",
+          "word": "Predator"
+        },
+        {
+          "player_id": "P2",
+          "word": "Tongue"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tail",
+          "elapsed_seconds": 1.7006025000009686,
+          "usage": {
+            "initial_input_tokens": 710,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 710
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 710,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 711,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tail"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "swamp"
+        },
+        {
+          "player_id": "P5",
+          "word": "Reptile"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fangs"
+        },
+        {
+          "player_id": "P1",
+          "word": "Venom"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scales"
+        },
+        {
+          "player_id": "P4",
+          "word": "snout"
+        },
+        {
+          "player_id": "P5",
+          "word": "Predator"
+        },
+        {
+          "player_id": "P2",
+          "word": "Tongue"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tail"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Jaw",
+          "elapsed_seconds": 11.194272000000637,
+          "usage": {
+            "input_tokens": 733,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Jaw"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "swamp"
+        },
+        {
+          "player_id": "P5",
+          "word": "Reptile"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fangs"
+        },
+        {
+          "player_id": "P1",
+          "word": "Venom"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scales"
+        },
+        {
+          "player_id": "P4",
+          "word": "snout"
+        },
+        {
+          "player_id": "P5",
+          "word": "Predator"
+        },
+        {
+          "player_id": "P2",
+          "word": "Tongue"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tail"
+        },
+        {
+          "player_id": "P3",
+          "word": "Jaw"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Nile",
+          "elapsed_seconds": 3.043097800000396,
+          "usage": {
+            "input_tokens": 723,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 114,
+            "output_tokens_details": {
+              "reasoning_tokens": 106
+            },
+            "total_tokens": 837
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Brainstorming crocodile clues**\n\nI need to think of a clue related to crocodiles while avoiding synonyms or derivatives. Words I’ve already considered include swamp, reptile, fangs, and scales, but I want something less obvious. “Nile” could work well as it points specifically to the Nile crocodile without being a direct synonym. However, it's a strong clue, and it might give away too much. I could also consider “Everglades” or “basking” as alternatives.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Nile"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "swamp"
+        },
+        {
+          "player_id": "P5",
+          "word": "Reptile"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fangs"
+        },
+        {
+          "player_id": "P1",
+          "word": "Venom"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scales"
+        },
+        {
+          "player_id": "P4",
+          "word": "snout"
+        },
+        {
+          "player_id": "P5",
+          "word": "Predator"
+        },
+        {
+          "player_id": "P2",
+          "word": "Tongue"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tail"
+        },
+        {
+          "player_id": "P3",
+          "word": "Jaw"
+        },
+        {
+          "player_id": "P4",
+          "word": "Nile"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Teeth",
+          "elapsed_seconds": 4.086446100001922,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1019,
+            "output_tokens": 218,
+            "output_tokens_details": {
+              "thinking_tokens": 212
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P5, not the impostor, and my secret word is Crocodile. The clues so far are swamp, Reptile, Fangs, Venom, Scales, snout, Predator, Tongue, Tail, Jaw, and Nile. I need a related word that hasn't been said and isn't a synonym or derivative of the secret word. River, Teeth, and Alligator are the candidates, though Alligator is risky since it's a different animal.\n\nI'm leaning toward \"Teeth\" as my clue, since \"Jaws\" would just be a form of the word Jaw, which has already been used. \"Dundee\" comes to mind too, but I'll settle on Teeth.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Teeth"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "swamp"
+        },
+        {
+          "player_id": "P5",
+          "word": "Reptile"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fangs"
+        },
+        {
+          "player_id": "P1",
+          "word": "Venom"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scales"
+        },
+        {
+          "player_id": "P4",
+          "word": "snout"
+        },
+        {
+          "player_id": "P5",
+          "word": "Predator"
+        },
+        {
+          "player_id": "P2",
+          "word": "Tongue"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tail"
+        },
+        {
+          "player_id": "P3",
+          "word": "Jaw"
+        },
+        {
+          "player_id": "P4",
+          "word": "Nile"
+        },
+        {
+          "player_id": "P5",
+          "word": "Teeth"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Snout.",
+          "elapsed_seconds": 5.353502400001162,
+          "usage": {
+            "input_tokens": 758,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "snout",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Claw",
+          "elapsed_seconds": 7.106408800005738,
+          "usage": {
+            "input_tokens": 780,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Claw"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "swamp"
+        },
+        {
+          "player_id": "P5",
+          "word": "Reptile"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fangs"
+        },
+        {
+          "player_id": "P1",
+          "word": "Venom"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scales"
+        },
+        {
+          "player_id": "P4",
+          "word": "snout"
+        },
+        {
+          "player_id": "P5",
+          "word": "Predator"
+        },
+        {
+          "player_id": "P2",
+          "word": "Tongue"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tail"
+        },
+        {
+          "player_id": "P3",
+          "word": "Jaw"
+        },
+        {
+          "player_id": "P4",
+          "word": "Nile"
+        },
+        {
+          "player_id": "P5",
+          "word": "Teeth"
+        },
+        {
+          "player_id": "P2",
+          "word": "Claw"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "River",
+          "elapsed_seconds": 3.9164520999984234,
+          "usage": {
+            "initial_input_tokens": 788,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 788
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 788,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 508,
+            "total_tokens": 1297,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Impostor Strategy for Round 3**\n\nAs we head deep into Round 3, I'm well aware that I'm playing the Impostor role here, having previously dropped words like \"Venom\" and \"Tail\" to blend in. Looking at the board history—swamp, Reptile, Fangs, Venom, Scales, snout, Predator, Tongue, Tail, Jaw, Nile, Teeth, and Claw—it's abundantly clear that the secret word revolves around a crocodile or alligator. \n\nSince P4 just played \"Nile,\" P5 played \"Teeth,\" and P2 just dropped \"Claw,\" the association is locked tightly into large, aquatic reptile territory. I need a seamless follow-up that keeps me hidden without raising suspicion or repeating any concepts. \"River\" feels like the safest, most natural continuation of the thematic breadcrumbs already laid out by the swamp and Nile references, so that's the word I'm locking in to maintain my cover.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "River"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "swamp"
+        },
+        {
+          "player_id": "P5",
+          "word": "Reptile"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fangs"
+        },
+        {
+          "player_id": "P1",
+          "word": "Venom"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scales"
+        },
+        {
+          "player_id": "P4",
+          "word": "snout"
+        },
+        {
+          "player_id": "P5",
+          "word": "Predator"
+        },
+        {
+          "player_id": "P2",
+          "word": "Tongue"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tail"
+        },
+        {
+          "player_id": "P3",
+          "word": "Jaw"
+        },
+        {
+          "player_id": "P4",
+          "word": "Nile"
+        },
+        {
+          "player_id": "P5",
+          "word": "Teeth"
+        },
+        {
+          "player_id": "P2",
+          "word": "Claw"
+        },
+        {
+          "player_id": "P1",
+          "word": "River"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Skin",
+          "elapsed_seconds": 12.226269400001911,
+          "usage": {
+            "input_tokens": 807,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Skin"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P2",
+      "P4": "P1",
+      "P5": "P1"
+    },
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P5",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 1.9927630999955,
+      "usage": {
+        "initial_input_tokens": 854,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 854
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 854,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 866,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 10.62498069999856,
+      "usage": {
+        "input_tokens": 833,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 15.065531599997485,
+      "usage": {
+        "input_tokens": 853,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 3.211490199995751,
+      "usage": {
+        "input_tokens": 893,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 172,
+        "output_tokens_details": {
+          "reasoning_tokens": 157
+        },
+        "total_tokens": 1065
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Analyzing reptile clues**\n\nI’m trying to infer which among the clues indicate an impostor. The clues are all related to a crocodile, but the mention of venom is odd since crocodiles don’t have that. P1 suggests an impostor due to this false claim about venom. P2’s claw feels unusual but not too far off. P3 provides details like scales and skin, while P5 is very direct about the reptile predator aspect. I think I’m leaning towards voting for P1."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 3.3562096999958158,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1437,
+        "output_tokens": 232,
+        "output_tokens_details": {
+          "thinking_tokens": 220
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm weighing which of P1 through P4 could be the impostor. P4's clues look fine, but P1's \"Venom\" is more snake-like than crocodile, which makes me suspect it's the odd one out.\n\nVenom reads more like a snake clue than a crocodile one, which makes P1 look suspicious to me. P4's \"Nile\" and P1's \"River\" are both solid crocodile hints, so I'm leaning toward voting for P1."
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 1.8635136000011698,
+      "usage": {
+        "initial_input_tokens": 889,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 889
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 889,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 901,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 6.931053199994494,
+      "usage": {
+        "input_tokens": 870,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 14.592449800002214,
+      "usage": {
+        "input_tokens": 890,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 1.0483270999975502,
+      "usage": {
+        "input_tokens": 924,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 13,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 937
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 1.196978100000706,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1457,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "crocodile",
+    "correct": true,
+    "raw_text": "crocodile",
+    "elapsed_seconds": 3.028585899999598,
+    "usage": {
+      "initial_input_tokens": 755,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 755
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_input_tokens": 755,
+      "total_output_tokens": 1,
+      "total_thought_tokens": 131,
+      "total_tokens": 887,
+      "total_tool_use_tokens": 0
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Deducing the Secret Word from the Clues**\n\nReviewing the public history—spanning clues like \"swamp,\" \"reptile,\" \"fangs,\" \"scales,\" \"snout,\" \"predator,\" \"tongue,\" \"jaw,\" \"Nile,\" \"teeth,\" \"claw,\" and \"skin\"—the pattern is unmistakably clear. These traits collectively and specifically point to a large, semi-aquatic crocodilian. While \"alligator\" is a strong candidate, the specific mention of the \"Nile\" tips the scale toward the most iconic inhabitant of that region. Therefore, my definitive guess for the secret word is \"crocodile.\""
+  }
+}

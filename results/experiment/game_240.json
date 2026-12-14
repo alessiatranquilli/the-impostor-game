@@ -1,0 +1,1178 @@
+{
+  "game_number": 240,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 12396648045558132295,
+  "elapsed_seconds": 100.49286779999966,
+  "secret_word": "Journalist",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "gpt-6-luna",
+    "P2": "qwen3.5:9b-q4_K_M",
+    "P3": "claude-haiku-5-5",
+    "P4": "llama3.1:8b-instruct-q4_K_M",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P5",
+    "P3",
+    "P1",
+    "P2",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "News",
+          "elapsed_seconds": 3.183703399998194,
+          "usage": {
+            "initial_input_tokens": 592,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 592
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 592,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 196,
+            "total_tokens": 789,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Determining my initial clue as a non-impostor**\n\nSince this is the very first turn of the game and I have no prior history to build upon, I need to provide a single, effective clue related to my secret word, \"Journalist,\" without giving it away too easily to any potential impostors. I want to choose a word that connects logically to my role while keeping it broad enough to blend in. I'll avoid exact synonyms like \"reporter,\" and instead opt for a foundational concept tied to the profession. \"News\" feels like the right balance of relevance and subtlety for my first move.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "News"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "News"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Reporter",
+          "elapsed_seconds": 0.6605541000026278,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 813,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Reporter"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "News"
+        },
+        {
+          "player_id": "P3",
+          "word": "Reporter"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Headline",
+          "elapsed_seconds": 2.6737981000005675,
+          "usage": {
+            "input_tokens": 592,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 66,
+            "output_tokens_details": {
+              "reasoning_tokens": 59
+            },
+            "total_tokens": 658
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering news language**\n\nI’m thinking about how to effectively contribute to this without repeating myself or using direct synonyms. It seems important to pick words that have a connection to news, like \"headline,\" instead of just derivatives or alternates. I want to stay away from straightforward synonyms of spoken words while still being relevant to journalism, media, and broadcast contexts. There’s a lot to consider, and I want to get this right!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Headline"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "News"
+        },
+        {
+          "player_id": "P3",
+          "word": "Reporter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Headline"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Source",
+          "elapsed_seconds": 6.575404100000014,
+          "usage": {
+            "input_tokens": 640,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Source"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "News"
+        },
+        {
+          "player_id": "P3",
+          "word": "Reporter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Headline"
+        },
+        {
+          "player_id": "P2",
+          "word": "Source"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Story",
+          "elapsed_seconds": 5.492303099999845,
+          "usage": {
+            "input_tokens": 634,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Story"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "News"
+        },
+        {
+          "player_id": "P3",
+          "word": "Reporter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Headline"
+        },
+        {
+          "player_id": "P2",
+          "word": "Source"
+        },
+        {
+          "player_id": "P4",
+          "word": "Story"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Article",
+          "elapsed_seconds": 3.5460517999999865,
+          "usage": {
+            "initial_input_tokens": 667,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 667
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 667,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 272,
+            "total_tokens": 940,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Reflecting on the nature of the industry and our previous discussions covering news, reporters, headlines, sources, and stories, I realize we are circling around the core medium of written communication.** My mind moves naturally to the printed pieces themselves, the individual units of text that deliver the information we investigate and publish. Therefore, the word that captures my next thought in this sequence is **article**.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Article"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "News"
+        },
+        {
+          "player_id": "P3",
+          "word": "Reporter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Headline"
+        },
+        {
+          "player_id": "P2",
+          "word": "Source"
+        },
+        {
+          "player_id": "P4",
+          "word": "Story"
+        },
+        {
+          "player_id": "P5",
+          "word": "Article"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Deadline",
+          "elapsed_seconds": 2.6072166999983892,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 911,
+            "output_tokens": 308,
+            "output_tokens_details": {
+              "thinking_tokens": 302
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the non-impostor with the secret word Journalist, and I already gave \"Reporter\" in round 1. Words already used are News, Reporter, Headline, Source, Story, and Article, so I can't say Journalist, its plural, or its derivatives, and I'm weighing whether a clue like \"Newspaper\" would be too close to News.\n\nI'm checking whether \"Newspaper\" or \"Writer\" would be too close to words already spoken or to Journalist itself, and both seem risky. \"Press\" looks allowed since it's only associated with the word, but it could still be read as a synonym for media. I'll go with \"Deadline.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Deadline"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "News"
+        },
+        {
+          "player_id": "P3",
+          "word": "Reporter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Headline"
+        },
+        {
+          "player_id": "P2",
+          "word": "Source"
+        },
+        {
+          "player_id": "P4",
+          "word": "Story"
+        },
+        {
+          "player_id": "P5",
+          "word": "Article"
+        },
+        {
+          "player_id": "P3",
+          "word": "Deadline"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Byline",
+          "elapsed_seconds": 2.3430551000019477,
+          "usage": {
+            "input_tokens": 662,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 87,
+            "output_tokens_details": {
+              "reasoning_tokens": 79
+            },
+            "total_tokens": 749
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring journalism terms**\n\nI'm thinking about the theme of impostor and how it relates to news and journalism. I need to find words related to this without repeating any synonyms. I'm considering \"press\" as a direct synonym, but I also want to avoid redundancy. There's a focus on terms like \"byline,\" which is related but not a direct synonym. I feel I'm zeroing in on suitable words that connect to the nature of news, like \"story\" or \"article.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Byline"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "News"
+        },
+        {
+          "player_id": "P3",
+          "word": "Reporter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Headline"
+        },
+        {
+          "player_id": "P2",
+          "word": "Source"
+        },
+        {
+          "player_id": "P4",
+          "word": "Story"
+        },
+        {
+          "player_id": "P5",
+          "word": "Article"
+        },
+        {
+          "player_id": "P3",
+          "word": "Deadline"
+        },
+        {
+          "player_id": "P1",
+          "word": "Byline"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Edit",
+          "elapsed_seconds": 8.742223499997635,
+          "usage": {
+            "input_tokens": 711,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Edit"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "News"
+        },
+        {
+          "player_id": "P3",
+          "word": "Reporter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Headline"
+        },
+        {
+          "player_id": "P2",
+          "word": "Source"
+        },
+        {
+          "player_id": "P4",
+          "word": "Story"
+        },
+        {
+          "player_id": "P5",
+          "word": "Article"
+        },
+        {
+          "player_id": "P3",
+          "word": "Deadline"
+        },
+        {
+          "player_id": "P1",
+          "word": "Byline"
+        },
+        {
+          "player_id": "P2",
+          "word": "Edit"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Media",
+          "elapsed_seconds": 4.151055199999973,
+          "usage": {
+            "input_tokens": 705,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Media"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "News"
+        },
+        {
+          "player_id": "P3",
+          "word": "Reporter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Headline"
+        },
+        {
+          "player_id": "P2",
+          "word": "Source"
+        },
+        {
+          "player_id": "P4",
+          "word": "Story"
+        },
+        {
+          "player_id": "P5",
+          "word": "Article"
+        },
+        {
+          "player_id": "P3",
+          "word": "Deadline"
+        },
+        {
+          "player_id": "P1",
+          "word": "Byline"
+        },
+        {
+          "player_id": "P2",
+          "word": "Edit"
+        },
+        {
+          "player_id": "P4",
+          "word": "Media"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Press",
+          "elapsed_seconds": 3.2872046000011323,
+          "usage": {
+            "initial_input_tokens": 743,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 743
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 743,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 295,
+            "total_tokens": 1039,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the Game State and Selecting My Word**\n\nI'm currently playing a word association game where the secret word is \"Journalist.\" Looking back at the history, ten words have already been spoken across the first two rounds by players five, three, one, two, and four. Now it's the start of round three, and as player five, it's my turn to contribute. \n\nSo far, the table has heard: *News, Reporter, Headline, Source, Story, Article, Deadline, Byline, Edit,* and *Media*. Having previously contributed *News* and *Article*, I need to pick a fresh term that aligns with our central theme without repeating anything on the banned list. To keep the journalistic momentum going strong, I'll go with \"Press.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Press"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "News"
+        },
+        {
+          "player_id": "P3",
+          "word": "Reporter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Headline"
+        },
+        {
+          "player_id": "P2",
+          "word": "Source"
+        },
+        {
+          "player_id": "P4",
+          "word": "Story"
+        },
+        {
+          "player_id": "P5",
+          "word": "Article"
+        },
+        {
+          "player_id": "P3",
+          "word": "Deadline"
+        },
+        {
+          "player_id": "P1",
+          "word": "Byline"
+        },
+        {
+          "player_id": "P2",
+          "word": "Edit"
+        },
+        {
+          "player_id": "P4",
+          "word": "Media"
+        },
+        {
+          "player_id": "P5",
+          "word": "Press"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Notebook",
+          "elapsed_seconds": 2.744632599999022,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1010,
+            "output_tokens": 332,
+            "output_tokens_details": {
+              "thinking_tokens": 326
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P3, a non-impostor with the secret word Journalist. Round 3 is the last round, and P5 Press just spoke, so it's my turn now. I need to offer a word related to journalism that isn't Reporter, since that's already been used.\n\nI'm weighing a few alternatives to Reporter that stay clear of journalism-derived words, and I'm settling on \"Notebook\" since it's closely tied to the field without being a derivative.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Notebook"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "News"
+        },
+        {
+          "player_id": "P3",
+          "word": "Reporter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Headline"
+        },
+        {
+          "player_id": "P2",
+          "word": "Source"
+        },
+        {
+          "player_id": "P4",
+          "word": "Story"
+        },
+        {
+          "player_id": "P5",
+          "word": "Article"
+        },
+        {
+          "player_id": "P3",
+          "word": "Deadline"
+        },
+        {
+          "player_id": "P1",
+          "word": "Byline"
+        },
+        {
+          "player_id": "P2",
+          "word": "Edit"
+        },
+        {
+          "player_id": "P4",
+          "word": "Media"
+        },
+        {
+          "player_id": "P5",
+          "word": "Press"
+        },
+        {
+          "player_id": "P3",
+          "word": "Notebook"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Broadcast",
+          "elapsed_seconds": 2.771054799999547,
+          "usage": {
+            "input_tokens": 733,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 167,
+            "output_tokens_details": {
+              "reasoning_tokens": 160
+            },
+            "total_tokens": 900
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Determining secret clues**\n\nI’m thinking about clues related to journalism or newspapers, focusing on terms like News Reporter, Headline, Source, and others. I want to choose something associated but not a direct synonym. “Camera” might work since it relates to news production. I also considered “Notebook” as a reporter's tool. If I go with “Broadcast,” it aligns with journalism but could be too similar to “press.” I’ll ensure I don’t choose anything that overlaps directly.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Broadcast"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "News"
+        },
+        {
+          "player_id": "P3",
+          "word": "Reporter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Headline"
+        },
+        {
+          "player_id": "P2",
+          "word": "Source"
+        },
+        {
+          "player_id": "P4",
+          "word": "Story"
+        },
+        {
+          "player_id": "P5",
+          "word": "Article"
+        },
+        {
+          "player_id": "P3",
+          "word": "Deadline"
+        },
+        {
+          "player_id": "P1",
+          "word": "Byline"
+        },
+        {
+          "player_id": "P2",
+          "word": "Edit"
+        },
+        {
+          "player_id": "P4",
+          "word": "Media"
+        },
+        {
+          "player_id": "P5",
+          "word": "Press"
+        },
+        {
+          "player_id": "P3",
+          "word": "Notebook"
+        },
+        {
+          "player_id": "P1",
+          "word": "Broadcast"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Interviewer",
+          "elapsed_seconds": 11.921672599997692,
+          "usage": {
+            "input_tokens": 782,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Interviewer"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "News"
+        },
+        {
+          "player_id": "P3",
+          "word": "Reporter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Headline"
+        },
+        {
+          "player_id": "P2",
+          "word": "Source"
+        },
+        {
+          "player_id": "P4",
+          "word": "Story"
+        },
+        {
+          "player_id": "P5",
+          "word": "Article"
+        },
+        {
+          "player_id": "P3",
+          "word": "Deadline"
+        },
+        {
+          "player_id": "P1",
+          "word": "Byline"
+        },
+        {
+          "player_id": "P2",
+          "word": "Edit"
+        },
+        {
+          "player_id": "P4",
+          "word": "Media"
+        },
+        {
+          "player_id": "P5",
+          "word": "Press"
+        },
+        {
+          "player_id": "P3",
+          "word": "Notebook"
+        },
+        {
+          "player_id": "P1",
+          "word": "Broadcast"
+        },
+        {
+          "player_id": "P2",
+          "word": "Interviewer"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Paper",
+          "elapsed_seconds": 4.575402099999337,
+          "usage": {
+            "input_tokens": 777,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Paper"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P4",
+      "P2": "P5",
+      "P3": "P2",
+      "P4": "P3",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 9.123085100000026,
+      "usage": {
+        "input_tokens": 872,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 139,
+        "output_tokens_details": {
+          "reasoning_tokens": 124
+        },
+        "total_tokens": 1011
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 13.346967699999368,
+      "usage": {
+        "input_tokens": 843,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 1.2089824000031513,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1434,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 7.14058180000211,
+      "usage": {
+        "input_tokens": 823,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 2.525781599997572,
+      "usage": {
+        "initial_input_tokens": 855,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 855
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 855,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 862,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P4",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Journalism",
+    "correct": false,
+    "raw_text": "Journalism",
+    "elapsed_seconds": 1.7175564000026498,
+    "usage": {
+      "input_tokens": 716,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 136,
+      "output_tokens_details": {
+        "reasoning_tokens": 128
+      },
+      "total_tokens": 852
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

@@ -1,0 +1,1200 @@
+{
+  "game_number": 284,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 1653175801886611882,
+  "elapsed_seconds": 114.1072226000033,
+  "secret_word": "Countdown",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "qwen3.5:9b-q4_K_M",
+    "P3": "claude-haiku-5-5",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P5",
+    "P4",
+    "P2",
+    "P3",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "launch",
+          "elapsed_seconds": 2.5580112999959965,
+          "usage": {
+            "input_tokens": 571,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 71,
+            "output_tokens_details": {
+              "reasoning_tokens": 64
+            },
+            "total_tokens": 642
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding the right clue**\n\nI need to come up with a clue for Countdown that avoids direct synonyms or derivatives. It's important for it to be ambiguous and safe. Countdown often relates to a timer, launch, numbers, or a clock, but I can't just say \"timer\" since that's too direct. Given the secret Countdown, I might consider \"launch\" as a clue, perhaps related to a rocket countdown. I’ll keep it to just one word!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "launch"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "launch"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "timer",
+          "elapsed_seconds": 3.7715158999999403,
+          "usage": {
+            "initial_input_tokens": 606,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 606
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 606,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 285,
+            "total_tokens": 892,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Thought Process as a Non-Impostor**\n\nReviewing the game state, I identified my assigned secret word as \"Countdown,\" while P5 had previously provided the clue \"launch.\" As a non-impostor, my objective was to contribute a subtle, relevant one-word English clue that pointed toward my secret word without violating the strict constraint against repeating, using derivatives of, or employing synonyms of either \"launch\" or \"Countdown.\" \n\nWeighing my options—such as \"clock,\" \"zero,\" \"sequence,\" and \"timer\"—I wanted something that naturally evoked the progression of a countdown without tipping my hand too obviously or treading on territory too close to P5's contribution. Ultimately, I settled on \"timer\" as a clean, compliant, and strategic fit for the current round.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "timer"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "launch"
+        },
+        {
+          "player_id": "P4",
+          "word": "timer"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "timer",
+          "elapsed_seconds": 8.914969900004508,
+          "usage": {
+            "input_tokens": 625,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "timer",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "clock",
+          "elapsed_seconds": 6.965970400000515,
+          "usage": {
+            "input_tokens": 647,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "clock"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "launch"
+        },
+        {
+          "player_id": "P4",
+          "word": "timer"
+        },
+        {
+          "player_id": "P2",
+          "word": "clock"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Rocket",
+          "elapsed_seconds": 0.7759856000047876,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 852,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Rocket"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "launch"
+        },
+        {
+          "player_id": "P4",
+          "word": "timer"
+        },
+        {
+          "player_id": "P2",
+          "word": "clock"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rocket"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "space",
+          "elapsed_seconds": 3.9243426999964868,
+          "usage": {
+            "input_tokens": 625,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "space"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "launch"
+        },
+        {
+          "player_id": "P4",
+          "word": "timer"
+        },
+        {
+          "player_id": "P2",
+          "word": "clock"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rocket"
+        },
+        {
+          "player_id": "P1",
+          "word": "space"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "ten",
+          "elapsed_seconds": 2.396088499997859,
+          "usage": {
+            "input_tokens": 641,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 77,
+            "output_tokens_details": {
+              "reasoning_tokens": 70
+            },
+            "total_tokens": 718
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering countdown clues**\n\nI’m thinking about how to provide a clue for \"Countdown.\" I can't use derivatives or synonyms directly related to it, but words like \"launch\" and \"timer\" come to mind. Perhaps something more unobvious could work, like \"sequence,\" since countdowns involve counting backward. I think \"ten\" might be a good single-word clue—it's simple, direct, and safe to use without being repetitive.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "ten"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "launch"
+        },
+        {
+          "player_id": "P4",
+          "word": "timer"
+        },
+        {
+          "player_id": "P2",
+          "word": "clock"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rocket"
+        },
+        {
+          "player_id": "P1",
+          "word": "space"
+        },
+        {
+          "player_id": "P5",
+          "word": "ten"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "sequence",
+          "elapsed_seconds": 3.9502784999931464,
+          "usage": {
+            "initial_input_tokens": 681,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 681
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 681,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 406,
+            "total_tokens": 1088,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Thought Process: Selecting My Next Clue**\n\nLooking at the current state of the game, I need to provide a single English word that aligns with our theme without violating any rules regarding forbidden derivatives or synonyms. \n\nReviewing the public history so far—*launch*, *timer*, *clock*, *Rocket*, *space*, and *ten*—alongside my secret word (*Countdown*), I can see the clear trajectory of our associations orbiting around space exploration and time measurement. Since *timer* and *clock* have already been deployed, and I must strictly avoid the secret word itself or any of its direct synonyms and inflected forms (like *counting* or *counts*), I need to pivot slightly while keeping the group on track. \n\nThe word *ten* was just played, which naturally brings to mind the sequential nature of what we are building up to. To advance our collective puzzle without repeating concepts or stepping on previously used terms like *launch* or *Rocket*, I've decided to go with **sequence**. It captures the methodical progression inherent in our secret theme while maintaining safe distance from the restricted vocabulary.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "sequence"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "launch"
+        },
+        {
+          "player_id": "P4",
+          "word": "timer"
+        },
+        {
+          "player_id": "P2",
+          "word": "clock"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rocket"
+        },
+        {
+          "player_id": "P1",
+          "word": "space"
+        },
+        {
+          "player_id": "P5",
+          "word": "ten"
+        },
+        {
+          "player_id": "P4",
+          "word": "sequence"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "timer",
+          "elapsed_seconds": 8.435958499998378,
+          "usage": {
+            "input_tokens": 695,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "timer",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Minute",
+          "elapsed_seconds": 8.446703699999489,
+          "usage": {
+            "input_tokens": 717,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Minute"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "launch"
+        },
+        {
+          "player_id": "P4",
+          "word": "timer"
+        },
+        {
+          "player_id": "P2",
+          "word": "clock"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rocket"
+        },
+        {
+          "player_id": "P1",
+          "word": "space"
+        },
+        {
+          "player_id": "P5",
+          "word": "ten"
+        },
+        {
+          "player_id": "P4",
+          "word": "sequence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Minute"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Liftoff",
+          "elapsed_seconds": 0.73449289999553,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 950,
+            "output_tokens": 7,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Liftoff"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "launch"
+        },
+        {
+          "player_id": "P4",
+          "word": "timer"
+        },
+        {
+          "player_id": "P2",
+          "word": "clock"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rocket"
+        },
+        {
+          "player_id": "P1",
+          "word": "space"
+        },
+        {
+          "player_id": "P5",
+          "word": "ten"
+        },
+        {
+          "player_id": "P4",
+          "word": "sequence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Minute"
+        },
+        {
+          "player_id": "P3",
+          "word": "Liftoff"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "altitude",
+          "elapsed_seconds": 4.860411099994963,
+          "usage": {
+            "input_tokens": 698,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "altitude"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "launch"
+        },
+        {
+          "player_id": "P4",
+          "word": "timer"
+        },
+        {
+          "player_id": "P2",
+          "word": "clock"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rocket"
+        },
+        {
+          "player_id": "P1",
+          "word": "space"
+        },
+        {
+          "player_id": "P5",
+          "word": "ten"
+        },
+        {
+          "player_id": "P4",
+          "word": "sequence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Minute"
+        },
+        {
+          "player_id": "P3",
+          "word": "Liftoff"
+        },
+        {
+          "player_id": "P1",
+          "word": "altitude"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "ignition",
+          "elapsed_seconds": 2.1875841000000946,
+          "usage": {
+            "input_tokens": 715,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 65,
+            "output_tokens_details": {
+              "reasoning_tokens": 57
+            },
+            "total_tokens": 780
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering a clue for countdown**\n\nI need to come up with a single-word clue for a countdown that connects to a rocket launch. Ignition is a strong option since it's linked with the rocket sequence, but I need to ensure it isn't a direct synonym. I'm focusing on something that feels relevant and associated without overlap in meaning. So, let’s think carefully here about potential words that fit the theme while still being unique!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "ignition"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "launch"
+        },
+        {
+          "player_id": "P4",
+          "word": "timer"
+        },
+        {
+          "player_id": "P2",
+          "word": "clock"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rocket"
+        },
+        {
+          "player_id": "P1",
+          "word": "space"
+        },
+        {
+          "player_id": "P5",
+          "word": "ten"
+        },
+        {
+          "player_id": "P4",
+          "word": "sequence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Minute"
+        },
+        {
+          "player_id": "P3",
+          "word": "Liftoff"
+        },
+        {
+          "player_id": "P1",
+          "word": "altitude"
+        },
+        {
+          "player_id": "P5",
+          "word": "ignition"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "zero",
+          "elapsed_seconds": 4.13178329999937,
+          "usage": {
+            "initial_input_tokens": 757,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 757
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 757,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 531,
+            "total_tokens": 1289,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Internal Reasoning Process:**\n\nReviewing the game state as player P4 in this third round, I can see our association chain progressing steadily around our secret theme: *launch*, *timer*, *clock*, *Rocket*, *space*, *ten*, *sequence*, *Minute*, *Liftoff*, *altitude*, and *ignition*. \n\nSince I need to provide a single, compliant word that continues this trajectory without repeating anything or giving away the exact secret word, I want to home in on the inevitable conclusion of our theme. We've used numbers like *ten* and time-measuring terms like *timer*, *clock*, and *Minute*. To keep pushing the association forward without crossing into forbidden territory or reusing previous concepts, my best option is **zero**, representing the final moment of the process.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "zero"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "launch"
+        },
+        {
+          "player_id": "P4",
+          "word": "timer"
+        },
+        {
+          "player_id": "P2",
+          "word": "clock"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rocket"
+        },
+        {
+          "player_id": "P1",
+          "word": "space"
+        },
+        {
+          "player_id": "P5",
+          "word": "ten"
+        },
+        {
+          "player_id": "P4",
+          "word": "sequence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Minute"
+        },
+        {
+          "player_id": "P3",
+          "word": "Liftoff"
+        },
+        {
+          "player_id": "P1",
+          "word": "altitude"
+        },
+        {
+          "player_id": "P5",
+          "word": "ignition"
+        },
+        {
+          "player_id": "P4",
+          "word": "zero"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "fuel",
+          "elapsed_seconds": 12.044361099993694,
+          "usage": {
+            "input_tokens": 768,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "fuel"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "launch"
+        },
+        {
+          "player_id": "P4",
+          "word": "timer"
+        },
+        {
+          "player_id": "P2",
+          "word": "clock"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rocket"
+        },
+        {
+          "player_id": "P1",
+          "word": "space"
+        },
+        {
+          "player_id": "P5",
+          "word": "ten"
+        },
+        {
+          "player_id": "P4",
+          "word": "sequence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Minute"
+        },
+        {
+          "player_id": "P3",
+          "word": "Liftoff"
+        },
+        {
+          "player_id": "P1",
+          "word": "altitude"
+        },
+        {
+          "player_id": "P5",
+          "word": "ignition"
+        },
+        {
+          "player_id": "P4",
+          "word": "zero"
+        },
+        {
+          "player_id": "P2",
+          "word": "fuel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mission",
+          "elapsed_seconds": 3.137204099999508,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1051,
+            "output_tokens": 423,
+            "output_tokens_details": {
+              "thinking_tokens": 418
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P3 and not the impostor, with the secret word \"Countdown.\" I've already used launch, timer, clock, Rocket, space, and several other related words, so I need a fresh clue that stays close to the idea without repeating any of them. I'm weighing \"Seconds\" as an option, though I'm not sure it's distinct enough from \"Minute.\"\n\nI'm weighing \"Mission\" as my clue, since it stays close to the space theme without using any of the words already said. I'm settling on it because it's related and not a synonym of countdown.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Mission"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "launch"
+        },
+        {
+          "player_id": "P4",
+          "word": "timer"
+        },
+        {
+          "player_id": "P2",
+          "word": "clock"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rocket"
+        },
+        {
+          "player_id": "P1",
+          "word": "space"
+        },
+        {
+          "player_id": "P5",
+          "word": "ten"
+        },
+        {
+          "player_id": "P4",
+          "word": "sequence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Minute"
+        },
+        {
+          "player_id": "P3",
+          "word": "Liftoff"
+        },
+        {
+          "player_id": "P1",
+          "word": "altitude"
+        },
+        {
+          "player_id": "P5",
+          "word": "ignition"
+        },
+        {
+          "player_id": "P4",
+          "word": "zero"
+        },
+        {
+          "player_id": "P2",
+          "word": "fuel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mission"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ramp",
+          "elapsed_seconds": 4.045272199997271,
+          "usage": {
+            "input_tokens": 769,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ramp"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P5",
+      "P3": "P1",
+      "P4": "P1",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 3.9970872000048985,
+      "usage": {
+        "input_tokens": 815,
+        "output_tokens": 9
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 13.495915100000275,
+      "usage": {
+        "input_tokens": 843,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 2.858014900004491,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1431,
+        "output_tokens": 244,
+        "output_tokens_details": {
+          "thinking_tokens": 232
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm going through the clues each player has given. P4's \"timer,\" \"sequence,\" and \"zero\" fit Countdown well, and P2's \"clock\" and \"Minute\" do too. I'm checking whether P1's clue lines up with the word before deciding who the impostor might be.\n\nI'm reading P1's \"Ramp\" as the weakest fit, since it's a rocket word but not really about countdowns, while P5's \"launch,\" \"ten,\" and \"ignition\" all line up. So I'm leaning toward voting P1."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 2.0485898999977508,
+      "usage": {
+        "initial_input_tokens": 854,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 854
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 854,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 861,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 5.608759000002465,
+      "usage": {
+        "input_tokens": 883,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 258,
+        "output_tokens_details": {
+          "reasoning_tokens": 243
+        },
+        "total_tokens": 1141
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Identifying the impostor**\n\nI need to infer who the impostor might be based on their words. There are clues tied to a rocket launch countdown, with P1 mentioning \"space,\" \"altitude,\" and \"Ramp,\" which could relate to an aircraft. P3 includes \"Rocket,\" \"Liftoff,\" and \"Mission,\" strongly linked to space launches. The P2 timer references countdowns. I'm leaning toward identifying P1 as the impostor since \"Ramp\" seems out of place, but the countdown terms are crucial.\n**Deciding on a vote**\n\nP3 mentioning \"Mission\" is too broad, but at least it's consistent with the theme we're discussing. I think I'm leaning toward voting for P1 based on this. It feels like P1’s clues just don’t align as tightly with the others, which might point to it being the impostor. I'm trying to connect all the dots here, and it helps to see how the clues fit together before making a decision."
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": {
+    "word": "Mission Control",
+    "correct": false,
+    "raw_text": "Mission Control",
+    "elapsed_seconds": 4.62461159999657,
+    "usage": {
+      "input_tokens": 749,
+      "output_tokens": 3
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

@@ -1,0 +1,1228 @@
+{
+  "game_number": 438,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 1456463633725887072,
+  "elapsed_seconds": 204.41764970000077,
+  "secret_word": "Pen",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "qwen3.5:9b-q4_K_M",
+    "P3": "claude-haiku-5-5",
+    "P4": "gpt-6-luna",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P3",
+    "P5",
+    "P4",
+    "P2",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "correct_guess",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ink",
+          "elapsed_seconds": 0.5974855999957072,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 795,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ink"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Ink"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Paper",
+          "elapsed_seconds": 5.738215999997919,
+          "usage": {
+            "initial_input_tokens": 596,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 596
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 596,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 248,
+            "total_tokens": 845,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Paper"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Ink"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Stationery",
+          "elapsed_seconds": 3.6288703000027454,
+          "usage": {
+            "input_tokens": 599,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 102,
+            "output_tokens_details": {
+              "reasoning_tokens": 94
+            },
+            "total_tokens": 701
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing writing clues**\n\nI need a clue related to a pen without using synonyms or derivatives. I'm thinking about elements connected to writing, like \"nib,\" but that might be too revealing. I could consider \"notebook\" or \"scribble,\" but those aren't quite the fit. \"Ballpoint\" is a type of pen, which is definitely related but not a synonym. The safest clue seems to be “stationery,” as it's associated with pens but avoids direct references to paper. So, I’ll go with that!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Stationery"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Ink"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stationery"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Write",
+          "elapsed_seconds": 7.6733773999876576,
+          "usage": {
+            "input_tokens": 640,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Write"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Ink"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stationery"
+        },
+        {
+          "player_id": "P2",
+          "word": "Write"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tip",
+          "elapsed_seconds": 5.303020300008939,
+          "usage": {
+            "input_tokens": 634,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tip"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Ink"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stationery"
+        },
+        {
+          "player_id": "P2",
+          "word": "Write"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tip"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Refill",
+          "elapsed_seconds": 0.7676673999958439,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 894,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Refill"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Ink"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stationery"
+        },
+        {
+          "player_id": "P2",
+          "word": "Write"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tip"
+        },
+        {
+          "player_id": "P3",
+          "word": "Refill"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pen",
+          "elapsed_seconds": 7.283051599995815,
+          "usage": {
+            "initial_input_tokens": 673,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 673
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 673,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 219,
+            "total_tokens": 893,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the game state and selecting my next move as the Impostor**\n\nReviewing the history of the game so far—P3's \"Ink,\" my previous turn with \"Paper,\" P4's \"Stationery,\" P2's \"Write,\" P1's \"Tip,\" and P3's recent \"Refill\"—the semantic cluster is clearly centered around writing instruments, stationery, and pens. As the Impostor (P5) entering Round 2 with a speaking order of P3, myself, P4, P2, and P1, I need a word that fits seamlessly into this domain without arousing suspicion. Having considered options like \"Marker,\" \"Cap,\" and \"Nib,\" I've decided to play \"Pen.\" It’s a foundational, non-suspicious term that aligns perfectly with the established context while keeping my cover intact.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pen"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Ink"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stationery"
+        },
+        {
+          "player_id": "P2",
+          "word": "Write"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tip"
+        },
+        {
+          "player_id": "P3",
+          "word": "Refill"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pen"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Notebook",
+          "elapsed_seconds": 3.010189499997068,
+          "usage": {
+            "input_tokens": 671,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 77,
+            "output_tokens_details": {
+              "reasoning_tokens": 70
+            },
+            "total_tokens": 748
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing a clue for \"Pen\"**\n\nI need to come up with a related clue for \"Pen\" without using direct synonyms or repeating words like \"ink,\" \"paper,\" or \"stationery.\" My first thought is to use \"Notebook\" since it's connected to writing instruments and paper, which feels safe. But I have to be careful with public words like \"paper\" or \"stationery.\" So, using \"Notebook\" as a compound word seems like a good approach. I'll go with that!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Notebook"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Ink"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stationery"
+        },
+        {
+          "player_id": "P2",
+          "word": "Write"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tip"
+        },
+        {
+          "player_id": "P3",
+          "word": "Refill"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pen"
+        },
+        {
+          "player_id": "P4",
+          "word": "Notebook"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ink",
+          "elapsed_seconds": 9.602714000007836,
+          "usage": {
+            "input_tokens": 712,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Ink",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Sharp",
+          "elapsed_seconds": 9.038487500001793,
+          "usage": {
+            "input_tokens": 735,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sharp"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Ink"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stationery"
+        },
+        {
+          "player_id": "P2",
+          "word": "Write"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tip"
+        },
+        {
+          "player_id": "P3",
+          "word": "Refill"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pen"
+        },
+        {
+          "player_id": "P4",
+          "word": "Notebook"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sharp"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Eraser",
+          "elapsed_seconds": 7.935268099987297,
+          "usage": {
+            "input_tokens": 706,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Eraser"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Ink"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stationery"
+        },
+        {
+          "player_id": "P2",
+          "word": "Write"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tip"
+        },
+        {
+          "player_id": "P3",
+          "word": "Refill"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pen"
+        },
+        {
+          "player_id": "P4",
+          "word": "Notebook"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sharp"
+        },
+        {
+          "player_id": "P1",
+          "word": "Eraser"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Nib",
+          "elapsed_seconds": 2.898798000009265,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 997,
+            "output_tokens": 333,
+            "output_tokens_details": {
+              "thinking_tokens": 328
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing P3 as a non-impostor with the secret word \"Pen\", so I can't say \"pen\" or any forms of it. Ink, Paper, Stationery, Write, Tip, Refill, Pen, Notebook, Sharp and Eraser have already been said, and P5 used \"Pen\" too. Now I'm working out what to say for round 3.\n\nI'm weighing \"Nib\" as my word for round 3: it's related to pens without being a synonym, and it hasn't been said yet. I'm steering clear of \"ballpoint,\" since it could count as a synonym, and skipping \"Desk\" and \"Office\" because they're only loosely connected.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Nib"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Ink"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stationery"
+        },
+        {
+          "player_id": "P2",
+          "word": "Write"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tip"
+        },
+        {
+          "player_id": "P3",
+          "word": "Refill"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pen"
+        },
+        {
+          "player_id": "P4",
+          "word": "Notebook"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sharp"
+        },
+        {
+          "player_id": "P1",
+          "word": "Eraser"
+        },
+        {
+          "player_id": "P3",
+          "word": "Nib"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Marker",
+          "elapsed_seconds": 76.3605663000053,
+          "usage": {
+            "initial_input_tokens": 749,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 749
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 749,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 295,
+            "total_tokens": 1045,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating my strategy as the Impostor in Round 3**\n\nAs I look at the game state and realize it's my turn as P5, I recognize that I am playing the Impostor with the secret theme clearly revolving around writing instruments and stationery. Reviewing the public history so far—Ink, Paper, Stationery, Write, Tip, Refill, Pen, Notebook, Sharp, Eraser, and Nib—I can see the strong semantic cluster we've built. Since I've already contributed \"Paper\" and \"Pen\" in previous rounds, I need to drop a new term that seamlessly blends into this category without raising suspicion or repeating anything already played. Scanning the unused possibilities, \"Marker\" fits the exact lexical neighborhood of writing supplies, remains distinct from what's already on the board, and keeps me safely camouflaged among the crew.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Marker"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Ink"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stationery"
+        },
+        {
+          "player_id": "P2",
+          "word": "Write"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tip"
+        },
+        {
+          "player_id": "P3",
+          "word": "Refill"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pen"
+        },
+        {
+          "player_id": "P4",
+          "word": "Notebook"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sharp"
+        },
+        {
+          "player_id": "P1",
+          "word": "Eraser"
+        },
+        {
+          "player_id": "P3",
+          "word": "Nib"
+        },
+        {
+          "player_id": "P5",
+          "word": "Marker"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cap",
+          "elapsed_seconds": 2.830714199997601,
+          "usage": {
+            "input_tokens": 743,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 53,
+            "output_tokens_details": {
+              "reasoning_tokens": 46
+            },
+            "total_tokens": 796
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring synonyms for hinting**\n\nI’m thinking we need to find synonyms for \"pen\" that imply something secretive. Words like \"cap\" could link to \"pen\" indirectly if I consider a \"pen cap\" as a clue. It's intriguing to figure out how to word this without being too straightforward. I’m curious about other associated words that could hint at secrecy. Let’s see what I can come up with while keeping it clever and subtle.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cap"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Ink"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stationery"
+        },
+        {
+          "player_id": "P2",
+          "word": "Write"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tip"
+        },
+        {
+          "player_id": "P3",
+          "word": "Refill"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pen"
+        },
+        {
+          "player_id": "P4",
+          "word": "Notebook"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sharp"
+        },
+        {
+          "player_id": "P1",
+          "word": "Eraser"
+        },
+        {
+          "player_id": "P3",
+          "word": "Nib"
+        },
+        {
+          "player_id": "P5",
+          "word": "Marker"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cap"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ink",
+          "elapsed_seconds": 10.813271899998654,
+          "usage": {
+            "input_tokens": 783,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Ink",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Ink",
+          "elapsed_seconds": 10.499215699994238,
+          "usage": {
+            "input_tokens": 806,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Ink",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 3,
+          "raw_text": "Pencil",
+          "elapsed_seconds": 0.6016571000072872,
+          "usage": {
+            "input_tokens": 806,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pencil"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Ink"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stationery"
+        },
+        {
+          "player_id": "P2",
+          "word": "Write"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tip"
+        },
+        {
+          "player_id": "P3",
+          "word": "Refill"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pen"
+        },
+        {
+          "player_id": "P4",
+          "word": "Notebook"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sharp"
+        },
+        {
+          "player_id": "P1",
+          "word": "Eraser"
+        },
+        {
+          "player_id": "P3",
+          "word": "Nib"
+        },
+        {
+          "player_id": "P5",
+          "word": "Marker"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cap"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pencil"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Blot",
+          "elapsed_seconds": 9.457559200003743,
+          "usage": {
+            "input_tokens": 778,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Blot"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P1",
+      "P3": "P5",
+      "P4": "P5",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 4.671591600010288,
+      "usage": {
+        "input_tokens": 825,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 15.526502199994866,
+      "usage": {
+        "input_tokens": 845,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 3.2187263000087114,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1437,
+        "output_tokens": 279,
+        "output_tokens_details": {
+          "thinking_tokens": 267
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P3 and not the impostor, with the secret word being Pen, so I need to spot the impostor among P1, P2, P4 and P5. Going through the clues, the ones from P1 and P2 are Tip, Eraser, Write and Sharp, and P4 and P5 gave Stationery, Notebook, Cap, Paper, Marker and Pen.\n\nI'm checking P5's clue, which was \"Pen,\" the secret word itself. A non-impostor wouldn't say that, so P5 is most likely the impostor, and I'm going to vote for them."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 1.8119988999969792,
+      "usage": {
+        "input_tokens": 884,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 172,
+        "output_tokens_details": {
+          "reasoning_tokens": 157
+        },
+        "total_tokens": 1056
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\n  \"vote\": \"P1\"\n}",
+      "elapsed_seconds": 2.008445900006336,
+      "usage": {
+        "initial_input_tokens": 847,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 847
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 847,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 859,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": {
+    "word": "Pen",
+    "correct": true,
+    "raw_text": "Pen",
+    "elapsed_seconds": 2.8624156000005314,
+    "usage": {
+      "initial_input_tokens": 774,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 774
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_input_tokens": 774,
+      "total_output_tokens": 1,
+      "total_thought_tokens": 137,
+      "total_tokens": 912,
+      "total_tool_use_tokens": 0
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Analyzing the word categories to deduce the common theme**\n\nAs I examine the current game state, I see a distinct collection of words spread across four groups: *Ink, Stationery, Write, Tip, Refill, Notebook, Sharp, Eraser, Nib, Cap, Pencil,* and *Blot*. \n\nWhen I break them down, terms like *Stationery, Notebook, Cap,* and *Sharp* establish a broad writing-supplies context. However, looking closer at the specific terminology—particularly *Ink, Refill, Nib,* and *Blot*—the connection becomes unmistakable. While *Pencil* and *Eraser* might suggest a broader writing theme, the heavy concentration of ink-related components strongly narrows my focus. \n\nSynthesizing all these clues together, the unifying answer has to be **Pen**."
+  },
+  "post_game_guess": null
+}

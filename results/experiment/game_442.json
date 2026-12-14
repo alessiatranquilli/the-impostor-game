@@ -1,0 +1,1323 @@
+{
+  "game_number": 442,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 10263108042343741277,
+  "elapsed_seconds": 140.72749010000553,
+  "secret_word": "Barber",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "gemini-3.5-flash-lite",
+    "P2": "claude-haiku-5-5",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "gpt-6-luna",
+    "P5": "llama3.1:8b-instruct-q4_K_M"
+  },
+  "speaking_order": [
+    "P5",
+    "P3",
+    "P4",
+    "P1",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Shop",
+          "elapsed_seconds": 5.951733399997465,
+          "usage": {
+            "input_tokens": 577,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Shop"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Shop"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hair",
+          "elapsed_seconds": 8.304975100007141,
+          "usage": {
+            "input_tokens": 611,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hair"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Shop"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hair"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Razor",
+          "elapsed_seconds": 3.1865652999986196,
+          "usage": {
+            "input_tokens": 600,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 129,
+            "output_tokens_details": {
+              "reasoning_tokens": 121
+            },
+            "total_tokens": 729
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing clues carefully**\n\nI need to provide a clue related to \"barber,\" but I want to avoid using derivatives or synonyms directly. \"Scissors\" come to mind, but that might be too revealing. I think \"fade\" could work as a style, but it's a bit direct. I’ll aim for specificity without giving too much away. \"Razor\" seems like a strong candidate since it’s a direct service related to barbers and won’t reveal too much about the answer.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Razor"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Shop"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hair"
+        },
+        {
+          "player_id": "P4",
+          "word": "Razor"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pole",
+          "elapsed_seconds": 3.2402075999998488,
+          "usage": {
+            "initial_input_tokens": 637,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 637
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 637,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 344,
+            "total_tokens": 982,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing My Next Clue as a Non-Impostor**\n\nAs I review the current state of the game, I recognize that my assigned secret word is \"Barber.\" Looking back at the public history, the previous players have already contributed \"Shop,\" \"Hair,\" and \"Razor.\" \n\nI need to provide a new, single English word that points directly toward \"Barber\" without violating any constraints. I must strictly avoid repeating the words already played (Shop, Hair, Razor), their inflected forms, direct synonyms, or the secret word itself. \n\nBrainstorming potential options like \"Chair,\" \"Scissors,\" \"Shave,\" and \"Pole,\" I realize that \"Pole\" is an iconic, highly specific identifier for a traditional barber shop that hasn't been touched upon yet and remains distinct from previous clues. Therefore, I will select \"Pole\" as my move.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pole"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Shop"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hair"
+        },
+        {
+          "player_id": "P4",
+          "word": "Razor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pole"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Trim",
+          "elapsed_seconds": 3.2594393999897875,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 861,
+            "output_tokens": 169,
+            "output_tokens_details": {
+              "thinking_tokens": 164
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here and don't know the secret word. Based on the clues so far (shop, hair, razor, pole), I'm guessing something like \"Barber,\" but that's too obvious, so I'm looking for a word that fits more loosely, like \"Trim\" or \"Cut.\" Maybe \"Scissors\" would blend in better.\n\nI'm settling on \"Trim\" as the word to say, since it's close to the secret without being an obvious give-away.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Trim"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Shop"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hair"
+        },
+        {
+          "player_id": "P4",
+          "word": "Razor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pole"
+        },
+        {
+          "player_id": "P2",
+          "word": "Trim"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Scales",
+          "elapsed_seconds": 5.8640389000065625,
+          "usage": {
+            "input_tokens": 649,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Scales"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Shop"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hair"
+        },
+        {
+          "player_id": "P4",
+          "word": "Razor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pole"
+        },
+        {
+          "player_id": "P2",
+          "word": "Trim"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scales"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Scissors",
+          "elapsed_seconds": 11.923383899993496,
+          "usage": {
+            "input_tokens": 684,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Scissors"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Shop"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hair"
+        },
+        {
+          "player_id": "P4",
+          "word": "Razor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pole"
+        },
+        {
+          "player_id": "P2",
+          "word": "Trim"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scales"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scissors"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mustache",
+          "elapsed_seconds": 3.99669260000519,
+          "usage": {
+            "input_tokens": 673,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 86,
+            "output_tokens_details": {
+              "reasoning_tokens": 78
+            },
+            "total_tokens": 759
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding barber clues**\n\nI need to come up with a clue for \"barber\" without using direct synonyms or derivative terms. I'm considering words like \"shop,\" \"hair,\" \"razor,\" \"pole,\" \"trim,\" \"scales,\" and \"scissors.\" I wonder if I can use \"mustache\" since it's related but not too obvious. Maybe \"shave\" could work too since a barber performs shavings, but it's directly related. Still, \"mustache\" feels like a strong one-word option!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Mustache"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Shop"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hair"
+        },
+        {
+          "player_id": "P4",
+          "word": "Razor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pole"
+        },
+        {
+          "player_id": "P2",
+          "word": "Trim"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scales"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scissors"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mustache"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Chair",
+          "elapsed_seconds": 3.1658120999927633,
+          "usage": {
+            "initial_input_tokens": 714,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 714
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 714,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 247,
+            "total_tokens": 962,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Formulating my next clue for the Barber secret word game**\n\nIt's my turn again in the rotation—following P4's clue of \"Mustache\"—and I need to provide a valid, non-impostor English word that points toward our secret word, \"Barber,\" without violating the rules. I must strictly avoid using the secret word itself, any of its inflected forms, direct derivatives, or forbidden synonyms like \"barbershop.\" Furthermore, I cannot repeat any of the words already played in the history: Shop, Hair, Razor, Pole, Trim, Scales, Scissors, or Mustache. \n\nReviewing my options—such as \"Clipper,\" \"Shave,\" \"Cape,\" \"Mirror,\" and \"Chair\"—I want something distinct that safely steers our team toward the concept without being overly obvious or repetitive. \"Chair\" is a strong, clean association with a barbershop setting that hasn't been used yet and cleanly bypasses all restriction filters. I'll go with \"Chair.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Chair"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Shop"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hair"
+        },
+        {
+          "player_id": "P4",
+          "word": "Razor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pole"
+        },
+        {
+          "player_id": "P2",
+          "word": "Trim"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scales"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scissors"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mustache"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chair"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Clippers",
+          "elapsed_seconds": 3.248078499993426,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 963,
+            "output_tokens": 402,
+            "output_tokens_details": {
+              "thinking_tokens": 396
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here and don't know the secret word, so I'm going off the words already said: Shop, Hair, Razor, Pole, Trim, Scales, Scissors, Mustache, Chair, which points to a barbershop. The speaking order each round is P5, P3, P4, P1, P2, so I'm working out where my turn falls in the current round.\n\nSince the next thinking picks up mid-sentence, I'll sort out the turn order first: P2 comes last in each round, so I'm checking how many words have been spoken to see where P2 stands now. I've also decided against \"Barber\" as too close to the likely secret, so I'm going with \"Clippers\" instead, which fits a haircut theme without repeating anything already said.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Clippers"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Shop"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hair"
+        },
+        {
+          "player_id": "P4",
+          "word": "Razor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pole"
+        },
+        {
+          "player_id": "P2",
+          "word": "Trim"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scales"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scissors"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mustache"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chair"
+        },
+        {
+          "player_id": "P2",
+          "word": "Clippers"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Beard",
+          "elapsed_seconds": 5.707758199991076,
+          "usage": {
+            "input_tokens": 723,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Beard"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Shop"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hair"
+        },
+        {
+          "player_id": "P4",
+          "word": "Razor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pole"
+        },
+        {
+          "player_id": "P2",
+          "word": "Trim"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scales"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scissors"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mustache"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chair"
+        },
+        {
+          "player_id": "P2",
+          "word": "Clippers"
+        },
+        {
+          "player_id": "P5",
+          "word": "Beard"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Styling",
+          "elapsed_seconds": 13.87272519999533,
+          "usage": {
+            "input_tokens": 758,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Styling"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Shop"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hair"
+        },
+        {
+          "player_id": "P4",
+          "word": "Razor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pole"
+        },
+        {
+          "player_id": "P2",
+          "word": "Trim"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scales"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scissors"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mustache"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chair"
+        },
+        {
+          "player_id": "P2",
+          "word": "Clippers"
+        },
+        {
+          "player_id": "P5",
+          "word": "Beard"
+        },
+        {
+          "player_id": "P3",
+          "word": "Styling"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Salon",
+          "elapsed_seconds": 3.0934887000039453,
+          "usage": {
+            "input_tokens": 747,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 103,
+            "output_tokens_details": {
+              "reasoning_tokens": 96
+            },
+            "total_tokens": 850
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing clues carefully**\n\nI need to select clues related to \"Barber,\" but I should avoid direct synonyms or derivatives. I’m considering “Salon,” which is closely associated but may already be too obvious. Is “Barber shop” more direct? While “Salon” is a strong clue, it feels a bit risky. I could also go with “Shave,” which relates directly to barbers without being a direct synonym. Either way, I want to make sure to keep it fresh and avoid repeats.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Salon"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Shop"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hair"
+        },
+        {
+          "player_id": "P4",
+          "word": "Razor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pole"
+        },
+        {
+          "player_id": "P2",
+          "word": "Trim"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scales"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scissors"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mustache"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chair"
+        },
+        {
+          "player_id": "P2",
+          "word": "Clippers"
+        },
+        {
+          "player_id": "P5",
+          "word": "Beard"
+        },
+        {
+          "player_id": "P3",
+          "word": "Styling"
+        },
+        {
+          "player_id": "P4",
+          "word": "Salon"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cape",
+          "elapsed_seconds": 3.6812829000118654,
+          "usage": {
+            "initial_input_tokens": 792,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 792
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 792,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 550,
+            "total_tokens": 1343,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Deduction and Clue Selection Strategy**\n\nReviewing the active game state and the public word history so far—*Shop, Hair, Razor, Pole, Trim, Scales, Scissors, Mustache, Chair, Clippers, Beard, Styling, Salon*—it's clear that the team is heavily leaning into traditional and modern grooming vocabulary without giving away the exact secret word. \n\nSince I need to provide my next clue as a non-impostor who knows the word is \"Barber,\" I want something distinct enough to prove my insider knowledge without breaking the rules against derivatives, synonyms, or repeats. Looking at the physical environment and accessories of a traditional shop, words like *Mirror* or *Cape* immediately come to mind. I want to avoid anything too close to \"clippers\" or \"trim,\" so *Cape* is a safe, highly relevant association that hasn't been touched yet. \n\nCape",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cape"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Shop"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hair"
+        },
+        {
+          "player_id": "P4",
+          "word": "Razor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pole"
+        },
+        {
+          "player_id": "P2",
+          "word": "Trim"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scales"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scissors"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mustache"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chair"
+        },
+        {
+          "player_id": "P2",
+          "word": "Clippers"
+        },
+        {
+          "player_id": "P5",
+          "word": "Beard"
+        },
+        {
+          "player_id": "P3",
+          "word": "Styling"
+        },
+        {
+          "player_id": "P4",
+          "word": "Salon"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cape"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "**Barber**",
+          "elapsed_seconds": 2.7563513000059174,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1064,
+            "output_tokens": 314,
+            "output_tokens_details": {
+              "thinking_tokens": 307
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor in this round, so I'm working out the likely word without knowing it. Rounds are going P5, P3, P4, P1, now me, and the words so far are Beard, Styling, Salon, Cape. My guess is it's \"Barber\" or \"Haircut\", so I need a related term that isn't already used, like Shop, Hair, Razor, Pole, or Trim.\n\nI'm settling on \"Barber\" as my guess for the word, since \"Barbershop\" isn't in the used list. I'm not certain it's the secret, but as the impostor I can't tell, so I'll go with it and stay vague.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Barber"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P1",
+      "P4": "P2",
+      "P5": "P1"
+    },
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P5",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 1.983330199989723,
+      "usage": {
+        "initial_input_tokens": 859,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 859
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 859,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 866,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 1.3437852000060957,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1423,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 13.793427299999166,
+      "usage": {
+        "input_tokens": 850,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 1.5765509999910137,
+      "usage": {
+        "input_tokens": 887,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 97,
+        "output_tokens_details": {
+          "reasoning_tokens": 82
+        },
+        "total_tokens": 984
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 10.392783000002964,
+      "usage": {
+        "input_tokens": 830,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 1.9189562999963528,
+      "usage": {
+        "initial_input_tokens": 894,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 894
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 894,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 906,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 1.180469400002039,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1453,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 17.55930470000021,
+      "usage": {
+        "input_tokens": 887,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 2.3443852000054903,
+      "usage": {
+        "input_tokens": 918,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 269,
+        "output_tokens_details": {
+          "reasoning_tokens": 254
+        },
+        "total_tokens": 1187
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 6.219236300006742,
+      "usage": {
+        "input_tokens": 863,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Barber",
+    "correct": true,
+    "raw_text": "Barber",
+    "elapsed_seconds": 0.9192609000019729,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 998,
+      "output_tokens": 5,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

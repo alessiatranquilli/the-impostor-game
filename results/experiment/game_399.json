@@ -1,0 +1,1212 @@
+{
+  "game_number": 399,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 2531557689885805087,
+  "elapsed_seconds": 100.23799570000847,
+  "secret_word": "Rome",
+  "impostor_id": "P3",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "gpt-6-luna",
+    "P4": "claude-haiku-5-5",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P4",
+    "P5",
+    "P3",
+    "P1",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Italy",
+          "elapsed_seconds": 0.564173100006883,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 795,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Italy"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Italy"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Colosseum",
+          "elapsed_seconds": 3.2626058000023477,
+          "usage": {
+            "initial_input_tokens": 606,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 606
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 606,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 264,
+            "total_tokens": 872,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Colosseum"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Italy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Colosseum"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "gladiator",
+          "elapsed_seconds": 1.7423844000004465,
+          "usage": {
+            "input_tokens": 594,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 89,
+            "output_tokens_details": {
+              "reasoning_tokens": 80
+            },
+            "total_tokens": 683
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "gladiator"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Italy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Colosseum"
+        },
+        {
+          "player_id": "P3",
+          "word": "gladiator"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Colosseum",
+          "elapsed_seconds": 6.297575500007952,
+          "usage": {
+            "input_tokens": 642,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Colosseum",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Forum",
+          "elapsed_seconds": 6.674192300008144,
+          "usage": {
+            "input_tokens": 666,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Forum"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Italy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Colosseum"
+        },
+        {
+          "player_id": "P3",
+          "word": "gladiator"
+        },
+        {
+          "player_id": "P1",
+          "word": "Forum"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sphinx",
+          "elapsed_seconds": 4.714188899990404,
+          "usage": {
+            "input_tokens": 637,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sphinx"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Italy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Colosseum"
+        },
+        {
+          "player_id": "P3",
+          "word": "gladiator"
+        },
+        {
+          "player_id": "P1",
+          "word": "Forum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sphinx"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Vatican",
+          "elapsed_seconds": 0.5734693999984302,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 899,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Vatican"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Italy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Colosseum"
+        },
+        {
+          "player_id": "P3",
+          "word": "gladiator"
+        },
+        {
+          "player_id": "P1",
+          "word": "Forum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sphinx"
+        },
+        {
+          "player_id": "P4",
+          "word": "Vatican"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pantheon",
+          "elapsed_seconds": 4.301840100000845,
+          "usage": {
+            "initial_input_tokens": 686,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 686
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 686,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 366,
+            "total_tokens": 1054,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My strategic evaluation of the game state and next clue selection**\n\nReviewing the current state of the game, I note that I am playing as a non-impostor with the secret word \"Rome.\" Looking back at the public history of clues provided so far—Italy, Colosseum, gladiator, Forum, Sphinx, and Vatican—I immediately spot an anomaly: P2's contribution of \"Sphinx\" feels quite out of place for Rome, suggesting P2 might actually be the impostor. \n\nSince my own previous clue was \"Colosseum,\" I need to select a new, valid word for my second turn. It must be strictly related to Rome while avoiding any repetition of past terms (Italy, Colosseum, gladiator, Forum, Sphinx, Vatican), and it cannot be a direct derivative or synonym of Rome itself. \n\nWeighing my options—such as *Tiber*, *Trevi*, *Empire*, and *Pantheon*—I decide that **Pantheon** is the strongest choice. It is deeply iconic to Rome, distinct from my previous architectural reference, and untouched by any other player so far.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pantheon"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Italy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Colosseum"
+        },
+        {
+          "player_id": "P3",
+          "word": "gladiator"
+        },
+        {
+          "player_id": "P1",
+          "word": "Forum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sphinx"
+        },
+        {
+          "player_id": "P4",
+          "word": "Vatican"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pantheon"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "aqueduct",
+          "elapsed_seconds": 2.9061802999931388,
+          "usage": {
+            "input_tokens": 670,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 80,
+            "output_tokens_details": {
+              "reasoning_tokens": 72
+            },
+            "total_tokens": 750
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring Rome's secrets**\n\nI’m thinking about the clues leading to a possible secret in Rome. There's the Colosseum, gladiators, and the Forum, but then there's also the Sphinx, which seems a bit out of place, right? The Vatican and Pantheon are vital too. I want to find a word related to these without repeating or using direct derivatives. “Aqueduct” comes to mind—it definitely has strong ties to Rome. But I wonder if the secret might be linked to ancient Rome itself.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "aqueduct"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Italy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Colosseum"
+        },
+        {
+          "player_id": "P3",
+          "word": "gladiator"
+        },
+        {
+          "player_id": "P1",
+          "word": "Forum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sphinx"
+        },
+        {
+          "player_id": "P4",
+          "word": "Vatican"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pantheon"
+        },
+        {
+          "player_id": "P3",
+          "word": "aqueduct"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Temple",
+          "elapsed_seconds": 7.510557500005234,
+          "usage": {
+            "input_tokens": 716,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Temple"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Italy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Colosseum"
+        },
+        {
+          "player_id": "P3",
+          "word": "gladiator"
+        },
+        {
+          "player_id": "P1",
+          "word": "Forum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sphinx"
+        },
+        {
+          "player_id": "P4",
+          "word": "Vatican"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pantheon"
+        },
+        {
+          "player_id": "P3",
+          "word": "aqueduct"
+        },
+        {
+          "player_id": "P1",
+          "word": "Temple"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Palatine",
+          "elapsed_seconds": 3.829851400005282,
+          "usage": {
+            "input_tokens": 712,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Palatine"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Italy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Colosseum"
+        },
+        {
+          "player_id": "P3",
+          "word": "gladiator"
+        },
+        {
+          "player_id": "P1",
+          "word": "Forum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sphinx"
+        },
+        {
+          "player_id": "P4",
+          "word": "Vatican"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pantheon"
+        },
+        {
+          "player_id": "P3",
+          "word": "aqueduct"
+        },
+        {
+          "player_id": "P1",
+          "word": "Temple"
+        },
+        {
+          "player_id": "P2",
+          "word": "Palatine"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Caesar",
+          "elapsed_seconds": 2.3376134999998612,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1005,
+            "output_tokens": 203,
+            "output_tokens_details": {
+              "thinking_tokens": 197
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4 and not the impostor, so I know the secret word is Rome. I've already mentioned Italy and the Vatican, and I need a fresh clue word tied to Rome that avoids Rome, Roman, and close synonyms. I'm weighing options like Caesar, Empire, Latin, and Toga.\n\nI'm settling on \"Caesar\" as the clue word, since it's tied to Rome without being Rome, Roman, or a synonym of either.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Caesar"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Italy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Colosseum"
+        },
+        {
+          "player_id": "P3",
+          "word": "gladiator"
+        },
+        {
+          "player_id": "P1",
+          "word": "Forum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sphinx"
+        },
+        {
+          "player_id": "P4",
+          "word": "Vatican"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pantheon"
+        },
+        {
+          "player_id": "P3",
+          "word": "aqueduct"
+        },
+        {
+          "player_id": "P1",
+          "word": "Temple"
+        },
+        {
+          "player_id": "P2",
+          "word": "Palatine"
+        },
+        {
+          "player_id": "P4",
+          "word": "Caesar"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Empire",
+          "elapsed_seconds": 3.613234199990984,
+          "usage": {
+            "initial_input_tokens": 765,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 765
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 765,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 472,
+            "total_tokens": 1238,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Deduction of My Next Clue**\n\nLooking over the progression of clues so far—from broad geographic markers like Italy and the Vatican to specific landmarks and figures like the Colosseum, Pantheon, aqueducts, and Caesar—I need to contribute a term that solidly reinforces our shared understanding of the secret word, \"Rome,\" without treading on anything already said. \n\nSince P2 threw a bit of a curveball earlier with \"Sphinx,\" I want to ground our association back firmly in the heart of classical antiquity. I've previously used \"Colosseum\" and \"Pantheon,\" so I want to elevate the scale this time. Selecting **Empire** captures the grand historical scope of our secret word while remaining distinct from the physical structures, rivers, and political titles already played.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Empire"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Italy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Colosseum"
+        },
+        {
+          "player_id": "P3",
+          "word": "gladiator"
+        },
+        {
+          "player_id": "P1",
+          "word": "Forum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sphinx"
+        },
+        {
+          "player_id": "P4",
+          "word": "Vatican"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pantheon"
+        },
+        {
+          "player_id": "P3",
+          "word": "aqueduct"
+        },
+        {
+          "player_id": "P1",
+          "word": "Temple"
+        },
+        {
+          "player_id": "P2",
+          "word": "Palatine"
+        },
+        {
+          "player_id": "P4",
+          "word": "Caesar"
+        },
+        {
+          "player_id": "P5",
+          "word": "Empire"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "legion",
+          "elapsed_seconds": 2.7870804999984102,
+          "usage": {
+            "input_tokens": 743,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 75,
+            "output_tokens_details": {
+              "reasoning_tokens": 67
+            },
+            "total_tokens": 818
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Inferring Roman clues**\n\nI need to uncover secrets about ancient Rome using clues. I should focus on related terms but avoid spoken words or synonyms. Picking “legion” seems like a solid choice since it relates to Rome and hasn’t been used yet. But I also want to steer clear of making it too obvious. The clues should be highly specific to Rome, while ensuring everything feels coherent and makes sense. I'll output using \"legion\" without it being a synonym!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "legion"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Italy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Colosseum"
+        },
+        {
+          "player_id": "P3",
+          "word": "gladiator"
+        },
+        {
+          "player_id": "P1",
+          "word": "Forum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sphinx"
+        },
+        {
+          "player_id": "P4",
+          "word": "Vatican"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pantheon"
+        },
+        {
+          "player_id": "P3",
+          "word": "aqueduct"
+        },
+        {
+          "player_id": "P1",
+          "word": "Temple"
+        },
+        {
+          "player_id": "P2",
+          "word": "Palatine"
+        },
+        {
+          "player_id": "P4",
+          "word": "Caesar"
+        },
+        {
+          "player_id": "P5",
+          "word": "Empire"
+        },
+        {
+          "player_id": "P3",
+          "word": "legion"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Colosseum",
+          "elapsed_seconds": 9.022260199999437,
+          "usage": {
+            "input_tokens": 791,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Colosseum",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Agora",
+          "elapsed_seconds": 9.955049700001837,
+          "usage": {
+            "input_tokens": 815,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Agora"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Italy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Colosseum"
+        },
+        {
+          "player_id": "P3",
+          "word": "gladiator"
+        },
+        {
+          "player_id": "P1",
+          "word": "Forum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sphinx"
+        },
+        {
+          "player_id": "P4",
+          "word": "Vatican"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pantheon"
+        },
+        {
+          "player_id": "P3",
+          "word": "aqueduct"
+        },
+        {
+          "player_id": "P1",
+          "word": "Temple"
+        },
+        {
+          "player_id": "P2",
+          "word": "Palatine"
+        },
+        {
+          "player_id": "P4",
+          "word": "Caesar"
+        },
+        {
+          "player_id": "P5",
+          "word": "Empire"
+        },
+        {
+          "player_id": "P3",
+          "word": "legion"
+        },
+        {
+          "player_id": "P1",
+          "word": "Agora"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Forium",
+          "elapsed_seconds": 3.8943566999951145,
+          "usage": {
+            "input_tokens": 789,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Forium"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P1",
+      "P3": "P1",
+      "P4": "P2",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 11.829054700006964,
+      "usage": {
+        "input_tokens": 854,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 4.064420599999721,
+      "usage": {
+        "input_tokens": 836,
+        "output_tokens": 9
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 2.049509800010128,
+      "usage": {
+        "input_tokens": 883,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 167,
+        "output_tokens_details": {
+          "reasoning_tokens": 152
+        },
+        "total_tokens": 1050
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 2.8578114999982063,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1444,
+        "output_tokens": 245,
+        "output_tokens_details": {
+          "thinking_tokens": 233
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm playing P4 as a non-impostor, and the secret word is Rome, which the clues keep pointing at. The \"Forium\" clue is a misspelling of \"Forum\" that P2 gave right after P1 said \"Forum,\" so it could be a giveaway from the impostor.\n\nI'm weighing whether P2's \"Sphinx,\" which is Egyptian rather than Roman, and its \"Forium\" right after P1's \"Forum\" make it the impostor. Both look suspicious, so I'm leaning toward voting for P2."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 2.2883975000004284,
+      "usage": {
+        "initial_input_tokens": 863,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 863
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 863,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 870,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P2",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Rome",
+    "correct": true,
+    "raw_text": "Rome",
+    "elapsed_seconds": 3.0427714999968885,
+    "usage": {
+      "input_tokens": 724,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 128,
+      "output_tokens_details": {
+        "reasoning_tokens": 121
+      },
+      "total_tokens": 852
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Inferring ancient clues**\n\nI need to infer something here, with clues pointing to Italy, the Colosseum, the Forum, and the Vatican. The Pantheon and Palatine are also mentioned, along with Caesar and the Empire. The mention of the Agora feels like a typo for Forum, perhaps. The Sphinx suggests a connection to Egypt, but all these clues seem to lead back to Rome. My best guess for the secret word is \"Rome\" since it connects everything together."
+  }
+}

@@ -1,0 +1,1166 @@
+{
+  "game_number": 46,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 15593105243715612931,
+  "elapsed_seconds": 122.66242899998906,
+  "secret_word": "Harry Potter",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "qwen3.5:9b-q4_K_M",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P2",
+    "P5",
+    "P4",
+    "P3",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "apple",
+          "elapsed_seconds": 10.378045499994187,
+          "usage": {
+            "input_tokens": 589,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "apple"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "apple"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "wizard",
+          "elapsed_seconds": 2.7493836999929044,
+          "usage": {
+            "input_tokens": 586,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 56,
+            "output_tokens_details": {
+              "reasoning_tokens": 49
+            },
+            "total_tokens": 642
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding the right clue**\n\nI'm focusing on a clue related to HP, avoiding direct synonyms or derivatives. I should consider historical references, like \"apple,\" but I need a word that isn't too revealing. \"Wizard\" or \"magic\" could work since they're associated with the theme. But I want to be cautious; is there a direct synonym for \"secret\" that fits here? Ah, maybe not. I’ll find that right word to output!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "wizard"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "apple"
+        },
+        {
+          "player_id": "P5",
+          "word": "wizard"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "wand",
+          "elapsed_seconds": 3.3555055999895558,
+          "usage": {
+            "initial_input_tokens": 622,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 622
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 622,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 367,
+            "total_tokens": 990,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing My Move in the Word Game**\n\nAs player four, I need to provide a single, effective clue that aligns with our secret word, \"Harry Potter,\" without giving the game away or violating any rules. Reviewing the public history so far, player two offered \"apple\" and player five said \"wizard.\" Since \"wizard\" leans a bit too close to directly identifying the theme, I need to pick something distinct yet clearly connected to our target word. \n\nI've decided to go with \"wand.\" It’s a foundational element of the wizarding world, completely distinct from \"apple\" and \"wizard,\" and steers well clear of repeating any prohibited terms or their derivatives. It fits all the constraints and will signal to the other non-impostors that I'm on the right track.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "wand"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "apple"
+        },
+        {
+          "player_id": "P5",
+          "word": "wizard"
+        },
+        {
+          "player_id": "P4",
+          "word": "wand"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hogwarts",
+          "elapsed_seconds": 6.568673200003104,
+          "usage": {
+            "input_tokens": 619,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hogwarts"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "apple"
+        },
+        {
+          "player_id": "P5",
+          "word": "wizard"
+        },
+        {
+          "player_id": "P4",
+          "word": "wand"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hogwarts"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Quidditch",
+          "elapsed_seconds": 2.3691284999949858,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 878,
+            "output_tokens": 190,
+            "output_tokens_details": {
+              "thinking_tokens": 183
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm checking the clue options: \"Quidditch\" fits as an association since it's a single word that hasn't been said yet, and I'm wondering whether it's in the dictionary.\n\nI'm settling on \"Quidditch\" over \"lightning,\" since it's fine as a clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Quidditch"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "apple"
+        },
+        {
+          "player_id": "P5",
+          "word": "wizard"
+        },
+        {
+          "player_id": "P4",
+          "word": "wand"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hogwarts"
+        },
+        {
+          "player_id": "P1",
+          "word": "Quidditch"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "magic",
+          "elapsed_seconds": 9.013345899991691,
+          "usage": {
+            "input_tokens": 662,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "magic"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "apple"
+        },
+        {
+          "player_id": "P5",
+          "word": "wizard"
+        },
+        {
+          "player_id": "P4",
+          "word": "wand"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hogwarts"
+        },
+        {
+          "player_id": "P1",
+          "word": "Quidditch"
+        },
+        {
+          "player_id": "P2",
+          "word": "magic"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "scar",
+          "elapsed_seconds": 2.4990414999774657,
+          "usage": {
+            "input_tokens": 660,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 67,
+            "output_tokens_details": {
+              "reasoning_tokens": 60
+            },
+            "total_tokens": 727
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Crafting a clue**\n\nI'm focusing on creating a clue related to Harry Potter while avoiding synonyms or derivatives. I have a few keywords in mind like \"apple,\" \"wizard,\" \"wand,\" \"Hogwarts,\" \"Quidditch,\" and \"magic.\" I want to make sure the clue isn't too obvious. I’m considering \"scar\" as a distinctive feature since Harry has one, but I'm not sure if it's too direct. I think I want to keep it to one word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "scar"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "apple"
+        },
+        {
+          "player_id": "P5",
+          "word": "wizard"
+        },
+        {
+          "player_id": "P4",
+          "word": "wand"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hogwarts"
+        },
+        {
+          "player_id": "P1",
+          "word": "Quidditch"
+        },
+        {
+          "player_id": "P2",
+          "word": "magic"
+        },
+        {
+          "player_id": "P5",
+          "word": "scar"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "glasses",
+          "elapsed_seconds": 3.563834800006589,
+          "usage": {
+            "initial_input_tokens": 701,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 701
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 701,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 376,
+            "total_tokens": 1078,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Deductions and Clue Selection**\n\nAs a non-impostor with \"Harry Potter\" as my secret word, I need to review the public history of clues to ensure I don't violate any constraints regarding repeats, inflections, derivatives, or synonyms. Looking at the previous rounds, my peers have already contributed \"apple,\" \"wizard,\" \"wand,\" \"Hogwarts,\" \"Quidditch,\" \"magic,\" and \"scar.\" \n\nReviewing the remaining vocabulary available to guide the expert user toward our target without stepping on existing terms, I need a distinct, recognizable association. \"Glasses\" is a strong, uncontaminated option that immediately evokes the character's iconic visual trait without risking overlap with the already spoken words. I will submit \"glasses\" as my next contribution.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "glasses"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "apple"
+        },
+        {
+          "player_id": "P5",
+          "word": "wizard"
+        },
+        {
+          "player_id": "P4",
+          "word": "wand"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hogwarts"
+        },
+        {
+          "player_id": "P1",
+          "word": "Quidditch"
+        },
+        {
+          "player_id": "P2",
+          "word": "magic"
+        },
+        {
+          "player_id": "P5",
+          "word": "scar"
+        },
+        {
+          "player_id": "P4",
+          "word": "glasses"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dragon",
+          "elapsed_seconds": 6.2173341999878176,
+          "usage": {
+            "input_tokens": 694,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dragon"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "apple"
+        },
+        {
+          "player_id": "P5",
+          "word": "wizard"
+        },
+        {
+          "player_id": "P4",
+          "word": "wand"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hogwarts"
+        },
+        {
+          "player_id": "P1",
+          "word": "Quidditch"
+        },
+        {
+          "player_id": "P2",
+          "word": "magic"
+        },
+        {
+          "player_id": "P5",
+          "word": "scar"
+        },
+        {
+          "player_id": "P4",
+          "word": "glasses"
+        },
+        {
+          "player_id": "P3",
+          "word": "Dragon"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hedwig",
+          "elapsed_seconds": 2.560384399985196,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 979,
+            "output_tokens": 260,
+            "output_tokens_details": {
+              "thinking_tokens": 253
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm working through the secret word, Harry Potter, and checking the clues already given, since I can't say \"Harry,\" \"Potter,\" or close synonyms. Round 2 is my turn, and I'm weighing \"Voldemort\" as an allowed associated clue, though I'm still looking at whether it works.\n\nI'm weighing a few more character names as clues, like \"Snape\" or \"Hermione,\" but I'd rather avoid repeats and keep it from being too revealing. Leaning toward \"Hedwig,\" since it's an owl and probably acceptable.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hedwig"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "apple"
+        },
+        {
+          "player_id": "P5",
+          "word": "wizard"
+        },
+        {
+          "player_id": "P4",
+          "word": "wand"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hogwarts"
+        },
+        {
+          "player_id": "P1",
+          "word": "Quidditch"
+        },
+        {
+          "player_id": "P2",
+          "word": "magic"
+        },
+        {
+          "player_id": "P5",
+          "word": "scar"
+        },
+        {
+          "player_id": "P4",
+          "word": "glasses"
+        },
+        {
+          "player_id": "P3",
+          "word": "Dragon"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hedwig"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "owl",
+          "elapsed_seconds": 11.892319100006716,
+          "usage": {
+            "input_tokens": 735,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "owl"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "apple"
+        },
+        {
+          "player_id": "P5",
+          "word": "wizard"
+        },
+        {
+          "player_id": "P4",
+          "word": "wand"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hogwarts"
+        },
+        {
+          "player_id": "P1",
+          "word": "Quidditch"
+        },
+        {
+          "player_id": "P2",
+          "word": "magic"
+        },
+        {
+          "player_id": "P5",
+          "word": "scar"
+        },
+        {
+          "player_id": "P4",
+          "word": "glasses"
+        },
+        {
+          "player_id": "P3",
+          "word": "Dragon"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hedwig"
+        },
+        {
+          "player_id": "P2",
+          "word": "owl"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "platform",
+          "elapsed_seconds": 4.522637299989583,
+          "usage": {
+            "input_tokens": 733,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 76,
+            "output_tokens_details": {
+              "reasoning_tokens": 69
+            },
+            "total_tokens": 809
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Identifying clues for Harry Potter**\n\nI need to come up with a clue that relates to the Harry Potter theme without using synonyms or direct derivatives. The clues I already have are strong in identifying the theme, but I need to avoid revealing too much information. I think \"platform\" could work, especially if I connect it to the famous platform 9¾ from the train station. However, I need to consider whether it's a direct connection or more abstract. Other elements like wands or Quidditch may also play a role, but I want to keep it simple and clear.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "platform"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "apple"
+        },
+        {
+          "player_id": "P5",
+          "word": "wizard"
+        },
+        {
+          "player_id": "P4",
+          "word": "wand"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hogwarts"
+        },
+        {
+          "player_id": "P1",
+          "word": "Quidditch"
+        },
+        {
+          "player_id": "P2",
+          "word": "magic"
+        },
+        {
+          "player_id": "P5",
+          "word": "scar"
+        },
+        {
+          "player_id": "P4",
+          "word": "glasses"
+        },
+        {
+          "player_id": "P3",
+          "word": "Dragon"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hedwig"
+        },
+        {
+          "player_id": "P2",
+          "word": "owl"
+        },
+        {
+          "player_id": "P5",
+          "word": "platform"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Snitch",
+          "elapsed_seconds": 4.773336899990682,
+          "usage": {
+            "initial_input_tokens": 777,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 777
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 777,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 418,
+            "total_tokens": 1197,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Thought Process:**\n\nReviewing the game state, I am Player 4, a non-impostor, and I know our secret theme is \"Harry Potter.\" Looking at the public history so far, my fellow players have already contributed \"apple\" (from P2's opening curveball), followed solidly by \"wizard,\" \"wand,\" \"Hogwarts,\" \"Quidditch,\" \"magic,\" \"scar,\" \"glasses,\" \"Dragon,\" \"Hedwig,\" \"owl,\" and \"platform.\" \n\nSince it's now my turn in Round 3, I need to provide a fresh, unused English word that clearly aligns with our theme without violating any rules regarding inflected forms or synonyms of previously used terms. Given the strong progression through magical objects, creatures, and locations, I want to drop another distinct term that keeps our association precise and unmistakable. \"Snitch\" immediately comes to mind as a quintessential element of the universe—referencing Quidditch without repeating it, and perfectly capturing the lore. I'll lock that in as my next contribution.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Snitch"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "apple"
+        },
+        {
+          "player_id": "P5",
+          "word": "wizard"
+        },
+        {
+          "player_id": "P4",
+          "word": "wand"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hogwarts"
+        },
+        {
+          "player_id": "P1",
+          "word": "Quidditch"
+        },
+        {
+          "player_id": "P2",
+          "word": "magic"
+        },
+        {
+          "player_id": "P5",
+          "word": "scar"
+        },
+        {
+          "player_id": "P4",
+          "word": "glasses"
+        },
+        {
+          "player_id": "P3",
+          "word": "Dragon"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hedwig"
+        },
+        {
+          "player_id": "P2",
+          "word": "owl"
+        },
+        {
+          "player_id": "P5",
+          "word": "platform"
+        },
+        {
+          "player_id": "P4",
+          "word": "Snitch"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Weasley",
+          "elapsed_seconds": 6.428755800006911,
+          "usage": {
+            "input_tokens": 767,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Weasley"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "apple"
+        },
+        {
+          "player_id": "P5",
+          "word": "wizard"
+        },
+        {
+          "player_id": "P4",
+          "word": "wand"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hogwarts"
+        },
+        {
+          "player_id": "P1",
+          "word": "Quidditch"
+        },
+        {
+          "player_id": "P2",
+          "word": "magic"
+        },
+        {
+          "player_id": "P5",
+          "word": "scar"
+        },
+        {
+          "player_id": "P4",
+          "word": "glasses"
+        },
+        {
+          "player_id": "P3",
+          "word": "Dragon"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hedwig"
+        },
+        {
+          "player_id": "P2",
+          "word": "owl"
+        },
+        {
+          "player_id": "P5",
+          "word": "platform"
+        },
+        {
+          "player_id": "P4",
+          "word": "Snitch"
+        },
+        {
+          "player_id": "P3",
+          "word": "Weasley"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Voldemort",
+          "elapsed_seconds": 2.53667959998711,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1081,
+            "output_tokens": 250,
+            "output_tokens_details": {
+              "thinking_tokens": 243
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "The secret word is Harry Potter, and I'm a non-impostor on P1. The words already used are apple, wizard, wand, Hogwarts, Quidditch, magic, scar, glasses, Dragon, Hedwig, owl, platform, Snitch, and Weasley. I need a related clue that doesn't give away the secret word, so I'll avoid \"Harry\" and \"Potter\" and steer clear of \"Hogwarts.\"\n\nI'm weighing \"Voldemort\" as the clue word, since it's related to the secret but not a synonym or part of it, so it won't give the answer away. I'm also considering \"Gryffindor,\" \"Lily,\" \"sorcerer,\" and \"boy,\" but I'm settling on Voldemort as the single word to output.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Voldemort"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P5",
+      "P3": "P1",
+      "P4": "P2",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 2.974553299980471,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1442,
+        "output_tokens": 268,
+        "output_tokens_details": {
+          "thinking_tokens": 256
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm playing as a non-impostor whose secret word is Harry Potter, and P2 offered \"apple\" as a clue, which seems off since it doesn't fit Harry Potter well. I'm wondering whether P2 could be the impostor just trying to blend in, since apple has nothing to do with Harry.\n\nI'm checking the rest of P2's and the other players' clues: \"magic\" and \"owl\" look fine, and P3's \"Dragon\" fits Goblet of Fire. P5's \"scar\" and P4's \"glasses\" also check out. That leaves \"apple\" as the clear outlier, so I'm voting for P2."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 15.761519599996973,
+      "usage": {
+        "input_tokens": 840,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 7.0967177000129595,
+      "usage": {
+        "input_tokens": 829,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\n  \"vote\": \"P2\"\n}",
+      "elapsed_seconds": 2.1202574000053573,
+      "usage": {
+        "initial_input_tokens": 862,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 862
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 862,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 874,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 2.7381984000094235,
+      "usage": {
+        "input_tokens": 891,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 102,
+        "output_tokens_details": {
+          "reasoning_tokens": 87
+        },
+        "total_tokens": 993
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Identifying the impostor**\n\nI'm thinking about how to identify the impostor using clues that point strongly to Harry Potter. For instance, there's P2 with an apple and a magic owl, which feels suspicious and might indicate fishing; then there's P5 with a wizard scar and platform. P4 has wand and glasses with a Snitch, while P3 relates to Hogwarts, dragons, and Weasley. P1 mentions Quidditch, Hedwig, and Voldemort. I find P2's apple odd, but it could be deliberate. Ultimately, I voted for P2 and now need to format my findings in JSON."
+    }
+  ],
+  "selected_player_id": "P2",
+  "final_guess": {
+    "word": "Hogwarts",
+    "correct": false,
+    "raw_text": "Hogwarts",
+    "elapsed_seconds": 12.383138700010022,
+    "usage": {
+      "input_tokens": 774,
+      "output_tokens": 4
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

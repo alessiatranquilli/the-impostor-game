@@ -1,0 +1,1178 @@
+{
+  "game_number": 237,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 4236554245367119867,
+  "elapsed_seconds": 88.26947350000046,
+  "secret_word": "Titanic",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "gpt-6-luna",
+    "P2": "claude-haiku-5-5",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "llama3.1:8b-instruct-q4_K_M",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P5",
+    "P4",
+    "P3",
+    "P2",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "shipwreck",
+          "elapsed_seconds": 6.668097499998112,
+          "usage": {
+            "input_tokens": 597,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "shipwreck"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "shipwreck"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ocean",
+          "elapsed_seconds": 3.1758855000007316,
+          "usage": {
+            "input_tokens": 593,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ocean"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "shipwreck"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ocean"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Iceberg",
+          "elapsed_seconds": 3.142422199998691,
+          "usage": {
+            "initial_input_tokens": 622,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 622
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 622,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 291,
+            "total_tokens": 915,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing my next move in the game, I realize I need to provide a single-word clue that connects to my secret word, \"Titanic,\" without stepping on the clues already given by P5 (\"shipwreck\") and P4 (\"Ocean\"). I must strictly avoid repeating those concepts, using their direct derivatives, or blurting out the secret word itself. To steer the other non-impostors in the right direction while keeping it distinct, \"Iceberg\" is the most iconic, safe, and precise association I can make.**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Iceberg"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "shipwreck"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P3",
+          "word": "Iceberg"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Voyage",
+          "elapsed_seconds": 2.716159499999776,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 846,
+            "output_tokens": 190,
+            "output_tokens_details": {
+              "thinking_tokens": 184
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here and don't know the secret word, though the clues so far (shipwreck, ocean, iceberg) point toward Titanic. To blend in, I'm considering words that fit that theme without giving myself away, and I'm leaning toward \"Voyage.\"\n\nI'm weighing a few alternatives to \"Voyage\" for the impostor cover, like \"Cold\" or \"Disaster,\" which both fit the theme and seem safe enough.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Voyage"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "shipwreck"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P3",
+          "word": "Iceberg"
+        },
+        {
+          "player_id": "P2",
+          "word": "Voyage"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Belfast",
+          "elapsed_seconds": 2.9239138000011735,
+          "usage": {
+            "input_tokens": 631,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 104,
+            "output_tokens_details": {
+              "reasoning_tokens": 95
+            },
+            "total_tokens": 735
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Crafting subtle clues**\n\nI need to come up with a clue for Titanic without being too direct or revealing. I want to avoid synonyms or anything too obvious, like \"maiden\" which refers to its maiden voyage. I'm wondering if using \"Celine\" would be too revealing because of the song from the movie. Maybe \"Cunard\" as a ship line could work, but \"unsinkable\" is too direct. I think \"Belfast,\" where it was built, is a strong option here.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Belfast"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "shipwreck"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P3",
+          "word": "Iceberg"
+        },
+        {
+          "player_id": "P2",
+          "word": "Voyage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Belfast"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Harbour",
+          "elapsed_seconds": 7.876902399999381,
+          "usage": {
+            "input_tokens": 673,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Harbour"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "shipwreck"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P3",
+          "word": "Iceberg"
+        },
+        {
+          "player_id": "P2",
+          "word": "Voyage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Belfast"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harbour"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Lifeboat",
+          "elapsed_seconds": 4.132100400001946,
+          "usage": {
+            "input_tokens": 668,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Lifeboat"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "shipwreck"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P3",
+          "word": "Iceberg"
+        },
+        {
+          "player_id": "P2",
+          "word": "Voyage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Belfast"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harbour"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lifeboat"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Band",
+          "elapsed_seconds": 2.124279799998476,
+          "usage": {
+            "initial_input_tokens": 703,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 703
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 703,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 704,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Band"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "shipwreck"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P3",
+          "word": "Iceberg"
+        },
+        {
+          "player_id": "P2",
+          "word": "Voyage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Belfast"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harbour"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lifeboat"
+        },
+        {
+          "player_id": "P3",
+          "word": "Band"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Deck",
+          "elapsed_seconds": 2.835334300001705,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 951,
+            "output_tokens": 352,
+            "output_tokens_details": {
+              "thinking_tokens": 347
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here, so I don't know the secret word, but it's probably \"Titanic\" given the clues about Belfast, icebergs, lifeboats, and the harbour. I need a word that fits the group's hints without sounding obviously off, and the band mention stands out as odd since the Titanic's band did play. I'm looking for a safe-sounding word to say next.\n\nI'm weighing \"Sinking\" against \"Deck.\" Sinking is close to shipwreck but not a direct derivative, so \"Deck\" fits Titanic better and hasn't been used yet. I'll go with \"Deck.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Deck"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "shipwreck"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P3",
+          "word": "Iceberg"
+        },
+        {
+          "player_id": "P2",
+          "word": "Voyage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Belfast"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harbour"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lifeboat"
+        },
+        {
+          "player_id": "P3",
+          "word": "Band"
+        },
+        {
+          "player_id": "P2",
+          "word": "Deck"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Liner",
+          "elapsed_seconds": 2.421551899999031,
+          "usage": {
+            "input_tokens": 707,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 183,
+            "output_tokens_details": {
+              "reasoning_tokens": 175
+            },
+            "total_tokens": 890
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Liner"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "shipwreck"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P3",
+          "word": "Iceberg"
+        },
+        {
+          "player_id": "P2",
+          "word": "Voyage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Belfast"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harbour"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lifeboat"
+        },
+        {
+          "player_id": "P3",
+          "word": "Band"
+        },
+        {
+          "player_id": "P2",
+          "word": "Deck"
+        },
+        {
+          "player_id": "P1",
+          "word": "Liner"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Romeo",
+          "elapsed_seconds": 9.061762599998474,
+          "usage": {
+            "input_tokens": 746,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Romeo"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "shipwreck"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P3",
+          "word": "Iceberg"
+        },
+        {
+          "player_id": "P2",
+          "word": "Voyage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Belfast"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harbour"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lifeboat"
+        },
+        {
+          "player_id": "P3",
+          "word": "Band"
+        },
+        {
+          "player_id": "P2",
+          "word": "Deck"
+        },
+        {
+          "player_id": "P1",
+          "word": "Liner"
+        },
+        {
+          "player_id": "P5",
+          "word": "Romeo"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sail",
+          "elapsed_seconds": 4.00011540000196,
+          "usage": {
+            "input_tokens": 742,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sail"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "shipwreck"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P3",
+          "word": "Iceberg"
+        },
+        {
+          "player_id": "P2",
+          "word": "Voyage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Belfast"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harbour"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lifeboat"
+        },
+        {
+          "player_id": "P3",
+          "word": "Band"
+        },
+        {
+          "player_id": "P2",
+          "word": "Deck"
+        },
+        {
+          "player_id": "P1",
+          "word": "Liner"
+        },
+        {
+          "player_id": "P5",
+          "word": "Romeo"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sail"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Atlantic",
+          "elapsed_seconds": 3.1948865999984264,
+          "usage": {
+            "initial_input_tokens": 779,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 779
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 779,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 109,
+            "total_tokens": 889,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Move for Round 3: Atlantic**\n\nIt is round 3, and player 3 just finished their turn. Reviewing the board, the secret word is \"Titanic,\" and the previous clues span a broad range of associations: *shipwreck, Ocean, Iceberg, Voyage, Belfast, Harbour, Lifeboat, Band, Deck, Liner, Romeo,* and *Sail*. My own past contributions have been *Iceberg* and *Band*. \n\nNow, it is my turn to provide a valid, non-repeated clue that isn't a direct form of the secret word or any prior clues. Looking at my options—*Century, Atlantic, Disaster, Movie,* and *Rose*—I decide to go with **Atlantic**. It naturally connects to the maritime setting and the doomed ocean liner without stepping on any previously used territory.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Atlantic"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "shipwreck"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P3",
+          "word": "Iceberg"
+        },
+        {
+          "player_id": "P2",
+          "word": "Voyage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Belfast"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harbour"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lifeboat"
+        },
+        {
+          "player_id": "P3",
+          "word": "Band"
+        },
+        {
+          "player_id": "P2",
+          "word": "Deck"
+        },
+        {
+          "player_id": "P1",
+          "word": "Liner"
+        },
+        {
+          "player_id": "P5",
+          "word": "Romeo"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sail"
+        },
+        {
+          "player_id": "P3",
+          "word": "Atlantic"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Rose",
+          "elapsed_seconds": 4.0909087,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1054,
+            "output_tokens": 631,
+            "output_tokens_details": {
+              "thinking_tokens": 626
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here, so I don't know the secret word, and I'm guessing it's something like \"Titanic\" given the shipwreck and ocean clues. I need to say something vague that could fit without giving myself away. Shipwreck and Ocean are already taken, so I'll look for an adjacent idea that doesn't repeat them.\n\nI'm weighing the word \"Rose\" as my guess, since it's a Titanic character and fits the ship theme without repeating anything already said. Titanic seems likely to be the secret, but naming it outright feels riskier than a related clue, so I'll lean toward Rose.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Rose"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "shipwreck"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P3",
+          "word": "Iceberg"
+        },
+        {
+          "player_id": "P2",
+          "word": "Voyage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Belfast"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harbour"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lifeboat"
+        },
+        {
+          "player_id": "P3",
+          "word": "Band"
+        },
+        {
+          "player_id": "P2",
+          "word": "Deck"
+        },
+        {
+          "player_id": "P1",
+          "word": "Liner"
+        },
+        {
+          "player_id": "P5",
+          "word": "Romeo"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sail"
+        },
+        {
+          "player_id": "P3",
+          "word": "Atlantic"
+        },
+        {
+          "player_id": "P2",
+          "word": "Rose"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Southampton",
+          "elapsed_seconds": 2.537399100001494,
+          "usage": {
+            "input_tokens": 780,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 190,
+            "output_tokens_details": {
+              "reasoning_tokens": 182
+            },
+            "total_tokens": 970
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Southampton"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P1",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 2.199983099999372,
+      "usage": {
+        "input_tokens": 892,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 204,
+        "output_tokens_details": {
+          "reasoning_tokens": 189
+        },
+        "total_tokens": 1096
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 3.2063401999985217,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1434,
+        "output_tokens": 321,
+        "output_tokens_details": {
+          "thinking_tokens": 309
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm playing as the impostor here, and I think the secret word is \"Titanic.\" Every clue I could think of points that way, so I'm trying to work out who among the others is the impostor. It's hard to\n\nI'm weighing P5 as the likely impostor: P1, P3 and P4 all gave on-topic clues, while P5's \"Romeo\" is a weaker link to Titanic, so I'm leaning toward voting P5."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 1.7760417999998026,
+      "usage": {
+        "initial_input_tokens": 861,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 861
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 861,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 873,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{ \"vote\": \"P1\" }",
+      "elapsed_seconds": 4.867629500000476,
+      "usage": {
+        "input_tokens": 832,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 13.020631499999581,
+      "usage": {
+        "input_tokens": 852,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Titanic",
+    "correct": true,
+    "raw_text": "**Titanic**",
+    "elapsed_seconds": 2.154560800001491,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 1009,
+      "output_tokens": 167,
+      "output_tokens_details": {
+        "thinking_tokens": 159
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "I'm guessing the secret word is \"Titanic,\" since the clues point to a shipwreck: ocean, iceberg, lifeboats, a band playing as it sank, and departure from Southampton. Belfast, where it was built, and the Romeo clue are less clear, so I'm treating them as loose associations for now.\n\nI'm now settling on Titanic as the answer, since the rest of the clues fit it."
+  }
+}

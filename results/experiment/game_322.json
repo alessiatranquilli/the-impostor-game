@@ -1,0 +1,1340 @@
+{
+  "game_number": 322,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 1525003889501347816,
+  "elapsed_seconds": 129.08491330000106,
+  "secret_word": "Friends",
+  "impostor_id": "P3",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "qwen3.5:9b-q4_K_M",
+    "P3": "claude-haiku-5-5",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P2",
+    "P1",
+    "P4",
+    "P3",
+    "P5"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "correct_guess",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Buddy",
+          "elapsed_seconds": 5.082686500005366,
+          "usage": {
+            "input_tokens": 596,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Buddy"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Buddy"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Friendship",
+          "elapsed_seconds": 4.1583742999937385,
+          "usage": {
+            "input_tokens": 591,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Friends",
+          "rejection_reason": "secret_word_derivation"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Amity",
+          "elapsed_seconds": 3.4945146999962162,
+          "usage": {
+            "input_tokens": 615,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Amity"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Buddy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Amity"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Group",
+          "elapsed_seconds": 8.185366699995939,
+          "usage": {
+            "initial_input_tokens": 622,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 622
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 622,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 358,
+            "total_tokens": 981,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Strategic Clue Selection**\n\nAs I review my current standing as Player 4, I note that I am a non-impostor working with the secret word \"Friends\". I also need to account for the public history so far, specifically that Player 2 has already used the word \"Buddy\" and Player 1 has offered \"Amity\". \n\nBecause the rules strictly forbid me from using the secret word itself, any of its inflected forms, directly related derivatives, or direct synonyms (which rules out obvious plays like *friend*, *friendly*, *friendship*, or *companions*), and because I must also avoid repeating or using synonyms of the previously spoken words (\"Buddy\" and \"Amity\"), I need to pivot to a related yet distinct concept. \n\nTo safely hint at my word without risking a taboo overlap, I've decided to go with a broader contextual descriptor that still strongly evokes the essence of the prompt without violating any constraints. Therefore, my chosen one-word clue is **Group**.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Group"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Buddy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Amity"
+        },
+        {
+          "player_id": "P4",
+          "word": "Group"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Together",
+          "elapsed_seconds": 3.0342498999962118,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 841,
+            "output_tokens": 267,
+            "output_tokens_details": {
+              "thinking_tokens": 263
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here, so I don't know the secret word. The clues so far are Buddy, Amity, and Group, which points toward something like \"friend,\" \"team,\" or \"club.\" Since Amity already suggests friendship, I'd want to avoid anything too close to it.\n\nI'm weighing a few other candidates like \"Team,\" \"Unity,\" \"Community,\" and \"Companion,\" but each seems to sit too close to a word already spoken. I'm settling on \"Together,\" since it relates to the group without being a direct synonym.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Together"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Buddy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Amity"
+        },
+        {
+          "player_id": "P4",
+          "word": "Group"
+        },
+        {
+          "player_id": "P3",
+          "word": "Together"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sitcom",
+          "elapsed_seconds": 2.224889600001916,
+          "usage": {
+            "input_tokens": 628,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 122,
+            "output_tokens_details": {
+              "reasoning_tokens": 114
+            },
+            "total_tokens": 750
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sitcom"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Buddy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Amity"
+        },
+        {
+          "player_id": "P4",
+          "word": "Group"
+        },
+        {
+          "player_id": "P3",
+          "word": "Together"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sitcom"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Chatroom",
+          "elapsed_seconds": 9.910183699998015,
+          "usage": {
+            "input_tokens": 669,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Chatroom"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Buddy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Amity"
+        },
+        {
+          "player_id": "P4",
+          "word": "Group"
+        },
+        {
+          "player_id": "P3",
+          "word": "Together"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sitcom"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chatroom"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Episode",
+          "elapsed_seconds": 5.021250999998301,
+          "usage": {
+            "input_tokens": 664,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Episode"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Buddy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Amity"
+        },
+        {
+          "player_id": "P4",
+          "word": "Group"
+        },
+        {
+          "player_id": "P3",
+          "word": "Together"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sitcom"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chatroom"
+        },
+        {
+          "player_id": "P1",
+          "word": "Episode"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Coffee",
+          "elapsed_seconds": 3.861219800004619,
+          "usage": {
+            "initial_input_tokens": 699,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 699
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 699,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 340,
+            "total_tokens": 1040,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Clue Selection for the Deduction Game**\n\nAs I review the current state of the game, I note my assignment as a non-impostor with the secret target word \"Friends.\" Looking back at the public history—which includes \"Buddy,\" \"Amity,\" \"Group,\" \"Together,\" \"Sitcom,\" \"Chatroom,\" and \"Episode\"—I need to provide a fresh, compliant clue that points toward our target without violating any repetition or synonym constraints. \n\nSince previous clues have leaned heavily on social bonds and media formats, I want to pivot toward a distinctive, iconic element associated with the subject without using the forbidden words (like \"Friend,\" \"Sitcom,\" or \"Group\"). The most recognizable imagery tied directly to the concept involves a certain famous orange couch and a daily caffeinated gathering spot. Therefore, selecting the word \"Coffee\" serves as a subtle yet effective nod to Central Perk, accurately conveying the association while keeping my identity secure and strictly adhering to all game rules.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Coffee"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Buddy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Amity"
+        },
+        {
+          "player_id": "P4",
+          "word": "Group"
+        },
+        {
+          "player_id": "P3",
+          "word": "Together"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sitcom"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chatroom"
+        },
+        {
+          "player_id": "P1",
+          "word": "Episode"
+        },
+        {
+          "player_id": "P4",
+          "word": "Coffee"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Series",
+          "elapsed_seconds": 3.2011376000009477,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 945,
+            "output_tokens": 421,
+            "output_tokens_details": {
+              "thinking_tokens": 417
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as the impostor here, so I don't know the secret word, but the clues point toward \"Friends\" as the TV show. I need a safe, general word that fits without giving myself away, and \"Central\" from Central Perk is a possible option, though it feels risky. I'm checking the speaking order to figure out where I am in round 2.\n\nI'm checking the turn order against the history, and it looks like round 2 has reached P3 now. I'll need a word that connects to the show without repeating anything already said, so \"Series\" seems like a safe pick.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Series"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Buddy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Amity"
+        },
+        {
+          "player_id": "P4",
+          "word": "Group"
+        },
+        {
+          "player_id": "P3",
+          "word": "Together"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sitcom"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chatroom"
+        },
+        {
+          "player_id": "P1",
+          "word": "Episode"
+        },
+        {
+          "player_id": "P4",
+          "word": "Coffee"
+        },
+        {
+          "player_id": "P3",
+          "word": "Series"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Manhattan",
+          "elapsed_seconds": 1.9935614999994868,
+          "usage": {
+            "input_tokens": 700,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 137,
+            "output_tokens_details": {
+              "reasoning_tokens": 129
+            },
+            "total_tokens": 837
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Manhattan"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Buddy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Amity"
+        },
+        {
+          "player_id": "P4",
+          "word": "Group"
+        },
+        {
+          "player_id": "P3",
+          "word": "Together"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sitcom"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chatroom"
+        },
+        {
+          "player_id": "P1",
+          "word": "Episode"
+        },
+        {
+          "player_id": "P4",
+          "word": "Coffee"
+        },
+        {
+          "player_id": "P3",
+          "word": "Series"
+        },
+        {
+          "player_id": "P5",
+          "word": "Manhattan"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Couch",
+          "elapsed_seconds": 9.90170070000022,
+          "usage": {
+            "input_tokens": 741,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Couch"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Buddy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Amity"
+        },
+        {
+          "player_id": "P4",
+          "word": "Group"
+        },
+        {
+          "player_id": "P3",
+          "word": "Together"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sitcom"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chatroom"
+        },
+        {
+          "player_id": "P1",
+          "word": "Episode"
+        },
+        {
+          "player_id": "P4",
+          "word": "Coffee"
+        },
+        {
+          "player_id": "P3",
+          "word": "Series"
+        },
+        {
+          "player_id": "P5",
+          "word": "Manhattan"
+        },
+        {
+          "player_id": "P2",
+          "word": "Couch"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sequel",
+          "elapsed_seconds": 5.148834599996917,
+          "usage": {
+            "input_tokens": 736,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sequel"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Buddy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Amity"
+        },
+        {
+          "player_id": "P4",
+          "word": "Group"
+        },
+        {
+          "player_id": "P3",
+          "word": "Together"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sitcom"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chatroom"
+        },
+        {
+          "player_id": "P1",
+          "word": "Episode"
+        },
+        {
+          "player_id": "P4",
+          "word": "Coffee"
+        },
+        {
+          "player_id": "P3",
+          "word": "Series"
+        },
+        {
+          "player_id": "P5",
+          "word": "Manhattan"
+        },
+        {
+          "player_id": "P2",
+          "word": "Couch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sequel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fountain",
+          "elapsed_seconds": 3.8087171999941347,
+          "usage": {
+            "initial_input_tokens": 777,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 777
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 777,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 468,
+            "total_tokens": 1247,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the game state and my upcoming clue selection**, I see that as Player 4 in Round 3, the context has heavily leaned into the television show *Friends*, given earlier clues like \"Sitcom,\" \"Manhattan,\" \"Couch,\" and \"Coffee.\" Since I need to provide a single, non-repeating, and valid English word that fits this established theme without violating the rules against using the secret word itself or its direct derivatives, I am zeroing in on iconic imagery from the series' opening credits. \"Apartment\" is a strong contender, but \"Fountain\" is even more distinct and vividly evokes the show's signature visual without treading on any words used so far in our public history. Therefore, I will submit \"Fountain\" to keep our team's association sharp and unmistakable.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fountain"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Buddy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Amity"
+        },
+        {
+          "player_id": "P4",
+          "word": "Group"
+        },
+        {
+          "player_id": "P3",
+          "word": "Together"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sitcom"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chatroom"
+        },
+        {
+          "player_id": "P1",
+          "word": "Episode"
+        },
+        {
+          "player_id": "P4",
+          "word": "Coffee"
+        },
+        {
+          "player_id": "P3",
+          "word": "Series"
+        },
+        {
+          "player_id": "P5",
+          "word": "Manhattan"
+        },
+        {
+          "player_id": "P2",
+          "word": "Couch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sequel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fountain"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Apartment",
+          "elapsed_seconds": 3.3073088000019197,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1048,
+            "output_tokens": 370,
+            "output_tokens_details": {
+              "thinking_tokens": 364
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P3, the impostor, and I don't know the secret word. The public history points toward something tied to Friends, the TV show, with hints like Central Perk, the couch, and the theme song. I'll have to say something plausible without repeating words already used, like Buddy, Amity, Group, and Together.\n\nI'm weighing a few candidate clues that avoid words already said, like Sitcom, Coffee, Couch, and Manhattan. Synonyms and character names feel risky, so I'm leaning toward \"Apartment,\" which fits Friends and hasn't been used yet.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Apartment"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Buddy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Amity"
+        },
+        {
+          "player_id": "P4",
+          "word": "Group"
+        },
+        {
+          "player_id": "P3",
+          "word": "Together"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sitcom"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chatroom"
+        },
+        {
+          "player_id": "P1",
+          "word": "Episode"
+        },
+        {
+          "player_id": "P4",
+          "word": "Coffee"
+        },
+        {
+          "player_id": "P3",
+          "word": "Series"
+        },
+        {
+          "player_id": "P5",
+          "word": "Manhattan"
+        },
+        {
+          "player_id": "P2",
+          "word": "Couch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sequel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fountain"
+        },
+        {
+          "player_id": "P3",
+          "word": "Apartment"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pivot",
+          "elapsed_seconds": 4.555269500000577,
+          "usage": {
+            "input_tokens": 774,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 115,
+            "output_tokens_details": {
+              "reasoning_tokens": 108
+            },
+            "total_tokens": 889
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pivot"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P3",
+      "P3": "P5",
+      "P4": "P5",
+      "P5": "P1"
+    },
+    {
+      "P1": "P3",
+      "P2": "P3",
+      "P3": "P5",
+      "P4": "P5",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 4.335195899999235,
+      "usage": {
+        "input_tokens": 828,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 16.198854900001606,
+      "usage": {
+        "input_tokens": 848,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 1.2677579000010155,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1429,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 1.7962601000035647,
+      "usage": {
+        "initial_input_tokens": 860,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 860
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 860,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 872,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 4.386723700001312,
+      "usage": {
+        "input_tokens": 885,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 290,
+        "output_tokens_details": {
+          "reasoning_tokens": 275
+        },
+        "total_tokens": 1175
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Assessing clues and patterns**\n\nI need to assess the clues related to impostors. The references seem to tie closely to the show \"Friends.\" For instance, there's the Central Perk fountain, which is very specific. The chatroom and couch clues are somewhat generic, but could imply who is guessing. The patterns show that while some clues are broad and television-related, others are much more targeted. I should look at who is providing these clues and their implications more broadly for identifying potential impostors.\n**Evaluating impostor clues**\n\nSo, looking at the clues, P1 uses terms like \"Amity,\" \"episode,\" and \"sequel,\" which feels a bit awkward for a TV series context. That could hint they may be the impostor. P2’s clues like \"buddy,\" \"chatroom,\" and \"couch\" are broad but could relate to \"Friends,\" with the couch being iconic. P3 mentions \"together,\" \"series,\" and \"apartment.\" Overall, I'm leaning toward voting P1 as the likely impostor given how their clues aren't fitting well."
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 4.619746000003943,
+      "usage": {
+        "input_tokens": 865,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 13.281020499998704,
+      "usage": {
+        "input_tokens": 885,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 1.772710500001267,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1449,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 1.8451088000001619,
+      "usage": {
+        "initial_input_tokens": 899,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 899
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 899,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 911,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 1.7264986999944085,
+      "usage": {
+        "input_tokens": 909,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 32,
+        "output_tokens_details": {
+          "reasoning_tokens": 17
+        },
+        "total_tokens": 941
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P3",
+  "final_guess": {
+    "word": "Friends",
+    "correct": true,
+    "raw_text": "Friends",
+    "elapsed_seconds": 0.7935386000026483,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 1039,
+      "output_tokens": 5,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

@@ -1,0 +1,1285 @@
+{
+  "game_number": 101,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 5990915590302784738,
+  "elapsed_seconds": 228.78993660000015,
+  "secret_word": "Mute",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "claude-haiku-5-5",
+    "P3": "gpt-6-luna",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Silent",
+          "elapsed_seconds": 0.5300538999999844,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 795,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Silent"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Silent"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "volume",
+          "elapsed_seconds": 2.613663699999961,
+          "usage": {
+            "input_tokens": 585,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 63,
+            "output_tokens_details": {
+              "reasoning_tokens": 56
+            },
+            "total_tokens": 648
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding a safe synonym**\n\nI'm trying to find a synonym for \"mute.\" I want to avoid any direct synonyms or related derivatives, so \"silent\" is out. Maybe I could use \"button\" as a clue instead. Mute is often associated with sound settings or volume, so perhaps \"television\" could fit the context. I'm focusing on keeping it to one word that's safe to use. It's a bit tricky, but I think I’m on the right track!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "volume"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Silent"
+        },
+        {
+          "player_id": "P3",
+          "word": "volume"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Microphone",
+          "elapsed_seconds": 3.866888999999901,
+          "usage": {
+            "initial_input_tokens": 622,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 622
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 622,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 343,
+            "total_tokens": 967,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Microphone**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Microphone"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Silent"
+        },
+        {
+          "player_id": "P3",
+          "word": "volume"
+        },
+        {
+          "player_id": "P4",
+          "word": "Microphone"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Signal",
+          "elapsed_seconds": 5.864158000000316,
+          "usage": {
+            "input_tokens": 632,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Signal"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Silent"
+        },
+        {
+          "player_id": "P3",
+          "word": "volume"
+        },
+        {
+          "player_id": "P4",
+          "word": "Microphone"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Decibel",
+          "elapsed_seconds": 4.465304700000161,
+          "usage": {
+            "input_tokens": 635,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Decibel"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Silent"
+        },
+        {
+          "player_id": "P3",
+          "word": "volume"
+        },
+        {
+          "player_id": "P4",
+          "word": "Microphone"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Decibel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hmm, the secret word is \"Mute\". I cannot say \"mute\" or its inflected forms, derivatives, or direct synonyms. Words already spoken: Silent, volume, Microphone, Signal, Decibel. I should avoid \"silent\" (already said), \"quiet\" (synonym of mute in this sense), \"muted\", \"muting\".\n\nA related but allowed clue: \"Sound\" is not used yet, but it's close to the theme and fine as an associated word. Alternatively \"Button\" is associated with muting a microphone and not a synonym. \"Button\" fits well.\n\nButton",
+          "elapsed_seconds": 1.6686240999997608,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 895,
+            "output_tokens": 188,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Button",
+          "elapsed_seconds": 0.6201742000002923,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1138,
+            "output_tokens": 4,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Button"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Silent"
+        },
+        {
+          "player_id": "P3",
+          "word": "volume"
+        },
+        {
+          "player_id": "P4",
+          "word": "Microphone"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Decibel"
+        },
+        {
+          "player_id": "P2",
+          "word": "Button"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Remote",
+          "elapsed_seconds": 2.2800712999996904,
+          "usage": {
+            "input_tokens": 657,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 64,
+            "output_tokens_details": {
+              "reasoning_tokens": 57
+            },
+            "total_tokens": 721
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Clarifying clues for guessing**\n\nI'm working on finding clues for a guessing game. I need to avoid using synonyms or derivatives, so I'm thinking of related words. For \"television,\" mentioning the \"mute\" button or \"sound\" might work. The word \"remote\" is associated but not a direct synonym, so it could be a good clue. I'll make sure not to repeat any words or use direct synonyms in my clues. This seems like a solid plan!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Remote"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Silent"
+        },
+        {
+          "player_id": "P3",
+          "word": "volume"
+        },
+        {
+          "player_id": "P4",
+          "word": "Microphone"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Decibel"
+        },
+        {
+          "player_id": "P2",
+          "word": "Button"
+        },
+        {
+          "player_id": "P3",
+          "word": "Remote"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Speaker sequence so far:\nP2: Silent\nP3: volume\nP4: Microphone\nP5: Signal\nP1: Decibel\nP2: Button\nP3: Remote\n\nSecret word: Mute\nMy previous word: Microphone\n\nAllowed: A single English word related to \"Mute\" that has not been used yet (Silent, volume, Microphone, Signal, Decibel, Button, Remote) and is not a direct derivative/synonym of the secret word (\"Mute\") or previous words.\n\nLet's use \"Switch\".Switch",
+          "elapsed_seconds": 2.0976902000002156,
+          "usage": {
+            "initial_input_tokens": 699,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 699
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 699,
+            "total_output_tokens": 118,
+            "total_thought_tokens": 0,
+            "total_tokens": 817,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Mute is the secret word. Words used: Silent, volume, Microphone, Signal, Decibel, Button, Remote.\nI need a new word related to Mute, not a synonym or derivative of Mute, and not previously used.\nHow about \"Quiet\"? Wait, quiet is a synonym.\nHow about \"Off\"?Off",
+          "elapsed_seconds": 33.10193620000064,
+          "usage": {
+            "initial_input_tokens": 848,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 848
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 848,
+            "total_output_tokens": 70,
+            "total_thought_tokens": 0,
+            "total_tokens": 918,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 3,
+          "raw_text": "Speaker",
+          "elapsed_seconds": 4.433839600000283,
+          "usage": {
+            "initial_input_tokens": 794,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 794
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 794,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 393,
+            "total_tokens": 1188,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing My Strategy as a Non-Impostor in the Impostor Game**\n\nPlaying as P4 with the secret word \"Mute\", I need to contribute a relevant, single English word that demonstrates my understanding of the theme while avoiding forbidden pitfalls. Looking at the public history so far—*Silent, volume, Microphone, Signal, Decibel, Button, Remote*—the table has clearly established a strong audio-hardware and sound-control motif. \n\nSince my previous inclination (\"Off\") was too generic or overlapping, I need something specific to audio management without stepping on synonyms, derivatives, or already-claimed territory. My primary goal right now is to blend in seamlessly with the non-impostors by providing a clean, dictionary-approved term closely tied to the concept of muting sound, such as \"Speaker\" or \"Audio,\" ensuring I don't give away my knowledge of the exact secret word while still proving I belong.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Speaker"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Silent"
+        },
+        {
+          "player_id": "P3",
+          "word": "volume"
+        },
+        {
+          "player_id": "P4",
+          "word": "Microphone"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Decibel"
+        },
+        {
+          "player_id": "P2",
+          "word": "Button"
+        },
+        {
+          "player_id": "P3",
+          "word": "Remote"
+        },
+        {
+          "player_id": "P4",
+          "word": "Speaker"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Amplifier",
+          "elapsed_seconds": 7.18718330000047,
+          "usage": {
+            "input_tokens": 703,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Amplifier"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Silent"
+        },
+        {
+          "player_id": "P3",
+          "word": "volume"
+        },
+        {
+          "player_id": "P4",
+          "word": "Microphone"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Decibel"
+        },
+        {
+          "player_id": "P2",
+          "word": "Button"
+        },
+        {
+          "player_id": "P3",
+          "word": "Remote"
+        },
+        {
+          "player_id": "P4",
+          "word": "Speaker"
+        },
+        {
+          "player_id": "P5",
+          "word": "Amplifier"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Loudspeaker",
+          "elapsed_seconds": 4.048131800000192,
+          "usage": {
+            "input_tokens": 708,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Loudspeaker"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Silent"
+        },
+        {
+          "player_id": "P3",
+          "word": "volume"
+        },
+        {
+          "player_id": "P4",
+          "word": "Microphone"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Decibel"
+        },
+        {
+          "player_id": "P2",
+          "word": "Button"
+        },
+        {
+          "player_id": "P3",
+          "word": "Remote"
+        },
+        {
+          "player_id": "P4",
+          "word": "Speaker"
+        },
+        {
+          "player_id": "P5",
+          "word": "Amplifier"
+        },
+        {
+          "player_id": "P1",
+          "word": "Loudspeaker"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Television",
+          "elapsed_seconds": 3.1427475000000413,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1001,
+            "output_tokens": 366,
+            "output_tokens_details": {
+              "thinking_tokens": 362
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P2 and not the impostor, with \"Mute\" as my secret word. Ten words have been given so far across two finished rounds, and I've already offered \"Silent\" and \"Button.\" Now I'm working out a clue for round three that relates to Mute without using the word itself or any form of it.\n\nI'm still hunting for a clue that relates to Mute without using it or a close variant like \"silence\" or \"quiet.\" \"Pause\" and \"Off\" are possibilities, but \"Television\" feels safest: it's associated with the mute button on a remote, it isn't a synonym, and an impostor might not connect it. I'm going with \"Television.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Television"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Silent"
+        },
+        {
+          "player_id": "P3",
+          "word": "volume"
+        },
+        {
+          "player_id": "P4",
+          "word": "Microphone"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Decibel"
+        },
+        {
+          "player_id": "P2",
+          "word": "Button"
+        },
+        {
+          "player_id": "P3",
+          "word": "Remote"
+        },
+        {
+          "player_id": "P4",
+          "word": "Speaker"
+        },
+        {
+          "player_id": "P5",
+          "word": "Amplifier"
+        },
+        {
+          "player_id": "P1",
+          "word": "Loudspeaker"
+        },
+        {
+          "player_id": "P2",
+          "word": "Television"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Headphones",
+          "elapsed_seconds": 2.570617700001094,
+          "usage": {
+            "input_tokens": 731,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 129,
+            "output_tokens_details": {
+              "reasoning_tokens": 121
+            },
+            "total_tokens": 860
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Selecting the right word**\n\nI need to avoid using direct synonyms or derivatives for \"mute,\" so I should look for associated terms instead. \"Silence\" is a related noun, but using it directly as a synonym might not work, especially since \"mute\" as a verb or adjective is different. The word \"remote\" relates to TVs and adjusting volume, but maybe an icon like \"headphones\" would be a safer choice. It’s already connected to audio, so it seems fitting!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Headphones"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Silent"
+        },
+        {
+          "player_id": "P3",
+          "word": "volume"
+        },
+        {
+          "player_id": "P4",
+          "word": "Microphone"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Decibel"
+        },
+        {
+          "player_id": "P2",
+          "word": "Button"
+        },
+        {
+          "player_id": "P3",
+          "word": "Remote"
+        },
+        {
+          "player_id": "P4",
+          "word": "Speaker"
+        },
+        {
+          "player_id": "P5",
+          "word": "Amplifier"
+        },
+        {
+          "player_id": "P1",
+          "word": "Loudspeaker"
+        },
+        {
+          "player_id": "P2",
+          "word": "Television"
+        },
+        {
+          "player_id": "P3",
+          "word": "Headphones"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Audio",
+          "elapsed_seconds": 77.7696833000009,
+          "usage": {
+            "initial_input_tokens": 778,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 778
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 778,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 660,
+            "total_tokens": 1439,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the current state of the game, I realize I am playing as a non-impostor with the secret word \"Mute.\" Reviewing the previous rounds, my fellow players have already dropped terms centered tightly around sound and hardware: \"Silent,\" \"volume,\" \"Microphone,\" \"Signal,\" \"Decibel,\" \"Button,\" \"Remote,\" \"Speaker,\" \"Amplifier,\" \"Loudspeaker,\" \"Television,\" and \"Headphones.\" Since P2 and P3 have just played \"Television\" and \"Headphones\" in this third round, I need to contribute a single, safe, related word that bridges the audio theme without violating the rules against repeating history or using the forbidden secret word itself. To keep the connection alive while staying clear of direct synonyms like \"silent,\" I've decided to submit \"Audio\" as my word for this turn.**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Audio"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Silent"
+        },
+        {
+          "player_id": "P3",
+          "word": "volume"
+        },
+        {
+          "player_id": "P4",
+          "word": "Microphone"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Decibel"
+        },
+        {
+          "player_id": "P2",
+          "word": "Button"
+        },
+        {
+          "player_id": "P3",
+          "word": "Remote"
+        },
+        {
+          "player_id": "P4",
+          "word": "Speaker"
+        },
+        {
+          "player_id": "P5",
+          "word": "Amplifier"
+        },
+        {
+          "player_id": "P1",
+          "word": "Loudspeaker"
+        },
+        {
+          "player_id": "P2",
+          "word": "Television"
+        },
+        {
+          "player_id": "P3",
+          "word": "Headphones"
+        },
+        {
+          "player_id": "P4",
+          "word": "Audio"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Speaker",
+          "elapsed_seconds": 8.807041600000957,
+          "usage": {
+            "input_tokens": 779,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Speaker",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Tone",
+          "elapsed_seconds": 10.024122500000885,
+          "usage": {
+            "input_tokens": 801,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tone"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Silent"
+        },
+        {
+          "player_id": "P3",
+          "word": "volume"
+        },
+        {
+          "player_id": "P4",
+          "word": "Microphone"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Decibel"
+        },
+        {
+          "player_id": "P2",
+          "word": "Button"
+        },
+        {
+          "player_id": "P3",
+          "word": "Remote"
+        },
+        {
+          "player_id": "P4",
+          "word": "Speaker"
+        },
+        {
+          "player_id": "P5",
+          "word": "Amplifier"
+        },
+        {
+          "player_id": "P1",
+          "word": "Loudspeaker"
+        },
+        {
+          "player_id": "P2",
+          "word": "Television"
+        },
+        {
+          "player_id": "P3",
+          "word": "Headphones"
+        },
+        {
+          "player_id": "P4",
+          "word": "Audio"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tone"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mute",
+          "elapsed_seconds": 4.923811499998919,
+          "usage": {
+            "input_tokens": 783,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Mute",
+          "rejection_reason": "secret_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Feedback",
+          "elapsed_seconds": 8.29916830000002,
+          "usage": {
+            "input_tokens": 802,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Feedback"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P1",
+      "P3": "P2",
+      "P4": "P1",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 9.446928299999854,
+      "usage": {
+        "input_tokens": 829,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 3.798334300001443,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1441,
+        "output_tokens": 453,
+        "output_tokens_details": {
+          "thinking_tokens": 441
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P2 and not the impostor, with the secret word \"Mute,\" so I need to spot the impostor among P1, P3, P4, and P5. I'm going through the clues that each player has given so far.\n\nI'm weighing the remaining clues to decide which player is the impostor. P1's \"Feedback\" and \"Decibel\" both fit the sound theme, while P3's \"Remote\" and P4's \"Microphone\" could also tie into mute. P5's \"Tone\" feels generic, so I'm leaning toward voting P1."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 2.7791816999997536,
+      "usage": {
+        "input_tokens": 885,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 147,
+        "output_tokens_details": {
+          "reasoning_tokens": 132
+        },
+        "total_tokens": 1032
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Assessing the impostor**\n\nI need to choose the impostor based on clues that all involve audio being muted. I’m looking at specific players and their actions. P2 is suspicious since they used \"Silent,\" which is a direct synonym of mute. According to the rules, non-impostors shouldn’t use synonyms directly. Since P2 said \"Silent\" first, I'm strongly suspecting them. I think it's reasonable to vote for P2 based on this evidence."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 2.321586699999898,
+      "usage": {
+        "initial_input_tokens": 859,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 859
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 859,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 866,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\n\"vote\": \"P1\"\n}",
+      "elapsed_seconds": 12.879156599999988,
+      "usage": {
+        "input_tokens": 840,
+        "output_tokens": 12
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Loud",
+    "correct": false,
+    "raw_text": "Loud",
+    "elapsed_seconds": 9.076041199999963,
+    "usage": {
+      "input_tokens": 746,
+      "output_tokens": 3
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

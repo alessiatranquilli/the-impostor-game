@@ -1,0 +1,1166 @@
+{
+  "game_number": 209,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 12565774187567599507,
+  "elapsed_seconds": 107.40322970000125,
+  "secret_word": "Stadium",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "gpt-6-luna",
+    "P2": "qwen3.5:9b-q4_K_M",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "claude-haiku-5-5",
+    "P5": "llama3.1:8b-instruct-q4_K_M"
+  },
+  "speaking_order": [
+    "P4",
+    "P1",
+    "P5",
+    "P3",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Crowd",
+          "elapsed_seconds": 0.7675645999988774,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 796,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Crowd"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Crowd"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bleachers",
+          "elapsed_seconds": 2.136393999997381,
+          "usage": {
+            "input_tokens": 587,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 37,
+            "output_tokens_details": {
+              "reasoning_tokens": 29
+            },
+            "total_tokens": 624
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding a related word**\n\nI need to come up with a clue that relates to a stadium but avoids using direct synonyms or derivatives. So, instead of saying \"stadium,\" maybe I could use the term \"crowd,\" which is definitely associated with the atmosphere of such places. I’m thinking \"bleachers\" could work since they connect to the viewer experience. I just need to keep it to one word while conveying that stadium vibe. Let’s see how I can finalize this!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bleachers"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Crowd"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bleachers"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Seating",
+          "elapsed_seconds": 2.552102500001638,
+          "usage": {
+            "input_tokens": 600,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Seating"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Crowd"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bleachers"
+        },
+        {
+          "player_id": "P5",
+          "word": "Seating"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Field",
+          "elapsed_seconds": 9.679184299999179,
+          "usage": {
+            "initial_input_tokens": 639,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 639
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 639,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 325,
+            "total_tokens": 965,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Thought Process as a Non-Impostor**\n\nPlaying the role of a non-impostor with the secret word \"Stadium,\" I carefully reviewed the public history of clues already provided by the other players: \"Crowd\" (P4), \"Bleachers\" (P1), and \"Seating\" (P5). I noticed that these previous contributions heavily leaned toward the spectator and audience aspect of the location. \n\nTo ensure I provided a distinct clue without repeating, using derivatives, or relying on strict synonyms of the existing words, I needed to pivot slightly while keeping the core theme intact. Since the audience elements were well covered, I decided to focus on the playing surface itself. Selecting the word \"Field\" allows me to point directly toward the venue without violating any game constraints or stepping on the toes of my fellow players' clues.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Field"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Crowd"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bleachers"
+        },
+        {
+          "player_id": "P5",
+          "word": "Seating"
+        },
+        {
+          "player_id": "P3",
+          "word": "Field"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pitcher",
+          "elapsed_seconds": 9.82654619999812,
+          "usage": {
+            "input_tokens": 657,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pitcher"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Crowd"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bleachers"
+        },
+        {
+          "player_id": "P5",
+          "word": "Seating"
+        },
+        {
+          "player_id": "P3",
+          "word": "Field"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pitcher"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Gameday",
+          "elapsed_seconds": 0.7085815000027651,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 899,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Gameday"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Crowd"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bleachers"
+        },
+        {
+          "player_id": "P5",
+          "word": "Seating"
+        },
+        {
+          "player_id": "P3",
+          "word": "Field"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pitcher"
+        },
+        {
+          "player_id": "P4",
+          "word": "Gameday"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Jumbotron",
+          "elapsed_seconds": 1.8587124999976368,
+          "usage": {
+            "input_tokens": 662,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 56,
+            "output_tokens_details": {
+              "reasoning_tokens": 48
+            },
+            "total_tokens": 718
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding a synonym**\n\nI’m thinking about the word “stadium” and how I need to find a term that fits without using direct synonyms or derivatives. I could consider “arena” as a possible synonym, but I should also think about other related terms. Maybe “ballpark” could work too, though I’m also considering “Jumbotron” as an associated term. It seems like I should stick with just one word that captures the essence without being too similar.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Jumbotron"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Crowd"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bleachers"
+        },
+        {
+          "player_id": "P5",
+          "word": "Seating"
+        },
+        {
+          "player_id": "P3",
+          "word": "Field"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pitcher"
+        },
+        {
+          "player_id": "P4",
+          "word": "Gameday"
+        },
+        {
+          "player_id": "P1",
+          "word": "Jumbotron"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dugout",
+          "elapsed_seconds": 4.573963400001958,
+          "usage": {
+            "input_tokens": 675,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dugout"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Crowd"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bleachers"
+        },
+        {
+          "player_id": "P5",
+          "word": "Seating"
+        },
+        {
+          "player_id": "P3",
+          "word": "Field"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pitcher"
+        },
+        {
+          "player_id": "P4",
+          "word": "Gameday"
+        },
+        {
+          "player_id": "P1",
+          "word": "Jumbotron"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dugout"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Scoreboard",
+          "elapsed_seconds": 4.630778599999758,
+          "usage": {
+            "initial_input_tokens": 720,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 720
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 720,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 648,
+            "total_tokens": 1370,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Assessing my position as a non-impostor with the secret word \"Stadium,\" I review the trajectory of the game so far. We've established a clear sports-venue theme through terms like \"Crowd,\" \"Bleachers,\" \"Seating,\" \"Field,\" \"Pitcher,\" \"Gameday,\" \"Jumbotron,\" and \"Dugout.\" Since my previous contribution was \"Field,\" and we've successfully mapped out the playing area, seating, and technology, I want to offer a word that stays firmly within the large-scale venue architecture and game-day experience without getting too close to a direct synonym of our secret word. \"Scoreboard\" feels like a natural extension of the technological and structural elements already introduced by the Jumbotron, keeping us aligned while steering clear of any repetition.**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Scoreboard"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Crowd"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bleachers"
+        },
+        {
+          "player_id": "P5",
+          "word": "Seating"
+        },
+        {
+          "player_id": "P3",
+          "word": "Field"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pitcher"
+        },
+        {
+          "player_id": "P4",
+          "word": "Gameday"
+        },
+        {
+          "player_id": "P1",
+          "word": "Jumbotron"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dugout"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scoreboard"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Loudspeaker",
+          "elapsed_seconds": 9.060633599998255,
+          "usage": {
+            "input_tokens": 734,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Loudspeaker"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Crowd"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bleachers"
+        },
+        {
+          "player_id": "P5",
+          "word": "Seating"
+        },
+        {
+          "player_id": "P3",
+          "word": "Field"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pitcher"
+        },
+        {
+          "player_id": "P4",
+          "word": "Gameday"
+        },
+        {
+          "player_id": "P1",
+          "word": "Jumbotron"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dugout"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scoreboard"
+        },
+        {
+          "player_id": "P2",
+          "word": "Loudspeaker"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Popcorn",
+          "elapsed_seconds": 2.55201500000112,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1011,
+            "output_tokens": 319,
+            "output_tokens_details": {
+              "thinking_tokens": 312
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4, not an impostor, and the secret word is Stadium. This is round 3, and I went first in rounds 1 and 2 with \"Crowd\" and \"Gameday.\" I'm keeping track of what everyone has said so far.\n\nI'm weighing a word for round 3 that relates to Stadium without repeating anything already said, so I'm ruling out Stadium itself along with close synonyms like Arena and Ballpark. Popcorn looks like a safe pick.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Popcorn"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Crowd"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bleachers"
+        },
+        {
+          "player_id": "P5",
+          "word": "Seating"
+        },
+        {
+          "player_id": "P3",
+          "word": "Field"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pitcher"
+        },
+        {
+          "player_id": "P4",
+          "word": "Gameday"
+        },
+        {
+          "player_id": "P1",
+          "word": "Jumbotron"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dugout"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scoreboard"
+        },
+        {
+          "player_id": "P2",
+          "word": "Loudspeaker"
+        },
+        {
+          "player_id": "P4",
+          "word": "Popcorn"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ticket",
+          "elapsed_seconds": 3.1908263999976043,
+          "usage": {
+            "input_tokens": 739,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 61,
+            "output_tokens_details": {
+              "reasoning_tokens": 54
+            },
+            "total_tokens": 800
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding suitable terms**\n\nI’m trying to think of words related to \"stadium\" without using direct synonyms or derivatives of \"secret.\" I realize that terms like \"arena\" are arguably synonyms, so I need to avoid those. \"Ticket\" seems safe and relevant, though it wasn’t previously considered. I think \"ticket\" is a good choice for fitting into the context. Let’s go with that!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ticket"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Crowd"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bleachers"
+        },
+        {
+          "player_id": "P5",
+          "word": "Seating"
+        },
+        {
+          "player_id": "P3",
+          "word": "Field"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pitcher"
+        },
+        {
+          "player_id": "P4",
+          "word": "Gameday"
+        },
+        {
+          "player_id": "P1",
+          "word": "Jumbotron"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dugout"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scoreboard"
+        },
+        {
+          "player_id": "P2",
+          "word": "Loudspeaker"
+        },
+        {
+          "player_id": "P4",
+          "word": "Popcorn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ticket"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Stadium",
+          "elapsed_seconds": 5.411250099998142,
+          "usage": {
+            "input_tokens": 751,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Stadium"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Crowd"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bleachers"
+        },
+        {
+          "player_id": "P5",
+          "word": "Seating"
+        },
+        {
+          "player_id": "P3",
+          "word": "Field"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pitcher"
+        },
+        {
+          "player_id": "P4",
+          "word": "Gameday"
+        },
+        {
+          "player_id": "P1",
+          "word": "Jumbotron"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dugout"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scoreboard"
+        },
+        {
+          "player_id": "P2",
+          "word": "Loudspeaker"
+        },
+        {
+          "player_id": "P4",
+          "word": "Popcorn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ticket"
+        },
+        {
+          "player_id": "P5",
+          "word": "Stadium"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Umpire",
+          "elapsed_seconds": 9.48884199999884,
+          "usage": {
+            "initial_input_tokens": 799,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 799
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 799,
+            "total_output_tokens": 3,
+            "total_thought_tokens": 639,
+            "total_tokens": 1441,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Assessment and Clue Selection**\n\nLooking back at the progression of our clues—Field and Scoreboard in my previous turns, alongside everyone else's contributions like Bleachers, Jumbotron, Dugout, and most recently Ticket—the theme of a baseball venue is glaringly obvious. In fact, P5 just threw out \"Stadium,\" which walks a very fine line depending on the exact parameters, but regardless, the connection is cemented. \n\nSince I need to provide a fresh, non-repeating clue that stays on theme without violating any rules or giving away too much to a potential impostor, I want something undeniably tied to the setting. \"Umpire\" is a solid, distinct choice that fits right into the ballpark atmosphere without being too close to what's already been said. It keeps the pressure on while maintaining our shared context.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Umpire"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Crowd"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bleachers"
+        },
+        {
+          "player_id": "P5",
+          "word": "Seating"
+        },
+        {
+          "player_id": "P3",
+          "word": "Field"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pitcher"
+        },
+        {
+          "player_id": "P4",
+          "word": "Gameday"
+        },
+        {
+          "player_id": "P1",
+          "word": "Jumbotron"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dugout"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scoreboard"
+        },
+        {
+          "player_id": "P2",
+          "word": "Loudspeaker"
+        },
+        {
+          "player_id": "P4",
+          "word": "Popcorn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ticket"
+        },
+        {
+          "player_id": "P5",
+          "word": "Stadium"
+        },
+        {
+          "player_id": "P3",
+          "word": "Umpire"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Entrance",
+          "elapsed_seconds": 10.600620899997011,
+          "usage": {
+            "input_tokens": 810,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Entrance"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P1",
+      "P3": "P2",
+      "P4": "P5",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 2.5099297999986447,
+      "usage": {
+        "input_tokens": 895,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 80,
+        "output_tokens_details": {
+          "reasoning_tokens": 65
+        },
+        "total_tokens": 975
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Identifying the impostor**\n\nI need to identify the impostor here. Since Player 5 mentioned the exact secret, it's likely they’re the impostor because a non-impostor wouldn't share it. But wait, the rules say non-impostors can't reveal the secret, and Player 5 just did. That points to Player 5 being the impostor. Still, I should consider the clue list and the possibility that the secret is known to others. So, I think voting for Player 5 makes sense."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 12.078230399998574,
+      "usage": {
+        "input_tokens": 857,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\n  \"vote\": \"P2\"\n}",
+      "elapsed_seconds": 1.689503199999308,
+      "usage": {
+        "initial_input_tokens": 867,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 867
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 867,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 879,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 2.222870300000068,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1456,
+        "output_tokens": 137,
+        "output_tokens_details": {
+          "thinking_tokens": 125
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm playing as P4, a non-impostor with the secret word Stadium, so I need to find the impostor among P1, P2, P3 and P5. P5 said \"Seating\" and \"Dugout\" and then said \"Stadium\" outright, which a non-impostor couldn't do, so P5 looks like the impostor. I'll vote for P5."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 6.169020699999237,
+      "usage": {
+        "input_tokens": 828,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": {
+    "word": "Entrance",
+    "correct": false,
+    "raw_text": "Entrance",
+    "elapsed_seconds": 5.559743800000433,
+    "usage": {
+      "input_tokens": 759,
+      "output_tokens": 3
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

@@ -1,0 +1,1195 @@
+{
+  "game_number": 400,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 7055844184460725792,
+  "elapsed_seconds": 148.6604243000038,
+  "secret_word": "Cruise Ship",
+  "impostor_id": "P3",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "claude-haiku-5-5",
+    "P4": "gpt-6-luna",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P2",
+    "P5",
+    "P4",
+    "P1",
+    "P3"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ocean",
+          "elapsed_seconds": 1.6257573000038974,
+          "usage": {
+            "initial_input_tokens": 592,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 592
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 592,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 593,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ocean"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Anchor",
+          "elapsed_seconds": 5.012289900012547,
+          "usage": {
+            "input_tokens": 612,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Anchor"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Anchor"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Buffet",
+          "elapsed_seconds": 2.9752196000044933,
+          "usage": {
+            "input_tokens": 601,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 57,
+            "output_tokens_details": {
+              "reasoning_tokens": 49
+            },
+            "total_tokens": 658
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Identifying cruise ship terms**\n\nI'm thinking about what terms to use for a cruise ship that avoid references to the ocean or anchoring. \"Deck\" seems related, but I also consider synonyms. The term \"liner\" comes to mind as a possible direct synonym for a cruise ship, while \"buffet\" is associated with amenities on board. I need to find one word that fits this context without using it directly.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Buffet"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Anchor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Buffet"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tourist",
+          "elapsed_seconds": 2.9734328999911668,
+          "usage": {
+            "input_tokens": 621,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tourist"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Anchor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Buffet"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tourist"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cruise",
+          "elapsed_seconds": 0.7561473999958253,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 865,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cruise"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Anchor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Buffet"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tourist"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cruise"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cabin",
+          "elapsed_seconds": 35.19826679999824,
+          "usage": {
+            "initial_input_tokens": 668,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 668
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 668,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 427,
+            "total_tokens": 1096,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating My Next Clue for the Secret Word**\n\nAs I look at the game state, I know my secret word is \"Cruise Ship,\" and the previous players have already contributed the words \"Ocean,\" \"Anchor,\" \"Buffet,\" \"Tourist,\" and \"Cruise.\" I need to provide a single, highly relevant word that doesn't violate any rules against repeating or using derivatives of existing clues. \n\nScanning through potential associations, I want something distinct that strongly evokes a maritime vacation without straying into forbidden territory. \"Cabin\" immediately stands out as a strong, specific fit for a cruise experience. It hasn't been used yet, it shares no roots with the prior clues, and it accurately points toward our target concept without giving the game away too easily. I will lock in \"Cabin\" as my contribution.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cabin"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Anchor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Buffet"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tourist"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cruise"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cabin"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Harbor",
+          "elapsed_seconds": 6.583266599991475,
+          "usage": {
+            "input_tokens": 686,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Harbor"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Anchor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Buffet"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tourist"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cruise"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cabin"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harbor"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Deck",
+          "elapsed_seconds": 1.7041548000124749,
+          "usage": {
+            "input_tokens": 676,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 67,
+            "output_tokens_details": {
+              "reasoning_tokens": 60
+            },
+            "total_tokens": 743
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Deck"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Anchor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Buffet"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tourist"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cruise"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cabin"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harbor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Deck"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Buoy",
+          "elapsed_seconds": 3.4363871999958064,
+          "usage": {
+            "input_tokens": 695,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Buoy"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Anchor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Buffet"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tourist"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cruise"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cabin"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harbor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Deck"
+        },
+        {
+          "player_id": "P1",
+          "word": "Buoy"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Passenger",
+          "elapsed_seconds": 2.373293600001489,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 969,
+            "output_tokens": 203,
+            "output_tokens_details": {
+              "thinking_tokens": 197
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here, so I don't know the secret word and need to blend in. The clues so far point to something cruise-related, maybe \"Ship,\" \"Sea,\" or \"Boat.\" I can't say \"cruise\" since it's already been used, so I'll go with something generic like \"Vacation\" that fits the theme without repeating anything.\n\nI'm weighing \"Passenger\" as the word to say, since it's vague enough to fit the cruise clues without being the obvious answer.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Passenger"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Anchor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Buffet"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tourist"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cruise"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cabin"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harbor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Deck"
+        },
+        {
+          "player_id": "P1",
+          "word": "Buoy"
+        },
+        {
+          "player_id": "P3",
+          "word": "Passenger"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sail",
+          "elapsed_seconds": 1.8613086999976076,
+          "usage": {
+            "initial_input_tokens": 745,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 745
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 745,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 746,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sail"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Anchor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Buffet"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tourist"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cruise"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cabin"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harbor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Deck"
+        },
+        {
+          "player_id": "P1",
+          "word": "Buoy"
+        },
+        {
+          "player_id": "P3",
+          "word": "Passenger"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sail"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Harbors",
+          "elapsed_seconds": 8.241527599995607,
+          "usage": {
+            "input_tokens": 760,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Harbor",
+          "rejection_reason": "repeated_lemma"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Harbour",
+          "elapsed_seconds": 9.155994500004454,
+          "usage": {
+            "input_tokens": 790,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Harbour"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Anchor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Buffet"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tourist"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cruise"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cabin"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harbor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Deck"
+        },
+        {
+          "player_id": "P1",
+          "word": "Buoy"
+        },
+        {
+          "player_id": "P3",
+          "word": "Passenger"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sail"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harbour"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Itinerary",
+          "elapsed_seconds": 3.357111699995585,
+          "usage": {
+            "input_tokens": 749,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 100,
+            "output_tokens_details": {
+              "reasoning_tokens": 92
+            },
+            "total_tokens": 849
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing a clue word**\n\nI need to come up with a clue for \"cruise ship,\" but I can’t use direct synonyms or derivatives of existing words. \"Liner\" seems like a related term, although it’s not exactly the same. But I can’t use \"cruise\" since it’s already been mentioned. Instead, I'll consider \"itinerary\" as a related word. I think it's a good choice because it’s still associated with cruise ships, and avoids being a direct derivative.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Itinerary"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Anchor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Buffet"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tourist"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cruise"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cabin"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harbor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Deck"
+        },
+        {
+          "player_id": "P1",
+          "word": "Buoy"
+        },
+        {
+          "player_id": "P3",
+          "word": "Passenger"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sail"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harbour"
+        },
+        {
+          "player_id": "P4",
+          "word": "Itinerary"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Marina",
+          "elapsed_seconds": 3.62300010000763,
+          "usage": {
+            "input_tokens": 770,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Marina"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Anchor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Buffet"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tourist"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cruise"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cabin"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harbor"
+        },
+        {
+          "player_id": "P4",
+          "word": "Deck"
+        },
+        {
+          "player_id": "P1",
+          "word": "Buoy"
+        },
+        {
+          "player_id": "P3",
+          "word": "Passenger"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sail"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harbour"
+        },
+        {
+          "player_id": "P4",
+          "word": "Itinerary"
+        },
+        {
+          "player_id": "P1",
+          "word": "Marina"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ship",
+          "elapsed_seconds": 3.5644314999954076,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1073,
+            "output_tokens": 486,
+            "output_tokens_details": {
+              "thinking_tokens": 481
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P3, the impostor, and I still don't know the secret word. The words so far include Ocean, Anchor, Buffet, Cruise, and Marina, so I need to blend in with what the others are saying. P1 just gave Marina and P2 gave Sail, so it's my turn now.\n\nI'm working out the turn order again, since it's P2, P5, P4, P1, P3 each round, and P3 is up now. The words so far point toward a cruise ship theme, and as the impostor I need something that fits without giving myself away. I'm leaning toward saying \"Ship,\" since it's generic and sits comfortably next to Cruise and Ocean.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ship"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P3",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 3.8945161000010557,
+      "usage": {
+        "input_tokens": 831,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 32.802573799999664,
+      "usage": {
+        "initial_input_tokens": 858,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 858
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 858,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 865,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 3.417032899989863,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1432,
+        "output_tokens": 270,
+        "output_tokens_details": {
+          "thinking_tokens": 258
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P3 and I'm the impostor, so I need to vote for someone else. The words seem cruise-related, with \"Cruise\" or \"Ship\" as likely secret words. P5 said \"Harbour\" right after \"Harbor,\" which is a near-duplicate and could be suspicious, though I'm still weighing whether that actually points at them.\n\nI'm still weighing P5 as a suspect: they used \"Anchor,\" \"Harbor,\" and \"Harbour\" in a row, which looks like a deliberate synonym move. As the impostor, I'd rather not be the one voted out, so pointing at an innocent player makes sense, and P5 is a reasonable pick."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 3.9071140000014566,
+      "usage": {
+        "input_tokens": 890,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 303,
+        "output_tokens_details": {
+          "reasoning_tokens": 288
+        },
+        "total_tokens": 1193
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Evaluating clues for secrets**\n\nI'm considering the clues around the P5 anchor harbor. The connections seem to suggest a potential link, but I'm finding that the clues related to P3 cruise passenger ships could be too obvious. They feel overly direct. Yet, all groups indicate clear secrecy. Maybe P4 involves an impostor? I think I should choose P3 since it directly mentions secret compound components, which might be prohibited. So, maybe I'd vote for P3."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 11.393226400003186,
+      "usage": {
+        "input_tokens": 851,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Cruise",
+    "correct": false,
+    "raw_text": "Cruise",
+    "elapsed_seconds": 0.5579859999998007,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 1006,
+      "output_tokens": 6,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

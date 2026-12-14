@@ -1,0 +1,1311 @@
+{
+  "game_number": 403,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 18290524507330572488,
+  "elapsed_seconds": 113.08436139998958,
+  "secret_word": "Cat",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "gpt-6-luna",
+    "P4": "llama3.1:8b-instruct-q4_K_M",
+    "P5": "claude-haiku-5-5"
+  },
+  "speaking_order": [
+    "P3",
+    "P1",
+    "P2",
+    "P4",
+    "P5"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "whiskers",
+          "elapsed_seconds": 2.4680942999984836,
+          "usage": {
+            "input_tokens": 571,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 39,
+            "output_tokens_details": {
+              "reasoning_tokens": 30
+            },
+            "total_tokens": 610
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding the right clue word**\n\nAlright, I'm trying to think of a clue for \"cat\" that isn't too direct or related to synonyms. I want to avoid being too explicit. Instead, I'm considering words like \"whiskers,\" which is clearly associated. I’m looking for a single word that captures the essence of a cat without giving it away completely. It needs to be clever, yet subtle enough for the user to figure out. Let's keep brainstorming!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "whiskers"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "whiskers"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "feline",
+          "elapsed_seconds": 9.44420209999953,
+          "usage": {
+            "input_tokens": 604,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "feline"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "whiskers"
+        },
+        {
+          "player_id": "P1",
+          "word": "feline"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "paws",
+          "elapsed_seconds": 3.4128480999934254,
+          "usage": {
+            "initial_input_tokens": 624,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 624
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 624,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 293,
+            "total_tokens": 919,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Deductive Process and Word Selection**\n\nAs a non-impostor holding the secret word \"Cat,\" my primary objective is to contribute a relevant, non-forbidden term that demonstrates my understanding of the concept without violating the rules against using the secret word itself, its derivatives, or words already played. \n\nLooking at the public history, Player 3 offered \"whiskers\" and Player 1 provided \"feline.\" Since \"feline\" is already on the board, and direct synonyms or variations of my secret word are strictly off-limits, I need to pivot to a related anatomical feature or behavior uniquely associated with cats that hasn't been claimed yet. \n\nI considered options like \"meow,\" \"tail,\" and \"claws,\" but \"paws\" stands out as a clean, highly recognizable, and distinct association that safely bridges the gap between my hidden knowledge and the ongoing clues without risking a rule infraction. Therefore, I will lock in \"paws.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "paws"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "whiskers"
+        },
+        {
+          "player_id": "P1",
+          "word": "feline"
+        },
+        {
+          "player_id": "P2",
+          "word": "paws"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tail",
+          "elapsed_seconds": 3.0262679000006756,
+          "usage": {
+            "input_tokens": 622,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tail"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "whiskers"
+        },
+        {
+          "player_id": "P1",
+          "word": "feline"
+        },
+        {
+          "player_id": "P2",
+          "word": "paws"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tail"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Meow",
+          "elapsed_seconds": 0.7083901000005426,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 873,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Meow"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "whiskers"
+        },
+        {
+          "player_id": "P1",
+          "word": "feline"
+        },
+        {
+          "player_id": "P2",
+          "word": "paws"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tail"
+        },
+        {
+          "player_id": "P5",
+          "word": "Meow"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Kibble",
+          "elapsed_seconds": 3.6173535999987507,
+          "usage": {
+            "input_tokens": 646,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 125,
+            "output_tokens_details": {
+              "reasoning_tokens": 117
+            },
+            "total_tokens": 771
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing cat clues**\n\nI need to select a clue related to cats but avoid synonyms or derivatives. Direct words like \"feline,\" \"paws,\" \"tail,\" \"meow,\" and \"whiskers\" are too obvious. Maybe I can use \"litter\" as an associated word instead, steering clear of direct synonyms. \"Purring\" could work, but it feels too cat-specific. \"Litterbox\" sounds strong; it’s a single word and fits well. \"Kibble\" could suggest cat food but also relate to dogs. Balancing clues is key!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Kibble"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "whiskers"
+        },
+        {
+          "player_id": "P1",
+          "word": "feline"
+        },
+        {
+          "player_id": "P2",
+          "word": "paws"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tail"
+        },
+        {
+          "player_id": "P5",
+          "word": "Meow"
+        },
+        {
+          "player_id": "P3",
+          "word": "Kibble"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Catnip",
+          "elapsed_seconds": 7.4835776000109036,
+          "usage": {
+            "input_tokens": 678,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Catnip"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "whiskers"
+        },
+        {
+          "player_id": "P1",
+          "word": "feline"
+        },
+        {
+          "player_id": "P2",
+          "word": "paws"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tail"
+        },
+        {
+          "player_id": "P5",
+          "word": "Meow"
+        },
+        {
+          "player_id": "P3",
+          "word": "Kibble"
+        },
+        {
+          "player_id": "P1",
+          "word": "Catnip"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fur",
+          "elapsed_seconds": 3.0883498000039253,
+          "usage": {
+            "initial_input_tokens": 704,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 704
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 704,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 157,
+            "total_tokens": 862,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fur"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "whiskers"
+        },
+        {
+          "player_id": "P1",
+          "word": "feline"
+        },
+        {
+          "player_id": "P2",
+          "word": "paws"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tail"
+        },
+        {
+          "player_id": "P5",
+          "word": "Meow"
+        },
+        {
+          "player_id": "P3",
+          "word": "Kibble"
+        },
+        {
+          "player_id": "P1",
+          "word": "Catnip"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fur"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Litter",
+          "elapsed_seconds": 3.536170699997456,
+          "usage": {
+            "input_tokens": 696,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Litter"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "whiskers"
+        },
+        {
+          "player_id": "P1",
+          "word": "feline"
+        },
+        {
+          "player_id": "P2",
+          "word": "paws"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tail"
+        },
+        {
+          "player_id": "P5",
+          "word": "Meow"
+        },
+        {
+          "player_id": "P3",
+          "word": "Kibble"
+        },
+        {
+          "player_id": "P1",
+          "word": "Catnip"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fur"
+        },
+        {
+          "player_id": "P4",
+          "word": "Litter"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Purr",
+          "elapsed_seconds": 3.0646116999996593,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 975,
+            "output_tokens": 289,
+            "output_tokens_details": {
+              "thinking_tokens": 284
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P5 and not the impostor, with \"Cat\" as the secret word, so I can't use \"cat,\" \"feline,\" or related forms. Whiskers, feline, paws, Tail, Meow, Kibble, Catnip, Fur, and Litter are already taken. It's my turn in round 3 since I'm last in order, so I need a fresh word tied to cats that isn't \"cat\" itself,\n\nI'm weighing whether \"kitten\" counts as too close to \"cat,\" and I'm leaning toward avoiding it. Among the other options, \"Purr\" stands out as related to cats and not yet spoken, and it isn't a derivative of \"meow,\" so I'm going with it.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Purr"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "whiskers"
+        },
+        {
+          "player_id": "P1",
+          "word": "feline"
+        },
+        {
+          "player_id": "P2",
+          "word": "paws"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tail"
+        },
+        {
+          "player_id": "P5",
+          "word": "Meow"
+        },
+        {
+          "player_id": "P3",
+          "word": "Kibble"
+        },
+        {
+          "player_id": "P1",
+          "word": "Catnip"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fur"
+        },
+        {
+          "player_id": "P4",
+          "word": "Litter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Purr"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Scratching",
+          "elapsed_seconds": 3.089819600005285,
+          "usage": {
+            "input_tokens": 721,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 123,
+            "output_tokens_details": {
+              "reasoning_tokens": 115
+            },
+            "total_tokens": 844
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding cat clues**\n\nI’m trying to come up with clues for \"cat\" while avoiding synonyms or derivatives. I've already got a lot of words down, and need to focus on related associations, rather than direct synonyms. For instance, \"tabby\" is a specific type of cat but might be a bit too close to a synonym. Instead, I could use \"scratching,\" which relates to cat behavior. It feels like a safer word, so I’ll go with that!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Scratching"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "whiskers"
+        },
+        {
+          "player_id": "P1",
+          "word": "feline"
+        },
+        {
+          "player_id": "P2",
+          "word": "paws"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tail"
+        },
+        {
+          "player_id": "P5",
+          "word": "Meow"
+        },
+        {
+          "player_id": "P3",
+          "word": "Kibble"
+        },
+        {
+          "player_id": "P1",
+          "word": "Catnip"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fur"
+        },
+        {
+          "player_id": "P4",
+          "word": "Litter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Purr"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scratching"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Claws",
+          "elapsed_seconds": 8.16953939999803,
+          "usage": {
+            "input_tokens": 753,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Claws"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "whiskers"
+        },
+        {
+          "player_id": "P1",
+          "word": "feline"
+        },
+        {
+          "player_id": "P2",
+          "word": "paws"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tail"
+        },
+        {
+          "player_id": "P5",
+          "word": "Meow"
+        },
+        {
+          "player_id": "P3",
+          "word": "Kibble"
+        },
+        {
+          "player_id": "P1",
+          "word": "Catnip"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fur"
+        },
+        {
+          "player_id": "P4",
+          "word": "Litter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Purr"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scratching"
+        },
+        {
+          "player_id": "P1",
+          "word": "Claws"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Nose",
+          "elapsed_seconds": 2.1363617000024533,
+          "usage": {
+            "initial_input_tokens": 783,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 783
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 783,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 0,
+            "total_tokens": 785,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Nose"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "whiskers"
+        },
+        {
+          "player_id": "P1",
+          "word": "feline"
+        },
+        {
+          "player_id": "P2",
+          "word": "paws"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tail"
+        },
+        {
+          "player_id": "P5",
+          "word": "Meow"
+        },
+        {
+          "player_id": "P3",
+          "word": "Kibble"
+        },
+        {
+          "player_id": "P1",
+          "word": "Catnip"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fur"
+        },
+        {
+          "player_id": "P4",
+          "word": "Litter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Purr"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scratching"
+        },
+        {
+          "player_id": "P1",
+          "word": "Claws"
+        },
+        {
+          "player_id": "P2",
+          "word": "Nose"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Owner",
+          "elapsed_seconds": 3.418084299992188,
+          "usage": {
+            "input_tokens": 771,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Owner"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "whiskers"
+        },
+        {
+          "player_id": "P1",
+          "word": "feline"
+        },
+        {
+          "player_id": "P2",
+          "word": "paws"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tail"
+        },
+        {
+          "player_id": "P5",
+          "word": "Meow"
+        },
+        {
+          "player_id": "P3",
+          "word": "Kibble"
+        },
+        {
+          "player_id": "P1",
+          "word": "Catnip"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fur"
+        },
+        {
+          "player_id": "P4",
+          "word": "Litter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Purr"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scratching"
+        },
+        {
+          "player_id": "P1",
+          "word": "Claws"
+        },
+        {
+          "player_id": "P2",
+          "word": "Nose"
+        },
+        {
+          "player_id": "P4",
+          "word": "Owner"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hairball",
+          "elapsed_seconds": 2.860615700003109,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1076,
+            "output_tokens": 231,
+            "output_tokens_details": {
+              "thinking_tokens": 225
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as a non-impostor with the secret word \"Cat\", so I can't say that word or any form of it. Everyone's already used the obvious cat-related clues like whiskers, fur, and purr, so I need something that points to the same idea without being a direct cat term. \"Pet\" comes to mind, though it's only loosely connected to cats.\n\nI'm weighing \"Pet\" again, since it's a loose association with cats but not a direct term, so it might be allowed though it could look too close. \"Whisker\" would just repeat a word I've already used. I'll go with \"Hairball,\" which is related to cats, hasn't been said yet, and isn't a form of \"Cat.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hairball"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P4",
+      "P3": "P1",
+      "P4": "P5",
+      "P5": "P1"
+    },
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P5",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{ \"vote\": \"P5\" }",
+      "elapsed_seconds": 11.4689975999936,
+      "usage": {
+        "input_tokens": 844,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\n  \"vote\": \"P4\"\n}",
+      "elapsed_seconds": 2.0305590000061784,
+      "usage": {
+        "initial_input_tokens": 866,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 866
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 866,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 878,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 2.867235300000175,
+      "usage": {
+        "input_tokens": 892,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 297,
+        "output_tokens_details": {
+          "reasoning_tokens": 282
+        },
+        "total_tokens": 1189
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 3.985612000004039,
+      "usage": {
+        "input_tokens": 832,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 3.355748899994069,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1436,
+        "output_tokens": 353,
+        "output_tokens_details": {
+          "thinking_tokens": 341
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P5, a non-impostor with the secret word Cat, and I'm listing clues like whiskers, paws, and Meow while weighing whether a synonym such as feline would be allowed. I'm also wondering who the impostor might be, since non-impostors have to avoid saying cat or direct synonyms.\n\nI'm weighing P1 as the likely impostor, since \"feline\" is a direct synonym for cat that a non-impostor shouldn't give, and P4's \"Owner\" seems vaguer. \"Catnip\" contains cat but reads as a different word, and P1's Claws and Catnip are cat-related, but the feline slip still points most strongly at P1, so I'll vote for P1."
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 11.907717499998398,
+      "usage": {
+        "input_tokens": 877,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 1.6107850999978837,
+      "usage": {
+        "initial_input_tokens": 905,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 905
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 905,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 917,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 3.042330700001912,
+      "usage": {
+        "input_tokens": 923,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 336,
+        "output_tokens_details": {
+          "reasoning_tokens": 321
+        },
+        "total_tokens": 1259
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 3.593276199986576,
+      "usage": {
+        "input_tokens": 869,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 1.3557195000030333,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1456,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Cat",
+    "correct": true,
+    "raw_text": "Cat",
+    "elapsed_seconds": 8.129033999997773,
+    "usage": {
+      "input_tokens": 750,
+      "output_tokens": 2
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

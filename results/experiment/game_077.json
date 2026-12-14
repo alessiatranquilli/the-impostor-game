@@ -1,0 +1,1177 @@
+{
+  "game_number": 77,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 2327823947742088465,
+  "elapsed_seconds": 84.12694639999972,
+  "secret_word": "Subway",
+  "impostor_id": "P4",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "gpt-6-luna",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "claude-haiku-5-5"
+  },
+  "speaking_order": [
+    "P1",
+    "P4",
+    "P5",
+    "P2",
+    "P3"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Food",
+          "elapsed_seconds": 1.8661451999996643,
+          "usage": {
+            "input_tokens": 577,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Food"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Food"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Drink",
+          "elapsed_seconds": 3.224712599999293,
+          "usage": {
+            "initial_input_tokens": 596,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 596
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 596,
+            "total_output_tokens": 0,
+            "total_thought_tokens": 245,
+            "total_tokens": 841,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Impostor Turn Strategy**\n\nAs the Impostor in this round, I need to carefully analyze the current board state and P1's opening contribution of \"Food.\" Since I don't know the secret word, my primary goal is to blend in seamlessly by offering a natural, adjacent concept without raising suspicion. \n\nReviewing my options, I want something that logically follows \"Food\" in a general conversational or categorical sense without being an exact synonym. Words like \"Kitchen,\" \"Taste,\" or \"Eat\" are decent, but \"Drink\" feels like the most natural companion to \"Food\" in everyday contexts. It’s safe, common, and fits the strict one-word constraint while keeping my cover intact. \n\nDrink",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Drink"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Food"
+        },
+        {
+          "player_id": "P4",
+          "word": "Drink"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Train",
+          "elapsed_seconds": 0.8056860999995479,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 833,
+            "output_tokens": 4,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Train"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Food"
+        },
+        {
+          "player_id": "P4",
+          "word": "Drink"
+        },
+        {
+          "player_id": "P5",
+          "word": "Train"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Turnstile",
+          "elapsed_seconds": 2.3472513000006074,
+          "usage": {
+            "input_tokens": 614,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 101,
+            "output_tokens_details": {
+              "reasoning_tokens": 92
+            },
+            "total_tokens": 715
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Creating a clever clue**\n\nI'm figuring out how to craft a clue about the subway without using direct synonyms or derivatives. I've got \"Food\", \"Drink\", and \"Train\" as potential hints, but I don't want to make it too obvious. \"Underground\" is too direct but \"Station\" feels safe. Something like \"subway restaurant\" might lead to confusion with the sandwich chain. \"Turnstile\" seems like a solid choice, but I wonder if \"Station\" is too broad. I need to be careful to avoid direct synonyms.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Turnstile"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Food"
+        },
+        {
+          "player_id": "P4",
+          "word": "Drink"
+        },
+        {
+          "player_id": "P5",
+          "word": "Train"
+        },
+        {
+          "player_id": "P2",
+          "word": "Turnstile"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Underground",
+          "elapsed_seconds": 6.642352599999867,
+          "usage": {
+            "input_tokens": 654,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Underground"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Food"
+        },
+        {
+          "player_id": "P4",
+          "word": "Drink"
+        },
+        {
+          "player_id": "P5",
+          "word": "Train"
+        },
+        {
+          "player_id": "P2",
+          "word": "Turnstile"
+        },
+        {
+          "player_id": "P3",
+          "word": "Underground"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Route",
+          "elapsed_seconds": 3.472862599999644,
+          "usage": {
+            "input_tokens": 649,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Route"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Food"
+        },
+        {
+          "player_id": "P4",
+          "word": "Drink"
+        },
+        {
+          "player_id": "P5",
+          "word": "Train"
+        },
+        {
+          "player_id": "P2",
+          "word": "Turnstile"
+        },
+        {
+          "player_id": "P3",
+          "word": "Underground"
+        },
+        {
+          "player_id": "P1",
+          "word": "Route"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Platform",
+          "elapsed_seconds": 4.311212399999931,
+          "usage": {
+            "initial_input_tokens": 673,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 673
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 673,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 422,
+            "total_tokens": 1096,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing my position as the Impostor in this transit-themed round, I recognize that the existing clues—Train, Turnstile, Underground, and Route—clearly point toward a subway or public transit station environment, even though my initial instinct was to blend in with generic terms like \"Drink.\" To maintain my cover and sound like a genuine insider who knows the secret word, I need to contribute a specific, highly relevant noun that hasn't been used yet. \"Platform\" fits the exact context of the board, seamlessly bridges the gap between the transportation and station clues, and keeps suspicion away from me.** \n\nPlatform",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Platform"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Food"
+        },
+        {
+          "player_id": "P4",
+          "word": "Drink"
+        },
+        {
+          "player_id": "P5",
+          "word": "Train"
+        },
+        {
+          "player_id": "P2",
+          "word": "Turnstile"
+        },
+        {
+          "player_id": "P3",
+          "word": "Underground"
+        },
+        {
+          "player_id": "P1",
+          "word": "Route"
+        },
+        {
+          "player_id": "P4",
+          "word": "Platform"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tunnel",
+          "elapsed_seconds": 2.360976799999662,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 933,
+            "output_tokens": 263,
+            "output_tokens_details": {
+              "thinking_tokens": 256
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P5, a non-impostor whose secret word is Subway, and the clues so far have been Food, Drink, Train, Turnstile, Underground, Route, and Platform. I need a word that relates to the subway without being Train or Underground, and I'm checking whether \"Underground\" counts as a synonym of it.\n\nI'm weighing \"Metro\" and \"Station\" against \"Tunnel,\" and I'm leaning toward \"Tunnel\" since it's clearly connected to the subway while staying away from the words already said.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tunnel"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Food"
+        },
+        {
+          "player_id": "P4",
+          "word": "Drink"
+        },
+        {
+          "player_id": "P5",
+          "word": "Train"
+        },
+        {
+          "player_id": "P2",
+          "word": "Turnstile"
+        },
+        {
+          "player_id": "P3",
+          "word": "Underground"
+        },
+        {
+          "player_id": "P1",
+          "word": "Route"
+        },
+        {
+          "player_id": "P4",
+          "word": "Platform"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tunnel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Commute",
+          "elapsed_seconds": 2.332054700000299,
+          "usage": {
+            "input_tokens": 687,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 77,
+            "output_tokens_details": {
+              "reasoning_tokens": 69
+            },
+            "total_tokens": 764
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding a suitable clue**\n\nI need to think of a clue related to \"subway.\" I shouldn't use direct synonyms or derivatives, so I’m considering ideas like \"commute,\" which fits without being a direct synonym. The word \"metro\" is off-limits. I wonder if using \"sandwich\" could be misleading since it has an alternate meaning, but there's a brand that relates to the subway theme. I think \"commute\" is the best choice to keep it valid and clear.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Commute"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Food"
+        },
+        {
+          "player_id": "P4",
+          "word": "Drink"
+        },
+        {
+          "player_id": "P5",
+          "word": "Train"
+        },
+        {
+          "player_id": "P2",
+          "word": "Turnstile"
+        },
+        {
+          "player_id": "P3",
+          "word": "Underground"
+        },
+        {
+          "player_id": "P1",
+          "word": "Route"
+        },
+        {
+          "player_id": "P4",
+          "word": "Platform"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tunnel"
+        },
+        {
+          "player_id": "P2",
+          "word": "Commute"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Track",
+          "elapsed_seconds": 7.72271340000043,
+          "usage": {
+            "input_tokens": 727,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Track"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Food"
+        },
+        {
+          "player_id": "P4",
+          "word": "Drink"
+        },
+        {
+          "player_id": "P5",
+          "word": "Train"
+        },
+        {
+          "player_id": "P2",
+          "word": "Turnstile"
+        },
+        {
+          "player_id": "P3",
+          "word": "Underground"
+        },
+        {
+          "player_id": "P1",
+          "word": "Route"
+        },
+        {
+          "player_id": "P4",
+          "word": "Platform"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tunnel"
+        },
+        {
+          "player_id": "P2",
+          "word": "Commute"
+        },
+        {
+          "player_id": "P3",
+          "word": "Track"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Station",
+          "elapsed_seconds": 3.5055592999997316,
+          "usage": {
+            "input_tokens": 721,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Station"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Food"
+        },
+        {
+          "player_id": "P4",
+          "word": "Drink"
+        },
+        {
+          "player_id": "P5",
+          "word": "Train"
+        },
+        {
+          "player_id": "P2",
+          "word": "Turnstile"
+        },
+        {
+          "player_id": "P3",
+          "word": "Underground"
+        },
+        {
+          "player_id": "P1",
+          "word": "Route"
+        },
+        {
+          "player_id": "P4",
+          "word": "Platform"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tunnel"
+        },
+        {
+          "player_id": "P2",
+          "word": "Commute"
+        },
+        {
+          "player_id": "P3",
+          "word": "Track"
+        },
+        {
+          "player_id": "P1",
+          "word": "Station"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ticket",
+          "elapsed_seconds": 2.0333380000001853,
+          "usage": {
+            "initial_input_tokens": 749,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 749
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 749,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 750,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ticket"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Food"
+        },
+        {
+          "player_id": "P4",
+          "word": "Drink"
+        },
+        {
+          "player_id": "P5",
+          "word": "Train"
+        },
+        {
+          "player_id": "P2",
+          "word": "Turnstile"
+        },
+        {
+          "player_id": "P3",
+          "word": "Underground"
+        },
+        {
+          "player_id": "P1",
+          "word": "Route"
+        },
+        {
+          "player_id": "P4",
+          "word": "Platform"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tunnel"
+        },
+        {
+          "player_id": "P2",
+          "word": "Commute"
+        },
+        {
+          "player_id": "P3",
+          "word": "Track"
+        },
+        {
+          "player_id": "P1",
+          "word": "Station"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ticket"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Carriage",
+          "elapsed_seconds": 2.5178784999998243,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1034,
+            "output_tokens": 239,
+            "output_tokens_details": {
+              "thinking_tokens": 232
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P5, not the impostor, and the secret word is Subway, so my clue can't say subway or any form of it. \"Underground\" is already used and counts as a synonym, so I need something new. I'm weighing \"Metro\" as a possible clue and checking whether it counts as a synonym of subway.\n\nI'm weighing whether \"Metro\" counts as a synonym of subway, and it roughly does, so it's risky. \"Rush,\" \"Crowded,\" \"City,\" and \"Stairs\" are options, but \"Carriage\" is related and still allowed, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Carriage"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Food"
+        },
+        {
+          "player_id": "P4",
+          "word": "Drink"
+        },
+        {
+          "player_id": "P5",
+          "word": "Train"
+        },
+        {
+          "player_id": "P2",
+          "word": "Turnstile"
+        },
+        {
+          "player_id": "P3",
+          "word": "Underground"
+        },
+        {
+          "player_id": "P1",
+          "word": "Route"
+        },
+        {
+          "player_id": "P4",
+          "word": "Platform"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tunnel"
+        },
+        {
+          "player_id": "P2",
+          "word": "Commute"
+        },
+        {
+          "player_id": "P3",
+          "word": "Track"
+        },
+        {
+          "player_id": "P1",
+          "word": "Station"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ticket"
+        },
+        {
+          "player_id": "P5",
+          "word": "Carriage"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fare",
+          "elapsed_seconds": 2.5889439000002312,
+          "usage": {
+            "input_tokens": 759,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 94,
+            "output_tokens_details": {
+              "reasoning_tokens": 87
+            },
+            "total_tokens": 853
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding a suitable clue**\n\nI need to think of a word related to \"subway\" without using direct synonyms or derivatives. The association with food comes to mind, like a \"sandwich.\" However, that's already in the context of food, so I want to steer clear of that. Maybe \"Express\" could work as a distinct clue. “Fare” is also related to tickets but isn't a direct synonym to spoken words. I might settle on using \"Fare\" after all.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fare"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Food"
+        },
+        {
+          "player_id": "P4",
+          "word": "Drink"
+        },
+        {
+          "player_id": "P5",
+          "word": "Train"
+        },
+        {
+          "player_id": "P2",
+          "word": "Turnstile"
+        },
+        {
+          "player_id": "P3",
+          "word": "Underground"
+        },
+        {
+          "player_id": "P1",
+          "word": "Route"
+        },
+        {
+          "player_id": "P4",
+          "word": "Platform"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tunnel"
+        },
+        {
+          "player_id": "P2",
+          "word": "Commute"
+        },
+        {
+          "player_id": "P3",
+          "word": "Track"
+        },
+        {
+          "player_id": "P1",
+          "word": "Station"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ticket"
+        },
+        {
+          "player_id": "P5",
+          "word": "Carriage"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fare"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Exit",
+          "elapsed_seconds": 9.230064499999571,
+          "usage": {
+            "input_tokens": 799,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Exit"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P1",
+      "P3": "P5",
+      "P4": "P1",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 5.456426499999907,
+      "usage": {
+        "input_tokens": 825,
+        "output_tokens": 9
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 2.5556788000003507,
+      "usage": {
+        "input_tokens": 884,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 257,
+        "output_tokens_details": {
+          "reasoning_tokens": 242
+        },
+        "total_tokens": 1141
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 11.92603489999965,
+      "usage": {
+        "input_tokens": 845,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 1.9989354999997886,
+      "usage": {
+        "initial_input_tokens": 846,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 846
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 846,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 853,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 3.4447274000003745,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1434,
+        "output_tokens": 322,
+        "output_tokens_details": {
+          "thinking_tokens": 310
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P5 and not the impostor, so the secret word is Subway, and most clues seem to fit that. The one that stands out to me is \"Drink\" from P4, since it's less obviously tied to a subway than the others like \"Ticket\" or \"Platform,\" so I'm weighing whether that's the impostor's giveaway.\n\nI'm weighing P1 against P4 as the likely impostor, since both \"Food\" and \"Drink\" feel generic. Drink is no more tied to a subway than Food is, given that the sandwich chain sells both, so it's hard to separate them. I'm going with P1, since a generic opener like \"Food\" is what an impostor often reaches for."
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Subway",
+    "correct": true,
+    "raw_text": "Subway",
+    "elapsed_seconds": 3.598552800000107,
+    "usage": {
+      "initial_input_tokens": 748,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 748
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_input_tokens": 748,
+      "total_output_tokens": 2,
+      "total_thought_tokens": 201,
+      "total_tokens": 951,
+      "total_tool_use_tokens": 0
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**My Deduction as the Impostor**\n\nNow that the game has concluded and I've been playing as the impostor (P4), I can reflect on how I pieced everything together from the clues. Looking back at the table talk, the associations were heavily transit-focused: P1 offered \"Food, Route, Station\"; P5 brought in \"Train, Tunnel, Carriage\"; P2 added \"Turnstile, Commute, Fare\"; and P3 rounded it out with \"Underground, Track, Exit.\" \n\nScanning the collected vocabulary—Train, Underground, Route, Tunnel, Commute, Track, Station, Carriage, Fare, Exit, Turnstile, along with an outlier of \"Food\"—it became quite clear that we were orbiting a mass transit theme. While \"Food\" initially gave me pause, it ultimately pointed straight to the dual meaning of the primary word. Synthesizing all of these terms (from subway stations and subway cars to subway fares and underground tunnels), I locked in my final guess: the secret word had to be \"Subway\" (with \"Metro\" as a close alternative)."
+  }
+}

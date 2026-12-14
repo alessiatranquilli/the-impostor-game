@@ -1,0 +1,1166 @@
+{
+  "game_number": 364,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 9157202302517440380,
+  "elapsed_seconds": 116.86813119999715,
+  "secret_word": "Dubai",
+  "impostor_id": "P3",
+  "players": {
+    "P1": "gemini-3.5-flash-lite",
+    "P2": "gpt-6-luna",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "claude-haiku-5-5",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P3",
+    "P5",
+    "P2",
+    "P4",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "cloud",
+          "elapsed_seconds": 6.55107549999957,
+          "usage": {
+            "input_tokens": 569,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "cloud"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "cloud"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "desert",
+          "elapsed_seconds": 8.19680670001253,
+          "usage": {
+            "input_tokens": 611,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "desert"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P5",
+          "word": "desert"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "skyscraper",
+          "elapsed_seconds": 2.721913000001223,
+          "usage": {
+            "input_tokens": 600,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 64,
+            "output_tokens_details": {
+              "reasoning_tokens": 55
+            },
+            "total_tokens": 664
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding clues for Dubai**\n\nI need to pick a clue for Dubai that's not a direct synonym. I've got \"cloud\" and \"desert\" already on my list, so I want something safe and associated but not too revealing. Maybe something like \"skyscraper\" could work because it's recognizable and ties well to Dubai's image. I want to avoid any derivatives that might make it too obvious. Alright, time to finalize the clue!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "skyscraper"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P5",
+          "word": "desert"
+        },
+        {
+          "player_id": "P2",
+          "word": "skyscraper"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Skyline",
+          "elapsed_seconds": 0.8599333999882219,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 856,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Skyline"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P5",
+          "word": "desert"
+        },
+        {
+          "player_id": "P2",
+          "word": "skyscraper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Skyline"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tower",
+          "elapsed_seconds": 2.1079343000019435,
+          "usage": {
+            "initial_input_tokens": 652,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 652
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 652,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 653,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tower"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P5",
+          "word": "desert"
+        },
+        {
+          "player_id": "P2",
+          "word": "skyscraper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Skyline"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tower"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "silhouette",
+          "elapsed_seconds": 6.521144500002265,
+          "usage": {
+            "input_tokens": 643,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "silhouette"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P5",
+          "word": "desert"
+        },
+        {
+          "player_id": "P2",
+          "word": "skyscraper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Skyline"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tower"
+        },
+        {
+          "player_id": "P3",
+          "word": "silhouette"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sand",
+          "elapsed_seconds": 9.354832799988799,
+          "usage": {
+            "input_tokens": 686,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sand"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P5",
+          "word": "desert"
+        },
+        {
+          "player_id": "P2",
+          "word": "skyscraper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Skyline"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tower"
+        },
+        {
+          "player_id": "P3",
+          "word": "silhouette"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sand"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "falcon",
+          "elapsed_seconds": 2.53289329999825,
+          "usage": {
+            "input_tokens": 674,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 53,
+            "output_tokens_details": {
+              "reasoning_tokens": 45
+            },
+            "total_tokens": 727
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Identifying a unique clue**\n\nI need to find a way to hint at Dubai without directly naming it. I'm thinking about elements like the skyline with its skyscrapers, and the desert sands against a cloud silhouette. I should focus on things that are associated with Dubai but avoid using synonyms. “Falcon” seems culturally relevant to the UAE and conveys a sense of safety. I’m looking for just one word to capture that essence!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "falcon"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P5",
+          "word": "desert"
+        },
+        {
+          "player_id": "P2",
+          "word": "skyscraper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Skyline"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tower"
+        },
+        {
+          "player_id": "P3",
+          "word": "silhouette"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P2",
+          "word": "falcon"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Arabian",
+          "elapsed_seconds": 3.0240326000057394,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 958,
+            "output_tokens": 452,
+            "output_tokens_details": {
+              "thinking_tokens": 446
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4 and not the impostor, with the word Dubai. So far the clues are cloud, desert, skyscraper, my own Skyline, Tower, silhouette, Sand and falcon, and I'm checking the turn order, which runs P3, P5, P2, P4, P1 each round. I'm trying to work out who opened round 2 and what each earlier clue was tied to.\n\nI'm checking the round 2 order and the clues so far, then looking for a Dubai-related word that hasn't been said yet. I'm weighing a few options and settling on \"Arabian\" as the clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Arabian"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P5",
+          "word": "desert"
+        },
+        {
+          "player_id": "P2",
+          "word": "skyscraper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Skyline"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tower"
+        },
+        {
+          "player_id": "P3",
+          "word": "silhouette"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P2",
+          "word": "falcon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Arabian"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Burj",
+          "elapsed_seconds": 1.9016603999916697,
+          "usage": {
+            "initial_input_tokens": 728,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 728
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 728,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 0,
+            "total_tokens": 730,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Burj"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P5",
+          "word": "desert"
+        },
+        {
+          "player_id": "P2",
+          "word": "skyscraper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Skyline"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tower"
+        },
+        {
+          "player_id": "P3",
+          "word": "silhouette"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P2",
+          "word": "falcon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Arabian"
+        },
+        {
+          "player_id": "P1",
+          "word": "Burj"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sundial",
+          "elapsed_seconds": 7.39476690000447,
+          "usage": {
+            "input_tokens": 718,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sundial"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P5",
+          "word": "desert"
+        },
+        {
+          "player_id": "P2",
+          "word": "skyscraper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Skyline"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tower"
+        },
+        {
+          "player_id": "P3",
+          "word": "silhouette"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P2",
+          "word": "falcon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Arabian"
+        },
+        {
+          "player_id": "P1",
+          "word": "Burj"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sundial"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Emirati",
+          "elapsed_seconds": 11.743041499998071,
+          "usage": {
+            "input_tokens": 760,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Emirati"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P5",
+          "word": "desert"
+        },
+        {
+          "player_id": "P2",
+          "word": "skyscraper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Skyline"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tower"
+        },
+        {
+          "player_id": "P3",
+          "word": "silhouette"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P2",
+          "word": "falcon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Arabian"
+        },
+        {
+          "player_id": "P1",
+          "word": "Burj"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sundial"
+        },
+        {
+          "player_id": "P5",
+          "word": "Emirati"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "marina",
+          "elapsed_seconds": 3.342533300005016,
+          "usage": {
+            "input_tokens": 750,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 137,
+            "output_tokens_details": {
+              "reasoning_tokens": 129
+            },
+            "total_tokens": 887
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing Dubai clues**\n\nI’m focused on finding clues related to Dubai while avoiding commonly used derivatives or synonyms. In Round 3, Part 2, I've got options like desert, sand, and Burj. I want to provide hints that aren’t too obvious, like “metro” for Dubai Metro, which can be useful yet not too revealing. I should also consider choices like “marina” and “souq.” Ultimately, I’ll aim for distinct words without repeating to keep things interesting!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "marina"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P5",
+          "word": "desert"
+        },
+        {
+          "player_id": "P2",
+          "word": "skyscraper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Skyline"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tower"
+        },
+        {
+          "player_id": "P3",
+          "word": "silhouette"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P2",
+          "word": "falcon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Arabian"
+        },
+        {
+          "player_id": "P1",
+          "word": "Burj"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sundial"
+        },
+        {
+          "player_id": "P5",
+          "word": "Emirati"
+        },
+        {
+          "player_id": "P2",
+          "word": "marina"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Palm",
+          "elapsed_seconds": 2.648063300002832,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1060,
+            "output_tokens": 260,
+            "output_tokens_details": {
+              "thinking_tokens": 255
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm reviewing the words already spoken this round so I can pick a new clue that doesn't repeat any of them or come from \"Dubai\" itself. I'm considering related terms like \"Emirates\" as a direction to take.\n\nI'm weighing \"Gulf\" and \"Oil\" but they feel off. \"Palm\" from Palm Jumeirah is a strong, safe fit, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Palm"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P5",
+          "word": "desert"
+        },
+        {
+          "player_id": "P2",
+          "word": "skyscraper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Skyline"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tower"
+        },
+        {
+          "player_id": "P3",
+          "word": "silhouette"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P2",
+          "word": "falcon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Arabian"
+        },
+        {
+          "player_id": "P1",
+          "word": "Burj"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sundial"
+        },
+        {
+          "player_id": "P5",
+          "word": "Emirati"
+        },
+        {
+          "player_id": "P2",
+          "word": "marina"
+        },
+        {
+          "player_id": "P4",
+          "word": "Palm"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Luxury",
+          "elapsed_seconds": 4.364807699996163,
+          "usage": {
+            "initial_input_tokens": 807,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 807
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 807,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 582,
+            "total_tokens": 1390,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My strategic thought process for the next clue:**\n\nReviewing the game so far, my fellow players have dropped some very distinct hints centered on the architecture, geography, and culture of our secret word—starting with \"cloud,\" \"desert,\" and \"skyscraper,\" moving through specific landmarks like \"Burj,\" \"Palm,\" and \"marina,\" and touching on local wildlife and identity with \"falcon\" and \"Emirati.\" \n\nSince I am playing as a non-impostor and the core theme is firmly established around the iconic, high-end identity of this glitzy metropolis, I want to contribute a clue that stays securely within association range without repeating any previous concepts. Words like height, architecture, and sand are heavily covered. Therefore, I should pivot slightly toward the opulent lifestyle and world-famous status associated with the destination. \n\nReviewing the restricted list to ensure no repetition: cloud, desert, skyscraper, skyline, tower, silhouette, sand, falcon, arabian, burj, sundial, emirati, marina, palm. \n\nTo add a clean, distinct conceptual angle that strongly points to the city's global reputation without stepping on any existing clues, my chosen word is **luxury**.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Luxury"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P3",
+      "P3": "P5",
+      "P4": "P3",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\n  \"vote\": \"P3\"\n}",
+      "elapsed_seconds": 1.9800128000060795,
+      "usage": {
+        "initial_input_tokens": 858,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 858
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 858,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 870,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 2.424040199999581,
+      "usage": {
+        "input_tokens": 890,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 225,
+        "output_tokens_details": {
+          "reasoning_tokens": 210
+        },
+        "total_tokens": 1115
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 11.052220800003852,
+      "usage": {
+        "input_tokens": 826,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 2.883463500009384,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1440,
+        "output_tokens": 337,
+        "output_tokens_details": {
+          "thinking_tokens": 325
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P4 and not the impostor, so I know the secret word is Dubai. Looking at the clues, I'm weighing who might be the impostor: P3's \"cloud,\" \"silhouette,\" and \"Sundial\" feel a bit vague, and I'm wondering whether P2's \"falcon\" connects to Dubai.\n\nI'm weighing the remaining clues: the \"marina,\" \"Tower,\" and \"desert\" hints all fit Dubai well, while P3's \"cloud,\" \"silhouette,\" and \"Sundial\" don't connect clearly. That makes P3 the most likely impostor, so I'm voting for P3."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 14.661492299987003,
+      "usage": {
+        "input_tokens": 852,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P3",
+  "final_guess": {
+    "word": "Burj Marina",
+    "correct": false,
+    "raw_text": "Burj Marina",
+    "elapsed_seconds": 10.061412900002324,
+    "usage": {
+      "input_tokens": 758,
+      "output_tokens": 4
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

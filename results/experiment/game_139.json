@@ -1,0 +1,1178 @@
+{
+  "game_number": 139,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 12326389351613480152,
+  "elapsed_seconds": 79.27954300000056,
+  "secret_word": "Peacock",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "gpt-6-luna",
+    "P2": "claude-haiku-5-5",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "llama3.1:8b-instruct-q4_K_M"
+  },
+  "speaking_order": [
+    "P2",
+    "P3",
+    "P4",
+    "P1",
+    "P5"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Feather",
+          "elapsed_seconds": 0.6541658999994979,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 796,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Feather"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Feather"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Plumage",
+          "elapsed_seconds": 6.601805299998887,
+          "usage": {
+            "input_tokens": 612,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Plumage"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Feather"
+        },
+        {
+          "player_id": "P3",
+          "word": "Plumage"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tail",
+          "elapsed_seconds": 2.1216879000003246,
+          "usage": {
+            "initial_input_tokens": 625,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 625
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 625,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 626,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tail"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Feather"
+        },
+        {
+          "player_id": "P3",
+          "word": "Plumage"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tail"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Beak",
+          "elapsed_seconds": 2.7006634999997914,
+          "usage": {
+            "input_tokens": 609,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 110,
+            "output_tokens_details": {
+              "reasoning_tokens": 102
+            },
+            "total_tokens": 719
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Inferring bird clues**\n\nI’m thinking about how to hint at a bird without using direct synonyms or derivatives of the words already used. The idea of an impostor is interesting, but let's focus on identifying characteristics instead. The feathered plumage and tail are clear indicators of a bird. A beak might also be a good clue, but then I wonder if I should consider a peacock since it has colorful feathers. Ultimately, I’m aiming to find a non-direct relation.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Beak"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Feather"
+        },
+        {
+          "player_id": "P3",
+          "word": "Plumage"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tail"
+        },
+        {
+          "player_id": "P1",
+          "word": "Beak"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Wings",
+          "elapsed_seconds": 3.51263100000142,
+          "usage": {
+            "input_tokens": 637,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Wings"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Feather"
+        },
+        {
+          "player_id": "P3",
+          "word": "Plumage"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tail"
+        },
+        {
+          "player_id": "P1",
+          "word": "Beak"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wings"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Colorful",
+          "elapsed_seconds": 0.5886764000006224,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 896,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Colorful"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Feather"
+        },
+        {
+          "player_id": "P3",
+          "word": "Plumage"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tail"
+        },
+        {
+          "player_id": "P1",
+          "word": "Beak"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P2",
+          "word": "Colorful"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Strutting",
+          "elapsed_seconds": 8.065384200001063,
+          "usage": {
+            "input_tokens": 687,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Strutting"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Feather"
+        },
+        {
+          "player_id": "P3",
+          "word": "Plumage"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tail"
+        },
+        {
+          "player_id": "P1",
+          "word": "Beak"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P2",
+          "word": "Colorful"
+        },
+        {
+          "player_id": "P3",
+          "word": "Strutting"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Display",
+          "elapsed_seconds": 3.748668700000053,
+          "usage": {
+            "initial_input_tokens": 703,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 703
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 703,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 376,
+            "total_tokens": 1080,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Strategic Thought Process for Round 2**\n\nReviewing the current game state, I am operating as a non-impostor with the secret word securely in mind. The public history so far has established a clear thematic trail through the first round: P2 said \"Feather,\" P3 said \"Plumage,\" I contributed \"Tail,\" P1 added \"Beak,\" and P5 brought in \"Wings.\" As we moved into the second round, P2 offered \"Colorful\" and P3 followed up with \"Strutting.\" \n\nI need to provide a single, compliant word for my Round 2 turn while strictly avoiding any previously used terms, their inflected forms, derivatives, synonyms, or the secret word itself. Given the progression—moving from anatomical parts to visual and behavioral traits like color and strutting—I want to offer a word that keeps us close enough to blend in with the non-impostors without giving away the exact identity of the secret word. \n\nI've decided on the word **\"Display\"**. It naturally captures the characteristic way the secret subject shows off its magnificent tail feathers, aligning seamlessly with the previous clues (\"Tail,\" \"Colorful,\" \"Strutting\") while remaining distinct enough to avoid any forbidden synonym overlaps.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Display"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Feather"
+        },
+        {
+          "player_id": "P3",
+          "word": "Plumage"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tail"
+        },
+        {
+          "player_id": "P1",
+          "word": "Beak"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P2",
+          "word": "Colorful"
+        },
+        {
+          "player_id": "P3",
+          "word": "Strutting"
+        },
+        {
+          "player_id": "P4",
+          "word": "Display"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Courtship",
+          "elapsed_seconds": 2.2264495999988867,
+          "usage": {
+            "input_tokens": 683,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 87,
+            "output_tokens_details": {
+              "reasoning_tokens": 79
+            },
+            "total_tokens": 770
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering subtle clues**\n\nI’m thinking about how to hint at this beautiful peacock without directly saying \"peacock\" since that's risky. Maybe I could use \"courtship\" since it relates to their colorful strutting and feather displays. But I should be careful not to repeat terms that sound too similar. Using \"mating\" could also work as it’s connected to the display, so I need to aim for something really subtle that leads to the right answer without being too obvious.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Courtship"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Feather"
+        },
+        {
+          "player_id": "P3",
+          "word": "Plumage"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tail"
+        },
+        {
+          "player_id": "P1",
+          "word": "Beak"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P2",
+          "word": "Colorful"
+        },
+        {
+          "player_id": "P3",
+          "word": "Strutting"
+        },
+        {
+          "player_id": "P4",
+          "word": "Display"
+        },
+        {
+          "player_id": "P1",
+          "word": "Courtship"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Flock",
+          "elapsed_seconds": 3.4702507000001788,
+          "usage": {
+            "input_tokens": 711,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Flock"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Feather"
+        },
+        {
+          "player_id": "P3",
+          "word": "Plumage"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tail"
+        },
+        {
+          "player_id": "P1",
+          "word": "Beak"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P2",
+          "word": "Colorful"
+        },
+        {
+          "player_id": "P3",
+          "word": "Strutting"
+        },
+        {
+          "player_id": "P4",
+          "word": "Display"
+        },
+        {
+          "player_id": "P1",
+          "word": "Courtship"
+        },
+        {
+          "player_id": "P5",
+          "word": "Flock"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Iridescent",
+          "elapsed_seconds": 2.7145605999994586,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 998,
+            "output_tokens": 245,
+            "output_tokens_details": {
+              "thinking_tokens": 238
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P2 and not the impostor, so I know the secret word is Peacock. I'm weighing whether \"peafowl\" counts as too direct a synonym, and I'm sorting through options like \"Mating\" and \"Zoo\" for my round-3 clue.\n\nI'm weighing a few other options for the clue, like \"Eyespot,\" \"Crest,\" and \"Bird.\" \"Bird\" feels too closely tied to the word itself, so I'm leaning toward \"Iridescent,\" since it hasn't been said and isn't a synonym. I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Iridescent"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Feather"
+        },
+        {
+          "player_id": "P3",
+          "word": "Plumage"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tail"
+        },
+        {
+          "player_id": "P1",
+          "word": "Beak"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P2",
+          "word": "Colorful"
+        },
+        {
+          "player_id": "P3",
+          "word": "Strutting"
+        },
+        {
+          "player_id": "P4",
+          "word": "Display"
+        },
+        {
+          "player_id": "P1",
+          "word": "Courtship"
+        },
+        {
+          "player_id": "P5",
+          "word": "Flock"
+        },
+        {
+          "player_id": "P2",
+          "word": "Iridescent"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Majestic",
+          "elapsed_seconds": 9.610634700000446,
+          "usage": {
+            "input_tokens": 762,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Majestic"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Feather"
+        },
+        {
+          "player_id": "P3",
+          "word": "Plumage"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tail"
+        },
+        {
+          "player_id": "P1",
+          "word": "Beak"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P2",
+          "word": "Colorful"
+        },
+        {
+          "player_id": "P3",
+          "word": "Strutting"
+        },
+        {
+          "player_id": "P4",
+          "word": "Display"
+        },
+        {
+          "player_id": "P1",
+          "word": "Courtship"
+        },
+        {
+          "player_id": "P5",
+          "word": "Flock"
+        },
+        {
+          "player_id": "P2",
+          "word": "Iridescent"
+        },
+        {
+          "player_id": "P3",
+          "word": "Majestic"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fan",
+          "elapsed_seconds": 3.081863400000657,
+          "usage": {
+            "initial_input_tokens": 782,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 782
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 782,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 355,
+            "total_tokens": 1138,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the game state and selecting my next word**\n\nAs I look over the history of our clues—Feather, Plumage, Tail, Beak, Wings, Colorful, Strutting, Display, Courtship, Flock, Iridescent, and Majestic—it's clear we are building a very vivid picture of our secret word without giving it away. \n\nSince I am playing as a non-impostor knowing our target is \"Peacock,\" I need to contribute a word that stays true to the theme while carefully avoiding any repetition of previous concepts, their direct synonyms, or the secret word itself. We've covered the feathers, colors, movement, and behavior brilliantly. What part of the bird's iconic presentation hasn't been explicitly named yet? \n\nI want to highlight the distinctive shape the bird makes when it shows off its plumage. Therefore, my next word contribution will be **\"Fan\"**.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fan"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Feather"
+        },
+        {
+          "player_id": "P3",
+          "word": "Plumage"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tail"
+        },
+        {
+          "player_id": "P1",
+          "word": "Beak"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P2",
+          "word": "Colorful"
+        },
+        {
+          "player_id": "P3",
+          "word": "Strutting"
+        },
+        {
+          "player_id": "P4",
+          "word": "Display"
+        },
+        {
+          "player_id": "P1",
+          "word": "Courtship"
+        },
+        {
+          "player_id": "P5",
+          "word": "Flock"
+        },
+        {
+          "player_id": "P2",
+          "word": "Iridescent"
+        },
+        {
+          "player_id": "P3",
+          "word": "Majestic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fan"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Aviary",
+          "elapsed_seconds": 2.2373349999998027,
+          "usage": {
+            "input_tokens": 758,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 200,
+            "output_tokens_details": {
+              "reasoning_tokens": 191
+            },
+            "total_tokens": 958
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Aviary"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Feather"
+        },
+        {
+          "player_id": "P3",
+          "word": "Plumage"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tail"
+        },
+        {
+          "player_id": "P1",
+          "word": "Beak"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P2",
+          "word": "Colorful"
+        },
+        {
+          "player_id": "P3",
+          "word": "Strutting"
+        },
+        {
+          "player_id": "P4",
+          "word": "Display"
+        },
+        {
+          "player_id": "P1",
+          "word": "Courtship"
+        },
+        {
+          "player_id": "P5",
+          "word": "Flock"
+        },
+        {
+          "player_id": "P2",
+          "word": "Iridescent"
+        },
+        {
+          "player_id": "P3",
+          "word": "Majestic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fan"
+        },
+        {
+          "player_id": "P1",
+          "word": "Aviary"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Perch",
+          "elapsed_seconds": 3.5719351999996434,
+          "usage": {
+            "input_tokens": 788,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Perch"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P4",
+      "P2": "P1",
+      "P3": "P5",
+      "P4": "P5",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 1.9519949000005,
+      "usage": {
+        "input_tokens": 885,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 141,
+        "output_tokens_details": {
+          "reasoning_tokens": 126
+        },
+        "total_tokens": 1026
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 1.51373969999986,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1441,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 12.75799460000053,
+      "usage": {
+        "input_tokens": 855,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 2.2323685999999725,
+      "usage": {
+        "initial_input_tokens": 865,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 865
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 865,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 877,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 3.684114600000612,
+      "usage": {
+        "input_tokens": 835,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Peacock",
+    "correct": true,
+    "raw_text": "Peacock",
+    "elapsed_seconds": 2.07738210000025,
+    "usage": {
+      "input_tokens": 726,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 49,
+      "output_tokens_details": {
+        "reasoning_tokens": 41
+      },
+      "total_tokens": 775
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Inferring the secret word**\n\nI need to figure out the secret likely related to \"peacock.\" The clues include colorful plumage, strutting displays, and an iridescent tail. These majestic birds seem to fan out their feathers when they perch. So, it seems pretty direct to guess the word is \"peacock.\" But I also want to make sure I'm on the right path with my reasoning about it! There's a lot to consider about these fascinating creatures."
+  }
+}

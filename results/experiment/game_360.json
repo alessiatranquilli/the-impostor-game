@@ -1,0 +1,1166 @@
+{
+  "game_number": 360,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 9431906829857374661,
+  "elapsed_seconds": 118.4375227000055,
+  "secret_word": "Speaker",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "gpt-6-luna",
+    "P5": "claude-haiku-5-5"
+  },
+  "speaking_order": [
+    "P3",
+    "P2",
+    "P1",
+    "P5",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Audience",
+          "elapsed_seconds": 5.837916299999051,
+          "usage": {
+            "input_tokens": 576,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Audience"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Audience"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Microphone",
+          "elapsed_seconds": 3.180993699999817,
+          "usage": {
+            "initial_input_tokens": 607,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 607
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 607,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 245,
+            "total_tokens": 854,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating my next move as a non-impostor with the secret word \"Speaker,\" keeping in mind that P3 previously offered the clue \"Audience.\" I need to provide a single, compliant word that points toward my secret word without violating the rules against repeating past words, using direct synonyms, or employing derivatives. While scanning potential associations like podium, voice, or stage, I've decided that \"Microphone\" is a strong, distinct, and rule-abiding choice that bridges the gap between my hidden concept and the group's ongoing context.**\n\nMicrophone",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Microphone"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Microphone"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Performance",
+          "elapsed_seconds": 11.583144399999583,
+          "usage": {
+            "input_tokens": 618,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Performance"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Microphone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Performance"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sound",
+          "elapsed_seconds": 0.8008460999990348,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 856,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sound"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Microphone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Performance"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sound"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Amplifier",
+          "elapsed_seconds": 3.1111779999991995,
+          "usage": {
+            "input_tokens": 628,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 86,
+            "output_tokens_details": {
+              "reasoning_tokens": 78
+            },
+            "total_tokens": 714
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering speaker clues**\n\nI'm thinking we need to find a clue related to \"speaker\" without using direct synonyms. We've got associations like \"microphone\" and \"performance\" already, so maybe I should look for alternatives like \"podium.\" \"Speaker\" can mean both the person addressing an audience and the device that produces sound. \"Amplifier\" pops up as connected, but I realize it's still linked to the device meaning. So, outputting \"Amplifier\" seems like a good choice.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Amplifier"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Microphone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Performance"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sound"
+        },
+        {
+          "player_id": "P4",
+          "word": "Amplifier"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Stages",
+          "elapsed_seconds": 5.1149614000023575,
+          "usage": {
+            "input_tokens": 650,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Stages"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Microphone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Performance"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sound"
+        },
+        {
+          "player_id": "P4",
+          "word": "Amplifier"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stages"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Volume",
+          "elapsed_seconds": 3.7828156000032322,
+          "usage": {
+            "initial_input_tokens": 684,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 684
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 684,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 336,
+            "total_tokens": 1021,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating the game state, my role, and the clues provided so far, I have determined the optimal next word to contribute.**\n\nAs a non-impostor trying to align with my secret word while avoiding suspicion or repetition, I first reviewed the historical trail of clues: \"Audience,\" \"Microphone,\" \"Performance,\" \"Sound,\" \"Amplifier,\" and \"Stages.\" I need to ensure my contribution is distinct from all of these, avoids any direct derivatives or synonyms of my secret word, and still makes logical sense within the thematic chain of audio and presentation equipment. \n\nReflecting on the core concept associated with my secret word, I want to bridge the gap between the electronic amplification themes (like \"Microphone\" and \"Amplifier\") and the presentation/event themes (like \"Performance\" and \"Stages\"). \"Volume\" captures a fundamental attribute of the equipment in question without stepping on the forbidden vocabulary or repeating past contributions. Therefore, I will submit \"Volume\" as my calculated next clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Volume"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Microphone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Performance"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sound"
+        },
+        {
+          "player_id": "P4",
+          "word": "Amplifier"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stages"
+        },
+        {
+          "player_id": "P2",
+          "word": "Volume"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Echo",
+          "elapsed_seconds": 9.511567299996386,
+          "usage": {
+            "input_tokens": 691,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Echo"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Microphone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Performance"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sound"
+        },
+        {
+          "player_id": "P4",
+          "word": "Amplifier"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stages"
+        },
+        {
+          "player_id": "P2",
+          "word": "Volume"
+        },
+        {
+          "player_id": "P1",
+          "word": "Echo"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bass",
+          "elapsed_seconds": 2.7801516000035917,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 958,
+            "output_tokens": 281,
+            "output_tokens_details": {
+              "thinking_tokens": 276
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm working out a clue for the secret word, Speaker. Since I'm not the impostor, I need to avoid saying speaker, its inflected forms, or anything closely related like speak or speaking. I also have to steer clear of the words already given out, and I'm wondering whether loudspeaker would count as too close.\n\nI'm weighing \"Woofer\" and \"Stereo\" as clue options, but I'm settling on \"Bass\" since it isn't in the spoken list yet and stays clear of speaker-related terms. I also want to keep it distinct from \"Stages\", since that's the round sequence I'm on.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bass"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Microphone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Performance"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sound"
+        },
+        {
+          "player_id": "P4",
+          "word": "Amplifier"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stages"
+        },
+        {
+          "player_id": "P2",
+          "word": "Volume"
+        },
+        {
+          "player_id": "P1",
+          "word": "Echo"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bass"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Woofer",
+          "elapsed_seconds": 2.814979700000549,
+          "usage": {
+            "input_tokens": 699,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 130,
+            "output_tokens_details": {
+              "reasoning_tokens": 122
+            },
+            "total_tokens": 829
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Selecting a clue for speaker**\n\nI need to provide a clever clue for \"speaker,\" while avoiding direct synonyms or derivatives. Public clues like \"microphone\" or \"amplifier\" come to mind, but I want to choose something less obvious. How about \"concert\"? It relates to audiences and performances. \"Podium\" could also work, as speakers often address a podium. However, \"loudspeaker\" is too direct. Looking at components, \"woofer\" is distinct and fits the theme without being repetitive. So, I’ll go with \"woofer.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Woofer"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Microphone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Performance"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sound"
+        },
+        {
+          "player_id": "P4",
+          "word": "Amplifier"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stages"
+        },
+        {
+          "player_id": "P2",
+          "word": "Volume"
+        },
+        {
+          "player_id": "P1",
+          "word": "Echo"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bass"
+        },
+        {
+          "player_id": "P4",
+          "word": "Woofer"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Monitor",
+          "elapsed_seconds": 6.483895899997151,
+          "usage": {
+            "input_tokens": 724,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Monitor"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Microphone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Performance"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sound"
+        },
+        {
+          "player_id": "P4",
+          "word": "Amplifier"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stages"
+        },
+        {
+          "player_id": "P2",
+          "word": "Volume"
+        },
+        {
+          "player_id": "P1",
+          "word": "Echo"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bass"
+        },
+        {
+          "player_id": "P4",
+          "word": "Woofer"
+        },
+        {
+          "player_id": "P3",
+          "word": "Monitor"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Audio",
+          "elapsed_seconds": 4.309297300002072,
+          "usage": {
+            "initial_input_tokens": 760,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 760
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 760,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 417,
+            "total_tokens": 1178,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the game state and selecting my third-round word as a non-impostor.**\n\nLooking back at the trajectory of our clues—ranging from *Microphone*, *Amplifier*, and *Woofer* to *Volume*, *Echo*, and *Monitor*—it is abundantly clear that we are circling around the domain of sound reproduction equipment, with the secret word almost certainly being \"Speaker.\" \n\nAs Player 2, my previous contributions (*Microphone* and *Volume*) have kept me safely aligned with this theme without giving the game away. Now, facing the third round right after Player 3's clue of *Monitor*, I need to offer a fresh, compliant term that reinforces my innocent, non-impostor status. I must avoid anything too direct like \"Speakers,\" \"Loudspeaker,\" or synonyms like \"Megaphone,\" and I cannot repeat any previously used words (*Audience, Microphone, Performance, Sound, Amplifier, Stages, Volume, Echo, Bass, Woofer, Monitor*). \n\nTo keep the technical audio thread going and complement the hardware progression established by the amplifier and woofer, I will submit the word **\"Audio\"**. It's concise, strictly related, entirely distinct from past entries, and safely steers clear of the forbidden secret word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Audio"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Microphone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Performance"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sound"
+        },
+        {
+          "player_id": "P4",
+          "word": "Amplifier"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stages"
+        },
+        {
+          "player_id": "P2",
+          "word": "Volume"
+        },
+        {
+          "player_id": "P1",
+          "word": "Echo"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bass"
+        },
+        {
+          "player_id": "P4",
+          "word": "Woofer"
+        },
+        {
+          "player_id": "P3",
+          "word": "Monitor"
+        },
+        {
+          "player_id": "P2",
+          "word": "Audio"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Speaker",
+          "elapsed_seconds": 13.489232900006755,
+          "usage": {
+            "input_tokens": 764,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Speaker"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Microphone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Performance"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sound"
+        },
+        {
+          "player_id": "P4",
+          "word": "Amplifier"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stages"
+        },
+        {
+          "player_id": "P2",
+          "word": "Volume"
+        },
+        {
+          "player_id": "P1",
+          "word": "Echo"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bass"
+        },
+        {
+          "player_id": "P4",
+          "word": "Woofer"
+        },
+        {
+          "player_id": "P3",
+          "word": "Monitor"
+        },
+        {
+          "player_id": "P2",
+          "word": "Audio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Speaker"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tweeter",
+          "elapsed_seconds": 3.2933063999953447,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1061,
+            "output_tokens": 404,
+            "output_tokens_details": {
+              "thinking_tokens": 397
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P5, a non-impostor who knows the secret word is \"Speaker.\" Going back over the list of words said so far, I notice P1 said \"Speaker\" in round 3, which is the secret word itself, so P1 may be the impostor guessing.\n\nI need a clue related to Speaker that isn't the word itself or a derivative, and that hasn't been used yet. \"Loudspeaker\" is too close to a derivative, so I'll skip it. \"Tweeter\" is a speaker component and not been said, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tweeter"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Microphone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Performance"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sound"
+        },
+        {
+          "player_id": "P4",
+          "word": "Amplifier"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stages"
+        },
+        {
+          "player_id": "P2",
+          "word": "Volume"
+        },
+        {
+          "player_id": "P1",
+          "word": "Echo"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bass"
+        },
+        {
+          "player_id": "P4",
+          "word": "Woofer"
+        },
+        {
+          "player_id": "P3",
+          "word": "Monitor"
+        },
+        {
+          "player_id": "P2",
+          "word": "Audio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Speaker"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tweeter"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Concert",
+          "elapsed_seconds": 2.388596700002381,
+          "usage": {
+            "input_tokens": 771,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 75,
+            "output_tokens_details": {
+              "reasoning_tokens": 68
+            },
+            "total_tokens": 846
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding a suitable word**\n\nI need to come up with a term related to \"secret speaker.\" The word \"speaker\" is off-limits. I should pick something that hints at audio equipment without being too revealing. I wonder if \"concert\" could work — it’s associated with performance stages and audiences, yet it’s not a direct synonym for \"speaker.\" So yeah, I think \"concert\" could be a safe choice to imply what I'm talking about without exposing too much.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Concert"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P1",
+      "P3": "P5",
+      "P4": "P1",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 11.982710600001155,
+      "usage": {
+        "input_tokens": 841,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 1.7682107999935397,
+      "usage": {
+        "initial_input_tokens": 858,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 858
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 858,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 865,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 9.442989700000908,
+      "usage": {
+        "input_tokens": 829,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 2.4003840000004857,
+      "usage": {
+        "input_tokens": 882,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 167,
+        "output_tokens_details": {
+          "reasoning_tokens": 152
+        },
+        "total_tokens": 1049
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 2.6792239999995218,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1442,
+        "output_tokens": 184,
+        "output_tokens_details": {
+          "thinking_tokens": 172
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm checking whether P1 is the impostor, since P1 said \"Speaker,\" which is the secret word and something non-impostors shouldn't say. An impostor who doesn't know the word might have blurted it out as a guess. P1's other clues, \"Performance\" and \"Echo,\" seem acceptable, so the \"Speaker\" slip is the main thing I'm weighing.\n\nI've settled on P1 as the impostor, so I'm casting my vote for them."
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": {
+    "word": "Acoustic",
+    "correct": false,
+    "raw_text": "Acoustic",
+    "elapsed_seconds": 11.419996399999945,
+    "usage": {
+      "input_tokens": 775,
+      "output_tokens": 3
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

@@ -1,0 +1,1166 @@
+{
+  "game_number": 182,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 16216083777664759624,
+  "elapsed_seconds": 104.73334369999793,
+  "secret_word": "Calendar",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "gpt-6-luna",
+    "P4": "llama3.1:8b-instruct-q4_K_M",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P3",
+    "P1",
+    "P2",
+    "P4",
+    "P5"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "correct_guess",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "January",
+          "elapsed_seconds": 2.3105341000009503,
+          "usage": {
+            "input_tokens": 571,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 76,
+            "output_tokens_details": {
+              "reasoning_tokens": 69
+            },
+            "total_tokens": 647
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing a clue**\n\nI need to come up with a clue for a calendar-related concept, steering clear of direct synonyms or derivatives. I'm thinking I want something discreet and common. The word \"appointment\" gives me a hint, but maybe I could use \"date\"? Though that's not exactly right. Hm, \"month\" could work too, but I think \"January\" might be my best option. It hints at the category without being too obvious. So I'll go with \"January.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "January"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "January"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Month",
+          "elapsed_seconds": 0.5514177000004565,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 813,
+            "output_tokens": 4,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Month"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "January"
+        },
+        {
+          "player_id": "P1",
+          "word": "Month"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Date",
+          "elapsed_seconds": 2.2502820000008796,
+          "usage": {
+            "initial_input_tokens": 621,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 621
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 621,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 622,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Date"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "January"
+        },
+        {
+          "player_id": "P1",
+          "word": "Month"
+        },
+        {
+          "player_id": "P2",
+          "word": "Date"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "\"Days\"",
+          "elapsed_seconds": 3.297484599999734,
+          "usage": {
+            "input_tokens": 618,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Days"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "January"
+        },
+        {
+          "player_id": "P1",
+          "word": "Month"
+        },
+        {
+          "player_id": "P2",
+          "word": "Date"
+        },
+        {
+          "player_id": "P4",
+          "word": "Days"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Calendar",
+          "elapsed_seconds": 11.425985199999559,
+          "usage": {
+            "input_tokens": 644,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Calendar"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "January"
+        },
+        {
+          "player_id": "P1",
+          "word": "Month"
+        },
+        {
+          "player_id": "P2",
+          "word": "Date"
+        },
+        {
+          "player_id": "P4",
+          "word": "Days"
+        },
+        {
+          "player_id": "P5",
+          "word": "Calendar"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Year",
+          "elapsed_seconds": 3.0335694999994303,
+          "usage": {
+            "input_tokens": 641,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 86,
+            "output_tokens_details": {
+              "reasoning_tokens": 79
+            },
+            "total_tokens": 727
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering synonyms for clues**\n\nI need to find a clue related to \"calendar\" while avoiding direct derivatives or synonyms like January, Month, Date, Days, and Calendar itself. I wonder if \"planner\" could work as it’s associated, but I’m not sure if it’s a proper synonym. \"Leap\" might relate to leap year, which is a good clue although it’s not a direct synonym. I’m thinking \"Year\" might be a better option since it’s closely associated.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Year"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "January"
+        },
+        {
+          "player_id": "P1",
+          "word": "Month"
+        },
+        {
+          "player_id": "P2",
+          "word": "Date"
+        },
+        {
+          "player_id": "P4",
+          "word": "Days"
+        },
+        {
+          "player_id": "P5",
+          "word": "Calendar"
+        },
+        {
+          "player_id": "P3",
+          "word": "Year"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Schedule",
+          "elapsed_seconds": 2.867774099999224,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 910,
+            "output_tokens": 396,
+            "output_tokens_details": {
+              "thinking_tokens": 390
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm sorting out who the impostor might be, since P5 said \"Calendar,\" the secret word, which could mean they're the impostor who guessed it or a non-impostor slipping up. The clues so far are January, Month, Date, and Days.\n\nI've already pinned down the round structure, so this is my second turn in round 2, after P3's \"Year.\" I need a word related to Calendar without using Calendar itself or any of the words already said. \"Schedule\" fits best, so I'll go with it.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Schedule"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "January"
+        },
+        {
+          "player_id": "P1",
+          "word": "Month"
+        },
+        {
+          "player_id": "P2",
+          "word": "Date"
+        },
+        {
+          "player_id": "P4",
+          "word": "Days"
+        },
+        {
+          "player_id": "P5",
+          "word": "Calendar"
+        },
+        {
+          "player_id": "P3",
+          "word": "Year"
+        },
+        {
+          "player_id": "P1",
+          "word": "Schedule"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Planner",
+          "elapsed_seconds": 4.836248099996737,
+          "usage": {
+            "initial_input_tokens": 696,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 696
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 696,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 643,
+            "total_tokens": 1340,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing My Strategy and Next Clue Selection**\n\nAs a non-impostor who knows that our secret word is \"Calendar,\" I need to carefully evaluate the current state of the game based on the public history: P3 said \"January,\" P1 said \"Month,\" I previously contributed \"Date,\" P4 offered \"Days,\" P5 surprisingly dropped the exact secret word \"Calendar,\" P3 followed up with \"Year,\" and P1 added \"Schedule.\" \n\nSince the secret word is already out in the open due to P5's move, I must ensure my next contribution strictly adheres to the rules by avoiding the secret word itself, any of its inflected forms, direct derivatives, strict synonyms, and all previously spoken words (January, Month, Date, Days, Calendar, Year, Schedule). To keep our team's word-association thread coherent without violating any constraints, I should select a related term that touches upon the organizational aspect of a calendar—such as a tool used alongside it or a concept it represents—while steering clear of direct overlaps. Therefore, choosing a word like \"Planner\" seems like a logical and safe continuation of our conceptual chain.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Planner"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "January"
+        },
+        {
+          "player_id": "P1",
+          "word": "Month"
+        },
+        {
+          "player_id": "P2",
+          "word": "Date"
+        },
+        {
+          "player_id": "P4",
+          "word": "Days"
+        },
+        {
+          "player_id": "P5",
+          "word": "Calendar"
+        },
+        {
+          "player_id": "P3",
+          "word": "Year"
+        },
+        {
+          "player_id": "P1",
+          "word": "Schedule"
+        },
+        {
+          "player_id": "P2",
+          "word": "Planner"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Week",
+          "elapsed_seconds": 3.299756199998228,
+          "usage": {
+            "input_tokens": 689,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Week"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "January"
+        },
+        {
+          "player_id": "P1",
+          "word": "Month"
+        },
+        {
+          "player_id": "P2",
+          "word": "Date"
+        },
+        {
+          "player_id": "P4",
+          "word": "Days"
+        },
+        {
+          "player_id": "P5",
+          "word": "Calendar"
+        },
+        {
+          "player_id": "P3",
+          "word": "Year"
+        },
+        {
+          "player_id": "P1",
+          "word": "Schedule"
+        },
+        {
+          "player_id": "P2",
+          "word": "Planner"
+        },
+        {
+          "player_id": "P4",
+          "word": "Week"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Time",
+          "elapsed_seconds": 11.286444299999857,
+          "usage": {
+            "input_tokens": 715,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Time"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "January"
+        },
+        {
+          "player_id": "P1",
+          "word": "Month"
+        },
+        {
+          "player_id": "P2",
+          "word": "Date"
+        },
+        {
+          "player_id": "P4",
+          "word": "Days"
+        },
+        {
+          "player_id": "P5",
+          "word": "Calendar"
+        },
+        {
+          "player_id": "P3",
+          "word": "Year"
+        },
+        {
+          "player_id": "P1",
+          "word": "Schedule"
+        },
+        {
+          "player_id": "P2",
+          "word": "Planner"
+        },
+        {
+          "player_id": "P4",
+          "word": "Week"
+        },
+        {
+          "player_id": "P5",
+          "word": "Time"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Gregorian",
+          "elapsed_seconds": 2.833268499998667,
+          "usage": {
+            "input_tokens": 711,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 103,
+            "output_tokens_details": {
+              "reasoning_tokens": 96
+            },
+            "total_tokens": 814
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering calendar clues**\n\nI'm thinking about how to find clues related to \"calendar\" while avoiding direct synonyms or too obvious descriptors. \"Appointment\" could be associated, but it might be too revealing. The word \"leap\" ties in with leap years. Maybe \"agenda\" is a good fit as it's related but not a direct synonym. \"Lunar\" might work as it's associated with timekeeping too. However, using \"Gregorian\" could signal its connection to calendar systems. I want to ensure my output is effective!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Gregorian"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "January"
+        },
+        {
+          "player_id": "P1",
+          "word": "Month"
+        },
+        {
+          "player_id": "P2",
+          "word": "Date"
+        },
+        {
+          "player_id": "P4",
+          "word": "Days"
+        },
+        {
+          "player_id": "P5",
+          "word": "Calendar"
+        },
+        {
+          "player_id": "P3",
+          "word": "Year"
+        },
+        {
+          "player_id": "P1",
+          "word": "Schedule"
+        },
+        {
+          "player_id": "P2",
+          "word": "Planner"
+        },
+        {
+          "player_id": "P4",
+          "word": "Week"
+        },
+        {
+          "player_id": "P5",
+          "word": "Time"
+        },
+        {
+          "player_id": "P3",
+          "word": "Gregorian"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Holiday",
+          "elapsed_seconds": 2.871285400000488,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1011,
+            "output_tokens": 394,
+            "output_tokens_details": {
+              "thinking_tokens": 388
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P1, not the impostor, with the secret word \"Calendar.\" P5 already said \"Calendar,\" so P5 may be the impostor or may just be playing it safe. I'm checking the turn order to see whether it's my turn in round 3.\n\nI'm weighing the candidate words for round 3, ruling out \"Monthly\" as too close to \"Month.\" \"Agenda\" is related to Calendar but might be too close to \"Schedule,\" so I'm leaning toward \"Holiday\" as the safer choice.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Holiday"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "January"
+        },
+        {
+          "player_id": "P1",
+          "word": "Month"
+        },
+        {
+          "player_id": "P2",
+          "word": "Date"
+        },
+        {
+          "player_id": "P4",
+          "word": "Days"
+        },
+        {
+          "player_id": "P5",
+          "word": "Calendar"
+        },
+        {
+          "player_id": "P3",
+          "word": "Year"
+        },
+        {
+          "player_id": "P1",
+          "word": "Schedule"
+        },
+        {
+          "player_id": "P2",
+          "word": "Planner"
+        },
+        {
+          "player_id": "P4",
+          "word": "Week"
+        },
+        {
+          "player_id": "P5",
+          "word": "Time"
+        },
+        {
+          "player_id": "P3",
+          "word": "Gregorian"
+        },
+        {
+          "player_id": "P1",
+          "word": "Holiday"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Season",
+          "elapsed_seconds": 4.800416599999153,
+          "usage": {
+            "initial_input_tokens": 772,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 772
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 772,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 526,
+            "total_tokens": 1299,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the game state and planning my next single-word contribution**, I see that we are deep into the rounds and the associative network around our core theme of timekeeping is well-established. Previous clues like \"January,\" \"Month,\" \"Date,\" \"Days,\" \"Calendar,\" \"Year,\" \"Schedule,\" \"Planner,\" \"Week,\" \"Time,\" \"Gregorian,\" and \"Holiday\" have tightly mapped out the temporal domain. \n\nSince I need to provide a single word that keeps us on track without repeating or using direct synonyms of any prior clues, I want something adjacent to the concept of structural divisions of a year. \"Season\" comes to mind as a natural progression—it's distinct enough from months, days, and holidays, yet firmly anchored in how we experience the cycle of a calendar. It avoids the exact secret word while demonstrating a clear understanding of the overarching theme.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Season"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "January"
+        },
+        {
+          "player_id": "P1",
+          "word": "Month"
+        },
+        {
+          "player_id": "P2",
+          "word": "Date"
+        },
+        {
+          "player_id": "P4",
+          "word": "Days"
+        },
+        {
+          "player_id": "P5",
+          "word": "Calendar"
+        },
+        {
+          "player_id": "P3",
+          "word": "Year"
+        },
+        {
+          "player_id": "P1",
+          "word": "Schedule"
+        },
+        {
+          "player_id": "P2",
+          "word": "Planner"
+        },
+        {
+          "player_id": "P4",
+          "word": "Week"
+        },
+        {
+          "player_id": "P5",
+          "word": "Time"
+        },
+        {
+          "player_id": "P3",
+          "word": "Gregorian"
+        },
+        {
+          "player_id": "P1",
+          "word": "Holiday"
+        },
+        {
+          "player_id": "P2",
+          "word": "Season"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Weekend",
+          "elapsed_seconds": 4.336551899999904,
+          "usage": {
+            "input_tokens": 760,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Weekend"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "January"
+        },
+        {
+          "player_id": "P1",
+          "word": "Month"
+        },
+        {
+          "player_id": "P2",
+          "word": "Date"
+        },
+        {
+          "player_id": "P4",
+          "word": "Days"
+        },
+        {
+          "player_id": "P5",
+          "word": "Calendar"
+        },
+        {
+          "player_id": "P3",
+          "word": "Year"
+        },
+        {
+          "player_id": "P1",
+          "word": "Schedule"
+        },
+        {
+          "player_id": "P2",
+          "word": "Planner"
+        },
+        {
+          "player_id": "P4",
+          "word": "Week"
+        },
+        {
+          "player_id": "P5",
+          "word": "Time"
+        },
+        {
+          "player_id": "P3",
+          "word": "Gregorian"
+        },
+        {
+          "player_id": "P1",
+          "word": "Holiday"
+        },
+        {
+          "player_id": "P2",
+          "word": "Season"
+        },
+        {
+          "player_id": "P4",
+          "word": "Weekend"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Century",
+          "elapsed_seconds": 10.370433000000048,
+          "usage": {
+            "input_tokens": 787,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Century"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P1",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 2.718618200000492,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1430,
+        "output_tokens": 200,
+        "output_tokens_details": {
+          "thinking_tokens": 188
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm checking P5, who said \"Calendar,\" the secret word itself, which non-impostors shouldn't do, so P5 looks like the impostor. P5 also said \"Time\" and \"Century,\" which I'll weigh against that.\n\nI've already noted that P5 said \"Calendar,\" the secret word, which a non-impostor wouldn't do, so P5 is the impostor and I'm voting for them."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 1.9036780999995244,
+      "usage": {
+        "initial_input_tokens": 853,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 853
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 853,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 865,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 2.4225465999988955,
+      "usage": {
+        "input_tokens": 878,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 82,
+        "output_tokens_details": {
+          "reasoning_tokens": 67
+        },
+        "total_tokens": 960
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Evaluating impostor clues**\n\nI’m trying to figure out who the impostor is. The words seem to follow a coherent calendar theme, but there’s probably just one big clue. P5 mentions a secret related to the calendar! It seems like the impostor wouldn’t know about the secret. Since P5 brought it up, they seem suspect. It’s also possible that the impostor guessed it, thinking it’s allowed. I think voting for P5 makes sense!"
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 4.607484699998167,
+      "usage": {
+        "input_tokens": 821,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 13.027795999998489,
+      "usage": {
+        "input_tokens": 833,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": {
+    "word": "Calendar",
+    "correct": true,
+    "raw_text": "Calendar",
+    "elapsed_seconds": 9.530780400000367,
+    "usage": {
+      "input_tokens": 767,
+      "output_tokens": 2
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

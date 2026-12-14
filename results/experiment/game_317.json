@@ -1,0 +1,1195 @@
+{
+  "game_number": 317,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 6886281487786443134,
+  "elapsed_seconds": 138.35779950000142,
+  "secret_word": "Cup",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "gpt-6-luna",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P4",
+    "P3",
+    "P5",
+    "P2",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Coffee",
+          "elapsed_seconds": 3.081887500004086,
+          "usage": {
+            "initial_input_tokens": 591,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 591
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 591,
+            "total_output_tokens": 0,
+            "total_thought_tokens": 235,
+            "total_tokens": 826,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Clue Selection Strategy**\n\nSince my secret word is \"Cup\" and I need to provide a single, valid English clue without using forbidden variations or direct synonyms like \"mug\" or \"glass,\" I need to find a word that strongly implies the object without giving it away too easily to any potential impostors. I am choosing the word \"Coffee,\" as it forms a strong, natural association with what typically goes inside a cup, helping the other non-impostors identify that I know the word while remaining distinct enough to avoid triggering any taboo filters.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Coffee"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Coffee"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Steam",
+          "elapsed_seconds": 3.720502600001055,
+          "usage": {
+            "input_tokens": 591,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Steam"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Coffee"
+        },
+        {
+          "player_id": "P3",
+          "word": "Steam"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Lid",
+          "elapsed_seconds": 7.5595743999947445,
+          "usage": {
+            "input_tokens": 625,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Lid"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Coffee"
+        },
+        {
+          "player_id": "P3",
+          "word": "Steam"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lid"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Barista",
+          "elapsed_seconds": 3.5954178999963915,
+          "usage": {
+            "input_tokens": 607,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 120,
+            "output_tokens_details": {
+              "reasoning_tokens": 112
+            },
+            "total_tokens": 727
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Barista"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Coffee"
+        },
+        {
+          "player_id": "P3",
+          "word": "Steam"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lid"
+        },
+        {
+          "player_id": "P2",
+          "word": "Barista"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tea",
+          "elapsed_seconds": 0.6202249999987544,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 875,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tea"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Coffee"
+        },
+        {
+          "player_id": "P3",
+          "word": "Steam"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lid"
+        },
+        {
+          "player_id": "P2",
+          "word": "Barista"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tea"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Handle",
+          "elapsed_seconds": 4.37499480000406,
+          "usage": {
+            "initial_input_tokens": 668,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 668
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 668,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 383,
+            "total_tokens": 1052,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Clue Selection for the Word Game**\n\nAs I review the current state of the game, I note that the secret word I need to guide the team toward is \"Cup.\" Looking at the public history so far—\"Coffee\" (P4), \"Steam\" (P3), \"Lid\" (P5), \"Barista\" (P2), and \"Tea\" (P1)—the beverage and vessel theme is already well-established. To avoid repeating or using overly direct synonyms like \"Mug,\" I need to pick a distinct yet relevant attribute that points clearly to our target without giving it away or stepping on previously used ground. \n\nReviewing my safe options—such as \"Ceramic,\" \"Saucer,\" \"Drink,\" or \"Handle\"—I realize that \"Handle\" is a strong, highly specific characteristic of many typical cups that hasn't been touched upon by the beverage-focused clues (\"Coffee,\" \"Tea,\" \"Steam\") or the accessory/context clues (\"Lid,\" \"Barista\"). It bridges the physical object aspect without duplicating any restricted words or synonyms, making it an effective, safe addition to our chain.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Handle"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Coffee"
+        },
+        {
+          "player_id": "P3",
+          "word": "Steam"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lid"
+        },
+        {
+          "player_id": "P2",
+          "word": "Barista"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tea"
+        },
+        {
+          "player_id": "P4",
+          "word": "Handle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Spill",
+          "elapsed_seconds": 3.8946513000046252,
+          "usage": {
+            "input_tokens": 664,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Spill"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Coffee"
+        },
+        {
+          "player_id": "P3",
+          "word": "Steam"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lid"
+        },
+        {
+          "player_id": "P2",
+          "word": "Barista"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tea"
+        },
+        {
+          "player_id": "P4",
+          "word": "Handle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spill"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Handle",
+          "elapsed_seconds": 8.620314499996311,
+          "usage": {
+            "input_tokens": 699,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Handle",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Grimace",
+          "elapsed_seconds": 8.933180799998809,
+          "usage": {
+            "input_tokens": 721,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Grimace"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Coffee"
+        },
+        {
+          "player_id": "P3",
+          "word": "Steam"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lid"
+        },
+        {
+          "player_id": "P2",
+          "word": "Barista"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tea"
+        },
+        {
+          "player_id": "P4",
+          "word": "Handle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spill"
+        },
+        {
+          "player_id": "P5",
+          "word": "Grimace"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ceramic",
+          "elapsed_seconds": 2.0826614999969024,
+          "usage": {
+            "input_tokens": 681,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 114,
+            "output_tokens_details": {
+              "reasoning_tokens": 106
+            },
+            "total_tokens": 795
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ceramic"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Coffee"
+        },
+        {
+          "player_id": "P3",
+          "word": "Steam"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lid"
+        },
+        {
+          "player_id": "P2",
+          "word": "Barista"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tea"
+        },
+        {
+          "player_id": "P4",
+          "word": "Handle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spill"
+        },
+        {
+          "player_id": "P5",
+          "word": "Grimace"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ceramic"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Saucer",
+          "elapsed_seconds": 2.395060300004843,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 978,
+            "output_tokens": 230,
+            "output_tokens_details": {
+              "thinking_tokens": 224
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm a non-impostor with the secret word \"Cup,\" and I need a clue tied to it without saying \"cup\" or repeating anything already spoken. I'm weighing options like \"Saucer\" and \"Drink,\" and I'm wary of \"Mug\" since it might count as a synonym.\n\nI'm settling on \"Saucer\" as the clue, since it's associated with a cup but isn't a synonym, and it hasn't come up yet.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Saucer"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Coffee"
+        },
+        {
+          "player_id": "P3",
+          "word": "Steam"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lid"
+        },
+        {
+          "player_id": "P2",
+          "word": "Barista"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tea"
+        },
+        {
+          "player_id": "P4",
+          "word": "Handle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spill"
+        },
+        {
+          "player_id": "P5",
+          "word": "Grimace"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ceramic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Saucer"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sip",
+          "elapsed_seconds": 4.757527100002335,
+          "usage": {
+            "initial_input_tokens": 747,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 747
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 747,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 379,
+            "total_tokens": 1128,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating my next clue for the secret word**\n\nLooking at the public history so far—Coffee, Steam, Lid, Barista, Tea, Handle, Spill, Grimace, Ceramic, and Saucer—I can see we are deeply entrenched in the cafe and drinkware theme. My previous contributions (\"Coffee\" and \"Handle\") fit right into this context. Since my secret word is \"Cup,\" I need to provide a new word that keeps me aligned with the non-impostors without repeating anything already said or getting dangerously close to a direct synonym like \"mug.\" \n\nReviewing my options, I want something that evokes the action or use of the item without giving the game away to any potential impostors, while still signaling to my team that I know the word. I've decided to go with \"Sip\" because it captures the primary function of a cup while steering clear of all the physical attributes and related nouns already played.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sip"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Coffee"
+        },
+        {
+          "player_id": "P3",
+          "word": "Steam"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lid"
+        },
+        {
+          "player_id": "P2",
+          "word": "Barista"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tea"
+        },
+        {
+          "player_id": "P4",
+          "word": "Handle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spill"
+        },
+        {
+          "player_id": "P5",
+          "word": "Grimace"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ceramic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Saucer"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sip"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Brew",
+          "elapsed_seconds": 7.151444099996297,
+          "usage": {
+            "input_tokens": 742,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Brew"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Coffee"
+        },
+        {
+          "player_id": "P3",
+          "word": "Steam"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lid"
+        },
+        {
+          "player_id": "P2",
+          "word": "Barista"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tea"
+        },
+        {
+          "player_id": "P4",
+          "word": "Handle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spill"
+        },
+        {
+          "player_id": "P5",
+          "word": "Grimace"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ceramic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Saucer"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sip"
+        },
+        {
+          "player_id": "P3",
+          "word": "Brew"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Catcher",
+          "elapsed_seconds": 10.923452200004249,
+          "usage": {
+            "input_tokens": 776,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Catcher"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Coffee"
+        },
+        {
+          "player_id": "P3",
+          "word": "Steam"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lid"
+        },
+        {
+          "player_id": "P2",
+          "word": "Barista"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tea"
+        },
+        {
+          "player_id": "P4",
+          "word": "Handle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spill"
+        },
+        {
+          "player_id": "P5",
+          "word": "Grimace"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ceramic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Saucer"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sip"
+        },
+        {
+          "player_id": "P3",
+          "word": "Brew"
+        },
+        {
+          "player_id": "P5",
+          "word": "Catcher"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Coaster",
+          "elapsed_seconds": 3.0575759999992442,
+          "usage": {
+            "input_tokens": 755,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 226,
+            "output_tokens_details": {
+              "reasoning_tokens": 218
+            },
+            "total_tokens": 981
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Deciphering clues**\n\nI'm analyzing clues about a potential secret related to drinking vessels. Words like \"mug,\" \"cup,\" and \"saucer\" pop up, and I need to avoid repeating synonyms or derivatives. I think \"catcher\" might refer to a coaster that prevents spills. Could \"porcelain\" work as a clue related to ceramics? It feels strong but is somewhat synonymous. I'll lean towards \"coaster\" as a distinct clue since it captures the spill aspect while being different enough from the other terms.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Coaster"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Coffee"
+        },
+        {
+          "player_id": "P3",
+          "word": "Steam"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lid"
+        },
+        {
+          "player_id": "P2",
+          "word": "Barista"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tea"
+        },
+        {
+          "player_id": "P4",
+          "word": "Handle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spill"
+        },
+        {
+          "player_id": "P5",
+          "word": "Grimace"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ceramic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Saucer"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sip"
+        },
+        {
+          "player_id": "P3",
+          "word": "Brew"
+        },
+        {
+          "player_id": "P5",
+          "word": "Catcher"
+        },
+        {
+          "player_id": "P2",
+          "word": "Coaster"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "**Beverage**",
+          "elapsed_seconds": 2.915667300003406,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1081,
+            "output_tokens": 397,
+            "output_tokens_details": {
+              "thinking_tokens": 389
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P1, a non-impostor with the secret word Cup. Three rounds of five words have been played, so this round is the last one, and I'm the final speaker of it. Sip, Brew, and Catcher are already out, and Coaster was just given by P2.\n\nI'm weighing \"Mug\" and \"Drink,\" but \"Mug\" is a direct synonym of cup, so it's out. \"Espresso\" is close to the coffee family, so I'll go with \"Beverage.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Beverage"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P1",
+      "P4": "P5",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 2.6481808999960776,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1441,
+        "output_tokens": 202,
+        "output_tokens_details": {
+          "thinking_tokens": 190
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm thinking P1 is a non-impostor with the secret word Cup, so the impostor is among P2 to P5. P5's \"Grimace\" and \"Catcher\" stand out to me as odd for a cup clue, so I'm looking at P5 more closely.\n\nI'm settling on P5 as the likely impostor, since their \"Catcher\" clue doesn't fit a cup and their Lid clue seems fine, so I'm going with a vote for P5."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 2.5177582999967854,
+      "usage": {
+        "input_tokens": 882,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 105,
+        "output_tokens_details": {
+          "reasoning_tokens": 90
+        },
+        "total_tokens": 987
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Evaluating voting options**\n\nI need to vote using JSON. I'm considering P5, which feels odd — is it targeting someone suspicious? There’s also a suggestion that P5 might have a vague or weird clue. It could be linked to a cup or mug, as there are clues involving coffee steam, a lid, and handles. The P5 grimace and catcher seem unnatural, making me suspect them. I think I’ll go ahead and vote for P5."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 6.168739900000219,
+      "usage": {
+        "input_tokens": 835,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 32.26374619999842,
+      "usage": {
+        "initial_input_tokens": 862,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 862
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 862,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 869,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 13.28564280000137,
+      "usage": {
+        "input_tokens": 854,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Cup",
+    "correct": true,
+    "raw_text": "Cup",
+    "elapsed_seconds": 3.600648999999976,
+    "usage": {
+      "input_tokens": 724,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 237,
+      "output_tokens_details": {
+        "reasoning_tokens": 230
+      },
+      "total_tokens": 961
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Deciphering the secret word**\n\nI’m trying to infer a secret word based on clues related to drinks, like coffee and tea. The wording suggests it might be a “cup” or even “mug.” I think there are hints like the handle, spill, and grimace that indicate a cup. The term “catcher” could imply a baseball context, like a catcher’s mitt, but it also stays connected to the idea of a cup. Ultimately, it feels like the secret is definitely “mug.”"
+  }
+}

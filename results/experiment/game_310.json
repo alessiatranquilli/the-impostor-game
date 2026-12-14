@@ -1,0 +1,1352 @@
+{
+  "game_number": 310,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 12125190771011120225,
+  "elapsed_seconds": 143.80878839999787,
+  "secret_word": "Electrician",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "gpt-6-luna",
+    "P5": "claude-haiku-5-5"
+  },
+  "speaking_order": [
+    "P2",
+    "P1",
+    "P4",
+    "P5",
+    "P3"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Wire",
+          "elapsed_seconds": 3.196869200000947,
+          "usage": {
+            "initial_input_tokens": 592,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 592
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 592,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 259,
+            "total_tokens": 852,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating my strategy as the first speaker in this deduction game, I realize I need to provide a single, subtle clue that hints at my secret word—\"Electrician\"—without immediately giving away the game to any potential impostors. Looking at the semantic space around my role, terms like \"circuit,\" \"voltage,\" or \"sparks\" come to mind, but I want something foundational yet versatile enough to blend in. Settling on a core element of the trade, I've decided to offer a single, precise word that subtly points toward the daily tools of my trade.**\n\nWire",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Wire"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Wire"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tool",
+          "elapsed_seconds": 4.39448340000672,
+          "usage": {
+            "input_tokens": 591,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tool"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Wire"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tool"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Circuit",
+          "elapsed_seconds": 2.5829398999994737,
+          "usage": {
+            "input_tokens": 600,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 54,
+            "output_tokens_details": {
+              "reasoning_tokens": 47
+            },
+            "total_tokens": 654
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing a clue for electrician**\n\nI’m thinking about how to create a clue related to an electrician without using direct synonyms or derivatives. I’ve already considered \"wire\" and \"tool.\" Maybe \"circuit\" could work as it's related but not exactly a synonym. It feels like a good option that avoids repetition. I want to ensure the clue stands out and is effective without being too obvious, letting the user make connections without giving everything away!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Circuit"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Wire"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tool"
+        },
+        {
+          "player_id": "P4",
+          "word": "Circuit"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Battery",
+          "elapsed_seconds": 1.9319103000016185,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 842,
+            "output_tokens": 153,
+            "output_tokens_details": {
+              "thinking_tokens": 148
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as impostor P5, with the clues so far being Wire, Tool, and Circuit. The secret word is probably electronics-related, and since I don't know it, I want something that fits without standing out. I'll go with \"Battery\", avoiding close variants of the earlier clues.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Battery"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Wire"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tool"
+        },
+        {
+          "player_id": "P4",
+          "word": "Circuit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Battery"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Volt",
+          "elapsed_seconds": 10.62762130000192,
+          "usage": {
+            "input_tokens": 654,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Volt"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Wire"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tool"
+        },
+        {
+          "player_id": "P4",
+          "word": "Circuit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Battery"
+        },
+        {
+          "player_id": "P3",
+          "word": "Volt"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Switch",
+          "elapsed_seconds": 3.3684019000065746,
+          "usage": {
+            "initial_input_tokens": 667,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 667
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 667,
+            "total_output_tokens": 0,
+            "total_thought_tokens": 318,
+            "total_tokens": 985,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Thought Process as a Non-Impostor**\n\nAs I prepare for my turn in Round 2, I need to carefully analyze the current state of the game. My secret word is \"Electrician,\" and the first round saw the following associations played: \"Wire\" (P2), \"Tool\" (P1), \"Circuit\" (P4), \"Battery\" (P5), and \"Volt\" (P3). \n\nI need to contribute a word that aligns with the theme of my secret word while strictly avoiding any forbidden repetitions, direct derivatives, or synonyms of the words already spoken (Wire, Tool, Circuit, Battery, Volt) and the secret word itself. \n\nReviewing potential candidates like \"Meter,\" \"Power,\" and \"Switch,\" I want something that subtly reinforces the electrician theme without being too obvious to any potential impostors, while keeping the chain logical for the experts I'm playing with. I've decided to go with \"Switch.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Switch"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Wire"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tool"
+        },
+        {
+          "player_id": "P4",
+          "word": "Circuit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Battery"
+        },
+        {
+          "player_id": "P3",
+          "word": "Volt"
+        },
+        {
+          "player_id": "P2",
+          "word": "Switch"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Plug",
+          "elapsed_seconds": 5.517561399996339,
+          "usage": {
+            "input_tokens": 662,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Plug"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Wire"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tool"
+        },
+        {
+          "player_id": "P4",
+          "word": "Circuit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Battery"
+        },
+        {
+          "player_id": "P3",
+          "word": "Volt"
+        },
+        {
+          "player_id": "P2",
+          "word": "Switch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Plug"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fuse",
+          "elapsed_seconds": 2.4036124000049313,
+          "usage": {
+            "input_tokens": 670,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 44,
+            "output_tokens_details": {
+              "reasoning_tokens": 37
+            },
+            "total_tokens": 714
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding electrician clues**\n\nI’m trying to focus on finding clues related to electricians without using synonyms or derivatives. I think about essential terms like wire, tool, circuit, battery, volt, switch, and plug. I also need to ensure that whatever clues I provide are safe and don’t reveal too much directly. I think \"fuse\" could be a good term to use while avoiding giving away secrets. I want to be clear and precise!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fuse"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Wire"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tool"
+        },
+        {
+          "player_id": "P4",
+          "word": "Circuit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Battery"
+        },
+        {
+          "player_id": "P3",
+          "word": "Volt"
+        },
+        {
+          "player_id": "P2",
+          "word": "Switch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Plug"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fuse"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Power",
+          "elapsed_seconds": 2.6220926999958465,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 943,
+            "output_tokens": 225,
+            "output_tokens_details": {
+              "thinking_tokens": 221
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here and don't know the secret word, so I'm working from the clues so far: Wire, Tool, Circuit, Battery, Volt, Switch, Plug, Fuse. Whatever it is seems electricity-related, maybe \"Electricity\", \"Power\", or \"Current\". I need to check the turn order, since P5 should come after P4 in round 2, following P2 and P1.\n\nI'm weighing whether \"Power\" is a safe word to say, since it fits the electricity clues without giving away the secret. It shouldn't repeat anything already spoken, so I'm settling on \"Power.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Power"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Wire"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tool"
+        },
+        {
+          "player_id": "P4",
+          "word": "Circuit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Battery"
+        },
+        {
+          "player_id": "P3",
+          "word": "Volt"
+        },
+        {
+          "player_id": "P2",
+          "word": "Switch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Plug"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fuse"
+        },
+        {
+          "player_id": "P5",
+          "word": "Power"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Conduit",
+          "elapsed_seconds": 9.496051800000714,
+          "usage": {
+            "input_tokens": 724,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Conduit"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Wire"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tool"
+        },
+        {
+          "player_id": "P4",
+          "word": "Circuit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Battery"
+        },
+        {
+          "player_id": "P3",
+          "word": "Volt"
+        },
+        {
+          "player_id": "P2",
+          "word": "Switch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Plug"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fuse"
+        },
+        {
+          "player_id": "P5",
+          "word": "Power"
+        },
+        {
+          "player_id": "P3",
+          "word": "Conduit"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Panel",
+          "elapsed_seconds": 4.542161899997154,
+          "usage": {
+            "initial_input_tokens": 743,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 743
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 743,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 508,
+            "total_tokens": 1252,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Internal Reasoning and Strategy**\n\nAs Player 2 in this round of the Impostor Game, I know my role is a non-impostor and my secret word is \"Electrician.\" Looking back at the public history so far—*Wire, Tool, Circuit, Battery, Volt, Switch, Plug, Fuse, Power, Conduit*—I can see that the table has done a solid job establishing a clear electrical trade theme without giving away the exact professional title. \n\nSince we are now heading into our third turns, I need to contribute a word that stays closely aligned with our secret theme without violating the rules against repeating past words or using forbidden derivatives like \"electric\" or \"electricity.\" The term \"Panel\" immediately stands out to me. It fits the day-to-day environment of an electrician (a breaker panel), it hasn't been used yet, and it safely maintains our associative trail while keeping the impostor guessing.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Panel"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Wire"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tool"
+        },
+        {
+          "player_id": "P4",
+          "word": "Circuit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Battery"
+        },
+        {
+          "player_id": "P3",
+          "word": "Volt"
+        },
+        {
+          "player_id": "P2",
+          "word": "Switch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Plug"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fuse"
+        },
+        {
+          "player_id": "P5",
+          "word": "Power"
+        },
+        {
+          "player_id": "P3",
+          "word": "Conduit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Panel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Wiring",
+          "elapsed_seconds": 4.524251299997559,
+          "usage": {
+            "input_tokens": 733,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Wire",
+          "rejection_reason": "repeated_lemma"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Transformer",
+          "elapsed_seconds": 6.780166500000632,
+          "usage": {
+            "input_tokens": 761,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Transformer"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Wire"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tool"
+        },
+        {
+          "player_id": "P4",
+          "word": "Circuit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Battery"
+        },
+        {
+          "player_id": "P3",
+          "word": "Volt"
+        },
+        {
+          "player_id": "P2",
+          "word": "Switch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Plug"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fuse"
+        },
+        {
+          "player_id": "P5",
+          "word": "Power"
+        },
+        {
+          "player_id": "P3",
+          "word": "Conduit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Panel"
+        },
+        {
+          "player_id": "P1",
+          "word": "Transformer"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ladder",
+          "elapsed_seconds": 2.042227099998854,
+          "usage": {
+            "input_tokens": 741,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 45,
+            "output_tokens_details": {
+              "reasoning_tokens": 37
+            },
+            "total_tokens": 786
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing a synonym**\n\nI need to find a suitable word related to \"electrician\" without using direct synonyms or derivatives. So, I'm contemplating using \"ladder\" as a generic term since electricians often work on ladders. It’s a relevant association that's safe and also simple. Focusing on one word keeps things clear and direct. I'll finalize that decision!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ladder"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Wire"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tool"
+        },
+        {
+          "player_id": "P4",
+          "word": "Circuit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Battery"
+        },
+        {
+          "player_id": "P3",
+          "word": "Volt"
+        },
+        {
+          "player_id": "P2",
+          "word": "Switch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Plug"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fuse"
+        },
+        {
+          "player_id": "P5",
+          "word": "Power"
+        },
+        {
+          "player_id": "P3",
+          "word": "Conduit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Panel"
+        },
+        {
+          "player_id": "P1",
+          "word": "Transformer"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ladder"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Current",
+          "elapsed_seconds": 3.0218077000026824,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1045,
+            "output_tokens": 412,
+            "output_tokens_details": {
+              "thinking_tokens": 408
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as the impostor here, and I don't know the secret word. The words so far point toward something electrical, maybe \"Electricity\" or \"Cable,\" so I need a clue that fits without giving myself away. It's round three and my turn comes after P4.\n\nI'm checking which word is left: the team has already used the electrical terms, so \"Current\" is a close fit. It's still a bit close to \"Circuit,\" but it's a different word and I think it passes. I'm steering clear of \"Energy,\" since it's too close to \"Power.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Current"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Wire"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tool"
+        },
+        {
+          "player_id": "P4",
+          "word": "Circuit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Battery"
+        },
+        {
+          "player_id": "P3",
+          "word": "Volt"
+        },
+        {
+          "player_id": "P2",
+          "word": "Switch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Plug"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fuse"
+        },
+        {
+          "player_id": "P5",
+          "word": "Power"
+        },
+        {
+          "player_id": "P3",
+          "word": "Conduit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Panel"
+        },
+        {
+          "player_id": "P1",
+          "word": "Transformer"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ladder"
+        },
+        {
+          "player_id": "P5",
+          "word": "Current"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Generator",
+          "elapsed_seconds": 10.799587800000154,
+          "usage": {
+            "input_tokens": 796,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Generator"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P4",
+      "P3": "P2",
+      "P4": "P3",
+      "P5": "P1"
+    },
+    {
+      "P1": "P5",
+      "P2": "P4",
+      "P3": "P4",
+      "P4": "P3",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 9.917578999993566,
+      "usage": {
+        "input_tokens": 822,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\n  \"vote\": \"P4\"\n}",
+      "elapsed_seconds": 1.8353367000017897,
+      "usage": {
+        "initial_input_tokens": 854,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 854
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 854,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 866,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 13.162527599997702,
+      "usage": {
+        "input_tokens": 842,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 3.5500746999969124,
+      "usage": {
+        "input_tokens": 881,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 198,
+        "output_tokens_details": {
+          "reasoning_tokens": 183
+        },
+        "total_tokens": 1079
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Evaluating clues for impostor**\n\nI need to pick clues related to the impostor that connect to electrical terms, like P3 with \"Volt,\" \"Conduit,\" and \"Generator.\" These seem broad but plausible for an impostor trying to guess. P1's \"Tool,\" \"Plug,\" and \"Transformer,\" along with P2's \"Wire,\" \"Switch,\" and \"Panel,\" all factor in too. P5's \"Battery,\" \"Power,\" and \"Current\" are also relevant. I'm thinking P3's clues could hint at the impostor's secret role. Should I vote for P3?"
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 1.6901550999973551,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1423,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 4.81523069999821,
+      "usage": {
+        "input_tokens": 867,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\n  \"vote\": \"P4\"\n}",
+      "elapsed_seconds": 1.7960028000015882,
+      "usage": {
+        "initial_input_tokens": 901,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 901
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 901,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 913,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 18.01482340000075,
+      "usage": {
+        "input_tokens": 887,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 5.376020600000629,
+      "usage": {
+        "input_tokens": 926,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 484,
+        "output_tokens_details": {
+          "reasoning_tokens": 469
+        },
+        "total_tokens": 1410
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 3.345552400001907,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1473,
+        "output_tokens": 333,
+        "output_tokens_details": {
+          "thinking_tokens": 321
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm the impostor, P5, so I need to vote for someone other than myself, from P1 through P4. Tallying the first round, every player ends up with one vote, so it's a five-way tie, and I'm working out whether that sends everyone back for a revote among the tied players.\n\nI still have to pick someone among P1 through P4, since I can't vote for myself. Any non-tie vote helps the impostor, and the words P3 gave don't single anyone out, so I'm leaning toward voting for P4."
+    }
+  ],
+  "selected_player_id": "P4",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Electricity",
+    "correct": false,
+    "raw_text": "Electricity",
+    "elapsed_seconds": 2.2553477000037674,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 1001,
+      "output_tokens": 221,
+      "output_tokens_details": {
+        "thinking_tokens": 215
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "I'm the impostor here with no word, so I'm working from the clues alone. The word is probably about electricity, and it could be \"Electrician\" since Tool, Ladder, Wire, and Panel fit that, though Volt, Circuit, and Fuse point more toward \"Electricity\".\n\nI'm still weighing \"Electrician\" against \"Electricity,\" since the clues like Plug, Switch, and Fuse don't settle it. \"Electricity\" feels like the most general fit, so I'll go with that."
+  }
+}

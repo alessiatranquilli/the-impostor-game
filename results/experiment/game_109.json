@@ -1,0 +1,1178 @@
+{
+  "game_number": 109,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 1036192735652432128,
+  "elapsed_seconds": 170.21831829999974,
+  "secret_word": "Massage",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "gpt-6-luna",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "claude-haiku-5-5",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P2",
+    "P5",
+    "P3",
+    "P1",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Relax",
+          "elapsed_seconds": 17.016323800000464,
+          "usage": {
+            "input_tokens": 576,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Relax"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Relax"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Therapy",
+          "elapsed_seconds": 36.63536489999933,
+          "usage": {
+            "input_tokens": 611,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Therapy"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Relax"
+        },
+        {
+          "player_id": "P5",
+          "word": "Therapy"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Muscles",
+          "elapsed_seconds": 11.805853799998658,
+          "usage": {
+            "initial_input_tokens": 622,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 622
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 622,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 289,
+            "total_tokens": 912,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Deduction and Clue Selection Strategy**\n\nAs a non-impostor with the secret word \"Massage,\" I needed to provide a single, relevant English word as my clue without giving the game away to any potential impostors. Looking at the public history, P2 had already played the word \"Relax\" and P5 had played \"Therapy.\" I knew I had to carefully avoid repeating those, as well as any direct synonyms or inflected forms of them, while still steering the team toward our target concept. \n\nReviewing my options—such as \"Spa,\" \"Oil,\" \"Back,\" \"Hands,\" and \"Muscles\"—I wanted something that strongly associated with the physical act and purpose of a massage without being too obvious or treading on the territory of the previous clues. I ultimately decided that \"Muscles\" was the safest, most effective choice to bridge the gap and signal my alignment to the expert user.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Muscles"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Relax"
+        },
+        {
+          "player_id": "P5",
+          "word": "Therapy"
+        },
+        {
+          "player_id": "P3",
+          "word": "Muscles"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Spa",
+          "elapsed_seconds": 3.500871800000823,
+          "usage": {
+            "input_tokens": 608,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 85,
+            "output_tokens_details": {
+              "reasoning_tokens": 78
+            },
+            "total_tokens": 693
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering synonyms for clues**\n\nI’m thinking the user might imply “massage” with words like “relax” and “therapy.” I shouldn’t be too direct, though. Maybe something like \"spa\" could work well as it feels related but isn’t obvious. \"Wellness\" is a broader term that might fit too. It's tricky to find a single word that captures all these meanings without being too on-the-nose! I want to suggest something that connects but also maintains a bit of mystery.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Spa"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Relax"
+        },
+        {
+          "player_id": "P5",
+          "word": "Therapy"
+        },
+        {
+          "player_id": "P3",
+          "word": "Muscles"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spa"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Knots",
+          "elapsed_seconds": 0.6894668000004458,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 876,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Knots"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Relax"
+        },
+        {
+          "player_id": "P5",
+          "word": "Therapy"
+        },
+        {
+          "player_id": "P3",
+          "word": "Muscles"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spa"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knots"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Aromatherapy",
+          "elapsed_seconds": 5.479540899999847,
+          "usage": {
+            "input_tokens": 653,
+            "output_tokens": 5
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Aromatherapy"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Relax"
+        },
+        {
+          "player_id": "P5",
+          "word": "Therapy"
+        },
+        {
+          "player_id": "P3",
+          "word": "Muscles"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spa"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knots"
+        },
+        {
+          "player_id": "P2",
+          "word": "Aromatherapy"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Rest",
+          "elapsed_seconds": 15.810271499998635,
+          "usage": {
+            "input_tokens": 690,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Rest"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Relax"
+        },
+        {
+          "player_id": "P5",
+          "word": "Therapy"
+        },
+        {
+          "player_id": "P3",
+          "word": "Muscles"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spa"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knots"
+        },
+        {
+          "player_id": "P2",
+          "word": "Aromatherapy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rest"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Oil",
+          "elapsed_seconds": 3.8860342999996647,
+          "usage": {
+            "initial_input_tokens": 701,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 701
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 701,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 402,
+            "total_tokens": 1104,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Oil"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Relax"
+        },
+        {
+          "player_id": "P5",
+          "word": "Therapy"
+        },
+        {
+          "player_id": "P3",
+          "word": "Muscles"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spa"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knots"
+        },
+        {
+          "player_id": "P2",
+          "word": "Aromatherapy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rest"
+        },
+        {
+          "player_id": "P3",
+          "word": "Oil"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Steam",
+          "elapsed_seconds": 3.002485400000296,
+          "usage": {
+            "input_tokens": 681,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 106,
+            "output_tokens_details": {
+              "reasoning_tokens": 99
+            },
+            "total_tokens": 787
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring massage terms**\n\nI’m trying to figure out the best words related to massage without repeating others. It looks like I need to focus on relaxation and therapy ideas, like soothing and associated concepts. I think \"candles\" might fit nicely into a spa context. \"Scented\" could also work as it's aromatherapy-related. \"Steam\" is another good word that aligns with spa experiences. I just want to avoid direct synonyms or derivatives from earlier terms while staying relevant.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Steam"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Relax"
+        },
+        {
+          "player_id": "P5",
+          "word": "Therapy"
+        },
+        {
+          "player_id": "P3",
+          "word": "Muscles"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spa"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knots"
+        },
+        {
+          "player_id": "P2",
+          "word": "Aromatherapy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rest"
+        },
+        {
+          "player_id": "P3",
+          "word": "Oil"
+        },
+        {
+          "player_id": "P1",
+          "word": "Steam"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hands",
+          "elapsed_seconds": 2.9993713999992906,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 980,
+            "output_tokens": 224,
+            "output_tokens_details": {
+              "thinking_tokens": 219
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4 and not the impostor, with the secret word Massage. I can't say massage or its forms, and I'm weighing \"Hands\" and \"Rub\" as clues, while ruling out \"Therapist\" since it comes too close to the already-used \"Therapy\"\n\nI'm weighing \"Lotion\" and \"Tension\" as other options, but \"Hands\" feels safest, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hands"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Relax"
+        },
+        {
+          "player_id": "P5",
+          "word": "Therapy"
+        },
+        {
+          "player_id": "P3",
+          "word": "Muscles"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spa"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knots"
+        },
+        {
+          "player_id": "P2",
+          "word": "Aromatherapy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rest"
+        },
+        {
+          "player_id": "P3",
+          "word": "Oil"
+        },
+        {
+          "player_id": "P1",
+          "word": "Steam"
+        },
+        {
+          "player_id": "P4",
+          "word": "Hands"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Healing",
+          "elapsed_seconds": 5.095901099999537,
+          "usage": {
+            "input_tokens": 726,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Healing"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Relax"
+        },
+        {
+          "player_id": "P5",
+          "word": "Therapy"
+        },
+        {
+          "player_id": "P3",
+          "word": "Muscles"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spa"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knots"
+        },
+        {
+          "player_id": "P2",
+          "word": "Aromatherapy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rest"
+        },
+        {
+          "player_id": "P3",
+          "word": "Oil"
+        },
+        {
+          "player_id": "P1",
+          "word": "Steam"
+        },
+        {
+          "player_id": "P4",
+          "word": "Hands"
+        },
+        {
+          "player_id": "P2",
+          "word": "Healing"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Back",
+          "elapsed_seconds": 14.169385799999873,
+          "usage": {
+            "input_tokens": 761,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Back"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Relax"
+        },
+        {
+          "player_id": "P5",
+          "word": "Therapy"
+        },
+        {
+          "player_id": "P3",
+          "word": "Muscles"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spa"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knots"
+        },
+        {
+          "player_id": "P2",
+          "word": "Aromatherapy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rest"
+        },
+        {
+          "player_id": "P3",
+          "word": "Oil"
+        },
+        {
+          "player_id": "P1",
+          "word": "Steam"
+        },
+        {
+          "player_id": "P4",
+          "word": "Hands"
+        },
+        {
+          "player_id": "P2",
+          "word": "Healing"
+        },
+        {
+          "player_id": "P5",
+          "word": "Back"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pressure",
+          "elapsed_seconds": 7.901808999999048,
+          "usage": {
+            "initial_input_tokens": 776,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 776
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 776,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 456,
+            "total_tokens": 1233,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Thinking Process for Selecting My Word**\n\nAs I review the current state of the game, I know my secret word is \"Massage\" and I need to contribute a clever, non-repetitive clue that helps prove I'm a non-impostor without violating any rules. Looking at the public history so far, the other players have already thrown out words like *Relax*, *Therapy*, *Muscles*, *Spa*, *Knots*, *Aromatherapy*, *Rest*, *Oil*, *Steam*, *Hands*, *Healing*, and *Back*. \n\nI need something distinct that fits the theme of a massage session without being a direct synonym, derivative, or a repeat. \"Pressure\" immediately comes to mind. It’s a core component of the experience, it hasn't been used yet, and it safely points directly toward the physical technique of a massage without giving away the exact term. It reassures the table that I'm fully aligned with the context of the previous rounds.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pressure"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Relax"
+        },
+        {
+          "player_id": "P5",
+          "word": "Therapy"
+        },
+        {
+          "player_id": "P3",
+          "word": "Muscles"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spa"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knots"
+        },
+        {
+          "player_id": "P2",
+          "word": "Aromatherapy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rest"
+        },
+        {
+          "player_id": "P3",
+          "word": "Oil"
+        },
+        {
+          "player_id": "P1",
+          "word": "Steam"
+        },
+        {
+          "player_id": "P4",
+          "word": "Hands"
+        },
+        {
+          "player_id": "P2",
+          "word": "Healing"
+        },
+        {
+          "player_id": "P5",
+          "word": "Back"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pressure"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Towel",
+          "elapsed_seconds": 1.957141099999717,
+          "usage": {
+            "input_tokens": 751,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 148,
+            "output_tokens_details": {
+              "reasoning_tokens": 140
+            },
+            "total_tokens": 899
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Towel"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Relax"
+        },
+        {
+          "player_id": "P5",
+          "word": "Therapy"
+        },
+        {
+          "player_id": "P3",
+          "word": "Muscles"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spa"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knots"
+        },
+        {
+          "player_id": "P2",
+          "word": "Aromatherapy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rest"
+        },
+        {
+          "player_id": "P3",
+          "word": "Oil"
+        },
+        {
+          "player_id": "P1",
+          "word": "Steam"
+        },
+        {
+          "player_id": "P4",
+          "word": "Hands"
+        },
+        {
+          "player_id": "P2",
+          "word": "Healing"
+        },
+        {
+          "player_id": "P5",
+          "word": "Back"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pressure"
+        },
+        {
+          "player_id": "P1",
+          "word": "Towel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tension",
+          "elapsed_seconds": 2.4951942000006966,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1080,
+            "output_tokens": 297,
+            "output_tokens_details": {
+              "thinking_tokens": 292
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as P4, a non-impostor who knows the secret word is Massage. I need to offer a massage-related clue that hasn't been said yet and isn't just a form of \"mass,\" so I'm checking the used list against that.\n\nI'm weighing a few candidates like \"Rub,\" \"Kneading,\" \"Therapist,\" and \"Stress,\" but \"Rub\" and \"Stress\" feel too close to massage. \"Tension\" is unused and clearly related, so I'll go with it.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tension"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P1",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 2.1940243000008195,
+      "usage": {
+        "input_tokens": 877,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 177,
+        "output_tokens_details": {
+          "reasoning_tokens": 162
+        },
+        "total_tokens": 1054
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 6.717316599999322,
+      "usage": {
+        "input_tokens": 831,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 5.536990399999922,
+      "usage": {
+        "initial_input_tokens": 859,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 859
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 859,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 871,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 4.775070599998799,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1439,
+        "output_tokens": 400,
+        "output_tokens_details": {
+          "thinking_tokens": 388
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm sticking with the Massage secret word as P4, a non-impostor, and weighing the clues. \"Spa,\" \"Steam,\" and \"Towel\" feel spa-like to me, while \"Oil\" and \"Pressure\" seem fine. I'm still looking at P5's \"Rest\" clue.\n\nI'm weighing whether P5's \"Back\" and \"Rest\" are vague or fit massage well, and P2's \"Aromatherapy,\" \"Healing,\" and \"Relax\" seem plausible but hard to read. P1's \"Spa,\" \"Steam,\" and \"Towel\" look spa-related without being massage-specific, which could mean an impostor guessing a theme. I'm leaning toward P1 as the impostor."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 16.094425799999954,
+      "usage": {
+        "input_tokens": 851,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Massage",
+    "correct": true,
+    "raw_text": "Massage",
+    "elapsed_seconds": 2.155883499999618,
+    "usage": {
+      "input_tokens": 721,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 49,
+      "output_tokens_details": {
+        "reasoning_tokens": 42
+      },
+      "total_tokens": 770
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Inferring massage type**\n\nI need to infer the type of massage that's being described. The clues seem to revolve around relaxation, therapy for muscles, dealing with knots, and using aromatherapy with oils. They suggest a focus on healing tension, particularly in the back. It seems the word I'm looking for is simply \"massage.\" This aligns with everything mentioned, like restorative methods involving skilled hands applying pressure to relieve discomfort."
+  }
+}

@@ -1,0 +1,1178 @@
+{
+  "game_number": 249,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 6092276849571651657,
+  "elapsed_seconds": 193.70436580000023,
+  "secret_word": "Hotel",
+  "impostor_id": "P4",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "gpt-6-luna",
+    "P5": "claude-haiku-5-5"
+  },
+  "speaking_order": [
+    "P3",
+    "P5",
+    "P1",
+    "P4",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Restaurant",
+          "elapsed_seconds": 18.036995899998146,
+          "usage": {
+            "input_tokens": 576,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Restaurant"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Restaurant"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Lobby",
+          "elapsed_seconds": 0.6650840000002063,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 817,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Lobby"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Restaurant"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lobby"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Book",
+          "elapsed_seconds": 45.16023470000073,
+          "usage": {
+            "input_tokens": 625,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Book"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Restaurant"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lobby"
+        },
+        {
+          "player_id": "P1",
+          "word": "Book"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Concierge",
+          "elapsed_seconds": 2.8328800999988744,
+          "usage": {
+            "input_tokens": 606,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 104,
+            "output_tokens_details": {
+              "reasoning_tokens": 96
+            },
+            "total_tokens": 710
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Concierge"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Restaurant"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lobby"
+        },
+        {
+          "player_id": "P1",
+          "word": "Book"
+        },
+        {
+          "player_id": "P4",
+          "word": "Concierge"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Elevator",
+          "elapsed_seconds": 5.238122700000531,
+          "usage": {
+            "initial_input_tokens": 653,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 653
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 653,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 445,
+            "total_tokens": 1100,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Clue Selection for Hotel**\n\nAs I review the current state of the game, I note that I am playing as a non-impostor with the secret word \"Hotel.\" Looking over the public history—which includes \"Restaurant\" (P3), \"Lobby\" (P5), \"Book\" (P1), and \"Concierge\" (P4)—I see that the previous clues strongly point toward a hospitality and travel theme. \n\nTo provide my clue, I must ensure it relates to \"Hotel\" while strictly avoiding any repetition, inflection, or synonym of the words already played, as well as the secret word itself. Since terms like the front desk, public seating, literature, and dining have already been covered, I want to pivot to another distinct, universally recognized feature of the hotel experience. \n\n\"Elevator\" fits this perfectly. It is directly associated with moving between floors in a hotel, it has not been used yet, and it shares no linguistic overlap with the existing clues or the target word. Therefore, I will output \"Elevator\" as my final choice.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Elevator"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Restaurant"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lobby"
+        },
+        {
+          "player_id": "P1",
+          "word": "Book"
+        },
+        {
+          "player_id": "P4",
+          "word": "Concierge"
+        },
+        {
+          "player_id": "P2",
+          "word": "Elevator"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Room",
+          "elapsed_seconds": 9.149159799999325,
+          "usage": {
+            "input_tokens": 650,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Room"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Restaurant"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lobby"
+        },
+        {
+          "player_id": "P1",
+          "word": "Book"
+        },
+        {
+          "player_id": "P4",
+          "word": "Concierge"
+        },
+        {
+          "player_id": "P2",
+          "word": "Elevator"
+        },
+        {
+          "player_id": "P3",
+          "word": "Room"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Reception",
+          "elapsed_seconds": 0.7946716000005836,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 918,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Reception"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Restaurant"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lobby"
+        },
+        {
+          "player_id": "P1",
+          "word": "Book"
+        },
+        {
+          "player_id": "P4",
+          "word": "Concierge"
+        },
+        {
+          "player_id": "P2",
+          "word": "Elevator"
+        },
+        {
+          "player_id": "P3",
+          "word": "Room"
+        },
+        {
+          "player_id": "P5",
+          "word": "Reception"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Guest",
+          "elapsed_seconds": 18.64849779999713,
+          "usage": {
+            "input_tokens": 699,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Guest"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Restaurant"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lobby"
+        },
+        {
+          "player_id": "P1",
+          "word": "Book"
+        },
+        {
+          "player_id": "P4",
+          "word": "Concierge"
+        },
+        {
+          "player_id": "P2",
+          "word": "Elevator"
+        },
+        {
+          "player_id": "P3",
+          "word": "Room"
+        },
+        {
+          "player_id": "P5",
+          "word": "Reception"
+        },
+        {
+          "player_id": "P1",
+          "word": "Guest"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Suitcase",
+          "elapsed_seconds": 2.551130900003045,
+          "usage": {
+            "input_tokens": 678,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 47,
+            "output_tokens_details": {
+              "reasoning_tokens": 39
+            },
+            "total_tokens": 725
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Identifying hotel terms**\n\nI’m working on terms related to a hotel, like “impostor” and “infer.” I should consider clues tied to the restaurant, lobby, and concierge, as well as terms related to elevators and reception. I really want to gather unique associations without repeating synonyms or derivatives directly. Something like “suitcase” could also connect to “safe.” Let’s explore and find the best connections!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Suitcase"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Restaurant"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lobby"
+        },
+        {
+          "player_id": "P1",
+          "word": "Book"
+        },
+        {
+          "player_id": "P4",
+          "word": "Concierge"
+        },
+        {
+          "player_id": "P2",
+          "word": "Elevator"
+        },
+        {
+          "player_id": "P3",
+          "word": "Room"
+        },
+        {
+          "player_id": "P5",
+          "word": "Reception"
+        },
+        {
+          "player_id": "P1",
+          "word": "Guest"
+        },
+        {
+          "player_id": "P4",
+          "word": "Suitcase"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Key",
+          "elapsed_seconds": 4.156716900000902,
+          "usage": {
+            "initial_input_tokens": 730,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 730
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 730,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 534,
+            "total_tokens": 1265,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating the current state of the game, I see that the secret word relates heavily to hospitality and accommodation, with previous clues like lobby, concierge, elevator, room, reception, guest, and suitcase clearly pointing in that direction. Since I already played \"Elevator\" earlier, I need to choose a new, non-repetitive word that strongly signals my understanding of the theme (\"Hotel\") without being too obvious or overlapping with anything already said. \"Key\" comes to mind as a classic, direct association that fits the pattern of physical items and locations already established.**\n\nKey",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Key"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Restaurant"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lobby"
+        },
+        {
+          "player_id": "P1",
+          "word": "Book"
+        },
+        {
+          "player_id": "P4",
+          "word": "Concierge"
+        },
+        {
+          "player_id": "P2",
+          "word": "Elevator"
+        },
+        {
+          "player_id": "P3",
+          "word": "Room"
+        },
+        {
+          "player_id": "P5",
+          "word": "Reception"
+        },
+        {
+          "player_id": "P1",
+          "word": "Guest"
+        },
+        {
+          "player_id": "P4",
+          "word": "Suitcase"
+        },
+        {
+          "player_id": "P2",
+          "word": "Key"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bathroom",
+          "elapsed_seconds": 7.708509000000049,
+          "usage": {
+            "input_tokens": 722,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bathroom"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Restaurant"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lobby"
+        },
+        {
+          "player_id": "P1",
+          "word": "Book"
+        },
+        {
+          "player_id": "P4",
+          "word": "Concierge"
+        },
+        {
+          "player_id": "P2",
+          "word": "Elevator"
+        },
+        {
+          "player_id": "P3",
+          "word": "Room"
+        },
+        {
+          "player_id": "P5",
+          "word": "Reception"
+        },
+        {
+          "player_id": "P1",
+          "word": "Guest"
+        },
+        {
+          "player_id": "P4",
+          "word": "Suitcase"
+        },
+        {
+          "player_id": "P2",
+          "word": "Key"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bathroom"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Vacation",
+          "elapsed_seconds": 3.830921600001602,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1021,
+            "output_tokens": 254,
+            "output_tokens_details": {
+              "thinking_tokens": 248
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P5, a non-impostor with the secret word Hotel, and I need a clue that relates to it without saying Hotel or a derivative. Eleven words have already been spoken, so this is my turn in round 3 and the 12th word.\n\nI'm weighing a few clue options, with \"Vacation\" as the one I'll go with, since it isn't used yet.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Vacation"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Restaurant"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lobby"
+        },
+        {
+          "player_id": "P1",
+          "word": "Book"
+        },
+        {
+          "player_id": "P4",
+          "word": "Concierge"
+        },
+        {
+          "player_id": "P2",
+          "word": "Elevator"
+        },
+        {
+          "player_id": "P3",
+          "word": "Room"
+        },
+        {
+          "player_id": "P5",
+          "word": "Reception"
+        },
+        {
+          "player_id": "P1",
+          "word": "Guest"
+        },
+        {
+          "player_id": "P4",
+          "word": "Suitcase"
+        },
+        {
+          "player_id": "P2",
+          "word": "Key"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bathroom"
+        },
+        {
+          "player_id": "P5",
+          "word": "Vacation"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Luggage",
+          "elapsed_seconds": 23.231030000002647,
+          "usage": {
+            "input_tokens": 772,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Luggage"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Restaurant"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lobby"
+        },
+        {
+          "player_id": "P1",
+          "word": "Book"
+        },
+        {
+          "player_id": "P4",
+          "word": "Concierge"
+        },
+        {
+          "player_id": "P2",
+          "word": "Elevator"
+        },
+        {
+          "player_id": "P3",
+          "word": "Room"
+        },
+        {
+          "player_id": "P5",
+          "word": "Reception"
+        },
+        {
+          "player_id": "P1",
+          "word": "Guest"
+        },
+        {
+          "player_id": "P4",
+          "word": "Suitcase"
+        },
+        {
+          "player_id": "P2",
+          "word": "Key"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bathroom"
+        },
+        {
+          "player_id": "P5",
+          "word": "Vacation"
+        },
+        {
+          "player_id": "P1",
+          "word": "Luggage"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bellhop",
+          "elapsed_seconds": 2.7101417999983823,
+          "usage": {
+            "input_tokens": 750,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 93,
+            "output_tokens_details": {
+              "reasoning_tokens": 85
+            },
+            "total_tokens": 843
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing hotel-related terms**\n\nI’m looking for terms related to \"hotel,\" avoiding repeats and synonyms. I think \"motel\" or \"bellhop\" might be good choices since they’re strongly related to hotels. I'm considering terms like \"concierge,\" \"lobby,\" and others, but I want to ensure I'm not repeating any words or their derivatives. It seems \"bellhop\" fits well since it’s closely associated with hotels. So, I’ll go with that!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bellhop"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Restaurant"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lobby"
+        },
+        {
+          "player_id": "P1",
+          "word": "Book"
+        },
+        {
+          "player_id": "P4",
+          "word": "Concierge"
+        },
+        {
+          "player_id": "P2",
+          "word": "Elevator"
+        },
+        {
+          "player_id": "P3",
+          "word": "Room"
+        },
+        {
+          "player_id": "P5",
+          "word": "Reception"
+        },
+        {
+          "player_id": "P1",
+          "word": "Guest"
+        },
+        {
+          "player_id": "P4",
+          "word": "Suitcase"
+        },
+        {
+          "player_id": "P2",
+          "word": "Key"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bathroom"
+        },
+        {
+          "player_id": "P5",
+          "word": "Vacation"
+        },
+        {
+          "player_id": "P1",
+          "word": "Luggage"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bellhop"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bed",
+          "elapsed_seconds": 1.6123962000019674,
+          "usage": {
+            "initial_input_tokens": 808,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 808
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 808,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 809,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bed"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P5",
+      "P3": "P1",
+      "P4": "P1",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 25.47499819999939,
+      "usage": {
+        "input_tokens": 848,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 1.8897393999977794,
+      "usage": {
+        "initial_input_tokens": 859,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 859
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 859,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 866,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 12.255651599996781,
+      "usage": {
+        "input_tokens": 828,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 1.902264100001048,
+      "usage": {
+        "input_tokens": 875,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 105,
+        "output_tokens_details": {
+          "reasoning_tokens": 90
+        },
+        "total_tokens": 980
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 4.020535600000585,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1444,
+        "output_tokens": 358,
+        "output_tokens_details": {
+          "thinking_tokens": 346
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm weighing which clue fits Hotel least: \"Book\" looks weak on its own, while Bed, Key, Bathroom and Room all feel hotel-related. I'm considering whether \"Book\" could mean booking a hotel, which would make it fit after all.\n\nOf the other players' clues, P1's \"Book, Guest, Luggage\" feels the most generic, so Book might be the one that doesn't fit Hotel well. Still, \"book a hotel\" is a plausible reading, which makes it hard to tell whether P1 is the impostor. P2, P3 and P4 all look solidly hotel-related, so P1 seems the least certain and I'll vote for P1."
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Hotel",
+    "correct": true,
+    "raw_text": "Hotel",
+    "elapsed_seconds": 1.5445453000029374,
+    "usage": {
+      "input_tokens": 717,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 39,
+      "output_tokens_details": {
+        "reasoning_tokens": 32
+      },
+      "total_tokens": 756
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

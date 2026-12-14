@@ -1,0 +1,1183 @@
+{
+  "game_number": 126,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 17471467792382657559,
+  "elapsed_seconds": 113.5272017999996,
+  "secret_word": "Salad",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "gemini-3.5-flash-lite",
+    "P2": "claude-haiku-5-5",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "gpt-6-luna",
+    "P5": "llama3.1:8b-instruct-q4_K_M"
+  },
+  "speaking_order": [
+    "P5",
+    "P4",
+    "P1",
+    "P2",
+    "P3"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Since it's my turn and I'm the impostor, I need to come up with a word that is related to the secret word, but not the secret word itself or any of its inflected forms, directly related derivatives, or direct synonyms.\n\nHowever, since I don't have any information about the secret word, I can't create a word that's directly related to it. But I can choose a word that might seem innocuous or unrelated, to avoid raising suspicion.\n\nI'll choose the word: \"cloud\".\n\nThis word is not too specific or revealing, and it's a common enough term that it shouldn't immediately raise suspicion.",
+          "elapsed_seconds": 20.834505800001352,
+          "usage": {
+            "input_tokens": 569,
+            "output_tokens": 130
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Fog",
+          "elapsed_seconds": 5.939870100000917,
+          "usage": {
+            "input_tokens": 726,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fog"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Fog"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Crouton",
+          "elapsed_seconds": 2.4486590000014985,
+          "usage": {
+            "input_tokens": 586,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 72,
+            "output_tokens_details": {
+              "reasoning_tokens": 63
+            },
+            "total_tokens": 658
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding the right clue**\n\nI’m trying to avoid derivatives or synonyms here while selecting the right ingredient associated with salad. Chose 'lettuce' to keep it straightforward, but I wonder if that's too revealing since it’s a strong choice. \"Bowl\" feels a bit too broad, so I need something more specific. \"Crouton\" could be a good option as it connects to salad without being a direct synonym. It just needs to be one English word!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Crouton"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Fog"
+        },
+        {
+          "player_id": "P4",
+          "word": "Crouton"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dressing",
+          "elapsed_seconds": 3.601599300000089,
+          "usage": {
+            "initial_input_tokens": 624,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 624
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 624,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 344,
+            "total_tokens": 970,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic deduction and clue selection for the social deduction game**\n\nAs I review the board state, I see I am playing as a non-impostor with the secret word \"Salad.\" Looking at the public history, P5 offered \"Fog\" and P4 offered \"Crouton.\" The previous clue, \"Crouton,\" is a strong and helpful indicator directly pointing toward our target concept, whereas P5's \"Fog\" feels suspicious and disconnected, potentially marking P5 as the impostor. \n\nMy task now is to provide a single, compliant English word that reinforces our secret word without violating the rules against repeats, inflections, derivatives, or direct synonyms (like \"greens\" or \"lettuce\"). Weighing my options—such as \"Tomato,\" \"Bowl,\" or \"Caesar\"—I decide to go with \"Dressing.\" It is a safe, highly relevant association that clearly validates my knowledge of the secret word while building naturally on P4's previous hint.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dressing"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Fog"
+        },
+        {
+          "player_id": "P4",
+          "word": "Crouton"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dressing"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Lettuce",
+          "elapsed_seconds": 0.7033184000010806,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 856,
+            "output_tokens": 7,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Lettuce"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Fog"
+        },
+        {
+          "player_id": "P4",
+          "word": "Crouton"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dressing"
+        },
+        {
+          "player_id": "P2",
+          "word": "Lettuce"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tomato",
+          "elapsed_seconds": 7.300272599999516,
+          "usage": {
+            "input_tokens": 659,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tomato"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Fog"
+        },
+        {
+          "player_id": "P4",
+          "word": "Crouton"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dressing"
+        },
+        {
+          "player_id": "P2",
+          "word": "Lettuce"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tomato"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bread",
+          "elapsed_seconds": 4.0787946000000375,
+          "usage": {
+            "input_tokens": 646,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bread"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Fog"
+        },
+        {
+          "player_id": "P4",
+          "word": "Crouton"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dressing"
+        },
+        {
+          "player_id": "P2",
+          "word": "Lettuce"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tomato"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bread"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bowl",
+          "elapsed_seconds": 1.743277900000976,
+          "usage": {
+            "input_tokens": 662,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 90,
+            "output_tokens_details": {
+              "reasoning_tokens": 82
+            },
+            "total_tokens": 752
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bowl"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Fog"
+        },
+        {
+          "player_id": "P4",
+          "word": "Crouton"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dressing"
+        },
+        {
+          "player_id": "P2",
+          "word": "Lettuce"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tomato"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bread"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bowl"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cucumber",
+          "elapsed_seconds": 3.1885732999999163,
+          "usage": {
+            "initial_input_tokens": 701,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 701
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 701,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 208,
+            "total_tokens": 910,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Reflecting on the Clues and Selecting My Next Word**\n\nReviewing the game history so far, I see the previous clues provided by the players: \"Fog\" (which is a bit strange and might have been a typo or meant to be \"Frog\"), followed by \"Crouton,\" my own previous contribution \"Dressing,\" \"Lettuce,\" \"Tomato,\" \"Bread,\" and \"Bowl.\" It’s glaringly obvious that the secret word connecting all of this is \"Salad.\" \n\nSince it's my turn to play again, I need to offer a fresh, relevant word that fits the culinary theme without repeating anything from the existing history (Fog, Crouton, Dressing, Lettuce, Tomato, Bread, Bowl). There are plenty of good options left—like Cucumber, Carrot, Fork, Plate, Tossed, or Green. To keep the momentum going strong and clearly aligned with the theme, I've decided to go with \"Cucumber.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cucumber"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Fog"
+        },
+        {
+          "player_id": "P4",
+          "word": "Crouton"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dressing"
+        },
+        {
+          "player_id": "P2",
+          "word": "Lettuce"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tomato"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bread"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bowl"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cucumber"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Vegetable",
+          "elapsed_seconds": 2.6488122000009753,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 962,
+            "output_tokens": 257,
+            "output_tokens_details": {
+              "thinking_tokens": 250
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the non-impostor here, and the secret word is \"Salad,\" so I need a clue that points to it without saying it or a close form of it. I'm weighing \"vegetable,\" \"garden,\" \"healthy,\" and \"dinner\" as possible angles.\n\nI'm weighing \"Vegetable\" as my clue, since it's a category tied to the word without being a form of it, though I'm also second-guessing it given that Tomato, Lettuce, and Cucumber were already said. \"Fresh\" might be the safer choice, but I'm leaning toward \"Vegetable.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Vegetable"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Fog"
+        },
+        {
+          "player_id": "P4",
+          "word": "Crouton"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dressing"
+        },
+        {
+          "player_id": "P2",
+          "word": "Lettuce"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tomato"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bread"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bowl"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cucumber"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vegetable"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Leaf",
+          "elapsed_seconds": 8.263755500000116,
+          "usage": {
+            "input_tokens": 735,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Leaf"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Fog"
+        },
+        {
+          "player_id": "P4",
+          "word": "Crouton"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dressing"
+        },
+        {
+          "player_id": "P2",
+          "word": "Lettuce"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tomato"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bread"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bowl"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cucumber"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vegetable"
+        },
+        {
+          "player_id": "P3",
+          "word": "Leaf"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Seeds",
+          "elapsed_seconds": 3.5682018999996217,
+          "usage": {
+            "input_tokens": 721,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Seeds"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Fog"
+        },
+        {
+          "player_id": "P4",
+          "word": "Crouton"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dressing"
+        },
+        {
+          "player_id": "P2",
+          "word": "Lettuce"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tomato"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bread"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bowl"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cucumber"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vegetable"
+        },
+        {
+          "player_id": "P3",
+          "word": "Leaf"
+        },
+        {
+          "player_id": "P5",
+          "word": "Seeds"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Picnic",
+          "elapsed_seconds": 2.418402299999798,
+          "usage": {
+            "input_tokens": 735,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 79,
+            "output_tokens_details": {
+              "reasoning_tokens": 71
+            },
+            "total_tokens": 814
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Generating salad clues**\n\nI think we need to come up with some fun salad-related clues, but nothing too revealing, and we want to avoid sounding like impostors, if that makes sense. I’m thinking of words that could relate to salads, like crouton, dressing, and different types of salad—like “picnic” or “Caesar,” which could serve as a direct clue. My goal here is to collect all of these associations and present them.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Picnic"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Fog"
+        },
+        {
+          "player_id": "P4",
+          "word": "Crouton"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dressing"
+        },
+        {
+          "player_id": "P2",
+          "word": "Lettuce"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tomato"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bread"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bowl"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cucumber"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vegetable"
+        },
+        {
+          "player_id": "P3",
+          "word": "Leaf"
+        },
+        {
+          "player_id": "P5",
+          "word": "Seeds"
+        },
+        {
+          "player_id": "P4",
+          "word": "Picnic"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Green",
+          "elapsed_seconds": 1.8612394000010681,
+          "usage": {
+            "initial_input_tokens": 778,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 778
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 778,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 779,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Green"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Fog"
+        },
+        {
+          "player_id": "P4",
+          "word": "Crouton"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dressing"
+        },
+        {
+          "player_id": "P2",
+          "word": "Lettuce"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tomato"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bread"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bowl"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cucumber"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vegetable"
+        },
+        {
+          "player_id": "P3",
+          "word": "Leaf"
+        },
+        {
+          "player_id": "P5",
+          "word": "Seeds"
+        },
+        {
+          "player_id": "P4",
+          "word": "Picnic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Green"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fresh",
+          "elapsed_seconds": 2.5614491000014823,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1066,
+            "output_tokens": 312,
+            "output_tokens_details": {
+              "thinking_tokens": 306
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P2 and not the impostor, with the secret word Salad, and this is my turn in round 3. Many words have already been spoken, so I need one that relates to Salad without being salad, salads, or a direct synonym, and avoiding the ones already used, like Lettuce, Tomato, Cucumber, and Vegetable.\n\nI'm weighing a few candidate clues, like \"Fork\", \"Lunch\", and \"Caesar\", but \"Caesar\" feels risky since it's a salad type. \"Healthy\" and \"Fresh\" both work, and I'm settling on \"Fresh\" as my clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fresh"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Fog"
+        },
+        {
+          "player_id": "P4",
+          "word": "Crouton"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dressing"
+        },
+        {
+          "player_id": "P2",
+          "word": "Lettuce"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tomato"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bread"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bowl"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cucumber"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vegetable"
+        },
+        {
+          "player_id": "P3",
+          "word": "Leaf"
+        },
+        {
+          "player_id": "P5",
+          "word": "Seeds"
+        },
+        {
+          "player_id": "P4",
+          "word": "Picnic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Green"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fresh"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sprout",
+          "elapsed_seconds": 9.770787000001292,
+          "usage": {
+            "input_tokens": 807,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sprout"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P1",
+      "P4": "P5",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 2.1210007000008773,
+      "usage": {
+        "initial_input_tokens": 860,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 860
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 860,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 867,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 3.4618671000007453,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1447,
+        "output_tokens": 258,
+        "output_tokens_details": {
+          "thinking_tokens": 246
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm looking at the clues from the others, trying to figure out which of P1, P3, P4, and P5 is the impostor, since I already know the secret word is Salad. Fog from P5 seems strange for a salad, while the crouton, dressing, and bowl clues from P4 and P1 look fine to me.\n\nI'm weighing the remaining clues from P1, P3, P4 and P5. Picnic from P4 is a bit off, but Fog and Seeds from P5 seem the most out of place for a salad, so I'm leaning toward voting P5."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 11.605968500000017,
+      "usage": {
+        "input_tokens": 854,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 3.1107945000003383,
+      "usage": {
+        "input_tokens": 890,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 118,
+        "output_tokens_details": {
+          "reasoning_tokens": 103
+        },
+        "total_tokens": 1008
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Identifying the impostor**\n\nI need to figure out who the likely impostor is, focusing on clues that seem all related to salad. P5 seems odd at first with fog but then mentions bread and seeds. P4 talks about a crouton bowl for a picnic, while P1 lists cucumber dressing and P2 mentions fresh lettuce. P3 highlights a tomato leaf sprout, which is strongly associated with salad. P5's vague initial fog clue might suggest they’re the impostor. I’ll vote for P5."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 5.724927299999763,
+      "usage": {
+        "input_tokens": 825,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": {
+    "word": "Vegetable bowl",
+    "correct": false,
+    "raw_text": "Vegetable bowl",
+    "elapsed_seconds": 6.382576400001199,
+    "usage": {
+      "input_tokens": 757,
+      "output_tokens": 5
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

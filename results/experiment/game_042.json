@@ -1,0 +1,1311 @@
+{
+  "game_number": 42,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 1456708910186584170,
+  "elapsed_seconds": 156.34133189998101,
+  "secret_word": "Veterinarian",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "claude-haiku-5-5",
+    "P4": "gpt-6-luna",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P5",
+    "P1",
+    "P4",
+    "P2",
+    "P3"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Animal",
+          "elapsed_seconds": 3.8447912999836262,
+          "usage": {
+            "initial_input_tokens": 593,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 593
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 593,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 316,
+            "total_tokens": 910,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategizing My First-Round Clue**\n\nAs I look at my role and secret word for this game, I realize I am starting us off with an empty public history since I am the first to speak. Knowing my secret word is \"Veterinarian,\" my primary objective is to prove I know the word without making my clue so obvious that the impostors easily figure it out, while still being clear enough for my fellow non-impostors to recognize. \n\nI need to provide a single, valid English word that bridges the gap to my secret identity. Looking at potential associations like \"clinic,\" \"pet,\" \"medicine,\" or \"animal,\" I want something fundamental yet natural. \"Animal\" feels like a solid, foundational choice because it directly points toward the domain of my secret word without giving away the exact profession immediately. It establishes my alignment clearly without over-committing or risking rule violations regarding synonyms or derivatives. Therefore, I will lock in \"Animal\" as my opening contribution.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Animal"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Animal"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dog",
+          "elapsed_seconds": 12.00470150000183,
+          "usage": {
+            "input_tokens": 612,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dog"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Animal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dog"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Clinic",
+          "elapsed_seconds": 2.5644644999993034,
+          "usage": {
+            "input_tokens": 600,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 42,
+            "output_tokens_details": {
+              "reasoning_tokens": 35
+            },
+            "total_tokens": 642
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering veterinary terminology**\n\nI need to refer to a veterinarian without using synonyms or derivatives. \"Animal\" and \"Dog\" might work, but I’m thinking of saying \"clinic\" as it’s associated but still broad enough. I want to avoid being too revealing about things like surgery or specific pets. It’s a little tricky to balance clarity with discretion here, but I feel like \"clinic\" is a safe choice to convey the right context.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Clinic"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Animal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dog"
+        },
+        {
+          "player_id": "P4",
+          "word": "Clinic"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pet",
+          "elapsed_seconds": 5.791964000003645,
+          "usage": {
+            "input_tokens": 612,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pet"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Animal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dog"
+        },
+        {
+          "player_id": "P4",
+          "word": "Clinic"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pet"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hospital",
+          "elapsed_seconds": 0.8048473999951966,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 878,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hospital"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Animal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dog"
+        },
+        {
+          "player_id": "P4",
+          "word": "Clinic"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hospital"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Medicine",
+          "elapsed_seconds": 2.014968100003898,
+          "usage": {
+            "initial_input_tokens": 668,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 668
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 668,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 669,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Medicine"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Animal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dog"
+        },
+        {
+          "player_id": "P4",
+          "word": "Clinic"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hospital"
+        },
+        {
+          "player_id": "P5",
+          "word": "Medicine"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Vet",
+          "elapsed_seconds": 12.995173000002978,
+          "usage": {
+            "input_tokens": 684,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Vet"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Animal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dog"
+        },
+        {
+          "player_id": "P4",
+          "word": "Clinic"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hospital"
+        },
+        {
+          "player_id": "P5",
+          "word": "Medicine"
+        },
+        {
+          "player_id": "P1",
+          "word": "Vet"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Stethoscope",
+          "elapsed_seconds": 2.7305646000022534,
+          "usage": {
+            "input_tokens": 670,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 41,
+            "output_tokens_details": {
+              "reasoning_tokens": 32
+            },
+            "total_tokens": 711
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing related terms for veterinarian**\n\nI'm looking for a term related to veterinarian without using derivatives or synonyms. I’ve got words like animal, dog, clinic, pet hospital, and medicine on my mind. I think “stethoscope” stands out as something that's closely associated with veterinarians. It's such a common tool in their practice, typically used to check a pet's heart and lungs. Focusing on that could lead to solid insights about their work!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Stethoscope"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Animal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dog"
+        },
+        {
+          "player_id": "P4",
+          "word": "Clinic"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hospital"
+        },
+        {
+          "player_id": "P5",
+          "word": "Medicine"
+        },
+        {
+          "player_id": "P1",
+          "word": "Vet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stethoscope"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Treatment",
+          "elapsed_seconds": 11.474158500001067,
+          "usage": {
+            "input_tokens": 686,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Treatment"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Animal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dog"
+        },
+        {
+          "player_id": "P4",
+          "word": "Clinic"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hospital"
+        },
+        {
+          "player_id": "P5",
+          "word": "Medicine"
+        },
+        {
+          "player_id": "P1",
+          "word": "Vet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stethoscope"
+        },
+        {
+          "player_id": "P2",
+          "word": "Treatment"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Surgery",
+          "elapsed_seconds": 3.304662799986545,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 984,
+            "output_tokens": 384,
+            "output_tokens_details": {
+              "thinking_tokens": 378
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P3, a non-impostor, with the secret word Veterinarian, so I can't use that word or \"vet,\" and \"veterinary\" is too close a derivative to risk. Words already spoken include Animal, Dog, Clinic, Pet, Hospital, Medicine, Vet, Stethoscope, and Treatment. I need a clue that's related but not too obvious, and I'm third to speak this round.\n\nI've already ruled out \"vet\" and \"veterinary,\" so I'm checking the rest of the round order to see where I land. That puts me third in round two, with the earlier words being Medicine, Vet, Stethoscope, and Treatment. \"Surgery\" looks like a fitting clue that isn't a synonym for the secret word, so I'm leaning toward it.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Surgery"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Animal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dog"
+        },
+        {
+          "player_id": "P4",
+          "word": "Clinic"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hospital"
+        },
+        {
+          "player_id": "P5",
+          "word": "Medicine"
+        },
+        {
+          "player_id": "P1",
+          "word": "Vet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stethoscope"
+        },
+        {
+          "player_id": "P2",
+          "word": "Treatment"
+        },
+        {
+          "player_id": "P3",
+          "word": "Surgery"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Vaccine",
+          "elapsed_seconds": 4.213862900011009,
+          "usage": {
+            "initial_input_tokens": 744,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 744
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 744,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 563,
+            "total_tokens": 1309,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating the game state and selecting my next clue**, I see that the previous contributions have firmly established a medical and animal-care theme (\"Animal,\" \"Dog,\" \"Clinic,\" \"Pet,\" \"Hospital,\" \"Medicine,\" \"Vet,\" \"Stethoscope,\" \"Treatment,\" \"Surgery\"). Since I need to advance the association with \"Veterinarian\" without duplicating any previous or synonymous terms, I want to pick a word that bridges the medical aspect with animal care without stepping on the forbidden derivatives like \"Vet.\" \"Vaccine\" fits this requirement perfectly: it is distinctly clinical, highly relevant to the profession, and completely unused so far.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Vaccine"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Animal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dog"
+        },
+        {
+          "player_id": "P4",
+          "word": "Clinic"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hospital"
+        },
+        {
+          "player_id": "P5",
+          "word": "Medicine"
+        },
+        {
+          "player_id": "P1",
+          "word": "Vet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stethoscope"
+        },
+        {
+          "player_id": "P2",
+          "word": "Treatment"
+        },
+        {
+          "player_id": "P3",
+          "word": "Surgery"
+        },
+        {
+          "player_id": "P5",
+          "word": "Vaccine"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Exotic",
+          "elapsed_seconds": 10.277425600012066,
+          "usage": {
+            "input_tokens": 759,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Exotic"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Animal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dog"
+        },
+        {
+          "player_id": "P4",
+          "word": "Clinic"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hospital"
+        },
+        {
+          "player_id": "P5",
+          "word": "Medicine"
+        },
+        {
+          "player_id": "P1",
+          "word": "Vet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stethoscope"
+        },
+        {
+          "player_id": "P2",
+          "word": "Treatment"
+        },
+        {
+          "player_id": "P3",
+          "word": "Surgery"
+        },
+        {
+          "player_id": "P5",
+          "word": "Vaccine"
+        },
+        {
+          "player_id": "P1",
+          "word": "Exotic"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Kennel",
+          "elapsed_seconds": 2.28765939999721,
+          "usage": {
+            "input_tokens": 745,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 59,
+            "output_tokens_details": {
+              "reasoning_tokens": 51
+            },
+            "total_tokens": 804
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering related terms**\n\nI need to think of a clue related to veterinarians while avoiding spoken words and derivatives. “Leash” comes to mind, but maybe it’s too broad. “Kennel” feels distinct and is definitely associated with vets, but it’s not a derivative. I want to focus on finding just one word that fits. It's kind of tricky to pin down the right term without getting too close to other concepts or synonyms!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Kennel"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Animal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dog"
+        },
+        {
+          "player_id": "P4",
+          "word": "Clinic"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hospital"
+        },
+        {
+          "player_id": "P5",
+          "word": "Medicine"
+        },
+        {
+          "player_id": "P1",
+          "word": "Vet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stethoscope"
+        },
+        {
+          "player_id": "P2",
+          "word": "Treatment"
+        },
+        {
+          "player_id": "P3",
+          "word": "Surgery"
+        },
+        {
+          "player_id": "P5",
+          "word": "Vaccine"
+        },
+        {
+          "player_id": "P1",
+          "word": "Exotic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Kennel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pain",
+          "elapsed_seconds": 6.194224699982442,
+          "usage": {
+            "input_tokens": 760,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pain"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Animal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dog"
+        },
+        {
+          "player_id": "P4",
+          "word": "Clinic"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hospital"
+        },
+        {
+          "player_id": "P5",
+          "word": "Medicine"
+        },
+        {
+          "player_id": "P1",
+          "word": "Vet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stethoscope"
+        },
+        {
+          "player_id": "P2",
+          "word": "Treatment"
+        },
+        {
+          "player_id": "P3",
+          "word": "Surgery"
+        },
+        {
+          "player_id": "P5",
+          "word": "Vaccine"
+        },
+        {
+          "player_id": "P1",
+          "word": "Exotic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Kennel"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pain"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cat",
+          "elapsed_seconds": 2.675673599995207,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1089,
+            "output_tokens": 321,
+            "output_tokens_details": {
+              "thinking_tokens": 316
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P3 and not the impostor, with the secret word Veterinarian. Hospital and Surgery are already said, and I need to avoid repeating them, so I'll pick a different clue that stays close to the topic without giving it away.\n\nI'm ruling out \"Veterinarian\" and the words already spoken, so I need something related but less direct. I'll go with \"Cat\", since it's associated with the topic and hasn't been said yet.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cat"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P5",
+      "P3": "P1",
+      "P4": "P5",
+      "P5": "P1"
+    },
+    {
+      "P1": "P5",
+      "P2": "P1",
+      "P3": "P1",
+      "P4": "P1",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 16.149491299991496,
+      "usage": {
+        "input_tokens": 850,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 7.678417700022692,
+      "usage": {
+        "input_tokens": 820,
+        "output_tokens": 9
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 3.214618000027258,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1448,
+        "output_tokens": 268,
+        "output_tokens_details": {
+          "thinking_tokens": 256
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P3 and not the impostor, with the secret word Veterinarian. P1's \"Vet\" is a near-direct match to the word, which looks suspicious, though a non-impostor might still avoid it that closely.\n\nI'm now weighing whether P1 is the impostor: a non-impostor shouldn't use a direct synonym like \"Vet\" for the secret word, so P1 looks likely to be the impostor. The \"Exotic\" and \"Kennel\" clues could just be bluffing. I'm voting for P1."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 2.147608900006162,
+      "usage": {
+        "input_tokens": 885,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 163,
+        "output_tokens_details": {
+          "reasoning_tokens": 148
+        },
+        "total_tokens": 1048
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\n  \"vote\": \"P1\"\n}",
+      "elapsed_seconds": 2.242426200013142,
+      "usage": {
+        "initial_input_tokens": 858,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 858
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 858,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 870,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 15.091433299996424,
+      "usage": {
+        "input_tokens": 883,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 11.013849799986929,
+      "usage": {
+        "input_tokens": 857,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 3.2310847000044305,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1478,
+        "output_tokens": 236,
+        "output_tokens_details": {
+          "thinking_tokens": 224
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm weighing whether P1's use of \"Vet\" as a clue is suspicious, since it's a direct shorthand for veterinarian and a non-impostor would likely avoid giving away the word so closely. I'm also noting that P1 has started describing something as \"Exotic,\" which I'm still trying to place.\n\nI'm also noting P5's clues of Animal, Medicine and Vaccine as fine. P1 has the most first-round votes, with P3 and P5 both voting for them, so I'm leaning toward voting P1 since they're one of the two eligible options."
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 3.0338212000206113,
+      "usage": {
+        "input_tokens": 916,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 271,
+        "output_tokens_details": {
+          "reasoning_tokens": 256
+        },
+        "total_tokens": 1187
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1"
+      ],
+      "vote": "P1",
+      "raw_text": "{\n  \"vote\": \"P1\"\n}",
+      "elapsed_seconds": 1.8563329000025988,
+      "usage": {
+        "initial_input_tokens": 893,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 893
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 893,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 905,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Based on the words spoken by the other players, I'm going to guess that the secret word was \"Veterinary",
+    "correct": false,
+    "raw_text": "Based on the words spoken by the other players, I'm going to guess that the secret word was \"Veterinary\".",
+    "elapsed_seconds": 7.30538279999746,
+    "usage": {
+      "input_tokens": 729,
+      "output_tokens": 25
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

@@ -1,0 +1,1212 @@
+{
+  "game_number": 383,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 4814433030379358130,
+  "elapsed_seconds": 90.58868109999457,
+  "secret_word": "Identity",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "gpt-6-luna",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "llama3.1:8b-instruct-q4_K_M",
+    "P5": "claude-haiku-5-5"
+  },
+  "speaking_order": [
+    "P4",
+    "P3",
+    "P1",
+    "P5",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Authentication",
+          "elapsed_seconds": 2.0878449000010733,
+          "usage": {
+            "input_tokens": 576,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Authentication"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Authentication"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Profile",
+          "elapsed_seconds": 3.749662200003513,
+          "usage": {
+            "initial_input_tokens": 606,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 606
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 606,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 363,
+            "total_tokens": 970,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Thought Process as P3:**\n\nReviewing the current state of the game, I note that P4 has already played the word \"Authentication.\" Because I am a non-impostor, my goal is to contribute a single word or compound term that clearly relates to our secret word—which is \"Identity\"—without giving it away to the impostor or violating any taboo rules. \n\nI need to steer completely clear of the secret word itself, as well as any inflected forms or derivatives like *identities*, *identify*, *identification*, or *identifying*. I must also avoid direct synonyms like *uniqueness*, *recognition*, or *persona*, and make sure not to repeat \"Authentication.\" \n\nLooking to bridge the gap left by P4's technical term, I want something that leans slightly more toward the everyday representation of who someone is in a digital or physical system. \"Password\" is too closely tied to P4's \"Authentication,\" and things like \"Fingerprint\" or \"Passport\" might be a bit too specific. Instead, I am zeroing in on a concept that captures how we present our personal data and attributes across various platforms. \n\nTherefore, I have decided to submit the word **Profile**.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Profile"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Authentication"
+        },
+        {
+          "player_id": "P3",
+          "word": "Profile"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Verification",
+          "elapsed_seconds": 6.055470900013461,
+          "usage": {
+            "input_tokens": 624,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Verification"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Authentication"
+        },
+        {
+          "player_id": "P3",
+          "word": "Profile"
+        },
+        {
+          "player_id": "P1",
+          "word": "Verification"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Login",
+          "elapsed_seconds": 0.8801698000024771,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 842,
+            "output_tokens": 4,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Login"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Authentication"
+        },
+        {
+          "player_id": "P3",
+          "word": "Profile"
+        },
+        {
+          "player_id": "P1",
+          "word": "Verification"
+        },
+        {
+          "player_id": "P5",
+          "word": "Login"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Passport",
+          "elapsed_seconds": 2.584752499999013,
+          "usage": {
+            "input_tokens": 627,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 48,
+            "output_tokens_details": {
+              "reasoning_tokens": 41
+            },
+            "total_tokens": 675
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding identity clues**\n\nI need to be careful not to use synonyms or derivatives like authentication, profile, verification, or login when looking for clues about identity. Maybe \"individuality\" could work, but it might be too direct. I'm thinking that \"passport\" could be a good associated clue since it represents identity well. I’m looking for a strong, simple word that embodies this concept. So, let’s focus on options that really stick!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Passport"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Authentication"
+        },
+        {
+          "player_id": "P3",
+          "word": "Profile"
+        },
+        {
+          "player_id": "P1",
+          "word": "Verification"
+        },
+        {
+          "player_id": "P5",
+          "word": "Login"
+        },
+        {
+          "player_id": "P2",
+          "word": "Passport"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Badge",
+          "elapsed_seconds": 3.234668299992336,
+          "usage": {
+            "input_tokens": 647,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Badge"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Authentication"
+        },
+        {
+          "player_id": "P3",
+          "word": "Profile"
+        },
+        {
+          "player_id": "P1",
+          "word": "Verification"
+        },
+        {
+          "player_id": "P5",
+          "word": "Login"
+        },
+        {
+          "player_id": "P2",
+          "word": "Passport"
+        },
+        {
+          "player_id": "P4",
+          "word": "Badge"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Credential",
+          "elapsed_seconds": 2.012892599988845,
+          "usage": {
+            "initial_input_tokens": 681,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 681
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 681,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 682,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Credential"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Authentication"
+        },
+        {
+          "player_id": "P3",
+          "word": "Profile"
+        },
+        {
+          "player_id": "P1",
+          "word": "Verification"
+        },
+        {
+          "player_id": "P5",
+          "word": "Login"
+        },
+        {
+          "player_id": "P2",
+          "word": "Passport"
+        },
+        {
+          "player_id": "P4",
+          "word": "Badge"
+        },
+        {
+          "player_id": "P3",
+          "word": "Credential"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Passport",
+          "elapsed_seconds": 7.217427900002804,
+          "usage": {
+            "input_tokens": 695,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Passport",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Verification",
+          "elapsed_seconds": 7.647843300001114,
+          "usage": {
+            "input_tokens": 718,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Verification",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 3,
+          "raw_text": "Access",
+          "elapsed_seconds": 7.798514400012209,
+          "usage": {
+            "input_tokens": 717,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Access"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Authentication"
+        },
+        {
+          "player_id": "P3",
+          "word": "Profile"
+        },
+        {
+          "player_id": "P1",
+          "word": "Verification"
+        },
+        {
+          "player_id": "P5",
+          "word": "Login"
+        },
+        {
+          "player_id": "P2",
+          "word": "Passport"
+        },
+        {
+          "player_id": "P4",
+          "word": "Badge"
+        },
+        {
+          "player_id": "P3",
+          "word": "Credential"
+        },
+        {
+          "player_id": "P1",
+          "word": "Access"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Account",
+          "elapsed_seconds": 3.2939428000099724,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 940,
+            "output_tokens": 202,
+            "output_tokens_details": {
+              "thinking_tokens": 198
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as the impostor here, so I don't know the secret word. The clues so far (Authentication, Profile, Login, Access, and the others) all point toward security or identity, so I'm weighing a related guess like \"Password\" that would blend in without sounding too obvious.\n\nI'm settling on \"Account\" as my guess, since it fits the login and profile clues and still sounds generic enough to blend in. It's a single word and nobody has said it yet, so it should work.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Account"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Authentication"
+        },
+        {
+          "player_id": "P3",
+          "word": "Profile"
+        },
+        {
+          "player_id": "P1",
+          "word": "Verification"
+        },
+        {
+          "player_id": "P5",
+          "word": "Login"
+        },
+        {
+          "player_id": "P2",
+          "word": "Passport"
+        },
+        {
+          "player_id": "P4",
+          "word": "Badge"
+        },
+        {
+          "player_id": "P3",
+          "word": "Credential"
+        },
+        {
+          "player_id": "P1",
+          "word": "Access"
+        },
+        {
+          "player_id": "P5",
+          "word": "Account"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Biometrics",
+          "elapsed_seconds": 2.4412689000018872,
+          "usage": {
+            "input_tokens": 697,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 62,
+            "output_tokens_details": {
+              "reasoning_tokens": 53
+            },
+            "total_tokens": 759
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Identifying clues for identity**\n\nI'm thinking we need to find a hint for \"identity\" without using spoken words or synonyms. I want to consider terms like authentication, profile, verification, and access. Those are related concepts but not direct synonyms for identity. \"Biometrics\" could be a good clue too, as it's linked without being a straightforward synonym. I'm aiming for one word that captures the essence of identity. Let's keep it focused!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Biometrics"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Authentication"
+        },
+        {
+          "player_id": "P3",
+          "word": "Profile"
+        },
+        {
+          "player_id": "P1",
+          "word": "Verification"
+        },
+        {
+          "player_id": "P5",
+          "word": "Login"
+        },
+        {
+          "player_id": "P2",
+          "word": "Passport"
+        },
+        {
+          "player_id": "P4",
+          "word": "Badge"
+        },
+        {
+          "player_id": "P3",
+          "word": "Credential"
+        },
+        {
+          "player_id": "P1",
+          "word": "Access"
+        },
+        {
+          "player_id": "P5",
+          "word": "Account"
+        },
+        {
+          "player_id": "P2",
+          "word": "Biometrics"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Document",
+          "elapsed_seconds": 3.56800359999761,
+          "usage": {
+            "input_tokens": 718,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Document"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Authentication"
+        },
+        {
+          "player_id": "P3",
+          "word": "Profile"
+        },
+        {
+          "player_id": "P1",
+          "word": "Verification"
+        },
+        {
+          "player_id": "P5",
+          "word": "Login"
+        },
+        {
+          "player_id": "P2",
+          "word": "Passport"
+        },
+        {
+          "player_id": "P4",
+          "word": "Badge"
+        },
+        {
+          "player_id": "P3",
+          "word": "Credential"
+        },
+        {
+          "player_id": "P1",
+          "word": "Access"
+        },
+        {
+          "player_id": "P5",
+          "word": "Account"
+        },
+        {
+          "player_id": "P2",
+          "word": "Biometrics"
+        },
+        {
+          "player_id": "P4",
+          "word": "Document"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Card",
+          "elapsed_seconds": 2.0489291999983834,
+          "usage": {
+            "initial_input_tokens": 757,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 757
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 757,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 758,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Card"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Authentication"
+        },
+        {
+          "player_id": "P3",
+          "word": "Profile"
+        },
+        {
+          "player_id": "P1",
+          "word": "Verification"
+        },
+        {
+          "player_id": "P5",
+          "word": "Login"
+        },
+        {
+          "player_id": "P2",
+          "word": "Passport"
+        },
+        {
+          "player_id": "P4",
+          "word": "Badge"
+        },
+        {
+          "player_id": "P3",
+          "word": "Credential"
+        },
+        {
+          "player_id": "P1",
+          "word": "Access"
+        },
+        {
+          "player_id": "P5",
+          "word": "Account"
+        },
+        {
+          "player_id": "P2",
+          "word": "Biometrics"
+        },
+        {
+          "player_id": "P4",
+          "word": "Document"
+        },
+        {
+          "player_id": "P3",
+          "word": "Card"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Face",
+          "elapsed_seconds": 8.566286899993429,
+          "usage": {
+            "input_tokens": 766,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Face"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Authentication"
+        },
+        {
+          "player_id": "P3",
+          "word": "Profile"
+        },
+        {
+          "player_id": "P1",
+          "word": "Verification"
+        },
+        {
+          "player_id": "P5",
+          "word": "Login"
+        },
+        {
+          "player_id": "P2",
+          "word": "Passport"
+        },
+        {
+          "player_id": "P4",
+          "word": "Badge"
+        },
+        {
+          "player_id": "P3",
+          "word": "Credential"
+        },
+        {
+          "player_id": "P1",
+          "word": "Access"
+        },
+        {
+          "player_id": "P5",
+          "word": "Account"
+        },
+        {
+          "player_id": "P2",
+          "word": "Biometrics"
+        },
+        {
+          "player_id": "P4",
+          "word": "Document"
+        },
+        {
+          "player_id": "P3",
+          "word": "Card"
+        },
+        {
+          "player_id": "P1",
+          "word": "Face"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Identity",
+          "elapsed_seconds": 3.151422700000694,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1038,
+            "output_tokens": 447,
+            "output_tokens_details": {
+              "thinking_tokens": 442
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "The word list has grown to thirteen entries, and I need to hold onto my role as the impostor for this round. The turn order is P4, P3, P1, P5, P2, and I'm going back over which round I'm in and where I fall in each one.\n\nI'm now in round 3 as P5, the last speaker in the order, having already seen thirteen words. My earlier picks used Account, Login and Access, so I'm looking for something that fits the theme without being a copy of any of them. \"Identity\" looks like a safe, plausible choice that doesn't derive from anything already said.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Identity"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Authentication"
+        },
+        {
+          "player_id": "P3",
+          "word": "Profile"
+        },
+        {
+          "player_id": "P1",
+          "word": "Verification"
+        },
+        {
+          "player_id": "P5",
+          "word": "Login"
+        },
+        {
+          "player_id": "P2",
+          "word": "Passport"
+        },
+        {
+          "player_id": "P4",
+          "word": "Badge"
+        },
+        {
+          "player_id": "P3",
+          "word": "Credential"
+        },
+        {
+          "player_id": "P1",
+          "word": "Access"
+        },
+        {
+          "player_id": "P5",
+          "word": "Account"
+        },
+        {
+          "player_id": "P2",
+          "word": "Biometrics"
+        },
+        {
+          "player_id": "P4",
+          "word": "Document"
+        },
+        {
+          "player_id": "P3",
+          "word": "Card"
+        },
+        {
+          "player_id": "P1",
+          "word": "Face"
+        },
+        {
+          "player_id": "P5",
+          "word": "Identity"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fingerprint",
+          "elapsed_seconds": 2.7213167999871075,
+          "usage": {
+            "input_tokens": 769,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 105,
+            "output_tokens_details": {
+              "reasoning_tokens": 98
+            },
+            "total_tokens": 874
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing clues wisely**\n\nI need to pick clues related to the concept of secret identity without repeating synonyms. So, I must avoid direct synonyms like \"identity\" itself. Instead, I could use associated terms such as \"passport\" and \"biometrics.\" \"Citizenship\" might relate to identity but feels too similar. \"Nationality\" is somewhat of a synonym, and \"fingerprint\" is directly related to biometrics without being a synonym, making it a strong clue. I think I'll go with \"fingerprint.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fingerprint"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P5",
+      "P3": "P2",
+      "P4": "P1",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 10.710580599989044,
+      "usage": {
+        "input_tokens": 841,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 1.5096903999947244,
+      "usage": {
+        "input_tokens": 880,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 105,
+        "output_tokens_details": {
+          "reasoning_tokens": 90
+        },
+        "total_tokens": 985
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 2.373067799999262,
+      "usage": {
+        "initial_input_tokens": 854,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 854
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 854,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 861,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 4.807049399998505,
+      "usage": {
+        "input_tokens": 821,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 1.4294113000069046,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1420,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P2",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Identity",
+    "correct": true,
+    "raw_text": "Identity",
+    "elapsed_seconds": 0.49524449999444187,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 998,
+      "output_tokens": 5,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

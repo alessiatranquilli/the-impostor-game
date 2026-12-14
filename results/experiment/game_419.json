@@ -1,0 +1,1323 @@
+{
+  "game_number": 419,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 210212189763950307,
+  "elapsed_seconds": 132.38601349999954,
+  "secret_word": "Exam",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "gpt-6-luna",
+    "P5": "llama3.1:8b-instruct-q4_K_M"
+  },
+  "speaking_order": [
+    "P5",
+    "P4",
+    "P2",
+    "P1",
+    "P3"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hall",
+          "elapsed_seconds": 2.1398686000029556,
+          "usage": {
+            "input_tokens": 576,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hall"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Hall"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pencil",
+          "elapsed_seconds": 2.088679000007687,
+          "usage": {
+            "input_tokens": 585,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 39,
+            "output_tokens_details": {
+              "reasoning_tokens": 31
+            },
+            "total_tokens": 624
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pencil"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Hall"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pencil"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Test",
+          "elapsed_seconds": 1.6810026000021026,
+          "usage": {
+            "initial_input_tokens": 622,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 622
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 622,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 623,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Test"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Hall"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pencil"
+        },
+        {
+          "player_id": "P2",
+          "word": "Test"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "School",
+          "elapsed_seconds": 2.460893199997372,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 841,
+            "output_tokens": 173,
+            "output_tokens_details": {
+              "thinking_tokens": 170
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here and don't know the secret word, so I need to say something that sounds plausible without giving that away. The clues so far are Hall, Pencil, and Test, which all point toward something like \"School,\" and that fits generically. I'm wondering whether it might overlap too closely with Hall, but it's still allowed.\n\nI'm settling on \"School\" as the word to say, since it fits the clues and stays vague enough not to expose that I'm the impostor.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "School"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Hall"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pencil"
+        },
+        {
+          "player_id": "P2",
+          "word": "Test"
+        },
+        {
+          "player_id": "P1",
+          "word": "School"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Paper",
+          "elapsed_seconds": 6.14476840000134,
+          "usage": {
+            "input_tokens": 653,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Paper"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Hall"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pencil"
+        },
+        {
+          "player_id": "P2",
+          "word": "Test"
+        },
+        {
+          "player_id": "P1",
+          "word": "School"
+        },
+        {
+          "player_id": "P3",
+          "word": "Paper"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Teacher",
+          "elapsed_seconds": 3.343471700005466,
+          "usage": {
+            "input_tokens": 647,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Teacher"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Hall"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pencil"
+        },
+        {
+          "player_id": "P2",
+          "word": "Test"
+        },
+        {
+          "player_id": "P1",
+          "word": "School"
+        },
+        {
+          "player_id": "P3",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P5",
+          "word": "Teacher"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Grade",
+          "elapsed_seconds": 2.3571787999972003,
+          "usage": {
+            "input_tokens": 656,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 71,
+            "output_tokens_details": {
+              "reasoning_tokens": 64
+            },
+            "total_tokens": 727
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Clarifying exam clues**\n\nI'm considering clues related to an exam while making sure to avoid anything tied to history or synonyms. \"Grade\" comes to mind, but it's not a direct synonym; it's more associated with tests overall. However, I need to be careful because \"test\" was mentioned as a synonym for exam already, so that's out. I guess \"grade\" relates to scoring, which isn't really a synonym. This needs some careful thought!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Grade"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Hall"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pencil"
+        },
+        {
+          "player_id": "P2",
+          "word": "Test"
+        },
+        {
+          "player_id": "P1",
+          "word": "School"
+        },
+        {
+          "player_id": "P3",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P5",
+          "word": "Teacher"
+        },
+        {
+          "player_id": "P4",
+          "word": "Grade"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Study",
+          "elapsed_seconds": 3.7236730000004172,
+          "usage": {
+            "initial_input_tokens": 697,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 697
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 697,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 453,
+            "total_tokens": 1151,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My strategic evaluation of the current round**\n\nReviewing the public history so far—Hall, Pencil, Test, School, Paper, Teacher, and Grade—I need to ensure my next contribution remains tightly connected to our overarching theme without violating any repetition or synonym rules. Since I previously played \"Test,\" I must pivot carefully to avoid stepping on any forbidden toes while still signaling to the other innocents that I understand our shared concept. \n\nLooking at the remaining vocabulary space, words like \"Study\" or \"Questions\" feel like natural extensions of a school assessment context. \"Study\" stands out as a strong, non-repetitive choice that bridges the preparation phase leading directly up to the event itself, without coming dangerously close to the secret word or any direct synonyms already deployed. I will lock in \"Study\" for this turn.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Study"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Hall"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pencil"
+        },
+        {
+          "player_id": "P2",
+          "word": "Test"
+        },
+        {
+          "player_id": "P1",
+          "word": "School"
+        },
+        {
+          "player_id": "P3",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P5",
+          "word": "Teacher"
+        },
+        {
+          "player_id": "P4",
+          "word": "Grade"
+        },
+        {
+          "player_id": "P2",
+          "word": "Study"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Desk",
+          "elapsed_seconds": 2.183855900002527,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 939,
+            "output_tokens": 274,
+            "output_tokens_details": {
+              "thinking_tokens": 269
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P1, the impostor, and I don't know the secret word. So far the clues are Hall, Pencil, Test, School, Paper, Teacher, and my turn comes after P2 in this round.\n\nI'm settling on \"Desk\" as my word: it fits the school setting, and none of the clues so far have used it or a close variant of it.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Desk"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Hall"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pencil"
+        },
+        {
+          "player_id": "P2",
+          "word": "Test"
+        },
+        {
+          "player_id": "P1",
+          "word": "School"
+        },
+        {
+          "player_id": "P3",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P5",
+          "word": "Teacher"
+        },
+        {
+          "player_id": "P4",
+          "word": "Grade"
+        },
+        {
+          "player_id": "P2",
+          "word": "Study"
+        },
+        {
+          "player_id": "P1",
+          "word": "Desk"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Lesson",
+          "elapsed_seconds": 7.322397399999318,
+          "usage": {
+            "input_tokens": 723,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Lesson"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Hall"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pencil"
+        },
+        {
+          "player_id": "P2",
+          "word": "Test"
+        },
+        {
+          "player_id": "P1",
+          "word": "School"
+        },
+        {
+          "player_id": "P3",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P5",
+          "word": "Teacher"
+        },
+        {
+          "player_id": "P4",
+          "word": "Grade"
+        },
+        {
+          "player_id": "P2",
+          "word": "Study"
+        },
+        {
+          "player_id": "P1",
+          "word": "Desk"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lesson"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bookshelf",
+          "elapsed_seconds": 3.523203000004287,
+          "usage": {
+            "input_tokens": 717,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bookshelf"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Hall"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pencil"
+        },
+        {
+          "player_id": "P2",
+          "word": "Test"
+        },
+        {
+          "player_id": "P1",
+          "word": "School"
+        },
+        {
+          "player_id": "P3",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P5",
+          "word": "Teacher"
+        },
+        {
+          "player_id": "P4",
+          "word": "Grade"
+        },
+        {
+          "player_id": "P2",
+          "word": "Study"
+        },
+        {
+          "player_id": "P1",
+          "word": "Desk"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lesson"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bookshelf"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Proctor",
+          "elapsed_seconds": 2.672743300005095,
+          "usage": {
+            "input_tokens": 727,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 70,
+            "output_tokens_details": {
+              "reasoning_tokens": 62
+            },
+            "total_tokens": 797
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering exam clues**\n\nI need to come up with clues for an exam, making sure I avoid using derivatives or synonyms too closely. \"Question\" might be a direct synonym, so I need to be careful with that. The exam consists of questions, and I can’t use \"test\" as a synonym for \"exam.\" I think \"proctor\" relates safely, so I could clue a school exam with \"proctor.\" I just need to avoid anything too directly related.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Proctor"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Hall"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pencil"
+        },
+        {
+          "player_id": "P2",
+          "word": "Test"
+        },
+        {
+          "player_id": "P1",
+          "word": "School"
+        },
+        {
+          "player_id": "P3",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P5",
+          "word": "Teacher"
+        },
+        {
+          "player_id": "P4",
+          "word": "Grade"
+        },
+        {
+          "player_id": "P2",
+          "word": "Study"
+        },
+        {
+          "player_id": "P1",
+          "word": "Desk"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lesson"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bookshelf"
+        },
+        {
+          "player_id": "P4",
+          "word": "Proctor"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Question",
+          "elapsed_seconds": 35.999412699995446,
+          "usage": {
+            "initial_input_tokens": 774,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 774
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 774,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 458,
+            "total_tokens": 1233,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Word Selection**\n\nReviewing the game history—Hall, Pencil, Test, School, Paper, Teacher, Grade, Study, Desk, Lesson, Bookshelf, and Proctor—along with my previous contributions (\"Test\" and \"Study\") and the secret word (\"Exam\"), I need a new, non-derivative term that safely guides the non-impostors without violating the rules. \"Question\" is central to the testing environment, hasn't been used yet, and avoids direct synonyms of my prior clues while clearly pointing toward the core concept. \n\nQuestion",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Question"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Hall"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pencil"
+        },
+        {
+          "player_id": "P2",
+          "word": "Test"
+        },
+        {
+          "player_id": "P1",
+          "word": "School"
+        },
+        {
+          "player_id": "P3",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P5",
+          "word": "Teacher"
+        },
+        {
+          "player_id": "P4",
+          "word": "Grade"
+        },
+        {
+          "player_id": "P2",
+          "word": "Study"
+        },
+        {
+          "player_id": "P1",
+          "word": "Desk"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lesson"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bookshelf"
+        },
+        {
+          "player_id": "P4",
+          "word": "Proctor"
+        },
+        {
+          "player_id": "P2",
+          "word": "Question"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Class",
+          "elapsed_seconds": 3.2745986999943852,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1043,
+            "output_tokens": 356,
+            "output_tokens_details": {
+              "thinking_tokens": 352
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor, P1, and it's round 3 with my turn next. Everyone has spoken so far, and I'm trying to work out what to say without knowing the secret word.\n\nI'm weighing a word that fits the school and exam theme without giving myself away. \"Exam\" is too close to \"test,\" which has already been said, so I'll pass on it. \"Class\" seems safe and isn't a real synonym of \"lesson,\" so I'm going with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Class"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Hall"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pencil"
+        },
+        {
+          "player_id": "P2",
+          "word": "Test"
+        },
+        {
+          "player_id": "P1",
+          "word": "School"
+        },
+        {
+          "player_id": "P3",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P5",
+          "word": "Teacher"
+        },
+        {
+          "player_id": "P4",
+          "word": "Grade"
+        },
+        {
+          "player_id": "P2",
+          "word": "Study"
+        },
+        {
+          "player_id": "P1",
+          "word": "Desk"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lesson"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bookshelf"
+        },
+        {
+          "player_id": "P4",
+          "word": "Proctor"
+        },
+        {
+          "player_id": "P2",
+          "word": "Question"
+        },
+        {
+          "player_id": "P1",
+          "word": "Class"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Answer",
+          "elapsed_seconds": 8.314472800004296,
+          "usage": {
+            "input_tokens": 795,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Answer"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P5",
+      "P3": "P2",
+      "P4": "P2",
+      "P5": "P3"
+    },
+    {
+      "P1": "P3",
+      "P2": "P3",
+      "P3": "P2",
+      "P4": "P3",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 1.368710299997474,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1421,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 1.9892122000019299,
+      "usage": {
+        "initial_input_tokens": 855,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 855
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 855,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 867,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 10.655181299996912,
+      "usage": {
+        "input_tokens": 841,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 2.155236899998272,
+      "usage": {
+        "input_tokens": 881,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 178,
+        "output_tokens_details": {
+          "reasoning_tokens": 163
+        },
+        "total_tokens": 1059
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 5.893295399990166,
+      "usage": {
+        "input_tokens": 821,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 1.3007438000058755,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1451,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\n  \"vote\": \"P3\"\n}",
+      "elapsed_seconds": 1.6947260000015376,
+      "usage": {
+        "initial_input_tokens": 890,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 890
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 890,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 902,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P2"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 13.188322200003313,
+      "usage": {
+        "input_tokens": 874,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P2",
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 1.6960422999982256,
+      "usage": {
+        "input_tokens": 912,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 165,
+        "output_tokens_details": {
+          "reasoning_tokens": 150
+        },
+        "total_tokens": 1077
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P2",
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 4.483169200000702,
+      "usage": {
+        "input_tokens": 858,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P3",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "School",
+    "correct": false,
+    "raw_text": "School",
+    "elapsed_seconds": 0.5322402999881888,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 1000,
+      "output_tokens": 3,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

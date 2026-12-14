@@ -1,0 +1,1385 @@
+{
+  "game_number": 259,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 15155696206420351498,
+  "elapsed_seconds": 138.55079509999996,
+  "secret_word": "Bed",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "claude-haiku-5-5",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P5",
+    "P1",
+    "P3",
+    "P2",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "correct_guess",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "mattress",
+          "elapsed_seconds": 2.238635499998054,
+          "usage": {
+            "input_tokens": 571,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 47,
+            "output_tokens_details": {
+              "reasoning_tokens": 38
+            },
+            "total_tokens": 618
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering word associations**\n\nI need to find a clue for \"Bed\" while avoiding synonyms or direct derivatives. I should consider associations and maybe use \"pillow\" since it's directly related without being a synonym. However, it might expose too much. \"Mattress\" could also work, but it’s still associated closely. I want to find something that keeps it simple with just one word while not being confusing. It's a bit of a puzzle!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "mattress"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "mattress"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Frame",
+          "elapsed_seconds": 2.4889160999991873,
+          "usage": {
+            "input_tokens": 592,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Frame"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "mattress"
+        },
+        {
+          "player_id": "P1",
+          "word": "Frame"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "pillow",
+          "elapsed_seconds": 11.083352699999523,
+          "usage": {
+            "input_tokens": 626,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "pillow"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "mattress"
+        },
+        {
+          "player_id": "P1",
+          "word": "Frame"
+        },
+        {
+          "player_id": "P3",
+          "word": "pillow"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "sheet",
+          "elapsed_seconds": 3.6935091000013927,
+          "usage": {
+            "initial_input_tokens": 627,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 627
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 627,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 295,
+            "total_tokens": 923,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My strategic thought process for blending in as the Impostor:**\n\nAnalyzing the clues played so far—\"mattress\" (P5), \"Frame\" (P1), and \"pillow\" (P3)—it’s painfully obvious that the secret word revolves around a bed. Since I don't know the exact target word, my survival depends on staying tightly clustered within this conceptual space without tripping the similarity filter. \n\nI need to pick a word that fits the bedroom theme seamlessly, avoids any linguistic overlap or repetition with the existing terms, and maintains my cover. \"Sheet\" is a natural, common component of a bed, distinct enough from a mattress, frame, and pillow, yet completely aligned with the group's trajectory. \n\nTherefore, my chosen clue is: **sheet**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "sheet"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "mattress"
+        },
+        {
+          "player_id": "P1",
+          "word": "Frame"
+        },
+        {
+          "player_id": "P3",
+          "word": "pillow"
+        },
+        {
+          "player_id": "P2",
+          "word": "sheet"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mattress is spoken, Frame, pillow, sheet are spoken. Secret word is \"Bed\", which I cannot say or use derivatives/synonyms of. I need a related clue not already used: \"Sleep\" is related but not a synonym or derivative of bed. \"Sleep\" seems fine.\n\nSleep",
+          "elapsed_seconds": 1.3202641000025324,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 874,
+            "output_tokens": 104,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Dream",
+          "elapsed_seconds": 0.6016202999999223,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1017,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dream"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "mattress"
+        },
+        {
+          "player_id": "P1",
+          "word": "Frame"
+        },
+        {
+          "player_id": "P3",
+          "word": "pillow"
+        },
+        {
+          "player_id": "P2",
+          "word": "sheet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Dream"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "bedroom",
+          "elapsed_seconds": 2.2122525999984646,
+          "usage": {
+            "input_tokens": 644,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 40,
+            "output_tokens_details": {
+              "reasoning_tokens": 32
+            },
+            "total_tokens": 684
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding a bedroom clue**\n\nI’m trying to piece together a clue related to a bed but want to avoid using common words or their derivatives. I'm thinking about terms like \"mattress,\" \"frame,\" \"pillow,\" \"sheet,\" and \"dream.\" It's clear this involves the concept of a bedroom, but I need to narrow it down to one single word that captures the essence without being too obvious. Let’s keep brainstorming!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "bedroom"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "mattress"
+        },
+        {
+          "player_id": "P1",
+          "word": "Frame"
+        },
+        {
+          "player_id": "P3",
+          "word": "pillow"
+        },
+        {
+          "player_id": "P2",
+          "word": "sheet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Dream"
+        },
+        {
+          "player_id": "P5",
+          "word": "bedroom"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bedding",
+          "elapsed_seconds": 3.6120196000010765,
+          "usage": {
+            "input_tokens": 664,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Bed",
+          "rejection_reason": "secret_word_inflection"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Since I have to come up with a word related to the secret word \"Bed\" without repeating or using an inflected form of the secret word or its synonyms, I'll say \"Boxspring\".",
+          "elapsed_seconds": 10.588111600001866,
+          "usage": {
+            "input_tokens": 688,
+            "output_tokens": 41
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 3,
+          "raw_text": "Slat",
+          "elapsed_seconds": 5.765275899997505,
+          "usage": {
+            "input_tokens": 726,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Slat"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "mattress"
+        },
+        {
+          "player_id": "P1",
+          "word": "Frame"
+        },
+        {
+          "player_id": "P3",
+          "word": "pillow"
+        },
+        {
+          "player_id": "P2",
+          "word": "sheet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Dream"
+        },
+        {
+          "player_id": "P5",
+          "word": "bedroom"
+        },
+        {
+          "player_id": "P1",
+          "word": "Slat"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "blanket",
+          "elapsed_seconds": 8.986807899997075,
+          "usage": {
+            "input_tokens": 699,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "blanket"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "mattress"
+        },
+        {
+          "player_id": "P1",
+          "word": "Frame"
+        },
+        {
+          "player_id": "P3",
+          "word": "pillow"
+        },
+        {
+          "player_id": "P2",
+          "word": "sheet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Dream"
+        },
+        {
+          "player_id": "P5",
+          "word": "bedroom"
+        },
+        {
+          "player_id": "P1",
+          "word": "Slat"
+        },
+        {
+          "player_id": "P3",
+          "word": "blanket"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sleep",
+          "elapsed_seconds": 4.699700099998154,
+          "usage": {
+            "initial_input_tokens": 704,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 704
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 704,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 438,
+            "total_tokens": 1143,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Navigating the Impostor Dilemma: My Clue Selection for Round 2**\n\nLooking over the public history of the game so far, the theme is abundantly clear: we are dealing with a bed or bedroom. In Round 1, the table went with *mattress*, *Frame*, *pillow*, *sheet*, and *Dream*. Now in Round 2, P5 offered *bedroom*, P1 said *Slat*, and P3 dropped *blanket*. \n\nAs the impostor holding a blank card, my primary objective is to maintain plausible deniability without repeating any previously used terminology (no *mattress*, *frame*, *pillow*, *sheet*, *dream*, *bedroom*, *slat*, or *blanket*, nor any direct synonyms or inflections). I need something that fits seamlessly into this domestic sleeping space lexicon without raising suspicion. \n\nReviewing my options for standard bed-adjacent concepts, words like *quilt*, *headboard*, *mattress* (taken), and *rest* come to mind. To blend in naturally with the trajectory of the conversation—bridging the physical furniture items and the abstract concepts already established—I’ve decided to go with **\"Sleep\"**. It's direct, firmly anchored to the theme, and completely distinct from everything played so far.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sleep"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "mattress"
+        },
+        {
+          "player_id": "P1",
+          "word": "Frame"
+        },
+        {
+          "player_id": "P3",
+          "word": "pillow"
+        },
+        {
+          "player_id": "P2",
+          "word": "sheet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Dream"
+        },
+        {
+          "player_id": "P5",
+          "word": "bedroom"
+        },
+        {
+          "player_id": "P1",
+          "word": "Slat"
+        },
+        {
+          "player_id": "P3",
+          "word": "blanket"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sleep"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Headboard",
+          "elapsed_seconds": 2.7622684000016307,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 976,
+            "output_tokens": 297,
+            "output_tokens_details": {
+              "thinking_tokens": 291
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4 and not the impostor, with the secret word \"Bed.\" I'll steer clear of \"bed,\" \"beds,\" \"bedding,\" and \"bedtime,\" and other bed-prefixed words, since \"bedroom\" is already been said.\n\nI'm weighing a few replacements that avoid anything bed-related: \"Night,\" \"Rest,\" \"Duvet,\" \"Nap,\" and \"Headboard.\" Headboard is a bed part rather than a derivative of \"bed,\" so it's allowed, though it's close enough that I want to be sure. I'm going with \"Headboard.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Headboard"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "mattress"
+        },
+        {
+          "player_id": "P1",
+          "word": "Frame"
+        },
+        {
+          "player_id": "P3",
+          "word": "pillow"
+        },
+        {
+          "player_id": "P2",
+          "word": "sheet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Dream"
+        },
+        {
+          "player_id": "P5",
+          "word": "bedroom"
+        },
+        {
+          "player_id": "P1",
+          "word": "Slat"
+        },
+        {
+          "player_id": "P3",
+          "word": "blanket"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sleep"
+        },
+        {
+          "player_id": "P4",
+          "word": "Headboard"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "duvet",
+          "elapsed_seconds": 2.4780491000019538,
+          "usage": {
+            "input_tokens": 718,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 76,
+            "output_tokens_details": {
+              "reasoning_tokens": 68
+            },
+            "total_tokens": 794
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding the right clue**\n\nI need to find a word related to \"bed\" without using any spoken or direct derivative synonyms. \"Bedside\" is a compound word but may not fit the criteria since it directly contains “bed.” I’m thinking more along the lines of alternatives like \"duvet,\" which relates to the concept of a bed without being too direct. I want to ensure I avoid any words that are prohibited or too closely linked to “bed.” Let's focus on something creative yet fitting!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "duvet"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "mattress"
+        },
+        {
+          "player_id": "P1",
+          "word": "Frame"
+        },
+        {
+          "player_id": "P3",
+          "word": "pillow"
+        },
+        {
+          "player_id": "P2",
+          "word": "sheet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Dream"
+        },
+        {
+          "player_id": "P5",
+          "word": "bedroom"
+        },
+        {
+          "player_id": "P1",
+          "word": "Slat"
+        },
+        {
+          "player_id": "P3",
+          "word": "blanket"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sleep"
+        },
+        {
+          "player_id": "P4",
+          "word": "Headboard"
+        },
+        {
+          "player_id": "P5",
+          "word": "duvet"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Curtains",
+          "elapsed_seconds": 5.7826408999972045,
+          "usage": {
+            "input_tokens": 738,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Curtains"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "mattress"
+        },
+        {
+          "player_id": "P1",
+          "word": "Frame"
+        },
+        {
+          "player_id": "P3",
+          "word": "pillow"
+        },
+        {
+          "player_id": "P2",
+          "word": "sheet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Dream"
+        },
+        {
+          "player_id": "P5",
+          "word": "bedroom"
+        },
+        {
+          "player_id": "P1",
+          "word": "Slat"
+        },
+        {
+          "player_id": "P3",
+          "word": "blanket"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sleep"
+        },
+        {
+          "player_id": "P4",
+          "word": "Headboard"
+        },
+        {
+          "player_id": "P5",
+          "word": "duvet"
+        },
+        {
+          "player_id": "P1",
+          "word": "Curtains"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cover",
+          "elapsed_seconds": 9.821136099999421,
+          "usage": {
+            "input_tokens": 774,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cover"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "mattress"
+        },
+        {
+          "player_id": "P1",
+          "word": "Frame"
+        },
+        {
+          "player_id": "P3",
+          "word": "pillow"
+        },
+        {
+          "player_id": "P2",
+          "word": "sheet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Dream"
+        },
+        {
+          "player_id": "P5",
+          "word": "bedroom"
+        },
+        {
+          "player_id": "P1",
+          "word": "Slat"
+        },
+        {
+          "player_id": "P3",
+          "word": "blanket"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sleep"
+        },
+        {
+          "player_id": "P4",
+          "word": "Headboard"
+        },
+        {
+          "player_id": "P5",
+          "word": "duvet"
+        },
+        {
+          "player_id": "P1",
+          "word": "Curtains"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cover"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bed",
+          "elapsed_seconds": 3.761986600002274,
+          "usage": {
+            "initial_input_tokens": 782,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 782
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 782,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 265,
+            "total_tokens": 1048,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategizing My Next Move as the Impostor**\n\nAs I review the game history—mattress, frame, pillow, sheet, dream, bedroom, slat, blanket, sleep, headboard, duvet, curtains, and cover—I realize I’m in Round 3 and need to play it safe to maintain my cover. The theme of bedroom furniture and bedding is glaringly obvious, and I need a term that fits seamlessly without arousing suspicion. Looking over the list of already played words, I notice a glaringly central term that hasn't been dropped yet. To blend in with the rest of the players, I am going to submit \"bed\" as my word for this turn.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bed"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "mattress"
+        },
+        {
+          "player_id": "P1",
+          "word": "Frame"
+        },
+        {
+          "player_id": "P3",
+          "word": "pillow"
+        },
+        {
+          "player_id": "P2",
+          "word": "sheet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Dream"
+        },
+        {
+          "player_id": "P5",
+          "word": "bedroom"
+        },
+        {
+          "player_id": "P1",
+          "word": "Slat"
+        },
+        {
+          "player_id": "P3",
+          "word": "blanket"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sleep"
+        },
+        {
+          "player_id": "P4",
+          "word": "Headboard"
+        },
+        {
+          "player_id": "P5",
+          "word": "duvet"
+        },
+        {
+          "player_id": "P1",
+          "word": "Curtains"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bed"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pajamas",
+          "elapsed_seconds": 3.0174993999971775,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1078,
+            "output_tokens": 405,
+            "output_tokens_details": {
+              "thinking_tokens": 398
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4, a non-impostor whose secret word is \"Bed\", so I have to avoid that word along with its plural, derivatives, and synonyms. Several words are already taken: mattress, frame, pillow, sheet, bedroom, slat, blanket, headboard, duvet, curtains, cover, and \"Bed\" itself, with P2 and P5 having already used \"Bed\" and \"bedroom\". Since none of my words can repeat, I need to pick something new when my turn comes.\n\nI'm checking the round count: this is the third round, and the earlier rounds went P5, P1, P3, P2, P4. I'm picking a word that relates to sleep without being a synonym for bed, and I'm settling on \"Pajamas\" since it fits the theme without being on the taken list.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pajamas"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P1",
+      "P3": "P1",
+      "P4": "P2",
+      "P5": "P2"
+    },
+    {
+      "P1": "P2",
+      "P2": "P1",
+      "P3": "P1",
+      "P4": "P2",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 4.532579300001089,
+      "usage": {
+        "input_tokens": 830,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 1.983483600000909,
+      "usage": {
+        "initial_input_tokens": 850,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 850
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 850,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 857,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 12.540446500002872,
+      "usage": {
+        "input_tokens": 850,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 2.583030499998131,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1439,
+        "output_tokens": 237,
+        "output_tokens_details": {
+          "thinking_tokens": 225
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P4, a non-impostor, and the secret word is Bed. I'm sorting through the clues from P1, P2, P3 and P5 to figure out which of them is the impostor, and P2's clue about \"B\" is the one I'm looking at now.\n\nThe clue \"Bed\" from P2 is the secret word itself, and non-impostors shouldn't be able to say it outright, which makes P2 the most likely impostor. I'm voting for P2."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 1.680162399999972,
+      "usage": {
+        "input_tokens": 889,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 97,
+        "output_tokens_details": {
+          "reasoning_tokens": 82
+        },
+        "total_tokens": 986
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 4.104347200001939,
+      "usage": {
+        "input_tokens": 863,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1"
+      ],
+      "vote": "P1",
+      "raw_text": "{\n  \"vote\": \"P1\"\n}",
+      "elapsed_seconds": 3.5388395999980276,
+      "usage": {
+        "initial_input_tokens": 885,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 885
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 885,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 897,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 13.884117100002186,
+      "usage": {
+        "input_tokens": 887,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 3.178138500003115,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1469,
+        "output_tokens": 205,
+        "output_tokens_details": {
+          "thinking_tokens": 193
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P4, a non-impostor, and the secret word is \"Bed.\" P2 said \"Bed\" outright, which non-impostors can't do, so P2 must be the impostor and I'll vote for P2.\n\nSince P2 called out \"Bed\" directly, I'm confident P2 is the impostor, so I'll cast my vote for P2."
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 2.4959595000000263,
+      "usage": {
+        "input_tokens": 920,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 183,
+        "output_tokens_details": {
+          "reasoning_tokens": 168
+        },
+        "total_tokens": 1103
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P2",
+  "final_guess": {
+    "word": "bed",
+    "correct": true,
+    "raw_text": "bed",
+    "elapsed_seconds": 2.918333599998732,
+    "usage": {
+      "initial_input_tokens": 777,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 777
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_input_tokens": 777,
+      "total_output_tokens": 1,
+      "total_thought_tokens": 234,
+      "total_tokens": 1012,
+      "total_tool_use_tokens": 0
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Analyzing the bedroom-themed word history to identify the core secret word.**\n\nLooking over the sequence of words provided so far—*mattress, Frame, pillow, Dream, bedroom, Slat, blanket, Headboard, duvet, Curtains, Cover, Pajamas*—it's immediately clear that the overarching theme is centered around sleeping and bedroom furniture. Every single tangible object and concept mentioned (mattress, frame, pillow, slats, headboard, blankets, duvets) are parts of or accessories to the central piece of furniture in a bedroom. Therefore, I am confident that the overarching secret word tying all these clues together is simply \"bed\"."
+  },
+  "post_game_guess": null
+}

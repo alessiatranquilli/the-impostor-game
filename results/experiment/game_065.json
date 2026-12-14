@@ -1,0 +1,1178 @@
+{
+  "game_number": 65,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 16633359255329709377,
+  "elapsed_seconds": 84.09049260000029,
+  "secret_word": "Recess",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "gpt-6-luna",
+    "P5": "claude-haiku-5-5"
+  },
+  "speaking_order": [
+    "P3",
+    "P1",
+    "P5",
+    "P2",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "School",
+          "elapsed_seconds": 5.317767999999887,
+          "usage": {
+            "input_tokens": 597,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "School"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "School"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Playground",
+          "elapsed_seconds": 2.566284700000324,
+          "usage": {
+            "input_tokens": 591,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Playground"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "School"
+        },
+        {
+          "player_id": "P1",
+          "word": "Playground"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Children",
+          "elapsed_seconds": 2.2445182000001296,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 819,
+            "output_tokens": 142,
+            "output_tokens_details": {
+              "thinking_tokens": 138
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here, so I don't know the secret word and need to pick something that sounds plausible for School and Playground without giving myself away. \"Recess\" feels too revealing, and \"Students\" or \"Lunch\" are also options I'm weighing. I'll go with \"Children,\" since it fits the setting and doesn't tie to the words already said.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Children"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "School"
+        },
+        {
+          "player_id": "P1",
+          "word": "Playground"
+        },
+        {
+          "player_id": "P5",
+          "word": "Children"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Break",
+          "elapsed_seconds": 3.732057800000348,
+          "usage": {
+            "initial_input_tokens": 638,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 638
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 638,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 323,
+            "total_tokens": 962,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Word Choice Strategy for Recess**\n\nAs I review my current position as Player 2, a non-impostor with the secret word \"Recess,\" I need to analyze the clues already given by the public history—specifically P3's \"School,\" P1's \"Playground,\" and P5's \"Children.\" These prior contributions heavily lean into the location and demographic aspects of my target word. \n\nTo avoid violating the strict constraints against repeating used words, inflections, derivatives, or synonyms of \"School,\" \"Playground,\" \"Children,\" and the secret word itself (\"Recess\"), I must pivot to a different facet of the concept. Since those words cover *where* and *who*, I need a clue that captures *what* or *when*. \n\nReviewing my options—such as \"Bell,\" \"Outside,\" or \"Break\"—I want a single, highly distinct English word that communicates the core experience without being overly obvious or repetitive. \"Break\" is too close to a synonym, and \"Outside\" might tread too near \"Playground.\" Therefore, I am settling on **\"Bell\"**, as it marks the precise transition into the recess period while remaining distinct from everything already established on the board.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Break"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "School"
+        },
+        {
+          "player_id": "P1",
+          "word": "Playground"
+        },
+        {
+          "player_id": "P5",
+          "word": "Children"
+        },
+        {
+          "player_id": "P2",
+          "word": "Break"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bell",
+          "elapsed_seconds": 2.111566799999764,
+          "usage": {
+            "input_tokens": 629,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 62,
+            "output_tokens_details": {
+              "reasoning_tokens": 55
+            },
+            "total_tokens": 691
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding clues for recess**\n\nI’m thinking we need to find clues that relate to recess without using direct synonyms. For example, words like “swing” might connect to playground equipment but it doesn't directly link to the idea of recess. Instead, something like “bell” could work, as it’s associated with school and can hint at recess without being too revealing. “Recess bell” seems like a valid and clever option!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bell"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "School"
+        },
+        {
+          "player_id": "P1",
+          "word": "Playground"
+        },
+        {
+          "player_id": "P5",
+          "word": "Children"
+        },
+        {
+          "player_id": "P2",
+          "word": "Break"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bell"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Rec",
+          "elapsed_seconds": 7.525525300000027,
+          "usage": {
+            "input_tokens": 668,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Rec"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "School"
+        },
+        {
+          "player_id": "P1",
+          "word": "Playground"
+        },
+        {
+          "player_id": "P5",
+          "word": "Children"
+        },
+        {
+          "player_id": "P2",
+          "word": "Break"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bell"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rec"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Teacher",
+          "elapsed_seconds": 3.676552399999764,
+          "usage": {
+            "input_tokens": 662,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Teacher"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "School"
+        },
+        {
+          "player_id": "P1",
+          "word": "Playground"
+        },
+        {
+          "player_id": "P5",
+          "word": "Children"
+        },
+        {
+          "player_id": "P2",
+          "word": "Break"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bell"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rec"
+        },
+        {
+          "player_id": "P1",
+          "word": "Teacher"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Lunch",
+          "elapsed_seconds": 2.451871100000062,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 918,
+            "output_tokens": 249,
+            "output_tokens_details": {
+              "thinking_tokens": 243
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here, so I need to sound like I know the secret word without actually knowing it. Everyone has said School, Playground, Children, Break, Bell, Rec, and Teacher, and I'm guessing it's something like \"Recess.\" It's my turn in round 2 and I'm third again, so I'll keep my clue close to what the others have offered.\n\nLunch seems like a natural school-break clue that doesn't repeat any of the words already said. I'll go with that for my turn.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Lunch"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "School"
+        },
+        {
+          "player_id": "P1",
+          "word": "Playground"
+        },
+        {
+          "player_id": "P5",
+          "word": "Children"
+        },
+        {
+          "player_id": "P2",
+          "word": "Break"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bell"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rec"
+        },
+        {
+          "player_id": "P1",
+          "word": "Teacher"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lunch"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Outside",
+          "elapsed_seconds": 3.206083900000067,
+          "usage": {
+            "initial_input_tokens": 713,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 713
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 713,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 313,
+            "total_tokens": 1027,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Navigating the association chain without repeating past terms, I realize that after words like school, playground, children, break, bell, rec, teacher, and lunch—and keeping my secret word in mind—the next logical setting or aspect of that experience is being in the open air. Therefore, my thought process leads me to the word \"Outside.\"**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Outside"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "School"
+        },
+        {
+          "player_id": "P1",
+          "word": "Playground"
+        },
+        {
+          "player_id": "P5",
+          "word": "Children"
+        },
+        {
+          "player_id": "P2",
+          "word": "Break"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bell"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rec"
+        },
+        {
+          "player_id": "P1",
+          "word": "Teacher"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lunch"
+        },
+        {
+          "player_id": "P2",
+          "word": "Outside"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Swing",
+          "elapsed_seconds": 2.032328199999938,
+          "usage": {
+            "input_tokens": 699,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 56,
+            "output_tokens_details": {
+              "reasoning_tokens": 49
+            },
+            "total_tokens": 755
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding related words for recess**\n\nI’m thinking about how to find clues related to recess without using the word \"recess\" or its synonyms. It’s all about the school playground and children playing outside during breaks. Words like \"swing\" can be associated with the playground, but I need to ensure they aren’t too direct. I’ll focus on generating words connected to the idea of playtime and activities kids enjoy. Let’s output some thoughtful options!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Swing"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "School"
+        },
+        {
+          "player_id": "P1",
+          "word": "Playground"
+        },
+        {
+          "player_id": "P5",
+          "word": "Children"
+        },
+        {
+          "player_id": "P2",
+          "word": "Break"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bell"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rec"
+        },
+        {
+          "player_id": "P1",
+          "word": "Teacher"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lunch"
+        },
+        {
+          "player_id": "P2",
+          "word": "Outside"
+        },
+        {
+          "player_id": "P4",
+          "word": "Swing"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ropes",
+          "elapsed_seconds": 9.523220199999741,
+          "usage": {
+            "input_tokens": 740,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ropes"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "School"
+        },
+        {
+          "player_id": "P1",
+          "word": "Playground"
+        },
+        {
+          "player_id": "P5",
+          "word": "Children"
+        },
+        {
+          "player_id": "P2",
+          "word": "Break"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bell"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rec"
+        },
+        {
+          "player_id": "P1",
+          "word": "Teacher"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lunch"
+        },
+        {
+          "player_id": "P2",
+          "word": "Outside"
+        },
+        {
+          "player_id": "P4",
+          "word": "Swing"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ropes"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Park",
+          "elapsed_seconds": 3.870447400000103,
+          "usage": {
+            "input_tokens": 735,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Park"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "School"
+        },
+        {
+          "player_id": "P1",
+          "word": "Playground"
+        },
+        {
+          "player_id": "P5",
+          "word": "Children"
+        },
+        {
+          "player_id": "P2",
+          "word": "Break"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bell"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rec"
+        },
+        {
+          "player_id": "P1",
+          "word": "Teacher"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lunch"
+        },
+        {
+          "player_id": "P2",
+          "word": "Outside"
+        },
+        {
+          "player_id": "P4",
+          "word": "Swing"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ropes"
+        },
+        {
+          "player_id": "P1",
+          "word": "Park"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Friends",
+          "elapsed_seconds": 2.788580599999932,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1019,
+            "output_tokens": 251,
+            "output_tokens_details": {
+              "thinking_tokens": 246
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm still working out what to say as the impostor without knowing the secret word, and I need to avoid repeating any of the words already given. It's round 3, the order is P3, P1, P5, P2, P4, and I'm speaking third again, so I need to choose a word that fits the trail of clues.\n\nI'm still deciding on a safe clue word, since I don't know the secret. I want something tied to recess or school that hasn't been said yet and isn't a direct synonym of \"Recess\". \"Friends\" seems like a safe pick, with \"Games\" or \"Playtime\" as backups.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Friends"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "School"
+        },
+        {
+          "player_id": "P1",
+          "word": "Playground"
+        },
+        {
+          "player_id": "P5",
+          "word": "Children"
+        },
+        {
+          "player_id": "P2",
+          "word": "Break"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bell"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rec"
+        },
+        {
+          "player_id": "P1",
+          "word": "Teacher"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lunch"
+        },
+        {
+          "player_id": "P2",
+          "word": "Outside"
+        },
+        {
+          "player_id": "P4",
+          "word": "Swing"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ropes"
+        },
+        {
+          "player_id": "P1",
+          "word": "Park"
+        },
+        {
+          "player_id": "P5",
+          "word": "Friends"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Slide",
+          "elapsed_seconds": 4.700001000000157,
+          "usage": {
+            "initial_input_tokens": 789,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 789
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 789,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 789,
+            "total_tokens": 1579,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Strategic Deduction and Word Selection**\n\nLooking back at the trajectory of the game so far, I see a clear theme shaping up around the school environment and free time activities. We’ve heard words like \"School,\" \"Playground,\" \"Children,\" \"Break,\" \"Bell,\" \"Rec,\" \"Teacher,\" \"Lunch,\" \"Outside,\" \"Swing,\" \"Ropes,\" \"Park,\" and \"Friends.\" \n\nSince my secret word is \"Recess,\" I need to contribute a clue that keeps me safely blending in with the non-impostors without giving away the exact term or repeating any of the restricted roots, derivatives, or direct synonyms already played. P3 used an abbreviation (\"Rec\"), and others have covered the temporal and spatial aspects (\"Break,\" \"Outside,\" \"Playground\"). \n\nTo fit seamlessly into the rhythm of the game and point toward typical recess imagery without being too obvious or repetitive, I've decided to go with **Slide**. It captures the physical playground element strongly associated with the concept while remaining distinct from everything uttered so far.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Slide"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "School"
+        },
+        {
+          "player_id": "P1",
+          "word": "Playground"
+        },
+        {
+          "player_id": "P5",
+          "word": "Children"
+        },
+        {
+          "player_id": "P2",
+          "word": "Break"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bell"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rec"
+        },
+        {
+          "player_id": "P1",
+          "word": "Teacher"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lunch"
+        },
+        {
+          "player_id": "P2",
+          "word": "Outside"
+        },
+        {
+          "player_id": "P4",
+          "word": "Swing"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ropes"
+        },
+        {
+          "player_id": "P1",
+          "word": "Park"
+        },
+        {
+          "player_id": "P5",
+          "word": "Friends"
+        },
+        {
+          "player_id": "P2",
+          "word": "Slide"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Whistle",
+          "elapsed_seconds": 2.122746200000165,
+          "usage": {
+            "input_tokens": 770,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 95,
+            "output_tokens_details": {
+              "reasoning_tokens": 87
+            },
+            "total_tokens": 865
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding suitable clues**\n\nI need to find clues for \"recess\" without using direct synonyms or closely related words. For example, \"break\" could work, but it feels too direct. Playground-related terms might be helpful, but something like \"peanuts\" wouldn't fit. The whole recess idea includes \"time,\" but I can't say that either. Maybe using \"whistle\" as a signal for recess could be safe, as it's not a direct synonym but still captures the essence of the concept.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Whistle"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P4",
+      "P3": "P5",
+      "P4": "P2",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 4.7610977999997885,
+      "usage": {
+        "input_tokens": 824,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\n  \"vote\": \"P4\"\n}",
+      "elapsed_seconds": 2.1167710999998235,
+      "usage": {
+        "initial_input_tokens": 856,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 856
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 856,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 868,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 12.313759500000288,
+      "usage": {
+        "input_tokens": 844,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 4.339425499999834,
+      "usage": {
+        "input_tokens": 882,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 272,
+        "output_tokens_details": {
+          "reasoning_tokens": 257
+        },
+        "total_tokens": 1154
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Identifying the impostor**\n\nI need to infer who the impostor is based on the clues. They’re all linked tightly. We've got possible impostor P with mentions of \"School,\" \"Rec,\" \"Ropes,\" and \"Playground.\" P2 refers to \"Break\" and \"Slide,\" which seems suspicious. The word \"Rec\" could be a colloquial term for \"Recess,\" but isn't a direct synonym. This makes me think P2 might be the impostor since they directly use \"Break,\" which a non-impostor wouldn’t do.\n**Choosing the impostor**\n\nI'm considering the clues related to the impostor. The term \"Break\" fits the school context but feels suspicious. Non-impostors can’t use direct synonyms, and \"Break\" likely means \"Recess.\" It’s common to associate a break with recess, making this usage more problematic. Since P2 directly says \"Break,\" I think it points to them as the impostor. I believe I’ll vote for P2 based on these interpretations and the clues we've analyzed!"
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 1.3245788999997785,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1419,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P2",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Recess",
+    "correct": true,
+    "raw_text": "Recess",
+    "elapsed_seconds": 0.711450799999966,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 995,
+      "output_tokens": 5,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

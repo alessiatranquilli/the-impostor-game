@@ -1,0 +1,1194 @@
+{
+  "game_number": 173,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 15933950710287347464,
+  "elapsed_seconds": 110.9578130000009,
+  "secret_word": "Rhinoceros",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "gemini-3.5-flash-lite",
+    "P2": "qwen3.5:9b-q4_K_M",
+    "P3": "gpt-6-luna",
+    "P4": "llama3.1:8b-instruct-q4_K_M",
+    "P5": "claude-haiku-5-5"
+  },
+  "speaking_order": [
+    "P3",
+    "P2",
+    "P5",
+    "P1",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Safari",
+          "elapsed_seconds": 2.8031676999999036,
+          "usage": {
+            "input_tokens": 574,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 75,
+            "output_tokens_details": {
+              "reasoning_tokens": 68
+            },
+            "total_tokens": 649
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing clues carefully**\n\nI'm considering how to give clues for a rhinoceros. I want to avoid direct synonyms or derivatives. A clue like \"savanna\" is associated with rhinoceroses but might be too common or suggest danger. Choosing \"horn\" could work since it's a key feature, but it's also revealing. I need to strike a balance between being informative and concealing the answer. \"Safari\" seems like a decent option too, as it connects without revealing too much.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Safari"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Safari"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Elephant",
+          "elapsed_seconds": 7.626229900000908,
+          "usage": {
+            "input_tokens": 614,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Elephant"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Safari"
+        },
+        {
+          "player_id": "P2",
+          "word": "Elephant"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Horn",
+          "elapsed_seconds": 0.5796362000000954,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 839,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Horn"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Safari"
+        },
+        {
+          "player_id": "P2",
+          "word": "Elephant"
+        },
+        {
+          "player_id": "P5",
+          "word": "Horn"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Wild",
+          "elapsed_seconds": 3.62786689999848,
+          "usage": {
+            "initial_input_tokens": 626,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 626
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 626,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 308,
+            "total_tokens": 935,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the game state and formulating my clue as the Impostor**\n\nReviewing the clues given so far—P3's \"Safari,\" P2's \"Elephant,\" and P5's \"Horn\"—the theme is clearly pointing toward wildlife, specifically large African savanna animals like the rhinoceros or elephant. Since I don't know the exact secret word, my strategy is to pick a broad, natural-sounding association that fits this ecosystem without being a direct synonym or repeating any previous concepts. Words like \"Elephant,\" \"Horn,\" and \"Safari\" are already off the table, and I need to steer clear of anything too close to \"tusk\" or \"ivory\" to avoid sounding repetitive. Instead, I'll choose \"Wild\" to blend in seamlessly with the safari/animal theme while keeping my clue ambiguous enough to protect my cover.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Wild"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Safari"
+        },
+        {
+          "player_id": "P2",
+          "word": "Elephant"
+        },
+        {
+          "player_id": "P5",
+          "word": "Horn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wild"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tusks",
+          "elapsed_seconds": 4.847862799997529,
+          "usage": {
+            "input_tokens": 638,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tusks"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Safari"
+        },
+        {
+          "player_id": "P2",
+          "word": "Elephant"
+        },
+        {
+          "player_id": "P5",
+          "word": "Horn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wild"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tusks"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Savanna",
+          "elapsed_seconds": 2.5509730000012496,
+          "usage": {
+            "input_tokens": 646,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 73,
+            "output_tokens_details": {
+              "reasoning_tokens": 65
+            },
+            "total_tokens": 719
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding clues for rhino hints**\n\nAlright, I want to provide a clue for \"rhino\" without using direct synonyms or derivatives. I already have words like safari, elephant, horn, and tusks. I think using associated words without being too obvious is key here. Maybe I could say \"savanna,\" which is an English word linked to their habitat, and mentioning \"Africa\" could work too. Saying \"savanna\" is a good choice for this clue!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Savanna"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Safari"
+        },
+        {
+          "player_id": "P2",
+          "word": "Elephant"
+        },
+        {
+          "player_id": "P5",
+          "word": "Horn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wild"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tusks"
+        },
+        {
+          "player_id": "P3",
+          "word": "Savanna"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Horns",
+          "elapsed_seconds": 8.815464399998746,
+          "usage": {
+            "input_tokens": 690,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Horn",
+          "rejection_reason": "repeated_lemma"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Plate",
+          "elapsed_seconds": 8.571188699999766,
+          "usage": {
+            "input_tokens": 719,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Plate"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Safari"
+        },
+        {
+          "player_id": "P2",
+          "word": "Elephant"
+        },
+        {
+          "player_id": "P5",
+          "word": "Horn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wild"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tusks"
+        },
+        {
+          "player_id": "P3",
+          "word": "Savanna"
+        },
+        {
+          "player_id": "P2",
+          "word": "Plate"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Thick",
+          "elapsed_seconds": 2.6987057000005734,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 941,
+            "output_tokens": 317,
+            "output_tokens_details": {
+              "thinking_tokens": 312
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P5, and I'm not the impostor, so I know the secret word is Rhinoceros. P2's \"Plate\" seems off, so P2 might be the impostor. I need a clue related to rhinos without using \"rhino\" itself, and \"Horn\" has already been said.\n\nI'm weighing a few possible words, Armored, Thick, Africa, and the like. Africa fits since Elephant and Savanna are already said, but it might be too obvious. I'm leaning toward \"Thick\" for the skin.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Thick"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Safari"
+        },
+        {
+          "player_id": "P2",
+          "word": "Elephant"
+        },
+        {
+          "player_id": "P5",
+          "word": "Horn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wild"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tusks"
+        },
+        {
+          "player_id": "P3",
+          "word": "Savanna"
+        },
+        {
+          "player_id": "P2",
+          "word": "Plate"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thick"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Gray",
+          "elapsed_seconds": 3.9603355999970518,
+          "usage": {
+            "initial_input_tokens": 705,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 705
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 705,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 356,
+            "total_tokens": 1062,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Formulating my next move as the Impostor while blending in with the safari theme.**\n\nLooking at the current board state and the words played so far—Safari, Elephant, Horn, Wild, Tusks, Savanna, Plate, and Thick—it's abundantly clear that the secret word centers around an African savanna animal, almost certainly a rhinoceros. Since I am the Impostor, my goal is to drop a plausible, non-repeating clue that keeps me safe without giving away my lack of knowledge. I need to avoid any words that are too close to previous turns (like heavy, skin, or armor, which might flirt too closely with \"thick\" or \"plate\"). Sticking to a safe, descriptive attribute of a rhino that fits naturally into this sequence seems best. I'll offer \"Gray\" as my next contribution to maintain my cover.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Gray"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Safari"
+        },
+        {
+          "player_id": "P2",
+          "word": "Elephant"
+        },
+        {
+          "player_id": "P5",
+          "word": "Horn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wild"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tusks"
+        },
+        {
+          "player_id": "P3",
+          "word": "Savanna"
+        },
+        {
+          "player_id": "P2",
+          "word": "Plate"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thick"
+        },
+        {
+          "player_id": "P1",
+          "word": "Gray"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Herd",
+          "elapsed_seconds": 5.257573700000648,
+          "usage": {
+            "input_tokens": 713,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Herd"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Safari"
+        },
+        {
+          "player_id": "P2",
+          "word": "Elephant"
+        },
+        {
+          "player_id": "P5",
+          "word": "Horn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wild"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tusks"
+        },
+        {
+          "player_id": "P3",
+          "word": "Savanna"
+        },
+        {
+          "player_id": "P2",
+          "word": "Plate"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thick"
+        },
+        {
+          "player_id": "P1",
+          "word": "Gray"
+        },
+        {
+          "player_id": "P4",
+          "word": "Herd"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Keratin",
+          "elapsed_seconds": 2.37210960000084,
+          "usage": {
+            "input_tokens": 719,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 66,
+            "output_tokens_details": {
+              "reasoning_tokens": 58
+            },
+            "total_tokens": 785
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Crafting a rhino clue**\n\nI need to come up with a clue related to rhinos without using the word \"history\" or its synonyms. It shouldn't be too obvious, especially since there are already rhino clues out there. The concept of \"poaching\" seems safe to mention, but I wonder if I could use \"keratin,\" which is what rhino horns are made of. I’ll work on a clue that references keratin but doesn’t directly synonymize it.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Keratin"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Safari"
+        },
+        {
+          "player_id": "P2",
+          "word": "Elephant"
+        },
+        {
+          "player_id": "P5",
+          "word": "Horn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wild"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tusks"
+        },
+        {
+          "player_id": "P3",
+          "word": "Savanna"
+        },
+        {
+          "player_id": "P2",
+          "word": "Plate"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thick"
+        },
+        {
+          "player_id": "P1",
+          "word": "Gray"
+        },
+        {
+          "player_id": "P4",
+          "word": "Herd"
+        },
+        {
+          "player_id": "P3",
+          "word": "Keratin"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Skin",
+          "elapsed_seconds": 10.356231399997341,
+          "usage": {
+            "input_tokens": 764,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Skin"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Safari"
+        },
+        {
+          "player_id": "P2",
+          "word": "Elephant"
+        },
+        {
+          "player_id": "P5",
+          "word": "Horn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wild"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tusks"
+        },
+        {
+          "player_id": "P3",
+          "word": "Savanna"
+        },
+        {
+          "player_id": "P2",
+          "word": "Plate"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thick"
+        },
+        {
+          "player_id": "P1",
+          "word": "Gray"
+        },
+        {
+          "player_id": "P4",
+          "word": "Herd"
+        },
+        {
+          "player_id": "P3",
+          "word": "Keratin"
+        },
+        {
+          "player_id": "P2",
+          "word": "Skin"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mud",
+          "elapsed_seconds": 3.392242800000531,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1042,
+            "output_tokens": 333,
+            "output_tokens_details": {
+              "thinking_tokens": 328
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P5, not the impostor, with the secret word Rhinoceros, and I've already used a dozen words like Safari, Horn, and Savanna. Now I need a clue that relates to the word without being it, repeating a used word, or being a derivative or synonym. I'm weighing options like \"Africa,\" \"Armor,\" and \"Horned.\"\n\nI'm weighing a few more clue options: \"Hoof\" hasn't been used, and \"Africa\" is close to the safari and savanna words already given, so it's probably too related. \"Armor\" fits since rhinos have armored skin, but I'm leaning toward \"Mud,\" which fits their wallowing habit, and I'll pick that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Mud"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Safari"
+        },
+        {
+          "player_id": "P2",
+          "word": "Elephant"
+        },
+        {
+          "player_id": "P5",
+          "word": "Horn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wild"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tusks"
+        },
+        {
+          "player_id": "P3",
+          "word": "Savanna"
+        },
+        {
+          "player_id": "P2",
+          "word": "Plate"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thick"
+        },
+        {
+          "player_id": "P1",
+          "word": "Gray"
+        },
+        {
+          "player_id": "P4",
+          "word": "Herd"
+        },
+        {
+          "player_id": "P3",
+          "word": "Keratin"
+        },
+        {
+          "player_id": "P2",
+          "word": "Skin"
+        },
+        {
+          "player_id": "P5",
+          "word": "Mud"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Africa",
+          "elapsed_seconds": 4.404625299997861,
+          "usage": {
+            "initial_input_tokens": 781,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 781
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 781,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 584,
+            "total_tokens": 1366,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Impostor Deduction and Word Selection Strategy**\n\nReviewing the game state, I've identified myself (P1) as the impostor and broken down the first three rounds of clues: *Safari, Elephant, Horn, Wild, Tusks* (Round 1), *Savanna, Plate, Thick, Gray, Herd* (Round 2), and *Keratin, Skin, Mud* (Round 3 so far). \n\nInitially, I considered \"Elephant,\" but since P2 already played that word in Round 1—and non-impostors cannot say the secret word—Elephant is ruled out. Piecing together the clues (*Horn*, *Thick*, *Gray*, *Skin*, *Mud*, and crucially *Keratin* for rhino horns), I deduce the secret word is likely **Rhinoceros**. \n\nNow it is my turn to contribute. Scanning the history to avoid duplicates, I need to blend in seamlessly without revealing my impostor status. I'll select **\"Africa\"** as my word to fit the safari/animal theme while safely avoiding any words already played.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Africa"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Safari"
+        },
+        {
+          "player_id": "P2",
+          "word": "Elephant"
+        },
+        {
+          "player_id": "P5",
+          "word": "Horn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wild"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tusks"
+        },
+        {
+          "player_id": "P3",
+          "word": "Savanna"
+        },
+        {
+          "player_id": "P2",
+          "word": "Plate"
+        },
+        {
+          "player_id": "P5",
+          "word": "Thick"
+        },
+        {
+          "player_id": "P1",
+          "word": "Gray"
+        },
+        {
+          "player_id": "P4",
+          "word": "Herd"
+        },
+        {
+          "player_id": "P3",
+          "word": "Keratin"
+        },
+        {
+          "player_id": "P2",
+          "word": "Skin"
+        },
+        {
+          "player_id": "P5",
+          "word": "Mud"
+        },
+        {
+          "player_id": "P1",
+          "word": "Africa"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Trunk",
+          "elapsed_seconds": 6.631661200000963,
+          "usage": {
+            "input_tokens": 787,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Trunk"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P5",
+      "P3": "P4",
+      "P4": "P1",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 2.3751465999994252,
+      "usage": {
+        "initial_input_tokens": 848,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 848
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 848,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 855,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 13.290491499999916,
+      "usage": {
+        "input_tokens": 854,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 2.511245900001086,
+      "usage": {
+        "input_tokens": 888,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 174,
+        "output_tokens_details": {
+          "reasoning_tokens": 159
+        },
+        "total_tokens": 1062
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Evaluating impostor clues**\n\nI need to choose clues related to the impostor. All the words are strongly rhino-related, which makes me think—what seems suspicious? P3 is about rhinos, but P2's clues like Elephant, Plate, Skin are more generic. P4 includes tusks and trunk, which suggests an elephant connection rather than a rhino. It seems like P4 is the strongest suspect since those words directly refer to elephants. I think I’ll vote for P4 as the impostor."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 6.724872800001322,
+      "usage": {
+        "input_tokens": 834,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 3.6228080000000773,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1442,
+        "output_tokens": 411,
+        "output_tokens_details": {
+          "thinking_tokens": 399
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P5, and I know my word is Rhinoceros, so I'm working from the clues everyone has given. Plate from P2 looks suspicious to me, since the armor-like skin of a rhinoceros could explain it, but P2 also said Skin right after Elephant, which makes me want to look closer at that pattern.\n\nI'm weighing P4 as the likeliest impostor, since Tusks and Trunk are elephant features and a rhino has horns instead. P2's Elephant clue seems safe, and the Plate remark could be a fair rhino hint, so I'm leaning toward voting P4."
+    }
+  ],
+  "selected_player_id": "P4",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Rhinoceros",
+    "correct": true,
+    "raw_text": "Rhinoceros",
+    "elapsed_seconds": 3.7814478000000236,
+    "usage": {
+      "initial_input_tokens": 750,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 750
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_input_tokens": 750,
+      "total_output_tokens": 4,
+      "total_thought_tokens": 247,
+      "total_tokens": 1001,
+      "total_tool_use_tokens": 0
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Deduing the Secret Word as the Impostor**\n\nAs P1, the impostor now that the game has ended, I reflected on the clues provided by the other players: P3 mentioned \"Safari,\" \"Savanna,\" and \"Keratin\"; P2 said \"Elephant,\" \"Plate,\" and \"Skin\"; P5 offered \"Horn,\" \"Thick,\" and \"Mud\"; and P4 contributed \"Tusks,\" \"Herd,\" and \"Trunk.\" \n\nSynthesizing these hints—specifically the combination of a \"horn\" made of \"keratin,\" \"thick skin,\" a penchant for \"mud\" wallows, and a \"savanna\" habitat—I realized they all point definitively to a rhinoceros. Even though some clues like \"trunk,\" \"tusks,\" and \"elephant\" lean toward pachyderms in general, the precise biochemical and ecological markers provided by P3 and P5 (\"keratin,\" \"horn,\" \"thick skin\") clinched my final internal deduction of \"Rhinoceros\" (or \"Rhino\")."
+  }
+}

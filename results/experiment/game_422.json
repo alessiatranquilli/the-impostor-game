@@ -1,0 +1,1177 @@
+{
+  "game_number": 422,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 6923940570050607618,
+  "elapsed_seconds": 176.71869029999652,
+  "secret_word": "Fireplace",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "gemini-3.5-flash-lite",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "claude-haiku-5-5",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P4",
+    "P5",
+    "P2",
+    "P3",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "correct_guess",
+  "turns": [
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hearth",
+          "elapsed_seconds": 0.5582294999912847,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 797,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hearth"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Hearth"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Chimney",
+          "elapsed_seconds": 2.2410569000057876,
+          "usage": {
+            "input_tokens": 587,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 43,
+            "output_tokens_details": {
+              "reasoning_tokens": 34
+            },
+            "total_tokens": 630
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing related terms**\n\nI need to avoid synonyms or direct derivatives related to \"fireplace.\" So, I've determined “hearth” can be a useful term. However, “chimney” is a strong association—though not a direct synonym—so I should definitely consider using that. It's interesting how these indirect connections can lead to a broader understanding. Okay, let's go with \"chimney\" and ensure it fits well in the context!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Chimney"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Hearth"
+        },
+        {
+          "player_id": "P5",
+          "word": "Chimney"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mantle",
+          "elapsed_seconds": 3.8461462999985088,
+          "usage": {
+            "input_tokens": 608,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Mantle"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Hearth"
+        },
+        {
+          "player_id": "P5",
+          "word": "Chimney"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mantle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Flame",
+          "elapsed_seconds": 9.173612800004776,
+          "usage": {
+            "input_tokens": 644,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Flame"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Hearth"
+        },
+        {
+          "player_id": "P5",
+          "word": "Chimney"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mantle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flame"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fireplace",
+          "elapsed_seconds": 1.609838700009277,
+          "usage": {
+            "initial_input_tokens": 644,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 644
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 644,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 0,
+            "total_tokens": 646,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fireplace"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Hearth"
+        },
+        {
+          "player_id": "P5",
+          "word": "Chimney"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mantle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flame"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fireplace"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Logs",
+          "elapsed_seconds": 3.553408200008562,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 901,
+            "output_tokens": 369,
+            "output_tokens_details": {
+              "thinking_tokens": 364
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I've got the secret word as Fireplace, and I'm P4 and not the impostor. P1 already said Fireplace out loud, which a non-impostor wouldn't do, so P1 looks suspicious. Round one seems to be over with five words given, so I'm working out whether it's my turn to go first in round two.\n\nI'm weighing the clue options now, since I can't use Fireplace or any used words like Hearth, Chimney, Mantle, Flame. \"Stove\" and \"Grate\" are related but feel off, while \"Ash\" or \"Ashes\" could work. I'll settle on \"Logs\" since it's clearly connected without being a synonym.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Logs"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Hearth"
+        },
+        {
+          "player_id": "P5",
+          "word": "Chimney"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mantle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flame"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fireplace"
+        },
+        {
+          "player_id": "P4",
+          "word": "Logs"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Andirons",
+          "elapsed_seconds": 2.8688912999932654,
+          "usage": {
+            "input_tokens": 662,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 62,
+            "output_tokens_details": {
+              "reasoning_tokens": 53
+            },
+            "total_tokens": 724
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring fireplace terminology**\n\nI need to find a word related to “fireplace” without repeating synonyms or direct derivatives. The existing terms are “hearth,” “chimney,” “mantle,” “flame,” and “logs.” I think “andirons” might be associated with a fireplace. However, it doesn’t seem to be a direct synonym. Let’s keep looking for that perfect term that captures the essence without stepping on any toes with repetitions. It's interesting to see the nuances in vocabulary!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Andirons"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Hearth"
+        },
+        {
+          "player_id": "P5",
+          "word": "Chimney"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mantle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flame"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fireplace"
+        },
+        {
+          "player_id": "P4",
+          "word": "Logs"
+        },
+        {
+          "player_id": "P5",
+          "word": "Andirons"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Brick",
+          "elapsed_seconds": 6.515990199986845,
+          "usage": {
+            "input_tokens": 684,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Brick"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Hearth"
+        },
+        {
+          "player_id": "P5",
+          "word": "Chimney"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mantle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flame"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fireplace"
+        },
+        {
+          "player_id": "P4",
+          "word": "Logs"
+        },
+        {
+          "player_id": "P5",
+          "word": "Andirons"
+        },
+        {
+          "player_id": "P2",
+          "word": "Brick"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ashtray",
+          "elapsed_seconds": 10.937744099996053,
+          "usage": {
+            "input_tokens": 719,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ashtray"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Hearth"
+        },
+        {
+          "player_id": "P5",
+          "word": "Chimney"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mantle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flame"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fireplace"
+        },
+        {
+          "player_id": "P4",
+          "word": "Logs"
+        },
+        {
+          "player_id": "P5",
+          "word": "Andirons"
+        },
+        {
+          "player_id": "P2",
+          "word": "Brick"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ashtray"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Soot",
+          "elapsed_seconds": 2.56821409999975,
+          "usage": {
+            "initial_input_tokens": 723,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 723
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 723,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 0,
+            "total_tokens": 725,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Soot"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Hearth"
+        },
+        {
+          "player_id": "P5",
+          "word": "Chimney"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mantle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flame"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fireplace"
+        },
+        {
+          "player_id": "P4",
+          "word": "Logs"
+        },
+        {
+          "player_id": "P5",
+          "word": "Andirons"
+        },
+        {
+          "player_id": "P2",
+          "word": "Brick"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ashtray"
+        },
+        {
+          "player_id": "P1",
+          "word": "Soot"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Warmth",
+          "elapsed_seconds": 2.5463374000100885,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1004,
+            "output_tokens": 314,
+            "output_tokens_details": {
+              "thinking_tokens": 308
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4, not the impostor, and the secret word is Fireplace. P1 just said Fireplace outright, which an innocent player wouldn't do, so P1 looks like the impostor. I still need a related word that doesn't give the secret away.\n\nI'm weighing a related word that won't give the secret away. \"Warmth\" fits, since \"Logs\" and the other used words are off the table, and \"Fire\" feels too close to \"Fireplace\" to risk.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Warmth"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Hearth"
+        },
+        {
+          "player_id": "P5",
+          "word": "Chimney"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mantle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flame"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fireplace"
+        },
+        {
+          "player_id": "P4",
+          "word": "Logs"
+        },
+        {
+          "player_id": "P5",
+          "word": "Andirons"
+        },
+        {
+          "player_id": "P2",
+          "word": "Brick"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ashtray"
+        },
+        {
+          "player_id": "P1",
+          "word": "Soot"
+        },
+        {
+          "player_id": "P4",
+          "word": "Warmth"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Poker",
+          "elapsed_seconds": 2.4443103999947198,
+          "usage": {
+            "input_tokens": 737,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 51,
+            "output_tokens_details": {
+              "reasoning_tokens": 44
+            },
+            "total_tokens": 788
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding associated words for fireplace**\n\nI'm trying to find a word related to \"fireplace\" but without using synonyms or direct derivatives. Previously, I thought \"ashtray\" was a bit dubious. Now, I'm considering \"poker\" since it’s an implement used with fireplaces and seems distinct enough. I’ll make sure it’s not directly related as a synonym. So, \"poker\" might just be the right word to use in this context!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Poker"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Hearth"
+        },
+        {
+          "player_id": "P5",
+          "word": "Chimney"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mantle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flame"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fireplace"
+        },
+        {
+          "player_id": "P4",
+          "word": "Logs"
+        },
+        {
+          "player_id": "P5",
+          "word": "Andirons"
+        },
+        {
+          "player_id": "P2",
+          "word": "Brick"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ashtray"
+        },
+        {
+          "player_id": "P1",
+          "word": "Soot"
+        },
+        {
+          "player_id": "P4",
+          "word": "Warmth"
+        },
+        {
+          "player_id": "P5",
+          "word": "Poker"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Blaze",
+          "elapsed_seconds": 5.941099299991038,
+          "usage": {
+            "input_tokens": 760,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Blaze"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Hearth"
+        },
+        {
+          "player_id": "P5",
+          "word": "Chimney"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mantle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flame"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fireplace"
+        },
+        {
+          "player_id": "P4",
+          "word": "Logs"
+        },
+        {
+          "player_id": "P5",
+          "word": "Andirons"
+        },
+        {
+          "player_id": "P2",
+          "word": "Brick"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ashtray"
+        },
+        {
+          "player_id": "P1",
+          "word": "Soot"
+        },
+        {
+          "player_id": "P4",
+          "word": "Warmth"
+        },
+        {
+          "player_id": "P5",
+          "word": "Poker"
+        },
+        {
+          "player_id": "P2",
+          "word": "Blaze"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Embers",
+          "elapsed_seconds": 11.784281000000192,
+          "usage": {
+            "input_tokens": 795,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Embers"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Hearth"
+        },
+        {
+          "player_id": "P5",
+          "word": "Chimney"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mantle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flame"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fireplace"
+        },
+        {
+          "player_id": "P4",
+          "word": "Logs"
+        },
+        {
+          "player_id": "P5",
+          "word": "Andirons"
+        },
+        {
+          "player_id": "P2",
+          "word": "Brick"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ashtray"
+        },
+        {
+          "player_id": "P1",
+          "word": "Soot"
+        },
+        {
+          "player_id": "P4",
+          "word": "Warmth"
+        },
+        {
+          "player_id": "P5",
+          "word": "Poker"
+        },
+        {
+          "player_id": "P2",
+          "word": "Blaze"
+        },
+        {
+          "player_id": "P3",
+          "word": "Embers"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cinders",
+          "elapsed_seconds": 33.508274699997855,
+          "usage": {
+            "initial_input_tokens": 802,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 802
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 802,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 0,
+            "total_tokens": 804,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cinders"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P1",
+      "P3": "P1",
+      "P4": "P1",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\n  \"vote\": \"P3\"\n}",
+      "elapsed_seconds": 35.852344900005846,
+      "usage": {
+        "initial_input_tokens": 854,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 854
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 854,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 866,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 11.278827899994212,
+      "usage": {
+        "input_tokens": 837,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 19.886732400002074,
+      "usage": {
+        "input_tokens": 857,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 2.6503655000124127,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1446,
+        "output_tokens": 163,
+        "output_tokens_details": {
+          "thinking_tokens": 151
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm playing as a non-impostor with the secret word Fireplace, and P1 just said \"Fireplace\" outright, which a non-impostor wouldn't do, so P1 is most likely the impostor. P3's \"Ashtray\" and P1's \"Soot\" and \"Cinders\" back that up loosely, but the direct slip is the strongest signal. I'm leaning toward voting P1."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 3.1473111000086647,
+      "usage": {
+        "input_tokens": 893,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 127,
+        "output_tokens_details": {
+          "reasoning_tokens": 112
+        },
+        "total_tokens": 1020
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Analyzing clues for impostor identification**\n\nI need to identify clues that suggest who the impostor might be. P3 Ashtray seems a bit suspicious, but I'm not sure if that's related to the clue about the fireplace. P1 directly mentioned \"fireplace\" as a secret word, which is a red flag since impostors shouldn't know that word. P1 brought it up quite specifically in round one, which makes me think it could be a guess. So, if the rules are followed, P1 can’t be legitimate, and I think voting for P1 makes sense."
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": {
+    "word": "Fireplace",
+    "correct": true,
+    "raw_text": "Fireplace",
+    "elapsed_seconds": 3.5529748999979347,
+    "usage": {
+      "initial_input_tokens": 778,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 778
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_input_tokens": 778,
+      "total_output_tokens": 2,
+      "total_thought_tokens": 151,
+      "total_tokens": 931,
+      "total_tool_use_tokens": 0
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Deductive Analysis as the Impostor in The Impostor Game**\n\nAs Player 1, trapped in the role of the impostor, my primary survival strategy is to meticulously analyze the associative trail left by the other players to deduce the hidden theme and the secret target word without ever having seen it myself. \n\nReviewing the sequence of contributions—Hearth (P4), Chimney (P5), Mantle (P2), Flame (P3), Logs (P4), Andirons (P5), Brick (P2), Ashtray (P3), Warmth (P4), Poker (P5), Blaze (P2), and Embers (P3)—a remarkably cohesive semantic cluster emerges immediately. The concepts oscillate tightly between the structural architecture of a hearth (mantle, brick, chimney) and the active combustion and maintenance of a fire (flame, logs, andirons, poker, blaze, embers, warmth, ashtray). \n\nGiven this tightly bound cluster of domestic fire-containment and combustion terminology, I am confident that the overarching theme is a \"Fireplace / Fire,\" and the underlying secret word anchoring all these associations is almost certainly \"Fireplace.\" Armed with this deduction, I can now seamlessly blend into subsequent rounds by generating a term that fits this precise architectural and thermal domain."
+  },
+  "post_game_guess": null
+}

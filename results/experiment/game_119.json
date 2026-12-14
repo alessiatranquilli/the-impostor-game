@@ -1,0 +1,1166 @@
+{
+  "game_number": 119,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 6948506790901679177,
+  "elapsed_seconds": 168.3341648000005,
+  "secret_word": "Floppy Disk",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "gpt-6-luna",
+    "P4": "qwen3.5:9b-q4_K_M",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P3",
+    "P5",
+    "P2",
+    "P4",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "magnetic",
+          "elapsed_seconds": 2.012299500000154,
+          "usage": {
+            "input_tokens": 573,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 64,
+            "output_tokens_details": {
+              "reasoning_tokens": 56
+            },
+            "total_tokens": 637
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding a clue term**\n\nI’m looking for a clue related to \"floppy disk\" and I want to avoid using direct synonyms or derivatives. It needs to be distinctive without giving away too much information. Words like \"computer\" are too broad, but \"storage\" could work. I'm focusing on finding one English word. Something like \"impostor\" might fit. I think \"magnetic\" is a strong choice because it’s associated but not directly derivative.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "magnetic"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "magnetic"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "storage",
+          "elapsed_seconds": 67.93043390000093,
+          "usage": {
+            "initial_input_tokens": 608,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 608
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 608,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 334,
+            "total_tokens": 943,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing my role and the current game state as a non-impostor, I realize my objective is to provide a single, safe, and relevant English word related to my secret word, \"Floppy Disk,\" without giving it away or violating the anti-repetition rules.** \n\nReviewing the public history, player P3 has already contributed the clue \"magnetic.\" I must ensure my word is distinct and avoids any direct synonyms, inflected forms, or derivatives of that term. To bridge the association safely while staying distinct from \"magnetic,\" I need a concept that strongly points toward what a floppy disk is used for or its physical nature. \n\nBrainstorming options like \"computer,\" \"retro,\" \"plastic,\" and \"storage,\" I evaluate \"storage\" as the strongest fit. It accurately describes the primary function of a floppy disk, complements P3's \"magnetic\" hint without overlapping, and remains safely distinct from the forbidden secret words. Therefore, I will lock in \"storage\" as my contribution.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "storage"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "magnetic"
+        },
+        {
+          "player_id": "P5",
+          "word": "storage"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "disk",
+          "elapsed_seconds": 3.5650230000010197,
+          "usage": {
+            "input_tokens": 598,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "disk"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "magnetic"
+        },
+        {
+          "player_id": "P5",
+          "word": "storage"
+        },
+        {
+          "player_id": "P2",
+          "word": "disk"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "floppy",
+          "elapsed_seconds": 7.500152700000399,
+          "usage": {
+            "input_tokens": 641,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "floppy"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "magnetic"
+        },
+        {
+          "player_id": "P5",
+          "word": "storage"
+        },
+        {
+          "player_id": "P2",
+          "word": "disk"
+        },
+        {
+          "player_id": "P4",
+          "word": "floppy"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "computer",
+          "elapsed_seconds": 2.6168104999997013,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 877,
+            "output_tokens": 241,
+            "output_tokens_details": {
+              "thinking_tokens": 237
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm working out a clue for \"Floppy Disk\" as the non-impostor, so I can't use \"floppy,\" \"disk,\" or their relatives, and \"magnetic,\" \"storage,\" and \"floppy\" have already been said. Words like \"drive\" or \"data\" seem related without giving the secret away, and \"drive\" especially fits since a floppy drive is an associated word.\n\nI'm weighing \"drive\" against \"computer\" and \"obsolete\" as the clue. A floppy drive isn't the same thing as a floppy disk, so \"drive\" might still be a fair hint, but \"computer\" is generic and nobody has said it yet, so I'm leaning that way.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "computer"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "magnetic"
+        },
+        {
+          "player_id": "P5",
+          "word": "storage"
+        },
+        {
+          "player_id": "P2",
+          "word": "disk"
+        },
+        {
+          "player_id": "P4",
+          "word": "floppy"
+        },
+        {
+          "player_id": "P1",
+          "word": "computer"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "portable",
+          "elapsed_seconds": 2.43656799999917,
+          "usage": {
+            "input_tokens": 645,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 112,
+            "output_tokens_details": {
+              "reasoning_tokens": 105
+            },
+            "total_tokens": 757
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing related terms**\n\nI need to pick an associated word that's not already used or a derivative synonym. The word relates to clues about magnetic storage, such as floppy disks. I could use \"drive,\" but is it too direct? A floppy disk is a type of disk drive, right? I want to be clever with my clues. \"Archive\" could work as it’s related but not exact. Maybe I should go with \"portable,\" since it describes floppy disk storage.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "portable"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "magnetic"
+        },
+        {
+          "player_id": "P5",
+          "word": "storage"
+        },
+        {
+          "player_id": "P2",
+          "word": "disk"
+        },
+        {
+          "player_id": "P4",
+          "word": "floppy"
+        },
+        {
+          "player_id": "P1",
+          "word": "computer"
+        },
+        {
+          "player_id": "P3",
+          "word": "portable"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "square",
+          "elapsed_seconds": 3.6378530000001774,
+          "usage": {
+            "initial_input_tokens": 684,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 684
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 684,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 267,
+            "total_tokens": 952,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the Game State and Selecting a Clue**\n\nI need to deduce my next move in this word-association game where the secret phrase is \"Floppy Disk.\" Reviewing the game history, I see that several relevant terms have already been played across the rounds: \"magnetic\" (P3), \"storage\" (P5), \"disk\" (P2), \"floppy\" (P4), \"computer\" (P1), and \"portable\" (P3). \n\nSince \"disk\" and \"floppy\" are off-limits and other obvious associations like \"storage\" have already been claimed, I need to find a fresh, compliant word that still points toward our secret phrase. I considered options like \"vintage,\" \"retro,\" \"plastic,\" and \"drive.\" While \"drive\" is a strong technical fit, I want to avoid anything too derivative. Instead, I am settling on \"square,\" leaning into the iconic physical form factor of the 3.5-inch variety, which should safely nudge the user in the right direction without breaking any rules.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "square"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "magnetic"
+        },
+        {
+          "player_id": "P5",
+          "word": "storage"
+        },
+        {
+          "player_id": "P2",
+          "word": "disk"
+        },
+        {
+          "player_id": "P4",
+          "word": "floppy"
+        },
+        {
+          "player_id": "P1",
+          "word": "computer"
+        },
+        {
+          "player_id": "P3",
+          "word": "portable"
+        },
+        {
+          "player_id": "P5",
+          "word": "square"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "usb",
+          "elapsed_seconds": 3.6014127999987977,
+          "usage": {
+            "input_tokens": 670,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "usb"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "magnetic"
+        },
+        {
+          "player_id": "P5",
+          "word": "storage"
+        },
+        {
+          "player_id": "P2",
+          "word": "disk"
+        },
+        {
+          "player_id": "P4",
+          "word": "floppy"
+        },
+        {
+          "player_id": "P1",
+          "word": "computer"
+        },
+        {
+          "player_id": "P3",
+          "word": "portable"
+        },
+        {
+          "player_id": "P5",
+          "word": "square"
+        },
+        {
+          "player_id": "P2",
+          "word": "usb"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "drive",
+          "elapsed_seconds": 7.760599100000036,
+          "usage": {
+            "input_tokens": 713,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "drive"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "magnetic"
+        },
+        {
+          "player_id": "P5",
+          "word": "storage"
+        },
+        {
+          "player_id": "P2",
+          "word": "disk"
+        },
+        {
+          "player_id": "P4",
+          "word": "floppy"
+        },
+        {
+          "player_id": "P1",
+          "word": "computer"
+        },
+        {
+          "player_id": "P3",
+          "word": "portable"
+        },
+        {
+          "player_id": "P5",
+          "word": "square"
+        },
+        {
+          "player_id": "P2",
+          "word": "usb"
+        },
+        {
+          "player_id": "P4",
+          "word": "drive"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "data",
+          "elapsed_seconds": 3.199992799998654,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 971,
+            "output_tokens": 361,
+            "output_tokens_details": {
+              "thinking_tokens": 358
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm tracking the words already spoken in this round: magnetic, storage, floppy, computer, portable, square, usb, and drive. Round one is mid-way through, with P3 and P5 having gone, so I'm waiting on the next clue before deciding what's safe to say.\n\nI've already got five words down this round, and it's my turn now with \"computer\" used. I'm looking for a new clue that isn't a repeat or a derivative of the words already said, so \"data\" seems like the safest pick.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "data"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "magnetic"
+        },
+        {
+          "player_id": "P5",
+          "word": "storage"
+        },
+        {
+          "player_id": "P2",
+          "word": "disk"
+        },
+        {
+          "player_id": "P4",
+          "word": "floppy"
+        },
+        {
+          "player_id": "P1",
+          "word": "computer"
+        },
+        {
+          "player_id": "P3",
+          "word": "portable"
+        },
+        {
+          "player_id": "P5",
+          "word": "square"
+        },
+        {
+          "player_id": "P2",
+          "word": "usb"
+        },
+        {
+          "player_id": "P4",
+          "word": "drive"
+        },
+        {
+          "player_id": "P1",
+          "word": "data"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "retro",
+          "elapsed_seconds": 2.132554199999504,
+          "usage": {
+            "input_tokens": 715,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 83,
+            "output_tokens_details": {
+              "reasoning_tokens": 76
+            },
+            "total_tokens": 798
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding related clues**\n\nI need to come up with a word that's related to \"floppy disk\" without directly using derivatives or synonyms. I can't use very revealing terms, so I'm considering words like \"archive\" or \"backup.\" Those fit the storage theme. I also think about \"retro,\" which could work as an associated word, but again, it can't be a direct synonym. It's definitely a challenge to find just the right term that conveys the idea without being too obvious.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "retro"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "magnetic"
+        },
+        {
+          "player_id": "P5",
+          "word": "storage"
+        },
+        {
+          "player_id": "P2",
+          "word": "disk"
+        },
+        {
+          "player_id": "P4",
+          "word": "floppy"
+        },
+        {
+          "player_id": "P1",
+          "word": "computer"
+        },
+        {
+          "player_id": "P3",
+          "word": "portable"
+        },
+        {
+          "player_id": "P5",
+          "word": "square"
+        },
+        {
+          "player_id": "P2",
+          "word": "usb"
+        },
+        {
+          "player_id": "P4",
+          "word": "drive"
+        },
+        {
+          "player_id": "P1",
+          "word": "data"
+        },
+        {
+          "player_id": "P3",
+          "word": "retro"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "shutter",
+          "elapsed_seconds": 4.828705599999012,
+          "usage": {
+            "initial_input_tokens": 759,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 759
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 759,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 603,
+            "total_tokens": 1364,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating the Impostor Game State and Selecting My Clue**\n\nReviewing the current state of the game, I recognize that I am player P5 and my secret word is \"Floppy Disk.\" Looking back at the public history, the team has already associated the concepts of *magnetic*, *storage*, *disk*, *floppy*, *computer*, *portable*, *square*, *usb*, *drive*, *data*, and *retro* with our target. \n\nWith Round 3 underway and P3 having just contributed *retro*, it is my turn to provide a new, highly specific clue that advances our shared understanding without triggering any repetition rules or leaning too heavily on direct synonyms of words already played. I need something distinct that immediately evokes the physical reality of a 3.5-inch floppy disk without duplicating previous contributions or violating the prohibition against using inflected forms of the secret word itself. \n\nAfter scanning my mental lexicon for unused, evocative hardware features, I land on **shutter**—referring to the iconic metal sliding door that protects the magnetic media inside. It’s precise, entirely unique to this mechanical medium among the previously guessed terms, and safely sidesteps all constraints.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "shutter"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "magnetic"
+        },
+        {
+          "player_id": "P5",
+          "word": "storage"
+        },
+        {
+          "player_id": "P2",
+          "word": "disk"
+        },
+        {
+          "player_id": "P4",
+          "word": "floppy"
+        },
+        {
+          "player_id": "P1",
+          "word": "computer"
+        },
+        {
+          "player_id": "P3",
+          "word": "portable"
+        },
+        {
+          "player_id": "P5",
+          "word": "square"
+        },
+        {
+          "player_id": "P2",
+          "word": "usb"
+        },
+        {
+          "player_id": "P4",
+          "word": "drive"
+        },
+        {
+          "player_id": "P1",
+          "word": "data"
+        },
+        {
+          "player_id": "P3",
+          "word": "retro"
+        },
+        {
+          "player_id": "P5",
+          "word": "shutter"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "cable",
+          "elapsed_seconds": 3.3083968999999342,
+          "usage": {
+            "input_tokens": 742,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "cable"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "magnetic"
+        },
+        {
+          "player_id": "P5",
+          "word": "storage"
+        },
+        {
+          "player_id": "P2",
+          "word": "disk"
+        },
+        {
+          "player_id": "P4",
+          "word": "floppy"
+        },
+        {
+          "player_id": "P1",
+          "word": "computer"
+        },
+        {
+          "player_id": "P3",
+          "word": "portable"
+        },
+        {
+          "player_id": "P5",
+          "word": "square"
+        },
+        {
+          "player_id": "P2",
+          "word": "usb"
+        },
+        {
+          "player_id": "P4",
+          "word": "drive"
+        },
+        {
+          "player_id": "P1",
+          "word": "data"
+        },
+        {
+          "player_id": "P3",
+          "word": "retro"
+        },
+        {
+          "player_id": "P5",
+          "word": "shutter"
+        },
+        {
+          "player_id": "P2",
+          "word": "cable"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "read",
+          "elapsed_seconds": 9.973775499998737,
+          "usage": {
+            "input_tokens": 786,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "read"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "magnetic"
+        },
+        {
+          "player_id": "P5",
+          "word": "storage"
+        },
+        {
+          "player_id": "P2",
+          "word": "disk"
+        },
+        {
+          "player_id": "P4",
+          "word": "floppy"
+        },
+        {
+          "player_id": "P1",
+          "word": "computer"
+        },
+        {
+          "player_id": "P3",
+          "word": "portable"
+        },
+        {
+          "player_id": "P5",
+          "word": "square"
+        },
+        {
+          "player_id": "P2",
+          "word": "usb"
+        },
+        {
+          "player_id": "P4",
+          "word": "drive"
+        },
+        {
+          "player_id": "P1",
+          "word": "data"
+        },
+        {
+          "player_id": "P3",
+          "word": "retro"
+        },
+        {
+          "player_id": "P5",
+          "word": "shutter"
+        },
+        {
+          "player_id": "P2",
+          "word": "cable"
+        },
+        {
+          "player_id": "P4",
+          "word": "read"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "save",
+          "elapsed_seconds": 3.2050676999988355,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1065,
+            "output_tokens": 396,
+            "output_tokens_details": {
+              "thinking_tokens": 393
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as P1, a non-impostor whose secret word is \"Floppy Disk,\" so I need to avoid saying either word or close variants. The round order is P3, P5, P2, P4, P1, and I'm working out which round this is by tracking who has spoken so far.\n\nI'm checking the round order against the words already spoken: P3, P5, P2, P4 and then me in round three, so this is my final word. I need something related to floppy disks that isn't a secret-word variant or a synonym for disk, and \"save\" fits, since it's a common clue for the icon and the action tied to these drives.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "save"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P3",
+      "P3": "P5",
+      "P4": "P3",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 6.332454100000177,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1422,
+        "output_tokens": 758,
+        "output_tokens_details": {
+          "thinking_tokens": 746
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P1 and not the impostor, so my secret word is \"Floppy Disk.\" P4 said \"floppy,\" which is part of the secret word, and a non-impostor wouldn't be able to give that away, so P4 may be the impostor.\n\nI'm weighing P4 against P2 as the likely impostor, since both used words close to the secret word \"Floppy Disk.\" P4's \"floppy\" is the strongest hit, while P2's \"disk\" and P5's odd \"shutter\" are harder to place. Neither P4 nor P2 can be cleared yet.\n\nI'm weighing P5's \"shutter\" and \"square\" as floppy-disk features, which makes P5 look like a non-impostor. P3's \"retro,\" \"portable,\" and \"magnetic\" also fit. Between P2 and P4, P4's \"read\" and \"drive\" are generic, but P2's \"usb\" and \"cable\" point away from floppy disks, so I'm leaning toward voting for P2."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 5.067174899999372,
+      "usage": {
+        "input_tokens": 816,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 3.12740119999944,
+      "usage": {
+        "input_tokens": 884,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 369,
+        "output_tokens_details": {
+          "reasoning_tokens": 354
+        },
+        "total_tokens": 1253
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 12.706131399998412,
+      "usage": {
+        "input_tokens": 846,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 2.12055700000019,
+      "usage": {
+        "initial_input_tokens": 856,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 856
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 856,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 863,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P3",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Based on the public history, it seems that the other players were discussing old computer storage devices. Given that the impostor was not eliminated, I'm going to take a guess that the secret word was \"diskette",
+    "correct": false,
+    "raw_text": "Based on the public history, it seems that the other players were discussing old computer storage devices. Given that the impostor was not eliminated, I'm going to take a guess that the secret word was \"diskette\".",
+    "elapsed_seconds": 11.088253500000064,
+    "usage": {
+      "input_tokens": 725,
+      "output_tokens": 45
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

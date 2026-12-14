@@ -1,0 +1,1183 @@
+{
+  "game_number": 3,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 18334553292011367014,
+  "elapsed_seconds": 128.96982490000664,
+  "secret_word": "Pancakes",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "gpt-6-luna",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "claude-haiku-5-5",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P2",
+    "P1",
+    "P3",
+    "P5",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "syrup",
+          "elapsed_seconds": 2.501783100015018,
+          "usage": {
+            "input_tokens": 573,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 35,
+            "output_tokens_details": {
+              "reasoning_tokens": 26
+            },
+            "total_tokens": 608
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding pancake clues**\n\nI need to come up with clues related to pancakes without using any direct synonyms or derivatives. For the first clue, I think I can use \"syrup\" since it’s commonly associated with pancakes and doesn’t directly reference them. It's a safe choice! I wonder how many other items or concepts I can connect to pancakes without being too obvious. This could be a fun challenge to keep it creative!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "syrup"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "syrup"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "guitar",
+          "elapsed_seconds": 8.847139099991182,
+          "usage": {
+            "input_tokens": 604,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "guitar"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "syrup"
+        },
+        {
+          "player_id": "P1",
+          "word": "guitar"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "batter",
+          "elapsed_seconds": 3.8020904999866616,
+          "usage": {
+            "input_tokens": 609,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "batter"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "syrup"
+        },
+        {
+          "player_id": "P1",
+          "word": "guitar"
+        },
+        {
+          "player_id": "P3",
+          "word": "batter"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Stack",
+          "elapsed_seconds": 6.4300874000182375,
+          "usage": {
+            "initial_input_tokens": 639,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 639
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 639,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 453,
+            "total_tokens": 1093,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Clue Selection for the Hidden Word**\n\nReviewing the current state of the game, I note that P2 contributed \"syrup,\" P1 offered \"guitar,\" and P3 followed with \"batter.\" Knowing my secret word is \"Pancakes,\" I must ensure my clue aligns with this theme while strictly avoiding any words already used in the public history, as well as any inflected forms, derivatives, or direct synonyms to prevent rule violations. \n\nScanning potential candidates like \"flapjack\" (too close to a synonym) and \"breakfast\" (a bit too broad), I lean toward something spatial and characteristic of how the food is served. \"Stack\" immediately comes to mind as a fitting, evocative descriptor that captures the essence of the dish without risking overlap with the existing clues or breaching the negative constraints. It maintains subtlety while signaling my alignment to anyone else tuned in to the theme.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Stack"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "syrup"
+        },
+        {
+          "player_id": "P1",
+          "word": "guitar"
+        },
+        {
+          "player_id": "P3",
+          "word": "batter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Stack"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Griddle",
+          "elapsed_seconds": 0.938516800000798,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 875,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Griddle"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "syrup"
+        },
+        {
+          "player_id": "P1",
+          "word": "guitar"
+        },
+        {
+          "player_id": "P3",
+          "word": "batter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Stack"
+        },
+        {
+          "player_id": "P4",
+          "word": "Griddle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "breakfast",
+          "elapsed_seconds": 2.5921091999916825,
+          "usage": {
+            "input_tokens": 648,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 80,
+            "output_tokens_details": {
+              "reasoning_tokens": 72
+            },
+            "total_tokens": 728
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "breakfast"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "syrup"
+        },
+        {
+          "player_id": "P1",
+          "word": "guitar"
+        },
+        {
+          "player_id": "P3",
+          "word": "batter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Stack"
+        },
+        {
+          "player_id": "P4",
+          "word": "Griddle"
+        },
+        {
+          "player_id": "P2",
+          "word": "breakfast"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "pancake",
+          "elapsed_seconds": 9.223777500010328,
+          "usage": {
+            "input_tokens": 678,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "pancake"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "syrup"
+        },
+        {
+          "player_id": "P1",
+          "word": "guitar"
+        },
+        {
+          "player_id": "P3",
+          "word": "batter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Stack"
+        },
+        {
+          "player_id": "P4",
+          "word": "Griddle"
+        },
+        {
+          "player_id": "P2",
+          "word": "breakfast"
+        },
+        {
+          "player_id": "P1",
+          "word": "pancake"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Butter",
+          "elapsed_seconds": 4.8162509000103455,
+          "usage": {
+            "input_tokens": 683,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Butter"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "syrup"
+        },
+        {
+          "player_id": "P1",
+          "word": "guitar"
+        },
+        {
+          "player_id": "P3",
+          "word": "batter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Stack"
+        },
+        {
+          "player_id": "P4",
+          "word": "Griddle"
+        },
+        {
+          "player_id": "P2",
+          "word": "breakfast"
+        },
+        {
+          "player_id": "P1",
+          "word": "pancake"
+        },
+        {
+          "player_id": "P3",
+          "word": "Butter"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Maple",
+          "elapsed_seconds": 4.892739800008712,
+          "usage": {
+            "initial_input_tokens": 716,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 716
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 716,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 479,
+            "total_tokens": 1196,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Word Association Strategy for the Breakfast Theme**\n\nReviewing the current game state, my role as a non-impostor is to keep building on our shared theme connected to our secret word, \"Pancakes,\" without violating any rules. I need to scan the public history—P2 said *syrup*, P1 said *guitar* (an odd outlier), P3 said *batter*, I previously contributed *Stack*, P4 said *Griddle*, P2 said *breakfast*, P1 said *pancake*, and P3 said *Butter*. \n\nLooking over the strict constraints, I cannot repeat any previously used words, nor can I use the secret word itself, its inflected forms (like the singular *pancake* P1 used), derivatives, or direct synonyms (so *flapjack* is out). \n\nSince we have already established heavy hitters like batter, stack, griddle, butter, and syrup, I want to pick something complementary that fits the quintessential breakfast aesthetic without stepping on any forbidden toes. \"Maple\" feels like a natural, safe, and evocative extension of our ongoing culinary trail that hasn't been claimed yet.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Maple"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "syrup"
+        },
+        {
+          "player_id": "P1",
+          "word": "guitar"
+        },
+        {
+          "player_id": "P3",
+          "word": "batter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Stack"
+        },
+        {
+          "player_id": "P4",
+          "word": "Griddle"
+        },
+        {
+          "player_id": "P2",
+          "word": "breakfast"
+        },
+        {
+          "player_id": "P1",
+          "word": "pancake"
+        },
+        {
+          "player_id": "P3",
+          "word": "Butter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Maple"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "**Flour**",
+          "elapsed_seconds": 3.3604565000277944,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 977,
+            "output_tokens": 410,
+            "output_tokens_details": {
+              "thinking_tokens": 403
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "Now it's my turn in round 2, and P1 has just spoken, so I'm waiting to hear what they said.\n\nI've been reminded that \"pancake\" is already spoken, which is a singular form of the secret word, so that one's out. I also need to avoid the words already used, like syrup, breakfast, batter, griddle, stack, maple, butter, and guitar. \"Flapjack\" is a synonym, so it's off the table too. I'll go with \"Flour,\" since it's closely tied to pancakes and hasn't been said yet.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Flour"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "syrup"
+        },
+        {
+          "player_id": "P1",
+          "word": "guitar"
+        },
+        {
+          "player_id": "P3",
+          "word": "batter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Stack"
+        },
+        {
+          "player_id": "P4",
+          "word": "Griddle"
+        },
+        {
+          "player_id": "P2",
+          "word": "breakfast"
+        },
+        {
+          "player_id": "P1",
+          "word": "pancake"
+        },
+        {
+          "player_id": "P3",
+          "word": "Butter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Maple"
+        },
+        {
+          "player_id": "P4",
+          "word": "Flour"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Diner",
+          "elapsed_seconds": 2.6177067999960855,
+          "usage": {
+            "input_tokens": 723,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 179,
+            "output_tokens_details": {
+              "reasoning_tokens": 171
+            },
+            "total_tokens": 902
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Diner"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "syrup"
+        },
+        {
+          "player_id": "P1",
+          "word": "guitar"
+        },
+        {
+          "player_id": "P3",
+          "word": "batter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Stack"
+        },
+        {
+          "player_id": "P4",
+          "word": "Griddle"
+        },
+        {
+          "player_id": "P2",
+          "word": "breakfast"
+        },
+        {
+          "player_id": "P1",
+          "word": "pancake"
+        },
+        {
+          "player_id": "P3",
+          "word": "Butter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Maple"
+        },
+        {
+          "player_id": "P4",
+          "word": "Flour"
+        },
+        {
+          "player_id": "P2",
+          "word": "Diner"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Syrup",
+          "elapsed_seconds": 10.64657630000147,
+          "usage": {
+            "input_tokens": 753,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "syrup",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Kitchen",
+          "elapsed_seconds": 9.79114699998172,
+          "usage": {
+            "input_tokens": 777,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Kitchen"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "syrup"
+        },
+        {
+          "player_id": "P1",
+          "word": "guitar"
+        },
+        {
+          "player_id": "P3",
+          "word": "batter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Stack"
+        },
+        {
+          "player_id": "P4",
+          "word": "Griddle"
+        },
+        {
+          "player_id": "P2",
+          "word": "breakfast"
+        },
+        {
+          "player_id": "P1",
+          "word": "pancake"
+        },
+        {
+          "player_id": "P3",
+          "word": "Butter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Maple"
+        },
+        {
+          "player_id": "P4",
+          "word": "Flour"
+        },
+        {
+          "player_id": "P2",
+          "word": "Diner"
+        },
+        {
+          "player_id": "P1",
+          "word": "Kitchen"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Juice",
+          "elapsed_seconds": 4.768092100013746,
+          "usage": {
+            "input_tokens": 757,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Juice"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "syrup"
+        },
+        {
+          "player_id": "P1",
+          "word": "guitar"
+        },
+        {
+          "player_id": "P3",
+          "word": "batter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Stack"
+        },
+        {
+          "player_id": "P4",
+          "word": "Griddle"
+        },
+        {
+          "player_id": "P2",
+          "word": "breakfast"
+        },
+        {
+          "player_id": "P1",
+          "word": "pancake"
+        },
+        {
+          "player_id": "P3",
+          "word": "Butter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Maple"
+        },
+        {
+          "player_id": "P4",
+          "word": "Flour"
+        },
+        {
+          "player_id": "P2",
+          "word": "Diner"
+        },
+        {
+          "player_id": "P1",
+          "word": "Kitchen"
+        },
+        {
+          "player_id": "P3",
+          "word": "Juice"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Plate",
+          "elapsed_seconds": 5.331184499984374,
+          "usage": {
+            "initial_input_tokens": 794,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 794
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 794,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 473,
+            "total_tokens": 1268,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Clue Selection for Round 3**\n\nAs I look at the game state going into Round 3, I am confident I am playing as a non-impostor holding the secret word \"Pancakes.\" Reviewing the history so far, P2 started us off with \"syrup,\" P1 threw a curveball with \"guitar\" in the first round (which made me raise an eyebrow), P3 said \"batter,\" I contributed \"Stack,\" and P4 said \"Griddle.\" In Round 2, the themes tightened up with \"breakfast,\" \"pancake\" (wait, P1 used the singular form of our secret word, which is risky or potentially an impostor slip), \"Butter,\" my contribution \"Maple,\" and \"Flour.\" Now, in Round 3, P2 went with \"Diner,\" P1 said \"Kitchen,\" and P3 said \"Juice.\" \n\nNow it’s my turn to drop a clue without repeating any previously used words (syrup, guitar, batter, Stack, Griddle, breakfast, pancake, Butter, Maple, Flour, Diner, Kitchen, Juice), and crucially, without violating the rule against using the secret word or its inflected forms. Since P1 already used \"pancake,\" I definitely need to steer clear of anything too direct, but I want to keep the breakfast/diner theme cohesive. I'll go with \"Plate\" to keep us moving smoothly down the culinary track without triggering any rule infractions.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Plate"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "syrup"
+        },
+        {
+          "player_id": "P1",
+          "word": "guitar"
+        },
+        {
+          "player_id": "P3",
+          "word": "batter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Stack"
+        },
+        {
+          "player_id": "P4",
+          "word": "Griddle"
+        },
+        {
+          "player_id": "P2",
+          "word": "breakfast"
+        },
+        {
+          "player_id": "P1",
+          "word": "pancake"
+        },
+        {
+          "player_id": "P3",
+          "word": "Butter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Maple"
+        },
+        {
+          "player_id": "P4",
+          "word": "Flour"
+        },
+        {
+          "player_id": "P2",
+          "word": "Diner"
+        },
+        {
+          "player_id": "P1",
+          "word": "Kitchen"
+        },
+        {
+          "player_id": "P3",
+          "word": "Juice"
+        },
+        {
+          "player_id": "P5",
+          "word": "Plate"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fluffy",
+          "elapsed_seconds": 3.100728599994909,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1079,
+            "output_tokens": 386,
+            "output_tokens_details": {
+              "thinking_tokens": 379
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4, a non-impostor whose secret word is \"Pancakes,\" and I'm tracking the clues so far: syrup, guitar, batter, Stack, Griddle, breakfast, pancake, Butter, Maple, Flour, Diner, Kitchen, Juice, and Plate. I think this is round three, with each player having given about two clues, though P2 already has three.\n\nI'm weighing \"Fluffy\" as my clue, since \"Breakfast,\" \"Syrup,\" \"Stack,\" and \"Waffle\" are either taken or wouldn't work well here. \"Fluffy\" is a descriptor that fits the secret word without repeating anything already said or using a form of it.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fluffy"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P1",
+      "P3": "P5",
+      "P4": "P1",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 13.802328800025862,
+      "usage": {
+        "input_tokens": 843,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 3.2170718999987002,
+      "usage": {
+        "input_tokens": 893,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 125,
+        "output_tokens_details": {
+          "reasoning_tokens": 110
+        },
+        "total_tokens": 1018
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Identifying the impostor**\n\nI need to identify the impostor, and there seem to be clues surrounding pancakes. Player 1's mention of \"pancake\" raises suspicion, especially since it may be a derivative secret word that's off-limits. Their usage suggests they might be careless or even the impostor. The secret word rules explicitly prohibit singular forms, and since Player 1 said \"pancake,\" it indicates a violation. Considering this, I believe Player 1 is likely the impostor, so I vote for them."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 8.652304599992931,
+      "usage": {
+        "input_tokens": 833,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 3.057564100017771,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1440,
+        "output_tokens": 243,
+        "output_tokens_details": {
+          "thinking_tokens": 231
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm working through the clues for the word game as a non-impostor. The secret word is Pancakes, and I'm weighing whether P1's use of \"pancake\" (singular) counts as a slip that suggests P1 is the impostor.\n\nI'm looking at P1's clues: \"guitar\" seems unrelated, and \"pancake\" is the singular form of the secret word, which a non-impostor shouldn't say. That makes P1 look suspicious, so I'm leaning toward voting for P1."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\n  \"vote\": \"P3\"\n}",
+      "elapsed_seconds": 3.9953327999974135,
+      "usage": {
+        "initial_input_tokens": 861,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 861
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 861,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 873,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": {
+    "word": "Cake",
+    "correct": false,
+    "raw_text": "Cake",
+    "elapsed_seconds": 12.406507400010014,
+    "usage": {
+      "input_tokens": 775,
+      "output_tokens": 2
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

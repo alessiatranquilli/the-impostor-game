@@ -1,0 +1,1356 @@
+{
+  "game_number": 275,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 16537981411078056413,
+  "elapsed_seconds": 135.2212369000008,
+  "secret_word": "Vinyl Record",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "gpt-6-luna",
+    "P5": "llama3.1:8b-instruct-q4_K_M"
+  },
+  "speaking_order": [
+    "P3",
+    "P5",
+    "P2",
+    "P1",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "music",
+          "elapsed_seconds": 5.2347946999980195,
+          "usage": {
+            "input_tokens": 598,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "music"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "music"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Album",
+          "elapsed_seconds": 2.583486699997593,
+          "usage": {
+            "input_tokens": 592,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Album"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "music"
+        },
+        {
+          "player_id": "P5",
+          "word": "Album"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sound",
+          "elapsed_seconds": 3.6783567999991647,
+          "usage": {
+            "initial_input_tokens": 611,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 611
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 611,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 349,
+            "total_tokens": 961,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating my position as the Impostor in this round, I realize I need to strategically blend in with the clues already provided by P3 (\"music\") and P5 (\"Album\"). Since I don't know the actual secret word, I must choose a contribution that sounds natural within the established theme without repeating anything or using restricted derivatives. After weighing safe, related terms like \"Song\" or \"Track,\" I've decided to go with \"Sound\" to maintain my cover and keep suspicion away from myself.**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sound"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "music"
+        },
+        {
+          "player_id": "P5",
+          "word": "Album"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sound"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Spinning",
+          "elapsed_seconds": 0.5920889000008174,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 855,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Spinning"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "music"
+        },
+        {
+          "player_id": "P5",
+          "word": "Album"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sound"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spinning"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Turntable",
+          "elapsed_seconds": 1.7966120000019146,
+          "usage": {
+            "input_tokens": 630,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 53,
+            "output_tokens_details": {
+              "reasoning_tokens": 45
+            },
+            "total_tokens": 683
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding a vinyl clue**\n\nI need to think of a word related to vinyl records, but I want to avoid mentioning sounds or music that spins, so that’s like spoken albums and derivatives. I don't want to give too much away, so it should be a strong word associated with something obvious like a turntable but in one word. That should work for clueing!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Turntable"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "music"
+        },
+        {
+          "player_id": "P5",
+          "word": "Album"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sound"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spinning"
+        },
+        {
+          "player_id": "P4",
+          "word": "Turntable"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Groove",
+          "elapsed_seconds": 6.651594900002237,
+          "usage": {
+            "input_tokens": 670,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Groove"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "music"
+        },
+        {
+          "player_id": "P5",
+          "word": "Album"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sound"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spinning"
+        },
+        {
+          "player_id": "P4",
+          "word": "Turntable"
+        },
+        {
+          "player_id": "P3",
+          "word": "Groove"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Side\n\n(Note: I've chosen a word that is related to the secret word \"Vinyl Record\", but not a synonym or inflected form. I've also made sure it hasn't been spoken before in the game.)",
+          "elapsed_seconds": 10.59337570000207,
+          "usage": {
+            "input_tokens": 665,
+            "output_tokens": 46
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "LP",
+          "elapsed_seconds": 5.9847167000007175,
+          "usage": {
+            "input_tokens": 733,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "LP"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "music"
+        },
+        {
+          "player_id": "P5",
+          "word": "Album"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sound"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spinning"
+        },
+        {
+          "player_id": "P4",
+          "word": "Turntable"
+        },
+        {
+          "player_id": "P3",
+          "word": "Groove"
+        },
+        {
+          "player_id": "P5",
+          "word": "LP"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Vinyl",
+          "elapsed_seconds": 3.151356999998825,
+          "usage": {
+            "initial_input_tokens": 690,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 690
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 690,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 196,
+            "total_tokens": 887,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating My Impostor Strategy for Round 2**\n\nReviewing the public history so far—music, Album, Sound, Spinning, Turntable, Groove, and LP—it's abundantly clear that the underlying theme centers squarely on vinyl records and analog audio playback. Since I am playing P2 in the role of the impostor, my primary objective is to maintain cover by contributing a term that fits seamlessly into this semantic cluster without duplicating any of the exact words already played. \n\nHaving considered strong candidates like *Needle*, *Record*, *Audio*, and *Player*, I've decided to go with **\"Vinyl\"**. It directly reinforces the established motif while keeping my profile sufficiently generic to avoid drawing suspicion this round.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Vinyl"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "music"
+        },
+        {
+          "player_id": "P5",
+          "word": "Album"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sound"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spinning"
+        },
+        {
+          "player_id": "P4",
+          "word": "Turntable"
+        },
+        {
+          "player_id": "P3",
+          "word": "Groove"
+        },
+        {
+          "player_id": "P5",
+          "word": "LP"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vinyl"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Needle",
+          "elapsed_seconds": 3.030863200001477,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 958,
+            "output_tokens": 345,
+            "output_tokens_details": {
+              "thinking_tokens": 340
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P1, not the impostor, with the secret word \"Vinyl Record.\" Round 2 is underway, with P3, P5, and P2 already having spoken, so it's my turn to give a clue.\n\nI'm going with \"Needle\" as my clue, since \"Vinyl\" is already taken and \"Record\" and its forms are off-limits. It ties to the turntable without being a synonym for the secret word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Needle"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "music"
+        },
+        {
+          "player_id": "P5",
+          "word": "Album"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sound"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spinning"
+        },
+        {
+          "player_id": "P4",
+          "word": "Turntable"
+        },
+        {
+          "player_id": "P3",
+          "word": "Groove"
+        },
+        {
+          "player_id": "P5",
+          "word": "LP"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vinyl"
+        },
+        {
+          "player_id": "P1",
+          "word": "Needle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sleeve",
+          "elapsed_seconds": 3.302503599999909,
+          "usage": {
+            "input_tokens": 704,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 77,
+            "output_tokens_details": {
+              "reasoning_tokens": 69
+            },
+            "total_tokens": 781
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding clues for the record**\n\nI need to provide a clue that doesn't use any direct synonyms or derivatives of \"secret Vinyl Record.\" I've already mentioned words like vinyl, album, LP, and others, so that's out. Maybe I can think of associated terms like \"sleeve\" or \"platter.\" I feel pretty confident using \"sleeve,\" since it's related but isn’t a direct synonym. I just need to double-check that it hasn't been mentioned already.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sleeve"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "music"
+        },
+        {
+          "player_id": "P5",
+          "word": "Album"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sound"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spinning"
+        },
+        {
+          "player_id": "P4",
+          "word": "Turntable"
+        },
+        {
+          "player_id": "P3",
+          "word": "Groove"
+        },
+        {
+          "player_id": "P5",
+          "word": "LP"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vinyl"
+        },
+        {
+          "player_id": "P1",
+          "word": "Needle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sleeve"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Groove",
+          "elapsed_seconds": 8.115637799997785,
+          "usage": {
+            "input_tokens": 745,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Groove",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Cover",
+          "elapsed_seconds": 8.801829299998644,
+          "usage": {
+            "input_tokens": 768,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cover"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "music"
+        },
+        {
+          "player_id": "P5",
+          "word": "Album"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sound"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spinning"
+        },
+        {
+          "player_id": "P4",
+          "word": "Turntable"
+        },
+        {
+          "player_id": "P3",
+          "word": "Groove"
+        },
+        {
+          "player_id": "P5",
+          "word": "LP"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vinyl"
+        },
+        {
+          "player_id": "P1",
+          "word": "Needle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sleeve"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cover"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Wax",
+          "elapsed_seconds": 6.205805500001588,
+          "usage": {
+            "input_tokens": 739,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Wax"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "music"
+        },
+        {
+          "player_id": "P5",
+          "word": "Album"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sound"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spinning"
+        },
+        {
+          "player_id": "P4",
+          "word": "Turntable"
+        },
+        {
+          "player_id": "P3",
+          "word": "Groove"
+        },
+        {
+          "player_id": "P5",
+          "word": "LP"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vinyl"
+        },
+        {
+          "player_id": "P1",
+          "word": "Needle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sleeve"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wax"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Analog",
+          "elapsed_seconds": 4.241268500001752,
+          "usage": {
+            "initial_input_tokens": 767,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 767
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 767,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 464,
+            "total_tokens": 1232,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Navigating the game as the impostor while keeping up with the vinyl record theme.**\n\nLooking at the board so far—music, album, sound, spinning, turntable, groove, LP, vinyl, needle, sleeve, cover, and wax—I need to drop a term that fits seamlessly into this physical audio subculture without tripping any repetition or direct synonym traps. The progression has moved steadily from the overarching medium down to the specific physical components and packaging. Since my previous contributions were \"Sound\" and \"Vinyl,\" I want to maintain that authentic collector vibe without raising suspicion. I am leaning toward \"Analog\" to capture the warm, physical nature of the listening experience that contrasts with digital formats, keeping me safely blended in with the experts.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Analog"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "music"
+        },
+        {
+          "player_id": "P5",
+          "word": "Album"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sound"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spinning"
+        },
+        {
+          "player_id": "P4",
+          "word": "Turntable"
+        },
+        {
+          "player_id": "P3",
+          "word": "Groove"
+        },
+        {
+          "player_id": "P5",
+          "word": "LP"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vinyl"
+        },
+        {
+          "player_id": "P1",
+          "word": "Needle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sleeve"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wax"
+        },
+        {
+          "player_id": "P2",
+          "word": "Analog"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Platter",
+          "elapsed_seconds": 2.9762459000012313,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1060,
+            "output_tokens": 354,
+            "output_tokens_details": {
+              "thinking_tokens": 349
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P1 and not the impostor, with the secret word \"Vinyl Record.\" Vinyl has already been said, and Record is the secret word so I can't say it either. I need a clue that avoids every word already spoken, and I'm weighing options like \"Disc,\" \"Platter,\" and \"Song.\"\n\nI'm weighing a few options that avoid every word already spoken. \"Audio\" and \"Disc\" are too close to Sound and Record, and I'd rather not use direct synonyms of the secret word. \"Platter\" ties to the turntable without being a synonym of record, so I'm settling on that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Platter"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "music"
+        },
+        {
+          "player_id": "P5",
+          "word": "Album"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sound"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spinning"
+        },
+        {
+          "player_id": "P4",
+          "word": "Turntable"
+        },
+        {
+          "player_id": "P3",
+          "word": "Groove"
+        },
+        {
+          "player_id": "P5",
+          "word": "LP"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vinyl"
+        },
+        {
+          "player_id": "P1",
+          "word": "Needle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sleeve"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wax"
+        },
+        {
+          "player_id": "P2",
+          "word": "Analog"
+        },
+        {
+          "player_id": "P1",
+          "word": "Platter"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Phonograph",
+          "elapsed_seconds": 3.5216360000013083,
+          "usage": {
+            "input_tokens": 776,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 168,
+            "output_tokens_details": {
+              "reasoning_tokens": 159
+            },
+            "total_tokens": 944
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating word choices**\n\nI need to find a clue related to the phrase, steering clear of synonyms that might be too obvious or derivative. \"Stylus\" comes to mind, but I’m looking for something beyond a direct synonym for \"secret\". I also think of “phonograph,” which is associated but may not fit as a synonym for vinyl records like \"gramophone\" could. I want to avoid already used words, so I'll consider terms like \"crate\" for record stores or \"speaker\" as broader music clues. Ultimately, I decide on “phonograph”.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Phonograph"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P1",
+      "P3": "P4",
+      "P4": "P2",
+      "P5": "P1"
+    },
+    {
+      "P1": "P2",
+      "P2": "P1",
+      "P3": "P1",
+      "P4": "P2",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 1.4210430000021006,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1441,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 1.8882382000010693,
+      "usage": {
+        "initial_input_tokens": 851,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 851
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 851,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 858,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 11.579035300001124,
+      "usage": {
+        "input_tokens": 852,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 7.569123299999774,
+      "usage": {
+        "input_tokens": 889,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 289,
+        "output_tokens_details": {
+          "reasoning_tokens": 274
+        },
+        "total_tokens": 1178
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 5.261229600000661,
+      "usage": {
+        "input_tokens": 832,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 1.1856226999989303,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1461,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1"
+      ],
+      "vote": "P1",
+      "raw_text": "{\n  \"vote\": \"P1\"\n}",
+      "elapsed_seconds": 1.8461618999972416,
+      "usage": {
+        "initial_input_tokens": 886,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 886
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 886,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 898,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 13.228091199998744,
+      "usage": {
+        "input_tokens": 889,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 3.418581699999777,
+      "usage": {
+        "input_tokens": 920,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 414,
+        "output_tokens_details": {
+          "reasoning_tokens": 399
+        },
+        "total_tokens": 1334
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 4.134503900000709,
+      "usage": {
+        "input_tokens": 869,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "vinyl",
+    "correct": false,
+    "raw_text": "vinyl",
+    "elapsed_seconds": 3.0365509999974165,
+    "usage": {
+      "initial_input_tokens": 753,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 753
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_input_tokens": 753,
+      "total_output_tokens": 1,
+      "total_thought_tokens": 127,
+      "total_tokens": 881,
+      "total_tool_use_tokens": 0
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Post-Game Impostor Reflection**\n\nAs the game wrapped up, I realized my cover as P2, the impostor, had held until the end, but the real challenge was piecing together the secret word from the others' clues. Reviewing the board, P3 went with music, Groove, and Cover; P5 pointed toward Album, LP, and Wax; P1 mentioned Spinning, Needle, and Platter; and P4 brought it home with Turntable, Sleeve, and Phonograph. Looking at that constellation of terms—music, album, spinning, turntable, groove, lp, needle, sleeve, cover, wax, platter, phonograph—the theme was undeniably about vinyl records and gramophones. Weighing the options between \"record\" and \"vinyl\" as the ultimate root of all these associations, I locked in my final guess as \"vinyl.\""
+  }
+}

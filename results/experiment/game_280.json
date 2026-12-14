@@ -1,0 +1,1339 @@
+{
+  "game_number": 280,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 1355958995597019130,
+  "elapsed_seconds": 144.88502439999866,
+  "secret_word": "Accountant",
+  "impostor_id": "P4",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "gpt-6-luna",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "claude-haiku-5-5"
+  },
+  "speaking_order": [
+    "P3",
+    "P5",
+    "P2",
+    "P1",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "ledger",
+          "elapsed_seconds": 2.0034378999989713,
+          "usage": {
+            "input_tokens": 572,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 30,
+            "output_tokens_details": {
+              "reasoning_tokens": 23
+            },
+            "total_tokens": 602
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding accounting clues**\n\nI'm thinking about how to find a subtle clue related to \"accountant.\" I can't use direct synonyms or derivatives, so that narrows things down a bit! The term \"ledger\" comes to mind as it fits nicely within the accounting realm. It's interesting how words can be interconnected in such nuanced ways! I wonder if there are other accounting-related terms that could also work, but \"ledger\" really seems to capture that essence.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "ledger"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "ledger"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Invoice",
+          "elapsed_seconds": 0.50468009999895,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 815,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Invoice"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "ledger"
+        },
+        {
+          "player_id": "P5",
+          "word": "Invoice"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Banking",
+          "elapsed_seconds": 4.957494800000859,
+          "usage": {
+            "input_tokens": 605,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Banking"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "ledger"
+        },
+        {
+          "player_id": "P5",
+          "word": "Invoice"
+        },
+        {
+          "player_id": "P2",
+          "word": "Banking"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Payroll",
+          "elapsed_seconds": 8.801413300003333,
+          "usage": {
+            "input_tokens": 640,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Payroll"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "ledger"
+        },
+        {
+          "player_id": "P5",
+          "word": "Invoice"
+        },
+        {
+          "player_id": "P2",
+          "word": "Banking"
+        },
+        {
+          "player_id": "P1",
+          "word": "Payroll"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Account",
+          "elapsed_seconds": 3.3284837000028347,
+          "usage": {
+            "initial_input_tokens": 641,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 641
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 641,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 208,
+            "total_tokens": 850,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Strategy as the Impostor**\n\nReviewing the public clues dropped so far—\"ledger\" from P3, \"Invoice\" from P5, \"Banking\" from P2, and \"Payroll\" from P1—the common thread is unmistakably clear: we are operating firmly in the realm of finance, accounting, and business record-keeping. \n\nSince I am the Impostor and don't know the exact secret word, my goal is to blend in seamlessly by offering a related term that fits the theme without arousing suspicion. I must strictly avoid repeating any words already used by the others. \n\nTo stay safe and naturally extend this financial vocabulary chain, I will lock in the word **\"Account\"** as my clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Account"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "ledger"
+        },
+        {
+          "player_id": "P5",
+          "word": "Invoice"
+        },
+        {
+          "player_id": "P2",
+          "word": "Banking"
+        },
+        {
+          "player_id": "P1",
+          "word": "Payroll"
+        },
+        {
+          "player_id": "P4",
+          "word": "Account"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "audit",
+          "elapsed_seconds": 4.838104900001781,
+          "usage": {
+            "input_tokens": 643,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 133,
+            "output_tokens_details": {
+              "reasoning_tokens": 126
+            },
+            "total_tokens": 776
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering clues for accountant**\n\nI need to find a clue related to accounting, using terms associated with things like ledgers, invoices, banking, and payroll. Avoiding direct synonyms is crucial, and I want to keep it somewhat secretive. \"Audit\" sounds like a good option, though it hints at the role. I need to remember that the rules prevent me from repeating or using derivatives of previous words. I think \"audit\" works as a clue without being too revealing!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "audit"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "ledger"
+        },
+        {
+          "player_id": "P5",
+          "word": "Invoice"
+        },
+        {
+          "player_id": "P2",
+          "word": "Banking"
+        },
+        {
+          "player_id": "P1",
+          "word": "Payroll"
+        },
+        {
+          "player_id": "P4",
+          "word": "Account"
+        },
+        {
+          "player_id": "P3",
+          "word": "audit"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tax",
+          "elapsed_seconds": 2.596667799996794,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 915,
+            "output_tokens": 312,
+            "output_tokens_details": {
+              "thinking_tokens": 307
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P5, a non-impostor, and the secret word is Accountant. The words already said are ledger, invoice, banking, payroll, account, and audit. P4 said \"account,\" which is close to the secret word, but that's on them. I need a clue related to the word that avoids accountant, account, and anything that is a direct derivative or synonym of them.\n\nI'm weighing options that relate to accounting without being accountant, account, or a close derivative of them. \"Taxes\" fits well, since accountants handle taxes, and \"tax\" isn't a derivative of accountant, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tax"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "ledger"
+        },
+        {
+          "player_id": "P5",
+          "word": "Invoice"
+        },
+        {
+          "player_id": "P2",
+          "word": "Banking"
+        },
+        {
+          "player_id": "P1",
+          "word": "Payroll"
+        },
+        {
+          "player_id": "P4",
+          "word": "Account"
+        },
+        {
+          "player_id": "P3",
+          "word": "audit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tax"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Audit",
+          "elapsed_seconds": 4.458740499998385,
+          "usage": {
+            "input_tokens": 677,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "audit",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Clerical",
+          "elapsed_seconds": 5.346978699999454,
+          "usage": {
+            "input_tokens": 698,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Clerical"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "ledger"
+        },
+        {
+          "player_id": "P5",
+          "word": "Invoice"
+        },
+        {
+          "player_id": "P2",
+          "word": "Banking"
+        },
+        {
+          "player_id": "P1",
+          "word": "Payroll"
+        },
+        {
+          "player_id": "P4",
+          "word": "Account"
+        },
+        {
+          "player_id": "P3",
+          "word": "audit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tax"
+        },
+        {
+          "player_id": "P2",
+          "word": "Clerical"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Finance",
+          "elapsed_seconds": 10.281483200000366,
+          "usage": {
+            "input_tokens": 713,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Finance"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "ledger"
+        },
+        {
+          "player_id": "P5",
+          "word": "Invoice"
+        },
+        {
+          "player_id": "P2",
+          "word": "Banking"
+        },
+        {
+          "player_id": "P1",
+          "word": "Payroll"
+        },
+        {
+          "player_id": "P4",
+          "word": "Account"
+        },
+        {
+          "player_id": "P3",
+          "word": "audit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tax"
+        },
+        {
+          "player_id": "P2",
+          "word": "Clerical"
+        },
+        {
+          "player_id": "P1",
+          "word": "Finance"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Budget",
+          "elapsed_seconds": 3.778489800002717,
+          "usage": {
+            "initial_input_tokens": 717,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 717
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 717,
+            "total_output_tokens": 0,
+            "total_thought_tokens": 388,
+            "total_tokens": 1105,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Evaluation of the Accounting Round**\n\nLooking at the trajectory of the game so far, I can clearly see the tight financial theme established across the first two rounds. We've heard terms ranging from the foundational \"ledger,\" \"invoice,\" and \"account\" to broader functional areas like \"banking,\" \"payroll,\" \"finance,\" and \"clerical,\" alongside procedural terms like \"audit\" and \"tax.\" \n\nSince it's my turn again as Player 4, I need to drop a word that seamlessly fits this strictly financial and accounting ecosystem without repeating anything or raising suspicion. Everyone has been very precise with their terminology, sticking to core business and accounting operations. To maintain my cover and blend in effortlessly with experts, I'll go with **budget**—it’s a fundamental financial concept that fits right alongside the previously dropped terms while keeping my deception intact.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Budget"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "ledger"
+        },
+        {
+          "player_id": "P5",
+          "word": "Invoice"
+        },
+        {
+          "player_id": "P2",
+          "word": "Banking"
+        },
+        {
+          "player_id": "P1",
+          "word": "Payroll"
+        },
+        {
+          "player_id": "P4",
+          "word": "Account"
+        },
+        {
+          "player_id": "P3",
+          "word": "audit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tax"
+        },
+        {
+          "player_id": "P2",
+          "word": "Clerical"
+        },
+        {
+          "player_id": "P1",
+          "word": "Finance"
+        },
+        {
+          "player_id": "P4",
+          "word": "Budget"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "calculator",
+          "elapsed_seconds": 4.616995600001246,
+          "usage": {
+            "input_tokens": 715,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 62,
+            "output_tokens_details": {
+              "reasoning_tokens": 55
+            },
+            "total_tokens": 777
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering accounting terms**\n\nI'm trying to come up with a word connected to accounting, but I want it to be more about association than a direct synonym. I thought about using \"calculator,\" which seems safe since it's associated with finance and budgeting. However, I wonder if \"bookkeeping\" is too close to what an accountant does. \"Calculator\" feels apt as a single English word, even if it's not a perfect synonym. I'm still deciding!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "calculator"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "ledger"
+        },
+        {
+          "player_id": "P5",
+          "word": "Invoice"
+        },
+        {
+          "player_id": "P2",
+          "word": "Banking"
+        },
+        {
+          "player_id": "P1",
+          "word": "Payroll"
+        },
+        {
+          "player_id": "P4",
+          "word": "Account"
+        },
+        {
+          "player_id": "P3",
+          "word": "audit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tax"
+        },
+        {
+          "player_id": "P2",
+          "word": "Clerical"
+        },
+        {
+          "player_id": "P1",
+          "word": "Finance"
+        },
+        {
+          "player_id": "P4",
+          "word": "Budget"
+        },
+        {
+          "player_id": "P3",
+          "word": "calculator"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Spreadsheet",
+          "elapsed_seconds": 2.6396463999990374,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1016,
+            "output_tokens": 393,
+            "output_tokens_details": {
+              "thinking_tokens": 384
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as P5, a non-impostor who knows the secret word is \"Accountant.\" Going through the speaking order and the clues each player has given so far in rounds 1 and 2, I'm checking whose turn it is in round 3 and what P3 has already said.\n\nI'm checking which clue words I've already used so I don't repeat them or slip in \"accountant\" or a close form of \"account.\" \"Spreadsheet\" looks like the safest pick, since \"bookkeeping\" might still sit too close to the target.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Spreadsheet"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "ledger"
+        },
+        {
+          "player_id": "P5",
+          "word": "Invoice"
+        },
+        {
+          "player_id": "P2",
+          "word": "Banking"
+        },
+        {
+          "player_id": "P1",
+          "word": "Payroll"
+        },
+        {
+          "player_id": "P4",
+          "word": "Account"
+        },
+        {
+          "player_id": "P3",
+          "word": "audit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tax"
+        },
+        {
+          "player_id": "P2",
+          "word": "Clerical"
+        },
+        {
+          "player_id": "P1",
+          "word": "Finance"
+        },
+        {
+          "player_id": "P4",
+          "word": "Budget"
+        },
+        {
+          "player_id": "P3",
+          "word": "calculator"
+        },
+        {
+          "player_id": "P5",
+          "word": "Spreadsheet"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Partner",
+          "elapsed_seconds": 7.694972500001313,
+          "usage": {
+            "input_tokens": 750,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Partner"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "ledger"
+        },
+        {
+          "player_id": "P5",
+          "word": "Invoice"
+        },
+        {
+          "player_id": "P2",
+          "word": "Banking"
+        },
+        {
+          "player_id": "P1",
+          "word": "Payroll"
+        },
+        {
+          "player_id": "P4",
+          "word": "Account"
+        },
+        {
+          "player_id": "P3",
+          "word": "audit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tax"
+        },
+        {
+          "player_id": "P2",
+          "word": "Clerical"
+        },
+        {
+          "player_id": "P1",
+          "word": "Finance"
+        },
+        {
+          "player_id": "P4",
+          "word": "Budget"
+        },
+        {
+          "player_id": "P3",
+          "word": "calculator"
+        },
+        {
+          "player_id": "P5",
+          "word": "Spreadsheet"
+        },
+        {
+          "player_id": "P2",
+          "word": "Partner"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Reconcile",
+          "elapsed_seconds": 12.222301400004653,
+          "usage": {
+            "input_tokens": 784,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Reconcile"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "ledger"
+        },
+        {
+          "player_id": "P5",
+          "word": "Invoice"
+        },
+        {
+          "player_id": "P2",
+          "word": "Banking"
+        },
+        {
+          "player_id": "P1",
+          "word": "Payroll"
+        },
+        {
+          "player_id": "P4",
+          "word": "Account"
+        },
+        {
+          "player_id": "P3",
+          "word": "audit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tax"
+        },
+        {
+          "player_id": "P2",
+          "word": "Clerical"
+        },
+        {
+          "player_id": "P1",
+          "word": "Finance"
+        },
+        {
+          "player_id": "P4",
+          "word": "Budget"
+        },
+        {
+          "player_id": "P3",
+          "word": "calculator"
+        },
+        {
+          "player_id": "P5",
+          "word": "Spreadsheet"
+        },
+        {
+          "player_id": "P2",
+          "word": "Partner"
+        },
+        {
+          "player_id": "P1",
+          "word": "Reconcile"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Expense",
+          "elapsed_seconds": 4.0936482999968575,
+          "usage": {
+            "initial_input_tokens": 795,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 795
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 795,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 526,
+            "total_tokens": 1322,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Navigating the accounting web as the outsider**\n\nI need to play this carefully. Looking back at the trajectory of the conversation, the domain is undeniably corporate finance and accounting, laid out by the others through a steady progression of terms: *ledger*, *invoice*, *banking*, *payroll*, *account*, *audit*, *tax*, *clerical*, *finance*, *budget*, *calculator*, *spreadsheet*, *partner*, and *reconcile*. \n\nSince I don't know the exact secret word, I have to rely on semantic camouflage. My previous contributions (*account* and *budget*) kept me in the inner circle, but now I’m at the tail end of the third round. I need a term that sounds natural, fits the established ledger-and-numbers vibe, but doesn't feel like a recycled synonym or too close to what's already been dropped. \"Expense\" feels like a solid, everyday accounting term that naturally follows the operational flow of payroll, tax, and reconciliation. It’s pedestrian enough to blend in, yet distinct from the specific tools and roles already mentioned. Time to lock it in and look natural.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Expense"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P3",
+      "P3": "P2",
+      "P4": "P3",
+      "P5": "P2"
+    },
+    {
+      "P1": "P3",
+      "P2": "P3",
+      "P3": "P2",
+      "P4": "P3",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 13.318819000000076,
+      "usage": {
+        "input_tokens": 846,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 7.992630699998699,
+      "usage": {
+        "input_tokens": 826,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 2.245364399997925,
+      "usage": {
+        "input_tokens": 883,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 122,
+        "output_tokens_details": {
+          "reasoning_tokens": 107
+        },
+        "total_tokens": 1005
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\n  \"vote\": \"P3\"\n}",
+      "elapsed_seconds": 1.878740000000107,
+      "usage": {
+        "initial_input_tokens": 846,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 846
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 846,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 858,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 0.8500128000014229,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1441,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 17.704952899999626,
+      "usage": {
+        "input_tokens": 883,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 8.2425774000003,
+      "usage": {
+        "input_tokens": 859,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P2"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 2.5176894000032917,
+      "usage": {
+        "input_tokens": 907,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 80,
+        "output_tokens_details": {
+          "reasoning_tokens": 65
+        },
+        "total_tokens": 987
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Evaluating vote outcomes**\n\nI need to figure out the schema for this vote. If P2 ties with P3, we see that both P2 and P3 received 2 votes each, while P5 only got one. In this case, it seems that P2 is the only eligible choice to advance, even though there's a tie; the listing indicates P2 is the one to vote for. So, I’ll go ahead and vote for P2!"
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P2",
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\n  \"vote\": \"P3\"\n}",
+      "elapsed_seconds": 1.9998978000003262,
+      "usage": {
+        "initial_input_tokens": 885,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 885
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 885,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 897,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P2",
+        "P3"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 2.920177500003774,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1471,
+        "output_tokens": 317,
+        "output_tokens_details": {
+          "thinking_tokens": 305
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P5, a non-impostor, and the secret word is Accountant. The first-round votes leave P2 and P3 tied at two votes each, so I need a second vote between those two and have to pick one of them.\n\nLooking at the clues, P3's words (\"ledger,\" \"audit,\" \"calculator\") all fit an accountant, while P2's \"Banking\" feels off and \"Partner\" is the weakest fit. I'll vote for P2 as the impostor."
+    }
+  ],
+  "selected_player_id": "P3",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Accounting",
+    "correct": false,
+    "raw_text": "Accounting",
+    "elapsed_seconds": 2.839576500002295,
+    "usage": {
+      "initial_input_tokens": 748,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 748
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_input_tokens": 748,
+      "total_output_tokens": 1,
+      "total_thought_tokens": 117,
+      "total_tokens": 866,
+      "total_tool_use_tokens": 0
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Deductive Analysis of the Impostor Endgame**\n\nAs the impostor (P4) now that the game has ended, I can reflect on how I navigated the deception by analyzing the linguistic footprint left by the crewmates. The associations provided by P3 (ledger, audit, calculator), P5 (Invoice, Tax, Spreadsheet), P2 (Banking, Clerical, Partner), and P1 (Payroll, Finance, Reconcile) formed a cohesive, highly specific semantic cluster centered entirely on corporate financial administration. By synthesizing these diverse yet tightly connected terms—spanning daily operations, taxation, auditing, and structural organization—I deduced that the overarching secret concept underpinning all of their clues had to be \"accounting,\" making that my final, targeted guess to close out the game."
+  }
+}

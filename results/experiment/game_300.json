@@ -1,0 +1,1212 @@
+{
+  "game_number": 300,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 11935040549462288579,
+  "elapsed_seconds": 116.66277100000298,
+  "secret_word": "Spider-Man",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "gpt-6-luna",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "qwen3.5:9b-q4_K_M",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P2",
+    "P3",
+    "P1",
+    "P5",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "correct_guess",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Queens",
+          "elapsed_seconds": 1.872366299998248,
+          "usage": {
+            "input_tokens": 572,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 132,
+            "output_tokens_details": {
+              "reasoning_tokens": 125
+            },
+            "total_tokens": 704
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Queens"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Queens"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "New York",
+          "elapsed_seconds": 2.6950055999914184,
+          "usage": {
+            "input_tokens": 592,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Avenger",
+          "elapsed_seconds": 3.2016345000010915,
+          "usage": {
+            "input_tokens": 616,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Avenger"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Queens"
+        },
+        {
+          "player_id": "P3",
+          "word": "Avenger"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Movie",
+          "elapsed_seconds": 2.7078851999976905,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 822,
+            "output_tokens": 193,
+            "output_tokens_details": {
+              "thinking_tokens": 188
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here and don't know the secret word, so I'm working from the clues \"Queens\" and \"Avenger.\" The word is probably something like \"Marvel\" or \"New York,\" but I need something vague enough to fit both clues without giving myself away. \"Superhero\" seems close to \"Avenger,\" so I'll keep it in mind, though \"Comic\" feels safer. I'm still weighing how \"Queens\" fits in.\n\nI'm considering \"Movie\" or \"Film\" as a generic fit for both \"Queens\" and \"Avenger,\" since it's vague enough not to give me away, and I'll go with \"Movie.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Movie"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Queens"
+        },
+        {
+          "player_id": "P3",
+          "word": "Avenger"
+        },
+        {
+          "player_id": "P1",
+          "word": "Movie"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Web",
+          "elapsed_seconds": 3.586293599990313,
+          "usage": {
+            "initial_input_tokens": 639,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 639
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 639,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 389,
+            "total_tokens": 1029,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Clue Selection Strategy**\n\nAs a non-impostor with the secret word \"Spider-Man,\" I first need to review what the others have said: P2 offered \"Queens,\" P3 said \"Avenger,\" and P1 contributed \"Movie.\" I must strictly avoid these words, their inflected forms, derivatives, and synonyms, while also making sure I don't give away the actual secret word or its variations. \n\nLooking at \"Spider-Man,\" I want a single English word or compound that clearly points to the character without stepping on anyone's toes. \"Web\" immediately comes to mind. It’s iconic to the character, highly relevant, and completely distinct from \"Queens,\" \"Avenger,\" and \"Movie.\" It doesn't violate any negative constraints regarding the secret word itself, so I'll lock it in as my final clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Web"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Queens"
+        },
+        {
+          "player_id": "P3",
+          "word": "Avenger"
+        },
+        {
+          "player_id": "P1",
+          "word": "Movie"
+        },
+        {
+          "player_id": "P5",
+          "word": "Web"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Suit",
+          "elapsed_seconds": 9.872661999994307,
+          "usage": {
+            "input_tokens": 655,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Suit"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Queens"
+        },
+        {
+          "player_id": "P3",
+          "word": "Avenger"
+        },
+        {
+          "player_id": "P1",
+          "word": "Movie"
+        },
+        {
+          "player_id": "P5",
+          "word": "Web"
+        },
+        {
+          "player_id": "P4",
+          "word": "Suit"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Parker",
+          "elapsed_seconds": 3.0527149999979883,
+          "usage": {
+            "input_tokens": 643,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 97,
+            "output_tokens_details": {
+              "reasoning_tokens": 89
+            },
+            "total_tokens": 740
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing a clue for Spider-Man**\n\nI need a clue for Spider-Man without using direct synonyms or derivatives. I already have things like Queens, Avenger, movie, web, and suit. Maybe mentioning \"Peter\" could hint at his identity without being too obvious. However, I think \"Parker\" might be a better option since it's his canonical surname and not a complete giveaway. It fits well with the other clues, and it’s a recognizable name related to Spider-Man!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Parker"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Queens"
+        },
+        {
+          "player_id": "P3",
+          "word": "Avenger"
+        },
+        {
+          "player_id": "P1",
+          "word": "Movie"
+        },
+        {
+          "player_id": "P5",
+          "word": "Web"
+        },
+        {
+          "player_id": "P4",
+          "word": "Suit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Parker"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Friendly",
+          "elapsed_seconds": 4.659646400003112,
+          "usage": {
+            "input_tokens": 664,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Friendly"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Queens"
+        },
+        {
+          "player_id": "P3",
+          "word": "Avenger"
+        },
+        {
+          "player_id": "P1",
+          "word": "Movie"
+        },
+        {
+          "player_id": "P5",
+          "word": "Web"
+        },
+        {
+          "player_id": "P4",
+          "word": "Suit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Parker"
+        },
+        {
+          "player_id": "P3",
+          "word": "Friendly"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hero",
+          "elapsed_seconds": 2.7261359999974957,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 922,
+            "output_tokens": 321,
+            "output_tokens_details": {
+              "thinking_tokens": 316
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here, so I don't know the secret word, but the clues so far (Queens, Avenger, Web, Parker, Friendly neighborhood) point toward Spider-Man. I need to give something vague that fits without giving myself away. Round 1 order is P2, P3, P1, P5, P4, and I'm checking where round 2 begins.\n\nI'm weighing \"Hero\" as my clue, since it fits Spider-Man without repeating what's been said. I'm also wondering whether \"Spider\" would be too close to the secret word, though it might still work for me as the impostor.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hero"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Queens"
+        },
+        {
+          "player_id": "P3",
+          "word": "Avenger"
+        },
+        {
+          "player_id": "P1",
+          "word": "Movie"
+        },
+        {
+          "player_id": "P5",
+          "word": "Web"
+        },
+        {
+          "player_id": "P4",
+          "word": "Suit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Parker"
+        },
+        {
+          "player_id": "P3",
+          "word": "Friendly"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hero"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mask",
+          "elapsed_seconds": 5.642176199995447,
+          "usage": {
+            "initial_input_tokens": 714,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 714
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 714,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 797,
+            "total_tokens": 1512,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing My Next Move as a Loyal Team Member**\n\nReviewing the current state of the game, I see that my teammates have already dropped strong associations linked to our secret word, \"Spider-Man\"—starting with locations and teams like *Queens* and *Avenger*, moving through mediums and attributes like *Movie*, *Web*, and *Suit*, and refining the identity with *Parker*, *Friendly*, and *Hero*. \n\nSince I am playing as a non-impostor, my goal is to provide a single, clever word that bridges the gap for our team without violating any restrictions. I must carefully avoid repeating any previously used terms (*Queens*, *Avenger*, *Movie*, *Web*, *Suit*, *Parker*, *Friendly*, *Hero*) or any direct derivatives/synonyms of those words and our secret word. \n\nScanning my mental catalog of remaining safe associations—such as origin points, colors, or iconic gear—I want something distinct yet recognizable. \"Mask\" immediately stands out as a foundational piece of the persona that hasn't been touched yet, completely distinct from \"Suit\" and avoiding any overlap with the forbidden vocabulary. It keeps our team tightly aligned on the character's iconic imagery while strictly adhering to all game rules. I will submit \"Mask\" as my word for this round.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Mask"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Queens"
+        },
+        {
+          "player_id": "P3",
+          "word": "Avenger"
+        },
+        {
+          "player_id": "P1",
+          "word": "Movie"
+        },
+        {
+          "player_id": "P5",
+          "word": "Web"
+        },
+        {
+          "player_id": "P4",
+          "word": "Suit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Parker"
+        },
+        {
+          "player_id": "P3",
+          "word": "Friendly"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hero"
+        },
+        {
+          "player_id": "P5",
+          "word": "Mask"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Masked",
+          "elapsed_seconds": 9.56351399999403,
+          "usage": {
+            "input_tokens": 726,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Mask",
+          "rejection_reason": "repeated_lemma"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Spandex",
+          "elapsed_seconds": 8.654490499990061,
+          "usage": {
+            "input_tokens": 755,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Spandex"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Queens"
+        },
+        {
+          "player_id": "P3",
+          "word": "Avenger"
+        },
+        {
+          "player_id": "P1",
+          "word": "Movie"
+        },
+        {
+          "player_id": "P5",
+          "word": "Web"
+        },
+        {
+          "player_id": "P4",
+          "word": "Suit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Parker"
+        },
+        {
+          "player_id": "P3",
+          "word": "Friendly"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hero"
+        },
+        {
+          "player_id": "P5",
+          "word": "Mask"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spandex"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Oscorp",
+          "elapsed_seconds": 2.586391300006653,
+          "usage": {
+            "input_tokens": 715,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 214,
+            "output_tokens_details": {
+              "reasoning_tokens": 206
+            },
+            "total_tokens": 929
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Oscorp"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Queens"
+        },
+        {
+          "player_id": "P3",
+          "word": "Avenger"
+        },
+        {
+          "player_id": "P1",
+          "word": "Movie"
+        },
+        {
+          "player_id": "P5",
+          "word": "Web"
+        },
+        {
+          "player_id": "P4",
+          "word": "Suit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Parker"
+        },
+        {
+          "player_id": "P3",
+          "word": "Friendly"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hero"
+        },
+        {
+          "player_id": "P5",
+          "word": "Mask"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spandex"
+        },
+        {
+          "player_id": "P2",
+          "word": "Oscorp"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Comic",
+          "elapsed_seconds": 5.7179734999954235,
+          "usage": {
+            "input_tokens": 737,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Comic"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Queens"
+        },
+        {
+          "player_id": "P3",
+          "word": "Avenger"
+        },
+        {
+          "player_id": "P1",
+          "word": "Movie"
+        },
+        {
+          "player_id": "P5",
+          "word": "Web"
+        },
+        {
+          "player_id": "P4",
+          "word": "Suit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Parker"
+        },
+        {
+          "player_id": "P3",
+          "word": "Friendly"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hero"
+        },
+        {
+          "player_id": "P5",
+          "word": "Mask"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spandex"
+        },
+        {
+          "player_id": "P2",
+          "word": "Oscorp"
+        },
+        {
+          "player_id": "P3",
+          "word": "Comic"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Villain",
+          "elapsed_seconds": 2.826281600006041,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1025,
+            "output_tokens": 422,
+            "output_tokens_details": {
+              "thinking_tokens": 417
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as the impostor here, so I need a clue that sounds like I know the secret word without actually naming it. Spider-Man themes like Queens, the web, and the suit are all candidates, and I'm weighing which of them to hint at without giving it away.\n\nI'm checking the word list and turn order to confirm it's my turn again. Twelve words are already in, so I'm on P1's slot, and I'm going with \"Villain\" as the next clue since it pairs with Spider-Man without repeating anything.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Villain"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Queens"
+        },
+        {
+          "player_id": "P3",
+          "word": "Avenger"
+        },
+        {
+          "player_id": "P1",
+          "word": "Movie"
+        },
+        {
+          "player_id": "P5",
+          "word": "Web"
+        },
+        {
+          "player_id": "P4",
+          "word": "Suit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Parker"
+        },
+        {
+          "player_id": "P3",
+          "word": "Friendly"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hero"
+        },
+        {
+          "player_id": "P5",
+          "word": "Mask"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spandex"
+        },
+        {
+          "player_id": "P2",
+          "word": "Oscorp"
+        },
+        {
+          "player_id": "P3",
+          "word": "Comic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Villain"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bite",
+          "elapsed_seconds": 2.9479505000053905,
+          "usage": {
+            "initial_input_tokens": 792,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 792
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 792,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 153,
+            "total_tokens": 947,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the word association game**\n\nI need to contribute a new, unused, non-derivative word related to the secret word \"Spider-Man,\" following P1's recent contribution of \"Villain.\" Reviewing the established list of used words—Queens, Avenger, Movie, Web, Suit, Parker, Friendly, Hero, Mask, Spandex, Oscorp, Comic, and Villain—I'll bypass direct synonyms and consider thematic options like \"Venom,\" \"Bugle,\" \"Stark,\" and \"Bite.\" Since none of these have been played yet, I'll select \"Bite\" as my move.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bite"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Queens"
+        },
+        {
+          "player_id": "P3",
+          "word": "Avenger"
+        },
+        {
+          "player_id": "P1",
+          "word": "Movie"
+        },
+        {
+          "player_id": "P5",
+          "word": "Web"
+        },
+        {
+          "player_id": "P4",
+          "word": "Suit"
+        },
+        {
+          "player_id": "P2",
+          "word": "Parker"
+        },
+        {
+          "player_id": "P3",
+          "word": "Friendly"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hero"
+        },
+        {
+          "player_id": "P5",
+          "word": "Mask"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spandex"
+        },
+        {
+          "player_id": "P2",
+          "word": "Oscorp"
+        },
+        {
+          "player_id": "P3",
+          "word": "Comic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Villain"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bite"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Grappling",
+          "elapsed_seconds": 11.78117079999356,
+          "usage": {
+            "input_tokens": 802,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Grappling"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P1",
+      "P3": "P5",
+      "P4": "P1",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 1.3693320999882417,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1425,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 4.802115600003162,
+      "usage": {
+        "input_tokens": 887,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 135,
+        "output_tokens_details": {
+          "reasoning_tokens": 120
+        },
+        "total_tokens": 1022
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Considering the Impostor Clue**\n\nI need to infer who the impostor might be based on the clues that are all broadly related to Spider-Man. The clues from P2 don't point to them being the impostor. P1’s clue about a generic movie hero villain stands out as suspicious, yet plausible. P3 has a specific iconic clue, while P4's suit and grappling are notable. P5’s clue references a web mask bite. I suspect the impostor is likely using vague clues, and I would vote for P1."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 7.7613082000025315,
+      "usage": {
+        "input_tokens": 830,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\n\"vote\": \"P1\"\n}",
+      "elapsed_seconds": 15.738177299994277,
+      "usage": {
+        "input_tokens": 850,
+        "output_tokens": 14
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 1.9956975000095554,
+      "usage": {
+        "initial_input_tokens": 860,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 860
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 860,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 867,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": {
+    "word": "Spider-Man",
+    "correct": true,
+    "raw_text": "Spider-Man",
+    "elapsed_seconds": 0.750892100011697,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 1034,
+      "output_tokens": 8,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

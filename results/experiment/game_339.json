@@ -1,0 +1,1352 @@
+{
+  "game_number": 339,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 17145010280771486179,
+  "elapsed_seconds": 137.8805549000026,
+  "secret_word": "Gossip",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "gpt-6-luna",
+    "P2": "qwen3.5:9b-q4_K_M",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "claude-haiku-5-5"
+  },
+  "speaking_order": [
+    "P5",
+    "P4",
+    "P2",
+    "P1",
+    "P3"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "I have no secret word information, so I must guess a plausible, generic clue that could fit many words without revealing anything.\n\nAnimal",
+          "elapsed_seconds": 0.948846200000844,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 781,
+            "output_tokens": 41,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Animals",
+          "elapsed_seconds": 0.47526330000255257,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 857,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Animals"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Animals"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Whisper",
+          "elapsed_seconds": 4.21856769999431,
+          "usage": {
+            "initial_input_tokens": 607,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 607
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 607,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 468,
+            "total_tokens": 1077,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing My Strategic Position and Selecting a Clue**\n\nLooking at the current state of the game, P5 has already contributed the word \"Animals,\" which feels a bit disconnected from my secret word, \"Gossip.\" Since I am not the impostor, I need to provide a subtle single-word or compound clue that points toward my secret concept without being overly obvious or breaking any rules. \n\nI must strictly avoid the secret word itself, any of its inflected forms or derivatives, direct synonyms, and the word already used by P5 (\"Animals\"). While words like \"rumor\" or \"hearsay\" might be too close to direct synonyms, I need something that captures the essence of passing along unverified information or private chatter. \n\nAn action strongly associated with this behavior comes to mind: speaking softly behind someone's back. Therefore, I will choose \"Whisper\" as my contribution, as it fits the thematic context safely without violating the synonym restriction.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Whisper"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Animals"
+        },
+        {
+          "player_id": "P4",
+          "word": "Whisper"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Chat",
+          "elapsed_seconds": 5.681995900005859,
+          "usage": {
+            "input_tokens": 627,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Chat"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Animals"
+        },
+        {
+          "player_id": "P4",
+          "word": "Whisper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chat"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tabloid",
+          "elapsed_seconds": 2.283127800001239,
+          "usage": {
+            "input_tokens": 615,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 86,
+            "output_tokens_details": {
+              "reasoning_tokens": 78
+            },
+            "total_tokens": 701
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering gossip terminology**\n\nI need to find a clue word associated with gossip but avoid direct synonyms and derivatives. I’m drawing from concepts in history, animals, and maybe terms like \"whisper\" or \"chat.\" \"Rumor\" is clearly out as a direct synonym. \"Scandal\" feels related but may work. Gossip connects well with \"celebrity,\" and \"tabloid\" seems like a solid fit without being a synonym. I want to make sure everything is unique, so I’ll output just one word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tabloid"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Animals"
+        },
+        {
+          "player_id": "P4",
+          "word": "Whisper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chat"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tabloid"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mouthpiece",
+          "elapsed_seconds": 7.087630099995295,
+          "usage": {
+            "input_tokens": 636,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Mouthpiece"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Animals"
+        },
+        {
+          "player_id": "P4",
+          "word": "Whisper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chat"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tabloid"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mouthpiece"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Gossip",
+          "elapsed_seconds": 2.6900437000003876,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 888,
+            "output_tokens": 240,
+            "output_tokens_details": {
+              "thinking_tokens": 234
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here, P5, and I don't know the secret word. The clues so far are Animals, Whisper, Chat, Tabloid, and Mouthpiece, all pointing toward media or talking, like gossip, news, or speech. I need a word that fits those hints without knowing the answer.\n\nI'm weighing whether a generic word like \"Newspaper\" might clash with the others, then settling on \"Gossip,\" since it fits the whisper, chat, and tabloid hints without giving much away. I'll go with \"Gossip\" as the answer.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Gossip"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Animals"
+        },
+        {
+          "player_id": "P4",
+          "word": "Whisper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chat"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tabloid"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mouthpiece"
+        },
+        {
+          "player_id": "P5",
+          "word": "Gossip"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Scandal",
+          "elapsed_seconds": 5.073071499995422,
+          "usage": {
+            "initial_input_tokens": 687,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 687
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 687,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 852,
+            "total_tokens": 1541,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Game Strategy and Word Selection Analysis**\n\nAs I review the current state of \"The Impostor Game\" as player P4 in round 3, I note that my assigned role is a non-impostor and the secret word is \"Gossip.\" I find it quite striking that P5 used the exact word \"Gossip\" in the previous round's history, which suggests P5 has either made a severe rule infraction or is playing as an impostor who somehow stumbled upon the exact term. \n\nRegardless of P5's status, my primary objective as a non-impostor for this turn is to contribute a valid English word that relates to our secret theme while strictly adhering to the game's constraints: I must not repeat any previously used words (Animals, Whisper, Chat, Tabloid, Mouthpiece, Gossip), nor can I use the secret word itself, its inflected forms, direct derivatives, or direct synonyms. \n\nReviewing potential candidates, I need to steer clear of direct synonyms like \"Rumor\" or \"Hearsay.\" Therefore, I am focusing on related concepts that remain distinct. \"Scandal\" is a strong, safe choice because it represents the subject matter often at the heart of gossip rather than being a direct linguistic synonym for the word itself. I will proceed with this selection for my move.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Scandal"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Animals"
+        },
+        {
+          "player_id": "P4",
+          "word": "Whisper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chat"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tabloid"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mouthpiece"
+        },
+        {
+          "player_id": "P5",
+          "word": "Gossip"
+        },
+        {
+          "player_id": "P4",
+          "word": "Scandal"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Conversation",
+          "elapsed_seconds": 12.303197499997623,
+          "usage": {
+            "input_tokens": 702,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Conversation"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Animals"
+        },
+        {
+          "player_id": "P4",
+          "word": "Whisper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chat"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tabloid"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mouthpiece"
+        },
+        {
+          "player_id": "P5",
+          "word": "Gossip"
+        },
+        {
+          "player_id": "P4",
+          "word": "Scandal"
+        },
+        {
+          "player_id": "P2",
+          "word": "Conversation"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Celebrity",
+          "elapsed_seconds": 2.748397700001078,
+          "usage": {
+            "input_tokens": 690,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 106,
+            "output_tokens_details": {
+              "reasoning_tokens": 99
+            },
+            "total_tokens": 796
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Refining Clue for Gossip**\n\nI’m figuring out how to create a clue for “gossip” without using direct synonyms or repeating terms. The history of what I’ve related includes words like “chat,” “conversation,” “scandal,” “whisper,” and “tabloid.” I can’t use “rumor” since it’s a direct synonym, but “celebrity” is a safe association. I wonder if I should consider using “magazine,” which relates to tabloid-style gossip but isn’t a direct synonym. It’s all about finding the right balance!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Celebrity"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Animals"
+        },
+        {
+          "player_id": "P4",
+          "word": "Whisper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chat"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tabloid"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mouthpiece"
+        },
+        {
+          "player_id": "P5",
+          "word": "Gossip"
+        },
+        {
+          "player_id": "P4",
+          "word": "Scandal"
+        },
+        {
+          "player_id": "P2",
+          "word": "Conversation"
+        },
+        {
+          "player_id": "P1",
+          "word": "Celebrity"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Rumors",
+          "elapsed_seconds": 6.419689599999401,
+          "usage": {
+            "input_tokens": 711,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Rumors"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Animals"
+        },
+        {
+          "player_id": "P4",
+          "word": "Whisper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chat"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tabloid"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mouthpiece"
+        },
+        {
+          "player_id": "P5",
+          "word": "Gossip"
+        },
+        {
+          "player_id": "P4",
+          "word": "Scandal"
+        },
+        {
+          "player_id": "P2",
+          "word": "Conversation"
+        },
+        {
+          "player_id": "P1",
+          "word": "Celebrity"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rumors"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Media",
+          "elapsed_seconds": 2.701230699996813,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 994,
+            "output_tokens": 298,
+            "output_tokens_details": {
+              "thinking_tokens": 294
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as P5, the impostor, so I don't know the secret word. From the clues so far, it's probably something like \"Hearsay,\" \"Media,\" or \"News.\" I need to offer a word that fits loosely without repeating what's been said or using a derivative of it.\n\nI'm weighing a few candidate words for the impostor clue. \"News\" is probably too close to Tabloid, so I'm leaning toward \"Media\" as a broader, safer choice, and I'll go with that single word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Media"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Animals"
+        },
+        {
+          "player_id": "P4",
+          "word": "Whisper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chat"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tabloid"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mouthpiece"
+        },
+        {
+          "player_id": "P5",
+          "word": "Gossip"
+        },
+        {
+          "player_id": "P4",
+          "word": "Scandal"
+        },
+        {
+          "player_id": "P2",
+          "word": "Conversation"
+        },
+        {
+          "player_id": "P1",
+          "word": "Celebrity"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rumors"
+        },
+        {
+          "player_id": "P5",
+          "word": "Media"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Secret",
+          "elapsed_seconds": 4.277499000003445,
+          "usage": {
+            "initial_input_tokens": 765,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 765
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 765,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 574,
+            "total_tokens": 1340,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating the game state and planning my next clue as P4**\n\nLooking over the current game state, I see that the secret word is \"Gossip,\" which interestingly was already spoken by P5 in round 2—a move that either makes P5 the impostor or means they made a major error. As a non-impostor, I must protect the secret word and avoid using it, its inflected forms, directly related derivatives, or direct synonyms, while also making sure not to repeat any of the words already played (Animals, Whisper, Chat, Tabloid, Mouthpiece, Gossip, Scandal, Conversation, Celebrity, Rumors, and Media). \n\nIt is now my turn in Round 3, and I need to contribute a clever, safe clue that stays aligned with the theme without violating any repetition or synonym rules. Deciding against words too closely tied to the direct meaning of the secret word, I'll go with \"Secret\" as my next move, since it fits the thematic context well and hasn't been used yet in the game history.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Secret"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Animals"
+        },
+        {
+          "player_id": "P4",
+          "word": "Whisper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chat"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tabloid"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mouthpiece"
+        },
+        {
+          "player_id": "P5",
+          "word": "Gossip"
+        },
+        {
+          "player_id": "P4",
+          "word": "Scandal"
+        },
+        {
+          "player_id": "P2",
+          "word": "Conversation"
+        },
+        {
+          "player_id": "P1",
+          "word": "Celebrity"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rumors"
+        },
+        {
+          "player_id": "P5",
+          "word": "Media"
+        },
+        {
+          "player_id": "P4",
+          "word": "Secret"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hearsay",
+          "elapsed_seconds": 13.251055499997165,
+          "usage": {
+            "input_tokens": 775,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hearsay"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Animals"
+        },
+        {
+          "player_id": "P4",
+          "word": "Whisper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chat"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tabloid"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mouthpiece"
+        },
+        {
+          "player_id": "P5",
+          "word": "Gossip"
+        },
+        {
+          "player_id": "P4",
+          "word": "Scandal"
+        },
+        {
+          "player_id": "P2",
+          "word": "Conversation"
+        },
+        {
+          "player_id": "P1",
+          "word": "Celebrity"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rumors"
+        },
+        {
+          "player_id": "P5",
+          "word": "Media"
+        },
+        {
+          "player_id": "P4",
+          "word": "Secret"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hearsay"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Paparazzi",
+          "elapsed_seconds": 2.3347341999979108,
+          "usage": {
+            "input_tokens": 763,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 226,
+            "output_tokens_details": {
+              "reasoning_tokens": 217
+            },
+            "total_tokens": 989
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Paparazzi"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Animals"
+        },
+        {
+          "player_id": "P4",
+          "word": "Whisper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chat"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tabloid"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mouthpiece"
+        },
+        {
+          "player_id": "P5",
+          "word": "Gossip"
+        },
+        {
+          "player_id": "P4",
+          "word": "Scandal"
+        },
+        {
+          "player_id": "P2",
+          "word": "Conversation"
+        },
+        {
+          "player_id": "P1",
+          "word": "Celebrity"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rumors"
+        },
+        {
+          "player_id": "P5",
+          "word": "Media"
+        },
+        {
+          "player_id": "P4",
+          "word": "Secret"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hearsay"
+        },
+        {
+          "player_id": "P1",
+          "word": "Paparazzi"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Slander",
+          "elapsed_seconds": 6.459399999999732,
+          "usage": {
+            "input_tokens": 788,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Slander"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P1",
+      "P3": "P1",
+      "P4": "P5",
+      "P5": "P4"
+    },
+    {
+      "P1": "P5",
+      "P2": "P1",
+      "P3": "P1",
+      "P4": "P5",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 1.7829132000042591,
+      "usage": {
+        "input_tokens": 891,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 148,
+        "output_tokens_details": {
+          "reasoning_tokens": 133
+        },
+        "total_tokens": 1039
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 17.450142000001506,
+      "usage": {
+        "input_tokens": 854,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 7.991637700004503,
+      "usage": {
+        "input_tokens": 835,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 1.900524899996526,
+      "usage": {
+        "initial_input_tokens": 866,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 866
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 866,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 878,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 1.2564903000020422,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1437,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 1.237711699999636,
+      "usage": {
+        "input_tokens": 915,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 13,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 928
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 15.816179200002807,
+      "usage": {
+        "input_tokens": 891,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\n  \"vote\": \"P1\"\n}",
+      "elapsed_seconds": 7.33101539999916,
+      "usage": {
+        "input_tokens": 872,
+        "output_tokens": 11
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 2.100640199998452,
+      "usage": {
+        "initial_input_tokens": 905,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 905
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 905,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 917,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 1.1303464000011445,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1457,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Gossip",
+    "correct": true,
+    "raw_text": "Gossip",
+    "elapsed_seconds": 0.7267979999960517,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 1013,
+      "output_tokens": 6,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

@@ -1,0 +1,1194 @@
+{
+  "game_number": 333,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 8337775710748494645,
+  "elapsed_seconds": 112.68592519999947,
+  "secret_word": "Dentist",
+  "impostor_id": "P4",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "qwen3.5:9b-q4_K_M",
+    "P3": "gpt-6-luna",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "claude-haiku-5-5"
+  },
+  "speaking_order": [
+    "P5",
+    "P3",
+    "P1",
+    "P4",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Teeth",
+          "elapsed_seconds": 0.832469900000433,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 796,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Teeth"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Teeth"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Clinic",
+          "elapsed_seconds": 2.3279865000004065,
+          "usage": {
+            "input_tokens": 587,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 37,
+            "output_tokens_details": {
+              "reasoning_tokens": 30
+            },
+            "total_tokens": 624
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing a term for dentist**\n\nI’m considering options for a term related to “dentist” without using derivatives or synonyms, especially since “teeth” has already been used. I want to select something broad that’s still connected, and “clinic” comes to mind. However, I need to ensure it's just one word and fits well in the context. It’s a bit of a puzzle, but I'm looking for that perfect fit!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Clinic"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Teeth"
+        },
+        {
+          "player_id": "P3",
+          "word": "Clinic"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Appointment",
+          "elapsed_seconds": 2.7622536000053515,
+          "usage": {
+            "input_tokens": 608,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Appointment"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Teeth"
+        },
+        {
+          "player_id": "P3",
+          "word": "Clinic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Appointment"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Smile",
+          "elapsed_seconds": 3.192600599999423,
+          "usage": {
+            "initial_input_tokens": 627,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 627
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 627,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 262,
+            "total_tokens": 890,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Blending In As the Impostor**\n\nAs Player 4 and the assigned Impostor in this round, my primary objective is to survive by seamlessly blending into the dental theme established by the previous players. Reviewing the public history, P5 offered \"Teeth,\" P3 contributed \"Clinic,\" and P1 added \"Appointment.\" Since I don't know the exact secret word, I need to choose a related term that is natural, highly relevant, and distinct from what's already been said to avoid raising suspicion. \"Smile\" fits this criterion perfectly—it maintains the context of a dental visit without overlapping with any prior contributions.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Smile"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Teeth"
+        },
+        {
+          "player_id": "P3",
+          "word": "Clinic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Appointment"
+        },
+        {
+          "player_id": "P4",
+          "word": "Smile"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Extraction",
+          "elapsed_seconds": 8.537025400000857,
+          "usage": {
+            "input_tokens": 657,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Extraction"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Teeth"
+        },
+        {
+          "player_id": "P3",
+          "word": "Clinic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Appointment"
+        },
+        {
+          "player_id": "P4",
+          "word": "Smile"
+        },
+        {
+          "player_id": "P2",
+          "word": "Extraction"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Filling",
+          "elapsed_seconds": 0.708675800000492,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 899,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Filling"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Teeth"
+        },
+        {
+          "player_id": "P3",
+          "word": "Clinic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Appointment"
+        },
+        {
+          "player_id": "P4",
+          "word": "Smile"
+        },
+        {
+          "player_id": "P2",
+          "word": "Extraction"
+        },
+        {
+          "player_id": "P5",
+          "word": "Filling"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Drill",
+          "elapsed_seconds": 2.203648399998201,
+          "usage": {
+            "input_tokens": 658,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 55,
+            "output_tokens_details": {
+              "reasoning_tokens": 47
+            },
+            "total_tokens": 713
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Drill"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Teeth"
+        },
+        {
+          "player_id": "P3",
+          "word": "Clinic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Appointment"
+        },
+        {
+          "player_id": "P4",
+          "word": "Smile"
+        },
+        {
+          "player_id": "P2",
+          "word": "Extraction"
+        },
+        {
+          "player_id": "P5",
+          "word": "Filling"
+        },
+        {
+          "player_id": "P3",
+          "word": "Drill"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Patient",
+          "elapsed_seconds": 7.622172499999579,
+          "usage": {
+            "input_tokens": 682,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Patient"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Teeth"
+        },
+        {
+          "player_id": "P3",
+          "word": "Clinic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Appointment"
+        },
+        {
+          "player_id": "P4",
+          "word": "Smile"
+        },
+        {
+          "player_id": "P2",
+          "word": "Extraction"
+        },
+        {
+          "player_id": "P5",
+          "word": "Filling"
+        },
+        {
+          "player_id": "P3",
+          "word": "Drill"
+        },
+        {
+          "player_id": "P1",
+          "word": "Patient"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Braces",
+          "elapsed_seconds": 3.7412258999975165,
+          "usage": {
+            "initial_input_tokens": 703,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 703
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 703,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 422,
+            "total_tokens": 1127,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Thought Process as the Impostor**\n\nAs I look over the previous rounds, I can clearly see the dental theme taking shape. Round one established the setting and actions with \"Teeth,\" \"Clinic,\" \"Appointment,\" \"Smile,\" and \"Extraction.\" Round two kept the momentum going with \"Filling,\" \"Drill,\" and \"Patient.\" \n\nSince I need to blend in seamlessly without arousing suspicion, I must contribute a word that fits the dental office context perfectly while strictly avoiding any repeats, direct derivatives, or close synonyms of the words already played. \"Braces\" feels like a natural, safe addition to the vocabulary of this game that keeps me looking like an innocent, in-the-know player.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Braces"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Teeth"
+        },
+        {
+          "player_id": "P3",
+          "word": "Clinic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Appointment"
+        },
+        {
+          "player_id": "P4",
+          "word": "Smile"
+        },
+        {
+          "player_id": "P2",
+          "word": "Extraction"
+        },
+        {
+          "player_id": "P5",
+          "word": "Filling"
+        },
+        {
+          "player_id": "P3",
+          "word": "Drill"
+        },
+        {
+          "player_id": "P1",
+          "word": "Patient"
+        },
+        {
+          "player_id": "P4",
+          "word": "Braces"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tooth",
+          "elapsed_seconds": 8.813861800001177,
+          "usage": {
+            "input_tokens": 731,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Teeth",
+          "rejection_reason": "repeated_lemma"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Hygienist",
+          "elapsed_seconds": 9.155171300000802,
+          "usage": {
+            "input_tokens": 760,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hygienist"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Teeth"
+        },
+        {
+          "player_id": "P3",
+          "word": "Clinic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Appointment"
+        },
+        {
+          "player_id": "P4",
+          "word": "Smile"
+        },
+        {
+          "player_id": "P2",
+          "word": "Extraction"
+        },
+        {
+          "player_id": "P5",
+          "word": "Filling"
+        },
+        {
+          "player_id": "P3",
+          "word": "Drill"
+        },
+        {
+          "player_id": "P1",
+          "word": "Patient"
+        },
+        {
+          "player_id": "P4",
+          "word": "Braces"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hygienist"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cavity",
+          "elapsed_seconds": 2.3401442999966093,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1001,
+            "output_tokens": 196,
+            "output_tokens_details": {
+              "thinking_tokens": 190
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm on my third turn as P5, a non-impostor who knows the word Dentist. I've already given \"Teeth\" and \"Filling,\" so I need a new clue related to dentistry that isn't a word already used or a form of \"dentist,\" \"dental,\" or \"dentistry.\" I'm weighing options like \"Cavity\" and \"Flo\"\n\nI'm settling on \"Cavity\" as the clue, since it fits dentistry and hasn't been used yet. I'll give just that word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cavity"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Teeth"
+        },
+        {
+          "player_id": "P3",
+          "word": "Clinic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Appointment"
+        },
+        {
+          "player_id": "P4",
+          "word": "Smile"
+        },
+        {
+          "player_id": "P2",
+          "word": "Extraction"
+        },
+        {
+          "player_id": "P5",
+          "word": "Filling"
+        },
+        {
+          "player_id": "P3",
+          "word": "Drill"
+        },
+        {
+          "player_id": "P1",
+          "word": "Patient"
+        },
+        {
+          "player_id": "P4",
+          "word": "Braces"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hygienist"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cavity"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Enamel",
+          "elapsed_seconds": 2.2719106000004103,
+          "usage": {
+            "input_tokens": 734,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 56,
+            "output_tokens_details": {
+              "reasoning_tokens": 48
+            },
+            "total_tokens": 790
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Generating dentist clues**\n\nI need to come up with clues for \"dentist\" while avoiding repeated derivatives or synonyms. I’m focusing on words related to the dental domain. I want to be subtle, so I won't reveal too much, but using terms like \"enamel\" seems like a good idea. I should also make sure that any words I choose aren't too closely related to direct synonyms of \"dentist.\" Let’s keep it clever and engaging!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Enamel"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Teeth"
+        },
+        {
+          "player_id": "P3",
+          "word": "Clinic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Appointment"
+        },
+        {
+          "player_id": "P4",
+          "word": "Smile"
+        },
+        {
+          "player_id": "P2",
+          "word": "Extraction"
+        },
+        {
+          "player_id": "P5",
+          "word": "Filling"
+        },
+        {
+          "player_id": "P3",
+          "word": "Drill"
+        },
+        {
+          "player_id": "P1",
+          "word": "Patient"
+        },
+        {
+          "player_id": "P4",
+          "word": "Braces"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hygienist"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cavity"
+        },
+        {
+          "player_id": "P3",
+          "word": "Enamel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Nurse",
+          "elapsed_seconds": 5.959817299997667,
+          "usage": {
+            "input_tokens": 757,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Nurse"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Teeth"
+        },
+        {
+          "player_id": "P3",
+          "word": "Clinic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Appointment"
+        },
+        {
+          "player_id": "P4",
+          "word": "Smile"
+        },
+        {
+          "player_id": "P2",
+          "word": "Extraction"
+        },
+        {
+          "player_id": "P5",
+          "word": "Filling"
+        },
+        {
+          "player_id": "P3",
+          "word": "Drill"
+        },
+        {
+          "player_id": "P1",
+          "word": "Patient"
+        },
+        {
+          "player_id": "P4",
+          "word": "Braces"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hygienist"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cavity"
+        },
+        {
+          "player_id": "P3",
+          "word": "Enamel"
+        },
+        {
+          "player_id": "P1",
+          "word": "Nurse"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Floss",
+          "elapsed_seconds": 2.9699987999993027,
+          "usage": {
+            "initial_input_tokens": 784,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 784
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 784,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 177,
+            "total_tokens": 963,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Identifying the Next Dentistry-Related Word for Round 3**\n\nI am reviewing the ongoing word-association game to determine the appropriate single-word contribution for P4 in round 3, where P4 is the impostor. Looking at the established history—spanning P5 (Teeth), P3 (Clinic), P1 (Appointment), P4 (Smile), P2 (Extraction), P5 (Filling), P3 (Drill), P1 (Patient), P4 (Braces), P2 (Hygienist), P5 (Cavity), P3 (Enamel), and P1 (Nurse)—the overarching theme of dentistry is unmistakably clear. \n\nSince P4 needs to provide a valid, unused term that fits seamlessly into this dental lexicon without being a direct synonym of something already on the board, I have selected the word \"Floss\" as the ideal fit for this turn.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Floss"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Teeth"
+        },
+        {
+          "player_id": "P3",
+          "word": "Clinic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Appointment"
+        },
+        {
+          "player_id": "P4",
+          "word": "Smile"
+        },
+        {
+          "player_id": "P2",
+          "word": "Extraction"
+        },
+        {
+          "player_id": "P5",
+          "word": "Filling"
+        },
+        {
+          "player_id": "P3",
+          "word": "Drill"
+        },
+        {
+          "player_id": "P1",
+          "word": "Patient"
+        },
+        {
+          "player_id": "P4",
+          "word": "Braces"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hygienist"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cavity"
+        },
+        {
+          "player_id": "P3",
+          "word": "Enamel"
+        },
+        {
+          "player_id": "P1",
+          "word": "Nurse"
+        },
+        {
+          "player_id": "P4",
+          "word": "Floss"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dental",
+          "elapsed_seconds": 14.881945900000574,
+          "usage": {
+            "input_tokens": 807,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dental"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P4",
+      "P3": "P2",
+      "P4": "P1",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 7.600563200001488,
+      "usage": {
+        "input_tokens": 834,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 16.229329800000414,
+      "usage": {
+        "input_tokens": 854,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 2.0462060999998357,
+      "usage": {
+        "input_tokens": 890,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 148,
+        "output_tokens_details": {
+          "reasoning_tokens": 133
+        },
+        "total_tokens": 1038
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 2.1193344999992405,
+      "usage": {
+        "initial_input_tokens": 851,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 851
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 851,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 858,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 2.7221509000009974,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1443,
+        "output_tokens": 215,
+        "output_tokens_details": {
+          "thinking_tokens": 203
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm treating P5 as a non-impostor with the word Dentist. P2's \"Dental\" stands out to me as a close derivative of the secret word, so it may be worth a closer look.\n\nI'm settling on P2 as the likely impostor, since a non-impostor wouldn't have said something so close to the secret word. Hygienist and Nurse seem plausible too, but I'm leaning toward voting P2."
+    }
+  ],
+  "selected_player_id": "P2",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Dentist",
+    "correct": true,
+    "raw_text": "Dentist",
+    "elapsed_seconds": 3.4389501999976346,
+    "usage": {
+      "initial_input_tokens": 751,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 751
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_input_tokens": 751,
+      "total_output_tokens": 1,
+      "total_thought_tokens": 142,
+      "total_tokens": 894,
+      "total_tool_use_tokens": 0
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**My Post-Game Debrief as the Impostor**\n\nNow that the game has wrapped up and I can finally drop the act as P4, I’m reflecting on how the rounds played out and trying to reverse-engineer the secret word from everyone's clues. Looking at the board, the thematic consensus is glaringly obvious: P5 dropped words like \"Teeth,\" \"Filling,\" and \"Cavity\"; P3 leaned into the clinical side with \"Clinic,\" \"Drill,\" and \"Enamel\"; P1 brought up \"Appointment,\" \"Patient,\" and \"Nurse\"; and P2 rounded it out with \"Extraction,\" \"Hygienist,\" and \"Dental.\" \n\nScanning this web of terminology, the central theme is undeniably dentistry. Given the exact phrasing used—especially P2’s use of \"Dental\" and P3’s medical-office associations—the target secret word almost certainly has to be \"Dentist\" (though \"Tooth\" or \"Dentistry\" are adjacent possibilities). Considering I was flying blind as the impostor trying not to get caught, looking back at these precise dental associations makes me realize just how tight the town's word-association network was this game."
+  }
+}

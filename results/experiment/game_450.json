@@ -1,0 +1,1177 @@
+{
+  "game_number": 450,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 16028376438800747046,
+  "elapsed_seconds": 117.23278160000336,
+  "secret_word": "Surfing",
+  "impostor_id": "P3",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "qwen3.5:9b-q4_K_M",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "llama3.1:8b-instruct-q4_K_M",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P4",
+    "P1",
+    "P5",
+    "P3",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Waves",
+          "elapsed_seconds": 7.499472200011951,
+          "usage": {
+            "input_tokens": 578,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Waves"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Waves"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Board",
+          "elapsed_seconds": 0.7407328999979654,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 815,
+            "output_tokens": 4,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Board"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Waves"
+        },
+        {
+          "player_id": "P1",
+          "word": "Board"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ocean",
+          "elapsed_seconds": 2.530360800010385,
+          "usage": {
+            "input_tokens": 601,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 60,
+            "output_tokens_details": {
+              "reasoning_tokens": 53
+            },
+            "total_tokens": 661
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing clues carefully**\n\nI need to consider how to approach clue surfing and avoid using direct synonyms or derivatives. For example, words like \"waves,\" \"board,\" and their inflections could be too close to the target. If I'm thinking of the beach, then \"ocean\" feels safer. But, I wonder if using \"wave\" is too direct since \"waves\" is already mentioned. I guess I need to tread lightly and maintain a more generic approach with my clue outputs.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ocean"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Waves"
+        },
+        {
+          "player_id": "P1",
+          "word": "Board"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ocean"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Beach",
+          "elapsed_seconds": 3.3953602999972645,
+          "usage": {
+            "initial_input_tokens": 626,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 626
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 626,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 289,
+            "total_tokens": 916,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Impostor Strategy and Clue Selection**\n\nAs the impostor, I carefully analyzed the previous clues provided by the other players—specifically \"Waves,\" \"Board,\" and \"Ocean\"—which clearly point to a surfing or marine theme. Since I don't know the exact secret word, my primary goal is to blend in seamlessly by offering a related term that doesn't repeat or overly overlap with what has already been said. After ruling out forbidden synonyms and direct variations, I decided on the word \"Beach\" because it fits the established coastal context naturally and keeps me safely under the radar.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Beach"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Waves"
+        },
+        {
+          "player_id": "P1",
+          "word": "Board"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beach"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Surfboard",
+          "elapsed_seconds": 11.189277700003004,
+          "usage": {
+            "input_tokens": 656,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Surfboard"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Waves"
+        },
+        {
+          "player_id": "P1",
+          "word": "Board"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P2",
+          "word": "Surfboard"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tides",
+          "elapsed_seconds": 9.233131300003151,
+          "usage": {
+            "input_tokens": 652,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tides"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Waves"
+        },
+        {
+          "player_id": "P1",
+          "word": "Board"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P2",
+          "word": "Surfboard"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tides"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Wetsuit",
+          "elapsed_seconds": 2.663679699995555,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 917,
+            "output_tokens": 282,
+            "output_tokens_details": {
+              "thinking_tokens": 274
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P1, not the impostor, with the secret word \"Surfing.\" The words so far are Waves, Board, Ocean, Beach, Surfboard, and Tides, and P4 has already gone twice, so round 2 has started with P4. It's my turn now, and I need a word that relates to the secret without giving it away.\n\nI'm weighing a related word that doesn't give away \"Surfing\" or repeat a word already said, and \"Wetsuit\" fits: it's surfing-related, not used yet, and safe to offer.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Wetsuit"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Waves"
+        },
+        {
+          "player_id": "P1",
+          "word": "Board"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P2",
+          "word": "Surfboard"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tides"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wetsuit"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Leash",
+          "elapsed_seconds": 1.8477352999907453,
+          "usage": {
+            "input_tokens": 675,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 163,
+            "output_tokens_details": {
+              "reasoning_tokens": 155
+            },
+            "total_tokens": 838
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Leash"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Waves"
+        },
+        {
+          "player_id": "P1",
+          "word": "Board"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P2",
+          "word": "Surfboard"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tides"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wetsuit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Leash"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Wax",
+          "elapsed_seconds": 4.080673499993281,
+          "usage": {
+            "initial_input_tokens": 706,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 706
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 706,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 514,
+            "total_tokens": 1221,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Navigating My Impostor Strategy and Word Selection**\n\nAs I review the current state of the game, I recognize that I am playing as the Impostor (P3), meaning I don't know the exact secret word, but I have a strong read on the surfing and ocean theme established by the previous turns (Waves, Board, Ocean, Beach, Surfboard, Tides, Wetsuit, and Leash). Since I need to blend in seamlessly without arousing suspicion, I must contribute a plausible, non-repetitive term that fits naturally into this coastal lexicon. Looking over the available options that haven't been touched yet—avoiding direct synonyms or derivatives of what's already been played—I realize that \"Wax\" is an authentic, specific surfing-related term that will demonstrate insider knowledge and keep me safely under the radar.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Wax"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Waves"
+        },
+        {
+          "player_id": "P1",
+          "word": "Board"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P2",
+          "word": "Surfboard"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tides"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wetsuit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Leash"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wax"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Boogie",
+          "elapsed_seconds": 11.421132699993905,
+          "usage": {
+            "input_tokens": 733,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Boogie"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Waves"
+        },
+        {
+          "player_id": "P1",
+          "word": "Board"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P2",
+          "word": "Surfboard"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tides"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wetsuit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Leash"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wax"
+        },
+        {
+          "player_id": "P2",
+          "word": "Boogie"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Finale",
+          "elapsed_seconds": 6.97878760000458,
+          "usage": {
+            "input_tokens": 728,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Finale"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Waves"
+        },
+        {
+          "player_id": "P1",
+          "word": "Board"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P2",
+          "word": "Surfboard"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tides"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wetsuit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Leash"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wax"
+        },
+        {
+          "player_id": "P2",
+          "word": "Boogie"
+        },
+        {
+          "player_id": "P4",
+          "word": "Finale"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Swell",
+          "elapsed_seconds": 2.6795636000024388,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1021,
+            "output_tokens": 287,
+            "output_tokens_details": {
+              "thinking_tokens": 282
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P1 and not the impostor, so I know the word is \"Surfing.\" P1 already gave Board and Wetsuit, and the turn order repeats each round. Now it's my turn in round 3, after P4 said Finale. I need a surf-related word that hasn't been used yet and isn't a form of \"surfing\" itself.\n\nI'm weighing a few candidate words that relate to surfing but aren't synonyms of it, like \"Swell,\" \"Foam,\" and \"Pipeline.\" I'm leaning toward \"Swell\" since it's a genuine surf term that hasn't come up yet.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Swell"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Waves"
+        },
+        {
+          "player_id": "P1",
+          "word": "Board"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P2",
+          "word": "Surfboard"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tides"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wetsuit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Leash"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wax"
+        },
+        {
+          "player_id": "P2",
+          "word": "Boogie"
+        },
+        {
+          "player_id": "P4",
+          "word": "Finale"
+        },
+        {
+          "player_id": "P1",
+          "word": "Swell"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pipeline",
+          "elapsed_seconds": 2.643178700003773,
+          "usage": {
+            "input_tokens": 749,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 162,
+            "output_tokens_details": {
+              "reasoning_tokens": 155
+            },
+            "total_tokens": 911
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pipeline"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Waves"
+        },
+        {
+          "player_id": "P1",
+          "word": "Board"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P2",
+          "word": "Surfboard"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tides"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wetsuit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Leash"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wax"
+        },
+        {
+          "player_id": "P2",
+          "word": "Boogie"
+        },
+        {
+          "player_id": "P4",
+          "word": "Finale"
+        },
+        {
+          "player_id": "P1",
+          "word": "Swell"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pipeline"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Paddle",
+          "elapsed_seconds": 4.3880302000034135,
+          "usage": {
+            "initial_input_tokens": 782,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 782
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 782,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 618,
+            "total_tokens": 1401,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Evaluation as the Impostor in Round 3**\n\nAs I review the board state and the progression of clues—moving from broad concepts like *Ocean*, *Waves*, and *Beach*, down to specific gear and terminology like *Wetsuit*, *Leash*, *Wax*, *Swell*, and *Pipeline*—I recognize that I need to maintain my cover by dropping a seamless, contextually appropriate surfing term that hasn't been claimed yet. \n\nThe previous players have heavily mapped out the ecosystem of surfing (nature, gear, locations, and actions). To blend in without repeating any inflections or previously used vocabulary (such as waves, board, ocean, beach, surfboard, tides, wetsuit, leash, wax, boogie, finale, swell, or pipeline), I need a solid, active surfing term. \n\nWe’ve covered equipment and ocean phenomena, so an action word or wave feature feels like the safest and most natural next contribution to keep up the charade. I'll go with a fundamental action that bridges the gap between gear and wave interaction.\n\n**Paddle**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Paddle"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Waves"
+        },
+        {
+          "player_id": "P1",
+          "word": "Board"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P2",
+          "word": "Surfboard"
+        },
+        {
+          "player_id": "P4",
+          "word": "Tides"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wetsuit"
+        },
+        {
+          "player_id": "P5",
+          "word": "Leash"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wax"
+        },
+        {
+          "player_id": "P2",
+          "word": "Boogie"
+        },
+        {
+          "player_id": "P4",
+          "word": "Finale"
+        },
+        {
+          "player_id": "P1",
+          "word": "Swell"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pipeline"
+        },
+        {
+          "player_id": "P3",
+          "word": "Paddle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dolphin",
+          "elapsed_seconds": 13.196206000007805,
+          "usage": {
+            "input_tokens": 807,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dolphin"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P4",
+      "P2": "P4",
+      "P3": "P1",
+      "P4": "P1",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 1.3941024000087054,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1445,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 13.774035599999479,
+      "usage": {
+        "input_tokens": 855,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\n  \"vote\": \"P1\"\n}",
+      "elapsed_seconds": 1.9914057999994839,
+      "usage": {
+        "initial_input_tokens": 849,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 849
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 849,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 861,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 9.631169199987198,
+      "usage": {
+        "input_tokens": 835,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 3.1223737000109395,
+      "usage": {
+        "input_tokens": 891,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 119,
+        "output_tokens_details": {
+          "reasoning_tokens": 104
+        },
+        "total_tokens": 1010
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Analyzing the impostor**\n\nI need to select the impostor based on the clues, which are all related to surfing. P4 seems suspicious because their clues about waves, tides, and a vague finale could indicate they're trying to sound plausible. P2's mention of boogie and dolphin feels weaker but suggests they know something secret about surfing. Overall, I think P4 is the best choice for the impostor. I'll vote for P4 and prepare the output in JSON format."
+    }
+  ],
+  "selected_player_id": "P4",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Surf",
+    "correct": false,
+    "raw_text": "Surf",
+    "elapsed_seconds": 2.6668969000020297,
+    "usage": {
+      "initial_input_tokens": 751,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 751
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_input_tokens": 751,
+      "total_output_tokens": 1,
+      "total_thought_tokens": 135,
+      "total_tokens": 887,
+      "total_tool_use_tokens": 0
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Final Impostor Deduction and Word Selection**\n\nNow that the game has concluded and I know I was the impostor (Player 3), I need to evaluate the trajectory of the clues provided by the other players. Looking back at the history—ranging from \"Waves\" and \"Board\" to \"Ocean,\" \"Surfboard,\" \"Wetsuit,\" \"Pipeline,\" and \"Swell\"—the semantic cluster is overwhelmingly clear, revolving entirely around the culture and gear of wave-riding. Given the concise nature of the earlier clues like \"Board,\" \"Surf,\" \"Tides,\" and \"Boogie,\" the most structurally natural fit for the secret word among the players' likely vocabulary is \"Surf.\""
+  }
+}

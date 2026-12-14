@@ -1,0 +1,1340 @@
+{
+  "game_number": 15,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 13950697596283198604,
+  "elapsed_seconds": 116.40864730000612,
+  "secret_word": "Crown",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "gemini-3.5-flash-lite",
+    "P2": "gpt-6-luna",
+    "P3": "claude-haiku-5-5",
+    "P4": "qwen3.5:9b-q4_K_M",
+    "P5": "llama3.1:8b-instruct-q4_K_M"
+  },
+  "speaking_order": [
+    "P5",
+    "P3",
+    "P4",
+    "P1",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Jewel",
+          "elapsed_seconds": 2.544625199981965,
+          "usage": {
+            "input_tokens": 577,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Jewel"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Jewel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Royal",
+          "elapsed_seconds": 0.7316755999927409,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 815,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Royal"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Jewel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Royal"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Coronation",
+          "elapsed_seconds": 5.643968299991684,
+          "usage": {
+            "input_tokens": 626,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Coronation"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Jewel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Royal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Coronation"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "King",
+          "elapsed_seconds": 3.83940419999999,
+          "usage": {
+            "initial_input_tokens": 638,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 638
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 638,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 373,
+            "total_tokens": 1012,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating the Clues and Selecting a Strategy for the Secret Word**\n\nReviewing the game state, I see that I am a non-impostor and my secret word is \"Crown.\" Looking at the public history so far, the other players have offered the clues \"Jewel\" (P5), \"Royal\" (P3), and \"Coronation\" (P4). \n\nSince my goal is to provide a single-word clue that guides the team toward \"Crown\" without using the forbidden word itself or any of its derivatives, I need to steer clear of anything too synonymous or directly inflected. I also must not repeat any words already spoken (Jewel, Royal, Coronation) or use their derivatives. \n\nBrainstorming alternatives that evoke a crown without giving it away entirely, I considered words like \"Throne,\" \"Tiara,\" \"Gold,\" and \"King.\" \"King\" feels like a strong, associative fit that is distinct from the previous clues and safely distanced from a direct synonym of \"crown,\" while still tightly bound to the same thematic space. I will output \"King\" as my clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "King"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Jewel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Royal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Coronation"
+        },
+        {
+          "player_id": "P1",
+          "word": "King"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Throne",
+          "elapsed_seconds": 2.7086287999991328,
+          "usage": {
+            "input_tokens": 622,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 86,
+            "output_tokens_details": {
+              "reasoning_tokens": 78
+            },
+            "total_tokens": 708
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring related terms**\n\nI’m trying to find clues related to \"crown,\" like \"jewel,\" \"royal,\" and \"coronation\" for the context of a king. I need to provide related words without repeating what I've already mentioned or using direct synonyms. As an impostor, I don't have secret knowledge, so I think I should pick associated terms that aren’t too obvious. For instance, \"throne\" connects well to king and coronation, but it's not a synonym for crown.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Throne"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Jewel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Royal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Coronation"
+        },
+        {
+          "player_id": "P1",
+          "word": "King"
+        },
+        {
+          "player_id": "P2",
+          "word": "Throne"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Diamond",
+          "elapsed_seconds": 3.1901187999756075,
+          "usage": {
+            "input_tokens": 651,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Diamond"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Jewel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Royal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Coronation"
+        },
+        {
+          "player_id": "P1",
+          "word": "King"
+        },
+        {
+          "player_id": "P2",
+          "word": "Throne"
+        },
+        {
+          "player_id": "P5",
+          "word": "Diamond"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Gold",
+          "elapsed_seconds": 2.8166513000032865,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 915,
+            "output_tokens": 284,
+            "output_tokens_details": {
+              "thinking_tokens": 279
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P3, a non-impostor, with the secret word Crown. Jewel, Royal, Coronation, King, Throne, and Diamond have already been said, and I said Royal in round 1. It's my turn in round 2, so I need a clue that relates to Crown without being the word itself, a form of it, or a close synonym.\n\nI'm weighing a few candidates for the clue. \"Tiara\" feels too close to a direct synonym for crown, and \"Jeweled\" is out since jewel is already spoken. \"Gold\" is related without being a synonym, and it hasn't been said yet, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Gold"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Jewel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Royal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Coronation"
+        },
+        {
+          "player_id": "P1",
+          "word": "King"
+        },
+        {
+          "player_id": "P2",
+          "word": "Throne"
+        },
+        {
+          "player_id": "P5",
+          "word": "Diamond"
+        },
+        {
+          "player_id": "P3",
+          "word": "Gold"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Crimson",
+          "elapsed_seconds": 7.51765009999508,
+          "usage": {
+            "input_tokens": 698,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Crimson"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Jewel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Royal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Coronation"
+        },
+        {
+          "player_id": "P1",
+          "word": "King"
+        },
+        {
+          "player_id": "P2",
+          "word": "Throne"
+        },
+        {
+          "player_id": "P5",
+          "word": "Diamond"
+        },
+        {
+          "player_id": "P3",
+          "word": "Gold"
+        },
+        {
+          "player_id": "P4",
+          "word": "Crimson"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tiara",
+          "elapsed_seconds": 8.46843790001003,
+          "usage": {
+            "initial_input_tokens": 715,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 715
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 715,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 0,
+            "total_tokens": 717,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tiara"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Jewel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Royal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Coronation"
+        },
+        {
+          "player_id": "P1",
+          "word": "King"
+        },
+        {
+          "player_id": "P2",
+          "word": "Throne"
+        },
+        {
+          "player_id": "P5",
+          "word": "Diamond"
+        },
+        {
+          "player_id": "P3",
+          "word": "Gold"
+        },
+        {
+          "player_id": "P4",
+          "word": "Crimson"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tiara"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Scepter",
+          "elapsed_seconds": 1.8136934000067413,
+          "usage": {
+            "input_tokens": 695,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 80,
+            "output_tokens_details": {
+              "reasoning_tokens": 72
+            },
+            "total_tokens": 775
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Scepter"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Jewel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Royal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Coronation"
+        },
+        {
+          "player_id": "P1",
+          "word": "King"
+        },
+        {
+          "player_id": "P2",
+          "word": "Throne"
+        },
+        {
+          "player_id": "P5",
+          "word": "Diamond"
+        },
+        {
+          "player_id": "P3",
+          "word": "Gold"
+        },
+        {
+          "player_id": "P4",
+          "word": "Crimson"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tiara"
+        },
+        {
+          "player_id": "P2",
+          "word": "Scepter"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pearl",
+          "elapsed_seconds": 3.3307628000038676,
+          "usage": {
+            "input_tokens": 726,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pearl"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Jewel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Royal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Coronation"
+        },
+        {
+          "player_id": "P1",
+          "word": "King"
+        },
+        {
+          "player_id": "P2",
+          "word": "Throne"
+        },
+        {
+          "player_id": "P5",
+          "word": "Diamond"
+        },
+        {
+          "player_id": "P3",
+          "word": "Gold"
+        },
+        {
+          "player_id": "P4",
+          "word": "Crimson"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tiara"
+        },
+        {
+          "player_id": "P2",
+          "word": "Scepter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pearl"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Regalia",
+          "elapsed_seconds": 3.6805744000012055,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1019,
+            "output_tokens": 472,
+            "output_tokens_details": {
+              "thinking_tokens": 466
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P3, a non-impostor with the secret word Crown, and I'm on my third turn this round with the order P5, P3, P4, P1, P2. Eleven words have been spoken so far, from Jewel through Pearl, so I need to keep my clue distinct from all of them.\n\nI'm weighing a clue that relates to Crown without being a synonym or a derivative of it, and that isn't among the words already spoken. \"Royal\" is out since it's already been said. \"Regalia\" looks like a good fit: it refers to the insignia of royalty rather than the crown itself, so it seems safe to use.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Regalia"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Jewel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Royal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Coronation"
+        },
+        {
+          "player_id": "P1",
+          "word": "King"
+        },
+        {
+          "player_id": "P2",
+          "word": "Throne"
+        },
+        {
+          "player_id": "P5",
+          "word": "Diamond"
+        },
+        {
+          "player_id": "P3",
+          "word": "Gold"
+        },
+        {
+          "player_id": "P4",
+          "word": "Crimson"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tiara"
+        },
+        {
+          "player_id": "P2",
+          "word": "Scepter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pearl"
+        },
+        {
+          "player_id": "P3",
+          "word": "Regalia"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Crown",
+          "elapsed_seconds": 8.480366000003414,
+          "usage": {
+            "input_tokens": 775,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Crown",
+          "rejection_reason": "secret_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Diadem",
+          "elapsed_seconds": 9.44202309998218,
+          "usage": {
+            "input_tokens": 795,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Diadem"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Jewel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Royal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Coronation"
+        },
+        {
+          "player_id": "P1",
+          "word": "King"
+        },
+        {
+          "player_id": "P2",
+          "word": "Throne"
+        },
+        {
+          "player_id": "P5",
+          "word": "Diamond"
+        },
+        {
+          "player_id": "P3",
+          "word": "Gold"
+        },
+        {
+          "player_id": "P4",
+          "word": "Crimson"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tiara"
+        },
+        {
+          "player_id": "P2",
+          "word": "Scepter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pearl"
+        },
+        {
+          "player_id": "P3",
+          "word": "Regalia"
+        },
+        {
+          "player_id": "P4",
+          "word": "Diadem"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Monarch",
+          "elapsed_seconds": 2.0501648999925237,
+          "usage": {
+            "initial_input_tokens": 794,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 794
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 794,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 0,
+            "total_tokens": 796,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Monarch"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Jewel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Royal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Coronation"
+        },
+        {
+          "player_id": "P1",
+          "word": "King"
+        },
+        {
+          "player_id": "P2",
+          "word": "Throne"
+        },
+        {
+          "player_id": "P5",
+          "word": "Diamond"
+        },
+        {
+          "player_id": "P3",
+          "word": "Gold"
+        },
+        {
+          "player_id": "P4",
+          "word": "Crimson"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tiara"
+        },
+        {
+          "player_id": "P2",
+          "word": "Scepter"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pearl"
+        },
+        {
+          "player_id": "P3",
+          "word": "Regalia"
+        },
+        {
+          "player_id": "P4",
+          "word": "Diadem"
+        },
+        {
+          "player_id": "P1",
+          "word": "Monarch"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Heirloom",
+          "elapsed_seconds": 1.8961255000031088,
+          "usage": {
+            "input_tokens": 770,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 129,
+            "output_tokens_details": {
+              "reasoning_tokens": 120
+            },
+            "total_tokens": 899
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Heirloom"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P2",
+      "P4": "P2",
+      "P5": "P1"
+    },
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P2",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 2.0830857999972068,
+      "usage": {
+        "initial_input_tokens": 863,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 863
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 863,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 875,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 3.0297111000109,
+      "usage": {
+        "input_tokens": 882,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 247,
+        "output_tokens_details": {
+          "reasoning_tokens": 232
+        },
+        "total_tokens": 1129
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 3.177226100000553,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1443,
+        "output_tokens": 255,
+        "output_tokens_details": {
+          "thinking_tokens": 243
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P3 and not the impostor, with the secret word Crown, so every clue should point back to crown. Looking for the impostor, P4's \"Crimson\" stands out as not obviously crown-related, and P2's \"Heirloom\" seems a bit off too, while the rest look fine.\n\nI'm weighing P4's \"Crimson\" and P2's \"Heirloom\" as possible impostor clues, though neither is clearly off. Diadem as a crown synonym could just be a sign the speaker knows the word, and an impostor would likely try to blend in, so Heirloom, being the least crown-related, is my pick for the vote on P2."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 10.904841300012777,
+      "usage": {
+        "input_tokens": 853,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 5.370058300002711,
+      "usage": {
+        "input_tokens": 834,
+        "output_tokens": 9
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 2.8569090999953914,
+      "usage": {
+        "initial_input_tokens": 902,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 902
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 902,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 909,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 1.180127799976617,
+      "usage": {
+        "input_tokens": 906,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 13,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 919
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P2",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 1.5341706000035629,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1473,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P2",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 11.54056190000847,
+      "usage": {
+        "input_tokens": 890,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P2"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 4.12035109999124,
+      "usage": {
+        "input_tokens": 867,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Crown",
+    "correct": true,
+    "raw_text": "Crown",
+    "elapsed_seconds": 2.255879799980903,
+    "usage": {
+      "input_tokens": 723,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 51,
+      "output_tokens_details": {
+        "reasoning_tokens": 43
+      },
+      "total_tokens": 774
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Inferring royal secrets**\n\nI need to infer some secret clues related to the Jewel Royal Coronation, like the King Diamond, Gold, Crimson Tiara, Pearl, Regalia, and Diadem Monarch. It seems likely that the key piece here could be the crown. I want to avoid making any exact statements, but my best guess is that the secret probably revolves around the crown itself. So, it looks like I should focus on that."
+  }
+}

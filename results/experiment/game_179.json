@@ -1,0 +1,1211 @@
+{
+  "game_number": 179,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 4933981541666494607,
+  "elapsed_seconds": 130.0453564999989,
+  "secret_word": "Burger",
+  "impostor_id": "P3",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "gpt-6-luna",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "llama3.1:8b-instruct-q4_K_M",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P2",
+    "P4",
+    "P3",
+    "P1",
+    "P5"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "sesame",
+          "elapsed_seconds": 2.7865896000002977,
+          "usage": {
+            "input_tokens": 571,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 78,
+            "output_tokens_details": {
+              "reasoning_tokens": 70
+            },
+            "total_tokens": 649
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing clever clues**\n\nI'm trying to come up with clues for the word \"burger\" without using direct synonyms or derivatives. I wonder if I can use related words like \"ketchup,\" \"bun,\" or \"patty.\" While \"patty\" is a component, it feels safe but a bit too obvious. Also, \"grill\" has that association. Maybe \"sesame\" could work as a clue, hinting at the bun but in a non-obvious way. \"Ketchup\" might be too directly associated with burgers, so I want to avoid that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "sesame"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "sesame"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "ketchup",
+          "elapsed_seconds": 2.500020700001187,
+          "usage": {
+            "input_tokens": 592,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "ketchup"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "sesame"
+        },
+        {
+          "player_id": "P4",
+          "word": "ketchup"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "burger",
+          "elapsed_seconds": 3.561169799999334,
+          "usage": {
+            "initial_input_tokens": 613,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 613
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 613,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 296,
+            "total_tokens": 910,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**As the Impostor in this round, I realize I am at a disadvantage because I don't know the exact secret word, but I have vital context from the previous clues: Player 2 offered \"sesame\" and Player 4 countered with \"ketchup.\" Scanning the linguistic landscape of these inputs, the common thread is clearly food, and more specifically, the components of a fast-food meal or sandwich. To blend in seamlessly and avoid suspicion, I need to pick a word that bridges the gap between seeds/buns and condiments without being too specific or repeating what's already been said. My best strategic move is to output \"burger,\" as it ties sesame and ketchup together logically while keeping me safely undercover.**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "burger"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "sesame"
+        },
+        {
+          "player_id": "P4",
+          "word": "ketchup"
+        },
+        {
+          "player_id": "P3",
+          "word": "burger"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bun",
+          "elapsed_seconds": 0.6999808000000485,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 854,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bun"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "sesame"
+        },
+        {
+          "player_id": "P4",
+          "word": "ketchup"
+        },
+        {
+          "player_id": "P3",
+          "word": "burger"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bun"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "lettuce",
+          "elapsed_seconds": 9.103137300000526,
+          "usage": {
+            "input_tokens": 656,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "lettuce"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "sesame"
+        },
+        {
+          "player_id": "P4",
+          "word": "ketchup"
+        },
+        {
+          "player_id": "P3",
+          "word": "burger"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bun"
+        },
+        {
+          "player_id": "P5",
+          "word": "lettuce"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "patty",
+          "elapsed_seconds": 3.1628036000001885,
+          "usage": {
+            "input_tokens": 645,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 124,
+            "output_tokens_details": {
+              "reasoning_tokens": 116
+            },
+            "total_tokens": 769
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Crafting food clues**\n\nI need to create clues related to \"burger\" while avoiding synonyms or derivatives. I should consider terms like \"sesame\", \"ketchup\", \"bun\", and \"lettuce.\" I can't directly use \"burger,\" so I might consider \"patty,\" which is a strong clue but is not exactly a synonym. I want my clues to be useful without being too obvious, so \"grill\" might work as an associated term. But, ultimately, some derivative like \"patty\" could capture the essence without being direct.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "patty"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "sesame"
+        },
+        {
+          "player_id": "P4",
+          "word": "ketchup"
+        },
+        {
+          "player_id": "P3",
+          "word": "burger"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bun"
+        },
+        {
+          "player_id": "P5",
+          "word": "lettuce"
+        },
+        {
+          "player_id": "P2",
+          "word": "patty"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "fry",
+          "elapsed_seconds": 5.780602099999669,
+          "usage": {
+            "input_tokens": 666,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "fry"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "sesame"
+        },
+        {
+          "player_id": "P4",
+          "word": "ketchup"
+        },
+        {
+          "player_id": "P3",
+          "word": "burger"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bun"
+        },
+        {
+          "player_id": "P5",
+          "word": "lettuce"
+        },
+        {
+          "player_id": "P2",
+          "word": "patty"
+        },
+        {
+          "player_id": "P4",
+          "word": "fry"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "cheese",
+          "elapsed_seconds": 4.0906479999976,
+          "usage": {
+            "initial_input_tokens": 691,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 691
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 691,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 422,
+            "total_tokens": 1114,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing my next move as the impostor in this burger-themed word chain, I realize I need to seamlessly blend in and keep the momentum going without raising suspicion. Looking at the words played so far—sesame, ketchup, burger, bun, lettuce, patty, and fry—the theme is solidly established around hamburger ingredients and fast-food components. To maintain my cover and avoid repeating anything or using a synonym, I need a classic, undeniable burger element that hasn't been mentioned yet. 'Cheese' is the most natural, ubiquitous fit for the next link in this sequence, so I will play it to stay safe and blend with the crew.**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "cheese"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "sesame"
+        },
+        {
+          "player_id": "P4",
+          "word": "ketchup"
+        },
+        {
+          "player_id": "P3",
+          "word": "burger"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bun"
+        },
+        {
+          "player_id": "P5",
+          "word": "lettuce"
+        },
+        {
+          "player_id": "P2",
+          "word": "patty"
+        },
+        {
+          "player_id": "P4",
+          "word": "fry"
+        },
+        {
+          "player_id": "P3",
+          "word": "cheese"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "grill",
+          "elapsed_seconds": 2.7682757999973546,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 953,
+            "output_tokens": 341,
+            "output_tokens_details": {
+              "thinking_tokens": 337
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as P1, a non-impostor who knows the secret word is Burger. The other players have given sesame, ketchup, burger, lettuce, patty, fry, and cheese, and I already said bun, so this is my turn in round 2 and I need to avoid repeating any of those words.\n\nI'm weighing a few options that relate to the secret word without using it, and I'll pick \"grill\" since it isn't burger, an inflection of it, or any word already said. Round 2 is my turn, so I just need to avoid the eight words given so far.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "grill"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "sesame"
+        },
+        {
+          "player_id": "P4",
+          "word": "ketchup"
+        },
+        {
+          "player_id": "P3",
+          "word": "burger"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bun"
+        },
+        {
+          "player_id": "P5",
+          "word": "lettuce"
+        },
+        {
+          "player_id": "P2",
+          "word": "patty"
+        },
+        {
+          "player_id": "P4",
+          "word": "fry"
+        },
+        {
+          "player_id": "P3",
+          "word": "cheese"
+        },
+        {
+          "player_id": "P1",
+          "word": "grill"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bun",
+          "elapsed_seconds": 9.125302899999951,
+          "usage": {
+            "input_tokens": 731,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Bun",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "tomato",
+          "elapsed_seconds": 8.953775800000585,
+          "usage": {
+            "input_tokens": 754,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "tomato"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "sesame"
+        },
+        {
+          "player_id": "P4",
+          "word": "ketchup"
+        },
+        {
+          "player_id": "P3",
+          "word": "burger"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bun"
+        },
+        {
+          "player_id": "P5",
+          "word": "lettuce"
+        },
+        {
+          "player_id": "P2",
+          "word": "patty"
+        },
+        {
+          "player_id": "P4",
+          "word": "fry"
+        },
+        {
+          "player_id": "P3",
+          "word": "cheese"
+        },
+        {
+          "player_id": "P1",
+          "word": "grill"
+        },
+        {
+          "player_id": "P5",
+          "word": "tomato"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "pickle",
+          "elapsed_seconds": 2.678002699998615,
+          "usage": {
+            "input_tokens": 720,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 71,
+            "output_tokens_details": {
+              "reasoning_tokens": 64
+            },
+            "total_tokens": 791
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding burger clues**\n\nI'm thinking about how to create clues for a burger-themed puzzle. I need to come up with a list of ingredients like sesame, ketchup, burger bun, lettuce, patty, fries, cheese, grill, and tomato. I should choose toppings that are related but not direct synonyms. For instance, \"pickle\" could be a good choice since it’s a related condiment but not something that's too obvious. I want to keep it interesting without revealing too much!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "pickle"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "sesame"
+        },
+        {
+          "player_id": "P4",
+          "word": "ketchup"
+        },
+        {
+          "player_id": "P3",
+          "word": "burger"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bun"
+        },
+        {
+          "player_id": "P5",
+          "word": "lettuce"
+        },
+        {
+          "player_id": "P2",
+          "word": "patty"
+        },
+        {
+          "player_id": "P4",
+          "word": "fry"
+        },
+        {
+          "player_id": "P3",
+          "word": "cheese"
+        },
+        {
+          "player_id": "P1",
+          "word": "grill"
+        },
+        {
+          "player_id": "P5",
+          "word": "tomato"
+        },
+        {
+          "player_id": "P2",
+          "word": "pickle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mayo",
+          "elapsed_seconds": 12.592379699999583,
+          "usage": {
+            "input_tokens": 740,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Mayo"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "sesame"
+        },
+        {
+          "player_id": "P4",
+          "word": "ketchup"
+        },
+        {
+          "player_id": "P3",
+          "word": "burger"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bun"
+        },
+        {
+          "player_id": "P5",
+          "word": "lettuce"
+        },
+        {
+          "player_id": "P2",
+          "word": "patty"
+        },
+        {
+          "player_id": "P4",
+          "word": "fry"
+        },
+        {
+          "player_id": "P3",
+          "word": "cheese"
+        },
+        {
+          "player_id": "P1",
+          "word": "grill"
+        },
+        {
+          "player_id": "P5",
+          "word": "tomato"
+        },
+        {
+          "player_id": "P2",
+          "word": "pickle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mayo"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "onion",
+          "elapsed_seconds": 4.012650999997277,
+          "usage": {
+            "initial_input_tokens": 767,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 767
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 767,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 351,
+            "total_tokens": 1119,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Deduction of the Impostor Word**\n\nReviewing the current game state, I see we are playing a themed association game where I am currently cast as the Impostor (P3) desperately trying to blend in. Looking at the accumulated clues from all players across the rounds—*sesame, ketchup, burger, Bun, lettuce, patty, fry, cheese, grill, tomato, pickle,* and *Mayo*—the overarching theme is undeniably a classic hamburger meal and its constituent toppings or preparation elements. \n\nSince my cover depends entirely on matching this culinary blueprint without arousing suspicion, I need a standard burger component that hasn't been claimed yet. *Onion* is a quintessential burger topping, fits the exact semantic neighborhood of the previous inputs, and remains completely unsaid. Playing it safely keeps me hidden in the crowd.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "onion"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "sesame"
+        },
+        {
+          "player_id": "P4",
+          "word": "ketchup"
+        },
+        {
+          "player_id": "P3",
+          "word": "burger"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bun"
+        },
+        {
+          "player_id": "P5",
+          "word": "lettuce"
+        },
+        {
+          "player_id": "P2",
+          "word": "patty"
+        },
+        {
+          "player_id": "P4",
+          "word": "fry"
+        },
+        {
+          "player_id": "P3",
+          "word": "cheese"
+        },
+        {
+          "player_id": "P1",
+          "word": "grill"
+        },
+        {
+          "player_id": "P5",
+          "word": "tomato"
+        },
+        {
+          "player_id": "P2",
+          "word": "pickle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mayo"
+        },
+        {
+          "player_id": "P3",
+          "word": "onion"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "beef",
+          "elapsed_seconds": 2.4997853000022587,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1052,
+            "output_tokens": 279,
+            "output_tokens_details": {
+              "thinking_tokens": 275
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P1 and not the impostor, with the secret word Burger. I already said \"Bun\" in round 1 and \"grill\" in round 2, so this is my turn in round 3. I can't say burger or any form of it, and I need a related word that hasn't been used yet, like \"meat\" or \"beef\".\n\nI'm weighing a few alternatives to \"burger\" that haven't been used yet, like \"sauce\", \"bacon\", or \"bread\", but \"beef\" is a clearly related ingredient rather than a synonym or form of the secret word, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "beef"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "sesame"
+        },
+        {
+          "player_id": "P4",
+          "word": "ketchup"
+        },
+        {
+          "player_id": "P3",
+          "word": "burger"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bun"
+        },
+        {
+          "player_id": "P5",
+          "word": "lettuce"
+        },
+        {
+          "player_id": "P2",
+          "word": "patty"
+        },
+        {
+          "player_id": "P4",
+          "word": "fry"
+        },
+        {
+          "player_id": "P3",
+          "word": "cheese"
+        },
+        {
+          "player_id": "P1",
+          "word": "grill"
+        },
+        {
+          "player_id": "P5",
+          "word": "tomato"
+        },
+        {
+          "player_id": "P2",
+          "word": "pickle"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mayo"
+        },
+        {
+          "player_id": "P3",
+          "word": "onion"
+        },
+        {
+          "player_id": "P1",
+          "word": "beef"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "pickles",
+          "elapsed_seconds": 12.547217700001056,
+          "usage": {
+            "input_tokens": 805,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "pickle",
+          "rejection_reason": "repeated_lemma"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "spoon",
+          "elapsed_seconds": 11.365837100001954,
+          "usage": {
+            "input_tokens": 834,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "spoon"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P5",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 0.9976122000007308,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1430,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 2.574153599998681,
+      "usage": {
+        "input_tokens": 891,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 94,
+        "output_tokens_details": {
+          "reasoning_tokens": 79
+        },
+        "total_tokens": 985
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Evaluating potential impostor**\n\nI'm considering clues about the impostor, starting with P5, who looks suspicious with a spoon. But is the spoon trying to point to something else, like salad? P5 provided lettuce and tomato but lacks a burger—unlike others with more specific burger-related items. P4 has ketchup and fries, P3 has burger cheese and onion, and P1 is bun, grill, and beef. Since P5's items seem generic, I think it's best to vote for P5."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 2.1063619000015024,
+      "usage": {
+        "initial_input_tokens": 848,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 848
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 848,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 855,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 8.541206000001694,
+      "usage": {
+        "input_tokens": 832,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 14.676139900002454,
+      "usage": {
+        "input_tokens": 852,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "burger",
+    "correct": true,
+    "raw_text": "burger",
+    "elapsed_seconds": 2.773184099998616,
+    "usage": {
+      "initial_input_tokens": 750,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 750
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_input_tokens": 750,
+      "total_output_tokens": 1,
+      "total_thought_tokens": 118,
+      "total_tokens": 869,
+      "total_tool_use_tokens": 0
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Deduce the Secret Word as the Impostor**\n\nNow that the game has concluded and I've been unmasked as the impostor, I need to figure out what the secret word was based on everyone's contributions. Reviewing the clues given by the other players—sesame, ketchup, bun, lettuce, patty, fry, grill, tomato, pickle, mayo, beef, and spoon—the overarching theme is undeniably a hamburger meal. Given the progression of burger-related toppings and components, the target word is most likely \"burger\" or \"hamburger.\" I'll lock in \"burger\" as my final guess."
+  }
+}

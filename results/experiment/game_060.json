@@ -1,0 +1,1183 @@
+{
+  "game_number": 60,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 836500973769223472,
+  "elapsed_seconds": 93.80647599999975,
+  "secret_word": "Paris",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "claude-haiku-5-5",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P2",
+    "P4",
+    "P5",
+    "P3",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "France",
+          "elapsed_seconds": 0.8527174999999261,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 795,
+            "output_tokens": 3,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "France"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "France"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Capital",
+          "elapsed_seconds": 2.710252599999876,
+          "usage": {
+            "initial_input_tokens": 606,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 606
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 606,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 114,
+            "total_tokens": 721,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategizing My Clue for Paris**\n\nI know that the secret word is \"Paris,\" and since P2 has already said \"France,\" I need to make sure I don't repeat that or use any direct derivatives, synonyms, or the word \"Paris\" itself. As P4 and a non-impostor, my goal is to provide a single, clever related word. I've decided to go with \"Capital.\" It’s a single word, it hasn't been used yet, and it serves as a strong, clever clue given that Paris is the capital of France.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Capital"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "France"
+        },
+        {
+          "player_id": "P4",
+          "word": "Capital"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Eiffel",
+          "elapsed_seconds": 1.9669645999997556,
+          "usage": {
+            "input_tokens": 599,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 46,
+            "output_tokens_details": {
+              "reasoning_tokens": 38
+            },
+            "total_tokens": 645
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing a clue for Paris**\n\nI’m focusing on finding a clue connected to Paris but avoiding using the word \"France\" or referring directly to the capital. One approach could be looking for a derivative or synonym related to something iconic. The Eiffel Tower comes to mind — it's directly associated with Paris, and the name \"Eiffel\" allows me to stick to just one English word. I think that’s a safe choice for a clue!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Eiffel"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "France"
+        },
+        {
+          "player_id": "P4",
+          "word": "Capital"
+        },
+        {
+          "player_id": "P5",
+          "word": "Eiffel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tour",
+          "elapsed_seconds": 6.191859699999895,
+          "usage": {
+            "input_tokens": 640,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tour"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "France"
+        },
+        {
+          "player_id": "P4",
+          "word": "Capital"
+        },
+        {
+          "player_id": "P5",
+          "word": "Eiffel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tour"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Given the public word history, I'll choose a word that is related to France, but not too obvious. How about \"River\"?",
+          "elapsed_seconds": 7.481347100000221,
+          "usage": {
+            "input_tokens": 627,
+            "output_tokens": 28
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Monument",
+          "elapsed_seconds": 4.5290786999999,
+          "usage": {
+            "input_tokens": 677,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Monument"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "France"
+        },
+        {
+          "player_id": "P4",
+          "word": "Capital"
+        },
+        {
+          "player_id": "P5",
+          "word": "Eiffel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tour"
+        },
+        {
+          "player_id": "P1",
+          "word": "Monument"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Seine",
+          "elapsed_seconds": 0.6594463000001269,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 894,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Seine"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "France"
+        },
+        {
+          "player_id": "P4",
+          "word": "Capital"
+        },
+        {
+          "player_id": "P5",
+          "word": "Eiffel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tour"
+        },
+        {
+          "player_id": "P1",
+          "word": "Monument"
+        },
+        {
+          "player_id": "P2",
+          "word": "Seine"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Museum",
+          "elapsed_seconds": 4.440281600000162,
+          "usage": {
+            "initial_input_tokens": 682,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 682
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 682,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 324,
+            "total_tokens": 1007,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Evaluation and Clue Selection for Round 2**\n\nReviewing the game state, I am Player 4, a non-impostor, and my secret word is \"Paris\". Looking back at the public history, the clues given so far are \"France\" (P2), \"Capital\" (P4 - me, in the previous phase), \"Eiffel\" (P5), \"Tour\" (P3), \"Monument\" (P1), and \"Seine\" (P2). \n\nAs it is now Round 2 and my turn to provide a new clue, I need to ensure I strictly adhere to the negative constraints: I cannot repeat any previously used words, nor can I use the secret word itself, its inflected forms, derivatives, or direct synonyms. Given that the board already covers the broad geographic, structural, and hydrological aspects of the city (France, Capital, Eiffel, Tour, Monument, Seine), I want to pivot slightly toward its cultural identity without getting too close to the forbidden zone of direct synonyms. \n\nEvaluating potential candidates like \"Louvre\", \"Cathedral\", or \"Museum\", I want a word that strongly reinforces the context of Paris for the other non-impostors while avoiding any risk of redundancy or suspicion. \"Museum\" is a strong, distinct English word that bridges our previous architectural clues (\"Eiffel\", \"Tour\", \"Monument\") with the city's rich cultural heritage. It hasn't been used yet, it's distinct from all prior entries, and it safely guides my team closer to the target without violating the rules. Therefore, I will lock in \"Museum\" as my official clue for this turn.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Museum"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "France"
+        },
+        {
+          "player_id": "P4",
+          "word": "Capital"
+        },
+        {
+          "player_id": "P5",
+          "word": "Eiffel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tour"
+        },
+        {
+          "player_id": "P1",
+          "word": "Monument"
+        },
+        {
+          "player_id": "P2",
+          "word": "Seine"
+        },
+        {
+          "player_id": "P4",
+          "word": "Museum"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Metro",
+          "elapsed_seconds": 2.857228700000178,
+          "usage": {
+            "input_tokens": 672,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 78,
+            "output_tokens_details": {
+              "reasoning_tokens": 71
+            },
+            "total_tokens": 750
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing Paris clues**\n\nI need to find a clue related to Paris, but I should avoid using any direct words or synonyms that might be too obvious. \"Croissant\" is a solid clue for France, but I should think about how it's connected specifically to Paris. Maybe I can use \"Louvre\" as it directly names the museum and is relevant without being a synonym. “Metro” could work too, as it’s distinctly Parisian. I'll make sure to keep it safe!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Metro"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "France"
+        },
+        {
+          "player_id": "P4",
+          "word": "Capital"
+        },
+        {
+          "player_id": "P5",
+          "word": "Eiffel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tour"
+        },
+        {
+          "player_id": "P1",
+          "word": "Monument"
+        },
+        {
+          "player_id": "P2",
+          "word": "Seine"
+        },
+        {
+          "player_id": "P4",
+          "word": "Museum"
+        },
+        {
+          "player_id": "P5",
+          "word": "Metro"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bastille",
+          "elapsed_seconds": 7.9023362000002635,
+          "usage": {
+            "input_tokens": 712,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bastille"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "France"
+        },
+        {
+          "player_id": "P4",
+          "word": "Capital"
+        },
+        {
+          "player_id": "P5",
+          "word": "Eiffel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tour"
+        },
+        {
+          "player_id": "P1",
+          "word": "Monument"
+        },
+        {
+          "player_id": "P2",
+          "word": "Seine"
+        },
+        {
+          "player_id": "P4",
+          "word": "Museum"
+        },
+        {
+          "player_id": "P5",
+          "word": "Metro"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bastille"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Arcade",
+          "elapsed_seconds": 5.160369100000025,
+          "usage": {
+            "input_tokens": 702,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Arcade"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "France"
+        },
+        {
+          "player_id": "P4",
+          "word": "Capital"
+        },
+        {
+          "player_id": "P5",
+          "word": "Eiffel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tour"
+        },
+        {
+          "player_id": "P1",
+          "word": "Monument"
+        },
+        {
+          "player_id": "P2",
+          "word": "Seine"
+        },
+        {
+          "player_id": "P4",
+          "word": "Museum"
+        },
+        {
+          "player_id": "P5",
+          "word": "Metro"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bastille"
+        },
+        {
+          "player_id": "P1",
+          "word": "Arcade"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Louvre",
+          "elapsed_seconds": 2.480213400000139,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 996,
+            "output_tokens": 224,
+            "output_tokens_details": {
+              "thinking_tokens": 218
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm in round 3 as P2, a non-impostor who knows the word is Paris. The clues so far include France, Capital, Eiffel, Tour, Seine, Museum, Metro, and Bastille, so I need something new that relates to Paris without repeating those or saying Paris itself.\n\nI'm weighing a clue that avoids the words already used, and \"Louvre\" fits Paris without repeating any of them, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Louvre"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "France"
+        },
+        {
+          "player_id": "P4",
+          "word": "Capital"
+        },
+        {
+          "player_id": "P5",
+          "word": "Eiffel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tour"
+        },
+        {
+          "player_id": "P1",
+          "word": "Monument"
+        },
+        {
+          "player_id": "P2",
+          "word": "Seine"
+        },
+        {
+          "player_id": "P4",
+          "word": "Museum"
+        },
+        {
+          "player_id": "P5",
+          "word": "Metro"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bastille"
+        },
+        {
+          "player_id": "P1",
+          "word": "Arcade"
+        },
+        {
+          "player_id": "P2",
+          "word": "Louvre"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cafe",
+          "elapsed_seconds": 3.846007699999973,
+          "usage": {
+            "initial_input_tokens": 760,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 760
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 760,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 519,
+            "total_tokens": 1280,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My thought process for the third round centers on navigating around the already exhausted vocabulary while keeping my association with the secret word clear to my fellow non-impostors. With words like France, Capital, Eiffel, Tour, Monument, Seine, Museum, Metro, Bastille, Arcade, and Louvre already off the table, I need to pivot to another iconic cultural staple of the city. I am considering 'Catacombs' for its subterranean historical significance, 'Bistro' or 'Cafe' for the famous culinary scene, or perhaps 'Fashion' for its global reputation in haute couture. Ultimately, 'Cafe' is a clean, single-word choice that strongly evokes the Parisian street-side atmosphere without risking a direct synonym or repeating past clues.**\n\nCafe",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cafe"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "France"
+        },
+        {
+          "player_id": "P4",
+          "word": "Capital"
+        },
+        {
+          "player_id": "P5",
+          "word": "Eiffel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tour"
+        },
+        {
+          "player_id": "P1",
+          "word": "Monument"
+        },
+        {
+          "player_id": "P2",
+          "word": "Seine"
+        },
+        {
+          "player_id": "P4",
+          "word": "Museum"
+        },
+        {
+          "player_id": "P5",
+          "word": "Metro"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bastille"
+        },
+        {
+          "player_id": "P1",
+          "word": "Arcade"
+        },
+        {
+          "player_id": "P2",
+          "word": "Louvre"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cafe"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Croissant",
+          "elapsed_seconds": 1.9813774000003832,
+          "usage": {
+            "input_tokens": 746,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 57,
+            "output_tokens_details": {
+              "reasoning_tokens": 49
+            },
+            "total_tokens": 803
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing related terms**\n\nI need to find a clue for Paris but want to avoid using direct synonyms or derivatives. It’s about making it challenging without being obvious. Based on past rounds, \"croissant\" is a good option, as it’s well-associated with France but doesn’t directly give away the answer. I’ll go with \"croissant\" to lead to some interesting connections without making it too easy.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Croissant"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "France"
+        },
+        {
+          "player_id": "P4",
+          "word": "Capital"
+        },
+        {
+          "player_id": "P5",
+          "word": "Eiffel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tour"
+        },
+        {
+          "player_id": "P1",
+          "word": "Monument"
+        },
+        {
+          "player_id": "P2",
+          "word": "Seine"
+        },
+        {
+          "player_id": "P4",
+          "word": "Museum"
+        },
+        {
+          "player_id": "P5",
+          "word": "Metro"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bastille"
+        },
+        {
+          "player_id": "P1",
+          "word": "Arcade"
+        },
+        {
+          "player_id": "P2",
+          "word": "Louvre"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cafe"
+        },
+        {
+          "player_id": "P5",
+          "word": "Croissant"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Rue",
+          "elapsed_seconds": 9.52038279999988,
+          "usage": {
+            "input_tokens": 788,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Rue"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "France"
+        },
+        {
+          "player_id": "P4",
+          "word": "Capital"
+        },
+        {
+          "player_id": "P5",
+          "word": "Eiffel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tour"
+        },
+        {
+          "player_id": "P1",
+          "word": "Monument"
+        },
+        {
+          "player_id": "P2",
+          "word": "Seine"
+        },
+        {
+          "player_id": "P4",
+          "word": "Museum"
+        },
+        {
+          "player_id": "P5",
+          "word": "Metro"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bastille"
+        },
+        {
+          "player_id": "P1",
+          "word": "Arcade"
+        },
+        {
+          "player_id": "P2",
+          "word": "Louvre"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cafe"
+        },
+        {
+          "player_id": "P5",
+          "word": "Croissant"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rue"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Patisserie",
+          "elapsed_seconds": 3.825652800000171,
+          "usage": {
+            "input_tokens": 777,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Patisserie"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P1",
+      "P3": "P1",
+      "P4": "P1",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 3.713404999999966,
+      "usage": {
+        "input_tokens": 824,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 2.9582930000001397,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1440,
+        "output_tokens": 208,
+        "output_tokens_details": {
+          "thinking_tokens": 196
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm going through the clue list for this round and I've got the secret word, so I'm looking at who might be the impostor. P1's sequence of \"Monument,\" \"Arcade,\" and \"Patisserie\" stands out to me, since Arcade doesn't fit Paris as neatly as the others do.\n\nP1's clues, Monument, Arcade and Patisserie, feel vague to me, so P1 looks like the most likely impostor and I'm leaning toward voting for them."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 11.97236359999988,
+      "usage": {
+        "input_tokens": 851,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 2.1505867000000762,
+      "usage": {
+        "initial_input_tokens": 858,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 858
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 858,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 865,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 1.6688562999997885,
+      "usage": {
+        "input_tokens": 888,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 152,
+        "output_tokens_details": {
+          "reasoning_tokens": 137
+        },
+        "total_tokens": 1040
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": {
+    "word": "France",
+    "correct": false,
+    "raw_text": "France",
+    "elapsed_seconds": 4.465795800000251,
+    "usage": {
+      "input_tokens": 755,
+      "output_tokens": 2
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

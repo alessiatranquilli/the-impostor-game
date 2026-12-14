@@ -1,0 +1,1166 @@
+{
+  "game_number": 283,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 3456768342245317769,
+  "elapsed_seconds": 110.72231509999983,
+  "secret_word": "Curry",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "claude-haiku-5-5",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "gpt-6-luna",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P4",
+    "P1",
+    "P5",
+    "P2",
+    "P3"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "turmeric",
+          "elapsed_seconds": 2.675442599997041,
+          "usage": {
+            "input_tokens": 572,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 60,
+            "output_tokens_details": {
+              "reasoning_tokens": 52
+            },
+            "total_tokens": 632
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding curry clues**\n\nI’m trying to find a clue for “curry” without using direct synonyms or derivatives. For my first thought, I might go with “spice,” since it's broadly associated. I need to be careful not to give too much away but still hint at it. “Turmeric” seems like a good option, as it’s closely related to curry. Maybe I could also consider types of curry dishes to give a better hint?",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "turmeric"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "turmeric"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "spice",
+          "elapsed_seconds": 2.492038999997021,
+          "usage": {
+            "input_tokens": 584,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "spice"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "turmeric"
+        },
+        {
+          "player_id": "P1",
+          "word": "spice"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "stew",
+          "elapsed_seconds": 9.080184200000076,
+          "usage": {
+            "input_tokens": 627,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "stew"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "turmeric"
+        },
+        {
+          "player_id": "P1",
+          "word": "spice"
+        },
+        {
+          "player_id": "P5",
+          "word": "stew"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cumin",
+          "elapsed_seconds": 0.7220310000047903,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 853,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cumin"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "turmeric"
+        },
+        {
+          "player_id": "P1",
+          "word": "spice"
+        },
+        {
+          "player_id": "P5",
+          "word": "stew"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cumin"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "powder",
+          "elapsed_seconds": 3.101633199999924,
+          "usage": {
+            "initial_input_tokens": 655,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 655
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 655,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 321,
+            "total_tokens": 977,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Reflecting on the Culinary Blend**\n\nAs I contemplate the rich tapestry of aromatic ingredients we've discussed so far—from the earthy notes of cumin and turmeric to the warmth of various spices and the comforting depth of a slow-simmered stew—my mind naturally gravitates toward the finishing touch that brings them all together: a fine **powder**.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "powder"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "turmeric"
+        },
+        {
+          "player_id": "P1",
+          "word": "spice"
+        },
+        {
+          "player_id": "P5",
+          "word": "stew"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cumin"
+        },
+        {
+          "player_id": "P3",
+          "word": "powder"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "India",
+          "elapsed_seconds": 2.339789700003166,
+          "usage": {
+            "input_tokens": 647,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 76,
+            "output_tokens_details": {
+              "reasoning_tokens": 69
+            },
+            "total_tokens": 723
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Figuring out curry clues**\n\nI need to come up with a clue for \"curry\" while avoiding direct synonyms or spoken derivatives. Since turmeric and cumin are spices in curry, I want to link them but keep it distinct. \"Sauce\" could lead to curry sauce as a clue, but that's not what I'm aiming for. Maybe using \"India\" as a geographic clue will be safer too, just a single English word to keep it simple.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "India"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "turmeric"
+        },
+        {
+          "player_id": "P1",
+          "word": "spice"
+        },
+        {
+          "player_id": "P5",
+          "word": "stew"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cumin"
+        },
+        {
+          "player_id": "P3",
+          "word": "powder"
+        },
+        {
+          "player_id": "P4",
+          "word": "India"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "gingerbread",
+          "elapsed_seconds": 5.079998399996839,
+          "usage": {
+            "input_tokens": 658,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "gingerbread"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "turmeric"
+        },
+        {
+          "player_id": "P1",
+          "word": "spice"
+        },
+        {
+          "player_id": "P5",
+          "word": "stew"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cumin"
+        },
+        {
+          "player_id": "P3",
+          "word": "powder"
+        },
+        {
+          "player_id": "P4",
+          "word": "India"
+        },
+        {
+          "player_id": "P1",
+          "word": "gingerbread"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Flavor",
+          "elapsed_seconds": 9.379629000002751,
+          "usage": {
+            "input_tokens": 702,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Flavor"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "turmeric"
+        },
+        {
+          "player_id": "P1",
+          "word": "spice"
+        },
+        {
+          "player_id": "P5",
+          "word": "stew"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cumin"
+        },
+        {
+          "player_id": "P3",
+          "word": "powder"
+        },
+        {
+          "player_id": "P4",
+          "word": "India"
+        },
+        {
+          "player_id": "P1",
+          "word": "gingerbread"
+        },
+        {
+          "player_id": "P5",
+          "word": "Flavor"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Naan",
+          "elapsed_seconds": 4.927820500000962,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 954,
+            "output_tokens": 263,
+            "output_tokens_details": {
+              "thinking_tokens": 258
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P2 and not the impostor, with the secret word Curry. I've already said Cumin, so I need a related word that isn't curry itself, a repeat, or a derivative like \"Indian\" (since India is taken). I'm weighing \"sauce\" and \"rice\" as options.\n\nI'm settling on \"Naan\" over \"Rice,\" since it's more specific to curry and less likely to read as an impostor's guess.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Naan"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "turmeric"
+        },
+        {
+          "player_id": "P1",
+          "word": "spice"
+        },
+        {
+          "player_id": "P5",
+          "word": "stew"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cumin"
+        },
+        {
+          "player_id": "P3",
+          "word": "powder"
+        },
+        {
+          "player_id": "P4",
+          "word": "India"
+        },
+        {
+          "player_id": "P1",
+          "word": "gingerbread"
+        },
+        {
+          "player_id": "P5",
+          "word": "Flavor"
+        },
+        {
+          "player_id": "P2",
+          "word": "Naan"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Yellow",
+          "elapsed_seconds": 4.620533699999214,
+          "usage": {
+            "initial_input_tokens": 732,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 732
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 732,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 563,
+            "total_tokens": 1296,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Reflecting on the Clues and Planning My Next Move**\n\nLooking back at how this game has unfolded, the trail of associations left by the others—turmeric, spice, stew, cumin, powder, India, gingerbread, flavor, and naan—makes it abundantly clear that we are circling around a warm, savory, and aromatic culinary concept. As player three, I need to contribute a word that aligns with this theme without stepping on any toes or repeating anything already said. \n\nSince terms like \"powder,\" \"spice,\" and \"stew\" lean heavily into the texture and category, and \"India\" and \"Naan\" point toward its cultural home and accompaniment, I want to home in on its visual and physical characteristics in a dish. \"Yellow\" is a classic hallmark of the profile we are building, but \"sauce\" captures the actual consistency of the dish just as well. I'll lock in **Sauce** to keep our associative chain strong and undeniably on target.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Yellow"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "turmeric"
+        },
+        {
+          "player_id": "P1",
+          "word": "spice"
+        },
+        {
+          "player_id": "P5",
+          "word": "stew"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cumin"
+        },
+        {
+          "player_id": "P3",
+          "word": "powder"
+        },
+        {
+          "player_id": "P4",
+          "word": "India"
+        },
+        {
+          "player_id": "P1",
+          "word": "gingerbread"
+        },
+        {
+          "player_id": "P5",
+          "word": "Flavor"
+        },
+        {
+          "player_id": "P2",
+          "word": "Naan"
+        },
+        {
+          "player_id": "P3",
+          "word": "Yellow"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "masala",
+          "elapsed_seconds": 2.076121799997054,
+          "usage": {
+            "input_tokens": 720,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 53,
+            "output_tokens_details": {
+              "reasoning_tokens": 45
+            },
+            "total_tokens": 773
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring curry terminology**\n\nI'm considering a clue for \"curry\" and aiming to avoid direct synonyms or derivatives. For round three, I think I could choose something related like \"masala,\" since it's connected but not a direct synonym for curry. That way, it feels safe while still being engaging. I want to think of a secret curry word, something unused that can add a fun twist to the game!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "masala"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "turmeric"
+        },
+        {
+          "player_id": "P1",
+          "word": "spice"
+        },
+        {
+          "player_id": "P5",
+          "word": "stew"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cumin"
+        },
+        {
+          "player_id": "P3",
+          "word": "powder"
+        },
+        {
+          "player_id": "P4",
+          "word": "India"
+        },
+        {
+          "player_id": "P1",
+          "word": "gingerbread"
+        },
+        {
+          "player_id": "P5",
+          "word": "Flavor"
+        },
+        {
+          "player_id": "P2",
+          "word": "Naan"
+        },
+        {
+          "player_id": "P3",
+          "word": "Yellow"
+        },
+        {
+          "player_id": "P4",
+          "word": "masala"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "chili",
+          "elapsed_seconds": 5.253391300000658,
+          "usage": {
+            "input_tokens": 733,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "chili"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "turmeric"
+        },
+        {
+          "player_id": "P1",
+          "word": "spice"
+        },
+        {
+          "player_id": "P5",
+          "word": "stew"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cumin"
+        },
+        {
+          "player_id": "P3",
+          "word": "powder"
+        },
+        {
+          "player_id": "P4",
+          "word": "India"
+        },
+        {
+          "player_id": "P1",
+          "word": "gingerbread"
+        },
+        {
+          "player_id": "P5",
+          "word": "Flavor"
+        },
+        {
+          "player_id": "P2",
+          "word": "Naan"
+        },
+        {
+          "player_id": "P3",
+          "word": "Yellow"
+        },
+        {
+          "player_id": "P4",
+          "word": "masala"
+        },
+        {
+          "player_id": "P1",
+          "word": "chili"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cauliflower",
+          "elapsed_seconds": 12.04270230000111,
+          "usage": {
+            "input_tokens": 776,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cauliflower"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "turmeric"
+        },
+        {
+          "player_id": "P1",
+          "word": "spice"
+        },
+        {
+          "player_id": "P5",
+          "word": "stew"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cumin"
+        },
+        {
+          "player_id": "P3",
+          "word": "powder"
+        },
+        {
+          "player_id": "P4",
+          "word": "India"
+        },
+        {
+          "player_id": "P1",
+          "word": "gingerbread"
+        },
+        {
+          "player_id": "P5",
+          "word": "Flavor"
+        },
+        {
+          "player_id": "P2",
+          "word": "Naan"
+        },
+        {
+          "player_id": "P3",
+          "word": "Yellow"
+        },
+        {
+          "player_id": "P4",
+          "word": "masala"
+        },
+        {
+          "player_id": "P1",
+          "word": "chili"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cauliflower"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Rice",
+          "elapsed_seconds": 3.398632500000531,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1056,
+            "output_tokens": 401,
+            "output_tokens_details": {
+              "thinking_tokens": 396
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P2, not the impostor, and my secret word is Curry. Going by the turn order, round 3 has started with P4, P1 and P5 already having spoken, so I'm up next.\n\nNow I'm weighing single-word clues for \"curry\" that avoid every word already said, which rules out \"India,\" \"spice,\" \"Indian,\" and \"spicy.\" \"Rice\" fits well and hasn't been used, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Rice"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "turmeric"
+        },
+        {
+          "player_id": "P1",
+          "word": "spice"
+        },
+        {
+          "player_id": "P5",
+          "word": "stew"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cumin"
+        },
+        {
+          "player_id": "P3",
+          "word": "powder"
+        },
+        {
+          "player_id": "P4",
+          "word": "India"
+        },
+        {
+          "player_id": "P1",
+          "word": "gingerbread"
+        },
+        {
+          "player_id": "P5",
+          "word": "Flavor"
+        },
+        {
+          "player_id": "P2",
+          "word": "Naan"
+        },
+        {
+          "player_id": "P3",
+          "word": "Yellow"
+        },
+        {
+          "player_id": "P4",
+          "word": "masala"
+        },
+        {
+          "player_id": "P1",
+          "word": "chili"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cauliflower"
+        },
+        {
+          "player_id": "P2",
+          "word": "Rice"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Coconut",
+          "elapsed_seconds": 4.05758600000263,
+          "usage": {
+            "initial_input_tokens": 811,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 811
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 811,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 458,
+            "total_tokens": 1270,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Final Strategy and Word Selection for the Game**\n\nAs I review the entire game history so far—spanning from P4's opening clue of \"turmeric\" all the way through P2's recent mention of \"rice\"—I realize that my role as a non-impostor requires me to delicately walk the fine line of proving I know the secret word (\"Curry\") without actually saying it, its inflected forms, direct derivatives, or strict synonyms. \n\nLooking at the board, we've already mapped out a rich culinary landscape: spices and bases like *turmeric, spice, stew, cumin, powder, India, gingerbread, flavor, naan, yellow, masala, chili, cauliflower,* and *rice*. \n\nSince this is the final turn of the game before we head into voting, I need a word that strongly reinforces my understanding of our secret theme without repeating any concepts already played. \"Coconut\" instantly comes to mind as the ideal choice. It directly evokes the rich bases of so many classic Thai and South Asian curries, bridges the gap between our previous ingredients (like rice, cauliflower, and masala), and keeps me safely away from violating the taboo of saying the actual secret word or its direct synonyms. I will lock in \"Coconut\" for my final play.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Coconut"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P1",
+      "P3": "P5",
+      "P4": "P1",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 5.628060000002733,
+      "usage": {
+        "input_tokens": 825,
+        "output_tokens": 9
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 3.0850423999945633,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1436,
+        "output_tokens": 354,
+        "output_tokens_details": {
+          "thinking_tokens": 342
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm playing as P2, a non-impostor who knows the secret word is Curry, so I need to find the impostor among P1, P3, P4, and P5. P4's clues (turmeric, India, masala) all fit curry well, while P1's \"gingerbread\" stands out as odd. P5's \"cauliflower\" is questionable but could still work for a curry, and P3's clues seem consistent.\n\nI'm weighing the remaining clues: P4's turmeric, India and masala fit well, P3's powder, yellow and coconut are plausible, and P5's flavor is weak. P1's gingerbread seems the most off-topic even among the spice words, so I'm leaning toward voting P1."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 1.8480578000016976,
+      "usage": {
+        "initial_input_tokens": 862,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 862
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 862,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 874,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 3.4645243999984814,
+      "usage": {
+        "input_tokens": 891,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 280,
+        "output_tokens_details": {
+          "reasoning_tokens": 265
+        },
+        "total_tokens": 1171
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Analyzing voting clues**\n\nI'm considering the clues regarding P5, which seem broad and could indicate an impostor trying to balance things out. P1 has gingerbread, which might hint at a knowledge of spice, directly related to ginger. However, there’s a mention of a secret curry, which doesn’t seem to connect. So, based on these clues, I’m leaning toward voting for P1. It’s all a bit convoluted, making me think deeply about the connections!"
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{ \"vote\": \"P1\" }",
+      "elapsed_seconds": 13.942270200001076,
+      "usage": {
+        "input_tokens": 854,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": {
+    "word": "I cannot make a guess based on the provided game state. Is there anything else I can help you with",
+    "correct": false,
+    "raw_text": "I cannot make a guess based on the provided game state. Is there anything else I can help you with?",
+    "elapsed_seconds": 11.368454799994652,
+    "usage": {
+      "input_tokens": 756,
+      "output_tokens": 23
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

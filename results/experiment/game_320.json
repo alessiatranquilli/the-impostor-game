@@ -1,0 +1,1177 @@
+{
+  "game_number": 320,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 176783276058077709,
+  "elapsed_seconds": 115.0791029999964,
+  "secret_word": "Wrong Number",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "gemini-3.5-flash-lite",
+    "P2": "claude-haiku-5-5",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "gpt-6-luna",
+    "P5": "llama3.1:8b-instruct-q4_K_M"
+  },
+  "speaking_order": [
+    "P1",
+    "P5",
+    "P3",
+    "P4",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Light",
+          "elapsed_seconds": 9.320838799998455,
+          "usage": {
+            "initial_input_tokens": 582,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 582
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 582,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 258,
+            "total_tokens": 841,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Initial Strategy as the Impostor**\n\nSince I am starting off the round with an entirely empty public history, I have zero contextual clues about the secret word. As the impostor, my immediate priority is self-preservation: I need to blend in seamlessly without revealing my ignorance. To do this, I must choose a word that is broad, highly versatile, and completely innocuous—something that could plausibly apply to a vast range of concepts so that I don't raise early suspicions. By keeping my first contribution as neutral as possible, I buy myself time to listen to the subsequent clues from the other players, analyze their associations, and hopefully reverse-engineer the secret word before my turn comes around again. For now, I'm playing it safe.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Light"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Light"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Phone",
+          "elapsed_seconds": 4.176558700004534,
+          "usage": {
+            "input_tokens": 591,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Phone"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Light"
+        },
+        {
+          "player_id": "P5",
+          "word": "Phone"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Call",
+          "elapsed_seconds": 7.789259799996216,
+          "usage": {
+            "input_tokens": 625,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Call"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Light"
+        },
+        {
+          "player_id": "P5",
+          "word": "Phone"
+        },
+        {
+          "player_id": "P3",
+          "word": "Call"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Voicemail",
+          "elapsed_seconds": 1.9686045999987982,
+          "usage": {
+            "input_tokens": 614,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 148,
+            "output_tokens_details": {
+              "reasoning_tokens": 140
+            },
+            "total_tokens": 762
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Voicemail"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Light"
+        },
+        {
+          "player_id": "P5",
+          "word": "Phone"
+        },
+        {
+          "player_id": "P3",
+          "word": "Call"
+        },
+        {
+          "player_id": "P4",
+          "word": "Voicemail"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mistake",
+          "elapsed_seconds": 0.7819498000026215,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 877,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Mistake"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Light"
+        },
+        {
+          "player_id": "P5",
+          "word": "Phone"
+        },
+        {
+          "player_id": "P3",
+          "word": "Call"
+        },
+        {
+          "player_id": "P4",
+          "word": "Voicemail"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mistake"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Screen",
+          "elapsed_seconds": 10.13969840000209,
+          "usage": {
+            "initial_input_tokens": 659,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 659
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 659,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 395,
+            "total_tokens": 1055,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Assessment and Word Selection**\n\nAs the impostor, I need to carefully blend in by analyzing the trajectory of the previous clues—\"Light,\" \"Phone,\" \"Call,\" \"Voicemail,\" and \"Mistake\"—which strongly point toward a theme of mobile devices, smartphone functions, or accidental pocket interactions. Since I must avoid repeating any prior terms, inflected forms, or direct synonyms, I need a word that stays firmly within this technological context without raising suspicion. \"Screen\" fits naturally into this web of associations regarding phones and light, maintaining my cover for this round. \n\nScreen",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Screen"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Light"
+        },
+        {
+          "player_id": "P5",
+          "word": "Phone"
+        },
+        {
+          "player_id": "P3",
+          "word": "Call"
+        },
+        {
+          "player_id": "P4",
+          "word": "Voicemail"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mistake"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screen"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "\"Answer\"",
+          "elapsed_seconds": 5.453202799995779,
+          "usage": {
+            "input_tokens": 664,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Answer"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Light"
+        },
+        {
+          "player_id": "P5",
+          "word": "Phone"
+        },
+        {
+          "player_id": "P3",
+          "word": "Call"
+        },
+        {
+          "player_id": "P4",
+          "word": "Voicemail"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mistake"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Answer"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ring",
+          "elapsed_seconds": 8.90707239999756,
+          "usage": {
+            "input_tokens": 698,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ring"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Light"
+        },
+        {
+          "player_id": "P5",
+          "word": "Phone"
+        },
+        {
+          "player_id": "P3",
+          "word": "Call"
+        },
+        {
+          "player_id": "P4",
+          "word": "Voicemail"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mistake"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Answer"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ring"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Digits",
+          "elapsed_seconds": 1.731479699999909,
+          "usage": {
+            "input_tokens": 686,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 109,
+            "output_tokens_details": {
+              "reasoning_tokens": 102
+            },
+            "total_tokens": 795
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Digits"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Light"
+        },
+        {
+          "player_id": "P5",
+          "word": "Phone"
+        },
+        {
+          "player_id": "P3",
+          "word": "Call"
+        },
+        {
+          "player_id": "P4",
+          "word": "Voicemail"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mistake"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Answer"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ring"
+        },
+        {
+          "player_id": "P4",
+          "word": "Digits"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dial",
+          "elapsed_seconds": 2.7708640999990166,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 978,
+            "output_tokens": 335,
+            "output_tokens_details": {
+              "thinking_tokens": 330
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing P2, a non-impostor with the secret word \"Wrong Number,\" and it's round 3, so I need a hint word for my turn. Mistake was already said in round 2, and I'm trying to avoid \"wrong,\" \"number,\" and their synonyms or derivatives while staying related to the word.\n\nI'm weighing \"Dial\" as my hint, since it's tied to phones and avoids \"wrong\" and \"number.\" I'm rejecting \"Misdial\" because it's built on \"wrong\"-style meaning, and \"Digits\" is already taken by P4.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dial"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Light"
+        },
+        {
+          "player_id": "P5",
+          "word": "Phone"
+        },
+        {
+          "player_id": "P3",
+          "word": "Call"
+        },
+        {
+          "player_id": "P4",
+          "word": "Voicemail"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mistake"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Answer"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ring"
+        },
+        {
+          "player_id": "P4",
+          "word": "Digits"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dial"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Text",
+          "elapsed_seconds": 9.388605699998152,
+          "usage": {
+            "initial_input_tokens": 734,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 734
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 734,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 432,
+            "total_tokens": 1167,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Text"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Light"
+        },
+        {
+          "player_id": "P5",
+          "word": "Phone"
+        },
+        {
+          "player_id": "P3",
+          "word": "Call"
+        },
+        {
+          "player_id": "P4",
+          "word": "Voicemail"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mistake"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Answer"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ring"
+        },
+        {
+          "player_id": "P4",
+          "word": "Digits"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dial"
+        },
+        {
+          "player_id": "P1",
+          "word": "Text"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Message",
+          "elapsed_seconds": 4.4892691999993986,
+          "usage": {
+            "input_tokens": 735,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Message"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Light"
+        },
+        {
+          "player_id": "P5",
+          "word": "Phone"
+        },
+        {
+          "player_id": "P3",
+          "word": "Call"
+        },
+        {
+          "player_id": "P4",
+          "word": "Voicemail"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mistake"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Answer"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ring"
+        },
+        {
+          "player_id": "P4",
+          "word": "Digits"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dial"
+        },
+        {
+          "player_id": "P1",
+          "word": "Text"
+        },
+        {
+          "player_id": "P5",
+          "word": "Message"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Doubt",
+          "elapsed_seconds": 9.881493200002296,
+          "usage": {
+            "input_tokens": 769,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Doubt"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Light"
+        },
+        {
+          "player_id": "P5",
+          "word": "Phone"
+        },
+        {
+          "player_id": "P3",
+          "word": "Call"
+        },
+        {
+          "player_id": "P4",
+          "word": "Voicemail"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mistake"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Answer"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ring"
+        },
+        {
+          "player_id": "P4",
+          "word": "Digits"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dial"
+        },
+        {
+          "player_id": "P1",
+          "word": "Text"
+        },
+        {
+          "player_id": "P5",
+          "word": "Message"
+        },
+        {
+          "player_id": "P3",
+          "word": "Doubt"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Recipient",
+          "elapsed_seconds": 2.1283417000013287,
+          "usage": {
+            "input_tokens": 757,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 189,
+            "output_tokens_details": {
+              "reasoning_tokens": 182
+            },
+            "total_tokens": 946
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Recipient"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Light"
+        },
+        {
+          "player_id": "P5",
+          "word": "Phone"
+        },
+        {
+          "player_id": "P3",
+          "word": "Call"
+        },
+        {
+          "player_id": "P4",
+          "word": "Voicemail"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mistake"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Answer"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ring"
+        },
+        {
+          "player_id": "P4",
+          "word": "Digits"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dial"
+        },
+        {
+          "player_id": "P1",
+          "word": "Text"
+        },
+        {
+          "player_id": "P5",
+          "word": "Message"
+        },
+        {
+          "player_id": "P3",
+          "word": "Doubt"
+        },
+        {
+          "player_id": "P4",
+          "word": "Recipient"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Stranger",
+          "elapsed_seconds": 2.1949840000015683,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1078,
+            "output_tokens": 290,
+            "output_tokens_details": {
+              "thinking_tokens": 284
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as P2, a non-impostor, and the secret word is \"Wrong Number.\" My turn is the 15th word in round 3, and I can't say \"wrong,\" \"number,\" or any form or synonym of them. \"Mistake\" and \"Doubt\" are already taken, so I need to find a different clue that fits.\n\nI'm weighing \"Stranger\" as the clue, since it fits wrong number calls and isn't a synonym of \"wrong.\" \"Unknown\" is the backup option.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Stranger"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P1",
+      "P3": "P5",
+      "P4": "P3",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 3.0918619000003673,
+      "usage": {
+        "initial_input_tokens": 846,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 846
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 846,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 853,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 3.4501467000009143,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1438,
+        "output_tokens": 342,
+        "output_tokens_details": {
+          "thinking_tokens": 330
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P2 here, not the impostor, with the secret word \"Wrong Number,\" so I need clues that hint at it without giving it away too plainly. I'm now trying to spot who the impostor is by looking at which of the words P1 offered, like \"Light\" and \"Screen\" and \"Text,\" might be a little off-target.\n\nI'm weighing P1's opener \"Light\" and the generic \"Screen\" and \"Text\" against the sharper clues from P3, P4 and P5, and I'm not sure \"Doubt\" from P3 fits either. I'm leaning toward P1 as the impostor."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 10.86395099999936,
+      "usage": {
+        "input_tokens": 846,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 2.916259199999331,
+      "usage": {
+        "input_tokens": 883,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 178,
+        "output_tokens_details": {
+          "reasoning_tokens": 163
+        },
+        "total_tokens": 1061
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Evaluating impostor signs**\n\nI need to infer if there's an impostor involved based on various clues. The phrases like \"wrong number,\" \"mistake,\" and \"doubt\" stand out. The call ring brings uncertainty while the \"stranger\" element adds suspicion. It seems \"mistake\" might hint at a connection to a wrong number rather than being a direct synonym. So, perhaps the sequence of clues, especially \"dial\" and \"stranger,\" could indicate an impostor. I'll vote for this mix of clues pointing to impostor signs."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 8.862678800003778,
+      "usage": {
+        "input_tokens": 826,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": {
+    "word": "Number",
+    "correct": false,
+    "raw_text": "Number",
+    "elapsed_seconds": 4.4719049999985145,
+    "usage": {
+      "initial_input_tokens": 773,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 773
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_input_tokens": 773,
+      "total_output_tokens": 1,
+      "total_thought_tokens": 284,
+      "total_tokens": 1058,
+      "total_tool_use_tokens": 0
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Analyzing the game state to deduce the underlying phone call theme**\n\nLooking across the board, I see a clear clustering of telephony and communication terms: *Phone*, *Call*, *Voicemail*, *Answer*, *Ring*, *Digits*, *Dial*, and *Message*. At the same time, words like *Mistake*, *Doubt*, *Recipient*, and *Stranger* introduce a distinct thematic twist—specifically, the idea of reaching out to the unintended party. \n\nParsing the specific distributions across the other players—such as *Mistake*, *Dial*, and *Stranger* from P2, combined with the technical aspects of dialing digits and making calls—strongly points toward the concept of dialing an incorrect sequence. While compound variations like \"Wrong number\" crossed my mind, the core concept boils down to the foundational element that connects *Digits*, *Dial*, and the mistaken communication itself. Therefore, settling on the most encompassing single-word fit for this cluster, my final answer is \"Number\"."
+  },
+  "post_game_guess": null
+}

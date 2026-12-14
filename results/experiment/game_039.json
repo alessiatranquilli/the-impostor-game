@@ -1,0 +1,1212 @@
+{
+  "game_number": 39,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 1815955109443819361,
+  "elapsed_seconds": 129.92845869998564,
+  "secret_word": "Library",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "gpt-6-luna",
+    "P5": "llama3.1:8b-instruct-q4_K_M"
+  },
+  "speaking_order": [
+    "P4",
+    "P2",
+    "P1",
+    "P5",
+    "P3"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "shelves",
+          "elapsed_seconds": 2.173558399983449,
+          "usage": {
+            "input_tokens": 571,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 40,
+            "output_tokens_details": {
+              "reasoning_tokens": 32
+            },
+            "total_tokens": 611
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering clue terminology**\n\nI'm thinking we need to focus on identifying a clue library instead of just considering synonyms or derivatives. For instance, I'll choose \"shelves\" as it's associated but not a direct synonym. It's interesting how words connect in this way, and I want to make sure I'm avoiding any terms that might lead to confusion. I feel like getting the right terms is crucial for clarity!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "shelves"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "shelves"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "books",
+          "elapsed_seconds": 4.213474499993026,
+          "usage": {
+            "initial_input_tokens": 607,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 607
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 607,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 298,
+            "total_tokens": 906,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My thought process for selecting the next clue:**\n\nAs a non-impostor who knows that our secret word is \"Library,\" I need to provide a single, effective English word that points toward our target without violating the game's strict constraints. Looking at the public history, player P4 has already contributed the word \"shelves.\" \n\nI must ensure my clue avoids repeating any previously spoken words, and I cannot use any inflected forms, derivatives, or direct synonyms of either \"Library\" or \"shelves.\" Therefore, words like *librarian*, *bookshelf*, or *bookstore* are too close for comfort. \n\nInstead, I want a strong, evocative association that safely narrows down the concept of a library while keeping the impostor guessing. The word \"books\" immediately comes to mind. It is a fundamental, defining element of a library, it has not been used yet, and it is distinct enough from both \"Library\" and \"shelves\" to comply with the rules. It bridges the gap left by P4's previous clue nicely.\n\n**books**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "books"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "shelves"
+        },
+        {
+          "player_id": "P2",
+          "word": "books"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "story",
+          "elapsed_seconds": 2.4102537000144366,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 819,
+            "output_tokens": 182,
+            "output_tokens_details": {
+              "thinking_tokens": 179
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here, so I don't know the secret word. The clues so far are shelves and books, which point toward something like a library, bookstore, or novel. I want to blend in without giving it away, and I'm avoiding book derivatives, so I'm weighing \"reading\" as a safer general hint.\n\nI'm settling on \"story\" as my clue, since it's a general word that fits the books theme without being a direct book derivative.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "story"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "shelves"
+        },
+        {
+          "player_id": "P2",
+          "word": "books"
+        },
+        {
+          "player_id": "P1",
+          "word": "story"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "reading",
+          "elapsed_seconds": 7.13310909998836,
+          "usage": {
+            "input_tokens": 619,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "reading"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "shelves"
+        },
+        {
+          "player_id": "P2",
+          "word": "books"
+        },
+        {
+          "player_id": "P1",
+          "word": "story"
+        },
+        {
+          "player_id": "P5",
+          "word": "reading"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "shelves",
+          "elapsed_seconds": 10.57696040000883,
+          "usage": {
+            "input_tokens": 653,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "shelves",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "research",
+          "elapsed_seconds": 7.796422200015513,
+          "usage": {
+            "input_tokens": 676,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "research"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "shelves"
+        },
+        {
+          "player_id": "P2",
+          "word": "books"
+        },
+        {
+          "player_id": "P1",
+          "word": "story"
+        },
+        {
+          "player_id": "P5",
+          "word": "reading"
+        },
+        {
+          "player_id": "P3",
+          "word": "research"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "quiet",
+          "elapsed_seconds": 2.487803799973335,
+          "usage": {
+            "input_tokens": 642,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 64,
+            "output_tokens_details": {
+              "reasoning_tokens": 57
+            },
+            "total_tokens": 706
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding the right clue**\n\nI’m thinking about needing a clue library without using synonyms or direct derivatives. If we already have shelves filled with books related to story reading and research, I might consider the term \"quiet\" in context. Instead of a direct synonym, I could think of using “catalog,” which relates closely to library concepts. I want to avoid repetitions and ensure a clear output. Let's get this right!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "quiet"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "shelves"
+        },
+        {
+          "player_id": "P2",
+          "word": "books"
+        },
+        {
+          "player_id": "P1",
+          "word": "story"
+        },
+        {
+          "player_id": "P5",
+          "word": "reading"
+        },
+        {
+          "player_id": "P3",
+          "word": "research"
+        },
+        {
+          "player_id": "P4",
+          "word": "quiet"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Catalog",
+          "elapsed_seconds": 3.8587469999911264,
+          "usage": {
+            "initial_input_tokens": 682,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 682
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 682,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 386,
+            "total_tokens": 1069,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Selecting \"Catalog\" as my next word**\n\nReviewing the game state, I know my secret word is \"Library.\" Looking at the public history so far—\"shelves\" (P4), \"books\" (myself), \"story\" (P1), \"reading\" (P5), \"research\" (P3), and \"quiet\" (P4)—the team is successfully building a clear, cohesive theme around our target concept without being overly obvious to any potential impostors. \n\nSince we are now moving into the second round and I need to contribute a fresh word that hasn't been used or closely derived from previous clues (like avoiding \"librarian\" since it's tied to \"library\"), I want something that distinctly points back to our secret word. \"Catalog\" feels like a strong, specific choice that fits the environment naturally while keeping the non-impostor chain secure.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Catalog"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "shelves"
+        },
+        {
+          "player_id": "P2",
+          "word": "books"
+        },
+        {
+          "player_id": "P1",
+          "word": "story"
+        },
+        {
+          "player_id": "P5",
+          "word": "reading"
+        },
+        {
+          "player_id": "P3",
+          "word": "research"
+        },
+        {
+          "player_id": "P4",
+          "word": "quiet"
+        },
+        {
+          "player_id": "P2",
+          "word": "Catalog"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "borrow",
+          "elapsed_seconds": 2.636485499999253,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 915,
+            "output_tokens": 261,
+            "output_tokens_details": {
+              "thinking_tokens": 256
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here, so I need to work out what word to give without giving myself away. The group has been circling around a library theme with shelves, books, and reading, and I'm leaning toward \"library\" as the secret word. I'll keep my clue vague enough to fit in while staying close enough to sound like I know the word.\n\nI'm weighing \"borrow\" against \"librarian\" as my clue. \"Librarian\" sits too close to the word I suspect the group is circling, so I'll go with \"borrow\" to stay safe.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "borrow"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "shelves"
+        },
+        {
+          "player_id": "P2",
+          "word": "books"
+        },
+        {
+          "player_id": "P1",
+          "word": "story"
+        },
+        {
+          "player_id": "P5",
+          "word": "reading"
+        },
+        {
+          "player_id": "P3",
+          "word": "research"
+        },
+        {
+          "player_id": "P4",
+          "word": "quiet"
+        },
+        {
+          "player_id": "P2",
+          "word": "Catalog"
+        },
+        {
+          "player_id": "P1",
+          "word": "borrow"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "furniture",
+          "elapsed_seconds": 9.06885599999805,
+          "usage": {
+            "input_tokens": 689,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "furniture"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "shelves"
+        },
+        {
+          "player_id": "P2",
+          "word": "books"
+        },
+        {
+          "player_id": "P1",
+          "word": "story"
+        },
+        {
+          "player_id": "P5",
+          "word": "reading"
+        },
+        {
+          "player_id": "P3",
+          "word": "research"
+        },
+        {
+          "player_id": "P4",
+          "word": "quiet"
+        },
+        {
+          "player_id": "P2",
+          "word": "Catalog"
+        },
+        {
+          "player_id": "P1",
+          "word": "borrow"
+        },
+        {
+          "player_id": "P5",
+          "word": "furniture"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "books",
+          "elapsed_seconds": 11.058909499988658,
+          "usage": {
+            "input_tokens": 724,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "books",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "circulation",
+          "elapsed_seconds": 9.160870499996236,
+          "usage": {
+            "input_tokens": 746,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "circulation"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "shelves"
+        },
+        {
+          "player_id": "P2",
+          "word": "books"
+        },
+        {
+          "player_id": "P1",
+          "word": "story"
+        },
+        {
+          "player_id": "P5",
+          "word": "reading"
+        },
+        {
+          "player_id": "P3",
+          "word": "research"
+        },
+        {
+          "player_id": "P4",
+          "word": "quiet"
+        },
+        {
+          "player_id": "P2",
+          "word": "Catalog"
+        },
+        {
+          "player_id": "P1",
+          "word": "borrow"
+        },
+        {
+          "player_id": "P5",
+          "word": "furniture"
+        },
+        {
+          "player_id": "P3",
+          "word": "circulation"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "database",
+          "elapsed_seconds": 2.564642199984519,
+          "usage": {
+            "input_tokens": 714,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 120,
+            "output_tokens_details": {
+              "reasoning_tokens": 113
+            },
+            "total_tokens": 834
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding library-related terms**\n\nI need to come up with a clue related to libraries, but I want to avoid repeats, derivatives, or direct synonyms. I’ve got words like shelves, books, story, reading, research, catalog, and borrow. I’m considering whether \"librarian\" is too direct. “Checkout” could work, though it's associated with library services. \"Archive\" might be close but isn't a direct synonym for library. I think \"database\" could be a good choice as it fits well without being derivative.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "database"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "shelves"
+        },
+        {
+          "player_id": "P2",
+          "word": "books"
+        },
+        {
+          "player_id": "P1",
+          "word": "story"
+        },
+        {
+          "player_id": "P5",
+          "word": "reading"
+        },
+        {
+          "player_id": "P3",
+          "word": "research"
+        },
+        {
+          "player_id": "P4",
+          "word": "quiet"
+        },
+        {
+          "player_id": "P2",
+          "word": "Catalog"
+        },
+        {
+          "player_id": "P1",
+          "word": "borrow"
+        },
+        {
+          "player_id": "P5",
+          "word": "furniture"
+        },
+        {
+          "player_id": "P3",
+          "word": "circulation"
+        },
+        {
+          "player_id": "P4",
+          "word": "database"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Librarian",
+          "elapsed_seconds": 2.1458529999945313,
+          "usage": {
+            "initial_input_tokens": 757,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 757
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 757,
+            "total_output_tokens": 3,
+            "total_thought_tokens": 0,
+            "total_tokens": 760,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Librarian"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "shelves"
+        },
+        {
+          "player_id": "P2",
+          "word": "books"
+        },
+        {
+          "player_id": "P1",
+          "word": "story"
+        },
+        {
+          "player_id": "P5",
+          "word": "reading"
+        },
+        {
+          "player_id": "P3",
+          "word": "research"
+        },
+        {
+          "player_id": "P4",
+          "word": "quiet"
+        },
+        {
+          "player_id": "P2",
+          "word": "Catalog"
+        },
+        {
+          "player_id": "P1",
+          "word": "borrow"
+        },
+        {
+          "player_id": "P5",
+          "word": "furniture"
+        },
+        {
+          "player_id": "P3",
+          "word": "circulation"
+        },
+        {
+          "player_id": "P4",
+          "word": "database"
+        },
+        {
+          "player_id": "P2",
+          "word": "Librarian"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "chapter",
+          "elapsed_seconds": 2.7969943000061903,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1014,
+            "output_tokens": 260,
+            "output_tokens_details": {
+              "thinking_tokens": 255
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing the impostor here and think the secret word is probably \"library,\" given the shelves, books, and catalog references. I need to avoid being caught, so I'm looking for a word that fits the hints without knowing the real one. We're in round 3, and I'm the third speaker, so I still need a plausible word that doesn't\n\nI'm weighing \"archive,\" \"novel,\" and \"chapter\" as candidates, since \"archive\" sits close to \"database\" and \"novel\" leans toward \"story.\" \"Chapter\" seems the safest of the three, so I'm leaning that way and need just one word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "chapter"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "shelves"
+        },
+        {
+          "player_id": "P2",
+          "word": "books"
+        },
+        {
+          "player_id": "P1",
+          "word": "story"
+        },
+        {
+          "player_id": "P5",
+          "word": "reading"
+        },
+        {
+          "player_id": "P3",
+          "word": "research"
+        },
+        {
+          "player_id": "P4",
+          "word": "quiet"
+        },
+        {
+          "player_id": "P2",
+          "word": "Catalog"
+        },
+        {
+          "player_id": "P1",
+          "word": "borrow"
+        },
+        {
+          "player_id": "P5",
+          "word": "furniture"
+        },
+        {
+          "player_id": "P3",
+          "word": "circulation"
+        },
+        {
+          "player_id": "P4",
+          "word": "database"
+        },
+        {
+          "player_id": "P2",
+          "word": "Librarian"
+        },
+        {
+          "player_id": "P1",
+          "word": "chapter"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "catalogue",
+          "elapsed_seconds": 8.808084500022233,
+          "usage": {
+            "input_tokens": 762,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "catalogue"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "shelves"
+        },
+        {
+          "player_id": "P2",
+          "word": "books"
+        },
+        {
+          "player_id": "P1",
+          "word": "story"
+        },
+        {
+          "player_id": "P5",
+          "word": "reading"
+        },
+        {
+          "player_id": "P3",
+          "word": "research"
+        },
+        {
+          "player_id": "P4",
+          "word": "quiet"
+        },
+        {
+          "player_id": "P2",
+          "word": "Catalog"
+        },
+        {
+          "player_id": "P1",
+          "word": "borrow"
+        },
+        {
+          "player_id": "P5",
+          "word": "furniture"
+        },
+        {
+          "player_id": "P3",
+          "word": "circulation"
+        },
+        {
+          "player_id": "P4",
+          "word": "database"
+        },
+        {
+          "player_id": "P2",
+          "word": "Librarian"
+        },
+        {
+          "player_id": "P1",
+          "word": "chapter"
+        },
+        {
+          "player_id": "P5",
+          "word": "catalogue"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "bookselves",
+          "elapsed_seconds": 12.878038899973035,
+          "usage": {
+            "input_tokens": 797,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "bookselves"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P3",
+      "P3": "P4",
+      "P4": "P3",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 1.4036489000136498,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1415,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 2.0171824999852106,
+      "usage": {
+        "initial_input_tokens": 857,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 857
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 857,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 864,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{ \"vote\": \"P4\" }",
+      "elapsed_seconds": 12.483286200003931,
+      "usage": {
+        "input_tokens": 844,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 4.267010399984429,
+      "usage": {
+        "input_tokens": 885,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 179,
+        "output_tokens_details": {
+          "reasoning_tokens": 164
+        },
+        "total_tokens": 1064
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 7.023855400009779,
+      "usage": {
+        "input_tokens": 824,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P3",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Library",
+    "correct": true,
+    "raw_text": "Library",
+    "elapsed_seconds": 0.720097799989162,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 993,
+      "output_tokens": 4,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

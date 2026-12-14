@@ -1,0 +1,1195 @@
+{
+  "game_number": 201,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 14240697979622504722,
+  "elapsed_seconds": 111.33569349999743,
+  "secret_word": "Remote",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "qwen3.5:9b-q4_K_M",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P2",
+    "P3",
+    "P1",
+    "P5",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Control",
+          "elapsed_seconds": 3.8711096000006364,
+          "usage": {
+            "initial_input_tokens": 591,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 591
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 591,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 261,
+            "total_tokens": 853,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My thought process for generating the clue:**\n\nAs a non-impostor with the secret word \"Remote\" and no prior clues spoken in this round, my primary objective is to provide a single, effective English word that signals my knowledge of the secret word to the other crew members without being overly obvious to any potential impostor. \n\nSince \"Remote\" most commonly pairs with concepts like television, batteries, distance, or controlling devices, I need a word that is closely associated yet distinct enough to avoid being a direct synonym (which could run afoul of the game's derivative rules). Words like \"distance\" or \"clicker\" might be too close or risky. Instead, \"Control\" stands out as a strong, highly relevant semantic neighbor that bridges the gap between the physical device (remote control) and the abstract concept of distance. It's safe, clear, and communicates my understanding of the secret word effectively as the first speaker.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Control"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Control"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Device",
+          "elapsed_seconds": 2.3254672000002756,
+          "usage": {
+            "input_tokens": 590,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Device"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Control"
+        },
+        {
+          "player_id": "P3",
+          "word": "Device"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Remote",
+          "elapsed_seconds": 0.697846800001571,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 819,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Remote"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Control"
+        },
+        {
+          "player_id": "P3",
+          "word": "Device"
+        },
+        {
+          "player_id": "P1",
+          "word": "Remote"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Channel",
+          "elapsed_seconds": 2.3634992000006605,
+          "usage": {
+            "input_tokens": 613,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 86,
+            "output_tokens_details": {
+              "reasoning_tokens": 79
+            },
+            "total_tokens": 699
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring clues for remote control**\n\nI need to find clues related to \"remote,\" but I can't just use synonyms or derivatives. The term \"remote\" is tied to \"control\" and \"device,\" plus it relates to \"television.\" But is \"television\" a direct clue or not quite there? What about \"battery,\" since remotes typically use them? Hmm, \"channel\" could be a strong association with remotes. I think \"channel\" might be the safest choice to go with here!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Channel"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Control"
+        },
+        {
+          "player_id": "P3",
+          "word": "Device"
+        },
+        {
+          "player_id": "P1",
+          "word": "Remote"
+        },
+        {
+          "player_id": "P5",
+          "word": "Channel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Signal",
+          "elapsed_seconds": 6.835092500001338,
+          "usage": {
+            "input_tokens": 652,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Signal"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Control"
+        },
+        {
+          "player_id": "P3",
+          "word": "Device"
+        },
+        {
+          "player_id": "P1",
+          "word": "Remote"
+        },
+        {
+          "player_id": "P5",
+          "word": "Channel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Signal"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Button",
+          "elapsed_seconds": 3.774189900002966,
+          "usage": {
+            "initial_input_tokens": 666,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 666
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 666,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 526,
+            "total_tokens": 1193,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Thought Process:**\n\nAs I review the current state of the game, I notice that \"Remote\" was already mentioned in the previous round by P1 (which is quite telling!), alongside words like \"Control,\" \"Device,\" \"Channel,\" and \"Signal.\" Since my goal as a non-impostor is to provide a relevant clue without using the secret word itself, its inflected forms, or any previously used terms, I need to pick something conceptually close to a remote control without being a direct synonym. \n\nA remote control is defined by the physical components we interact with to send commands to an appliance. Therefore, thinking about the interface of the device itself leads me to the word \"Button.\" It's specific, safe from being a direct synonym, and clearly related to the function of a remote without crossing any lines. \n\nButton",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Button"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Control"
+        },
+        {
+          "player_id": "P3",
+          "word": "Device"
+        },
+        {
+          "player_id": "P1",
+          "word": "Remote"
+        },
+        {
+          "player_id": "P5",
+          "word": "Channel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P2",
+          "word": "Button"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Switch",
+          "elapsed_seconds": 3.39321370000107,
+          "usage": {
+            "input_tokens": 660,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Switch"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Control"
+        },
+        {
+          "player_id": "P3",
+          "word": "Device"
+        },
+        {
+          "player_id": "P1",
+          "word": "Remote"
+        },
+        {
+          "player_id": "P5",
+          "word": "Channel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P2",
+          "word": "Button"
+        },
+        {
+          "player_id": "P3",
+          "word": "Switch"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Screen",
+          "elapsed_seconds": 2.990901599998324,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 918,
+            "output_tokens": 247,
+            "output_tokens_details": {
+              "thinking_tokens": 242
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here, so I don't know the secret word, but it's probably something like \"Television,\" \"TV,\" or \"Remote control.\" The clues so far have been Control, Device, Remote, Channel, Signal, Button, and Switch, and I need a word that fits without repeating anyone. I think round 1 order was P2, P3, P1, P5, P4, so round 2 may open with P2 (Button) and P3 (Switch) before it's my turn.\n\nI still need a word that hasn't been said and isn't a form or synonym of the clues already given. \"Television\" ties back to the remote idea, but \"TV\" might be too close to it, so I'm leaning toward \"Screen\" as the safer pick. Just the word should be the answer.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Screen"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Control"
+        },
+        {
+          "player_id": "P3",
+          "word": "Device"
+        },
+        {
+          "player_id": "P1",
+          "word": "Remote"
+        },
+        {
+          "player_id": "P5",
+          "word": "Channel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P2",
+          "word": "Button"
+        },
+        {
+          "player_id": "P3",
+          "word": "Switch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screen"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Television",
+          "elapsed_seconds": 2.075980300000083,
+          "usage": {
+            "input_tokens": 683,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 97,
+            "output_tokens_details": {
+              "reasoning_tokens": 89
+            },
+            "total_tokens": 780
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Television"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Control"
+        },
+        {
+          "player_id": "P3",
+          "word": "Device"
+        },
+        {
+          "player_id": "P1",
+          "word": "Remote"
+        },
+        {
+          "player_id": "P5",
+          "word": "Channel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P2",
+          "word": "Button"
+        },
+        {
+          "player_id": "P3",
+          "word": "Switch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Television"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Wireless",
+          "elapsed_seconds": 7.851551699997799,
+          "usage": {
+            "input_tokens": 723,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Wireless"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Control"
+        },
+        {
+          "player_id": "P3",
+          "word": "Device"
+        },
+        {
+          "player_id": "P1",
+          "word": "Remote"
+        },
+        {
+          "player_id": "P5",
+          "word": "Channel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P2",
+          "word": "Button"
+        },
+        {
+          "player_id": "P3",
+          "word": "Switch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Television"
+        },
+        {
+          "player_id": "P4",
+          "word": "Wireless"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Battery",
+          "elapsed_seconds": 10.701174400001037,
+          "usage": {
+            "initial_input_tokens": 741,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 741
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 741,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 598,
+            "total_tokens": 1340,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Evaluation of the Television Accessory Theme**\n\nReviewing the current board—Control, Device, Remote, Channel, Signal, Button, Switch, Screen, Television, and Wireless—it's clear we are heavily circling the concept of a home entertainment and television control apparatus. \n\nAs a non-impostor, I need to contribute a word that aligns with this thematic cluster without violating the strict rules against repeating previous guesses, using direct synonyms, or uttering the secret word (\"Remote\") and its derivatives. \n\nLooking at the physical components and power sources associated with operating these devices, \"Battery\" stands out as a strong, logical addition. It maintains the electronic/household appliance context established by the group, remains distinct from all prior contributions, and safely avoids any forbidden terminology. Therefore, I will lock in \"Battery\" for my next move.\n\nBattery",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Battery"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Control"
+        },
+        {
+          "player_id": "P3",
+          "word": "Device"
+        },
+        {
+          "player_id": "P1",
+          "word": "Remote"
+        },
+        {
+          "player_id": "P5",
+          "word": "Channel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P2",
+          "word": "Button"
+        },
+        {
+          "player_id": "P3",
+          "word": "Switch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Television"
+        },
+        {
+          "player_id": "P4",
+          "word": "Wireless"
+        },
+        {
+          "player_id": "P2",
+          "word": "Battery"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Wireless",
+          "elapsed_seconds": 3.715452800002822,
+          "usage": {
+            "input_tokens": 732,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Wireless",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Panel",
+          "elapsed_seconds": 6.527503700002853,
+          "usage": {
+            "input_tokens": 754,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Panel"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Control"
+        },
+        {
+          "player_id": "P3",
+          "word": "Device"
+        },
+        {
+          "player_id": "P1",
+          "word": "Remote"
+        },
+        {
+          "player_id": "P5",
+          "word": "Channel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P2",
+          "word": "Button"
+        },
+        {
+          "player_id": "P3",
+          "word": "Switch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Television"
+        },
+        {
+          "player_id": "P4",
+          "word": "Wireless"
+        },
+        {
+          "player_id": "P2",
+          "word": "Battery"
+        },
+        {
+          "player_id": "P3",
+          "word": "Panel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Volume",
+          "elapsed_seconds": 2.724160599998868,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1018,
+            "output_tokens": 229,
+            "output_tokens_details": {
+              "thinking_tokens": 224
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here and don't know the secret word, so I'm working from the clues so far: control, remote, screen, television, and similar. I need a word that fits without sounding obviously off. It's round 3, and my turn comes fourth in the order P2, P3, P1, P5, P4.\n\nI'm checking the turn order now: P2 gave \"Battery\" and P3 gave \"Panel,\" so it's my turn. I'm weighing \"Volume\" against \"Antenna\" for something that fits the TV-like clues without being obviously off, and I'm settling on \"Volume\" since it's safe and hasn't been used.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Volume"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Control"
+        },
+        {
+          "player_id": "P3",
+          "word": "Device"
+        },
+        {
+          "player_id": "P1",
+          "word": "Remote"
+        },
+        {
+          "player_id": "P5",
+          "word": "Channel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P2",
+          "word": "Button"
+        },
+        {
+          "player_id": "P3",
+          "word": "Switch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Television"
+        },
+        {
+          "player_id": "P4",
+          "word": "Wireless"
+        },
+        {
+          "player_id": "P2",
+          "word": "Battery"
+        },
+        {
+          "player_id": "P3",
+          "word": "Panel"
+        },
+        {
+          "player_id": "P1",
+          "word": "Volume"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Infrared",
+          "elapsed_seconds": 2.1906588000019838,
+          "usage": {
+            "input_tokens": 754,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 58,
+            "output_tokens_details": {
+              "reasoning_tokens": 50
+            },
+            "total_tokens": 812
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding clues for remote control**\n\nI need to generate clues related to \"remote\" without using synonyms or derivatives, and without repeating previous ones. \"Infrared\" seems like a good option because it ties into wireless signals without being a direct synonym for remote. The clues should be broad enough to cover various aspects. So, I'll focus on \"infrared\" and ensure that the clue captures that connection to remote control effectively.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Infrared"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Control"
+        },
+        {
+          "player_id": "P3",
+          "word": "Device"
+        },
+        {
+          "player_id": "P1",
+          "word": "Remote"
+        },
+        {
+          "player_id": "P5",
+          "word": "Channel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P2",
+          "word": "Button"
+        },
+        {
+          "player_id": "P3",
+          "word": "Switch"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Television"
+        },
+        {
+          "player_id": "P4",
+          "word": "Wireless"
+        },
+        {
+          "player_id": "P2",
+          "word": "Battery"
+        },
+        {
+          "player_id": "P3",
+          "word": "Panel"
+        },
+        {
+          "player_id": "P1",
+          "word": "Volume"
+        },
+        {
+          "player_id": "P5",
+          "word": "Infrared"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cable",
+          "elapsed_seconds": 14.284404999998515,
+          "usage": {
+            "input_tokens": 795,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cable"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P4",
+      "P3": "P5",
+      "P4": "P5",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 1.1480520000004617,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1418,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 1.9230739000013273,
+      "usage": {
+        "initial_input_tokens": 853,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 853
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 853,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 860,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 11.660393099999055,
+      "usage": {
+        "input_tokens": 822,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 17.139168300000165,
+      "usage": {
+        "input_tokens": 842,
+        "output_tokens": 9
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 2.2904474999995728,
+      "usage": {
+        "input_tokens": 880,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 185,
+        "output_tokens_details": {
+          "reasoning_tokens": 170
+        },
+        "total_tokens": 1065
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Remote",
+    "correct": true,
+    "raw_text": "Remote",
+    "elapsed_seconds": 0.6035714000026928,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 994,
+      "output_tokens": 5,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

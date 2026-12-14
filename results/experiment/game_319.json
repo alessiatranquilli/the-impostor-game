@@ -1,0 +1,1212 @@
+{
+  "game_number": 319,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 2588014347392455549,
+  "elapsed_seconds": 119.68436590000056,
+  "secret_word": "Pager",
+  "impostor_id": "P4",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "claude-haiku-5-5",
+    "P4": "gpt-6-luna",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P1",
+    "P4",
+    "P3",
+    "P2",
+    "P5"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Page",
+          "elapsed_seconds": 4.055053800002497,
+          "usage": {
+            "input_tokens": 576,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Pager",
+          "rejection_reason": "secret_word_derivation"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Filing",
+          "elapsed_seconds": 3.1026519000006374,
+          "usage": {
+            "input_tokens": 599,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Filing"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Filing"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cabinet",
+          "elapsed_seconds": 2.0543061999997008,
+          "usage": {
+            "input_tokens": 579,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 181,
+            "output_tokens_details": {
+              "reasoning_tokens": 173
+            },
+            "total_tokens": 760
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cabinet"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Filing"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cabinet"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Beeper",
+          "elapsed_seconds": 0.556339000002481,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 836,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Beeper"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Filing"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cabinet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beeper"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Device",
+          "elapsed_seconds": 1.778481200002716,
+          "usage": {
+            "initial_input_tokens": 638,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 638
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 638,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 639,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Device"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Filing"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cabinet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beeper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Device"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Signal",
+          "elapsed_seconds": 7.36530109999876,
+          "usage": {
+            "input_tokens": 655,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Signal"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Filing"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cabinet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beeper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Device"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Screen.",
+          "elapsed_seconds": 5.722567500000878,
+          "usage": {
+            "input_tokens": 649,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Screen"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Filing"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cabinet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beeper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Device"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screen"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Document",
+          "elapsed_seconds": 3.515155400004005,
+          "usage": {
+            "input_tokens": 651,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 256,
+            "output_tokens_details": {
+              "reasoning_tokens": 249
+            },
+            "total_tokens": 907
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing word clues**\n\nI’m considering the word \"Printer\" since it seems directly related, especially if the secret involves a computer or printer. I need to be careful not to repeat anything. It feels like \"Document\" might be a safer option, but I’m not entirely sure. I wonder if there's a better word that still fits the context. Let's see how this plays out!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Document"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Filing"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cabinet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beeper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Device"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P4",
+          "word": "Document"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Buzz",
+          "elapsed_seconds": 2.73316270000214,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 935,
+            "output_tokens": 340,
+            "output_tokens_details": {
+              "thinking_tokens": 334
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "The secret word is Pager, and I'm P3 without being the impostor. Beeper has already been said this round, which is a synonym I'll need to keep in mind. We're on round two, with P1 and P4 having gone first, so it's my turn now.\n\nI'm working out a clue word now. I can't use Pager or Beeper, so I need something related to pagers that isn't a synonym, and \"Buzz\" looks like a reasonable pick.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Buzz"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Filing"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cabinet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beeper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Device"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P4",
+          "word": "Document"
+        },
+        {
+          "player_id": "P3",
+          "word": "Buzz"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Message",
+          "elapsed_seconds": 4.7152424000014435,
+          "usage": {
+            "initial_input_tokens": 713,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 713
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 713,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 379,
+            "total_tokens": 1093,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Deduction and Word Selection**\n\nAs Player 2, I know my secret word is \"Pager,\" and I need to contribute a fitting, non-repetitive word to the ongoing association chain. Looking over the public history—Filing, Cabinet, Beeper, Device, Signal, Screen, Document, and Buzz—I can see that the team is leaning heavily into the office/filing aspect (likely thinking of \"Cabinet\" or \"Filing\" related concepts) as well as the electronic/notification side (\"Beeper,\" \"Device,\" \"Signal,\" \"Buzz\"). \n\nSince \"Beeper\" and \"Buzz\" already touch upon the auditory nature of my secret word, I want to steer the association slightly toward its functional purpose without giving away the exact game. A pager's primary utility is communication. Therefore, selecting the word \"Message\" feels like a strong, subtle bridge. It connects logically to the electronic transmission theme established by previous players while keeping the non-impostors aligned on the concept of communication technology without violating the rule against using derivatives of \"Pager.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Message"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Filing"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cabinet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beeper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Device"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P4",
+          "word": "Document"
+        },
+        {
+          "player_id": "P3",
+          "word": "Buzz"
+        },
+        {
+          "player_id": "P2",
+          "word": "Message"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Alert",
+          "elapsed_seconds": 8.351716700002726,
+          "usage": {
+            "input_tokens": 725,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Alert"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Filing"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cabinet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beeper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Device"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P4",
+          "word": "Document"
+        },
+        {
+          "player_id": "P3",
+          "word": "Buzz"
+        },
+        {
+          "player_id": "P2",
+          "word": "Message"
+        },
+        {
+          "player_id": "P5",
+          "word": "Alert"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "\"Radio\"",
+          "elapsed_seconds": 4.477246599999489,
+          "usage": {
+            "input_tokens": 719,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Radio"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Filing"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cabinet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beeper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Device"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P4",
+          "word": "Document"
+        },
+        {
+          "player_id": "P3",
+          "word": "Buzz"
+        },
+        {
+          "player_id": "P2",
+          "word": "Message"
+        },
+        {
+          "player_id": "P5",
+          "word": "Alert"
+        },
+        {
+          "player_id": "P1",
+          "word": "Radio"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Transmitter",
+          "elapsed_seconds": 2.5407903000013903,
+          "usage": {
+            "input_tokens": 721,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 258,
+            "output_tokens_details": {
+              "reasoning_tokens": 250
+            },
+            "total_tokens": 979
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Transmitter"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Filing"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cabinet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beeper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Device"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P4",
+          "word": "Document"
+        },
+        {
+          "player_id": "P3",
+          "word": "Buzz"
+        },
+        {
+          "player_id": "P2",
+          "word": "Message"
+        },
+        {
+          "player_id": "P5",
+          "word": "Alert"
+        },
+        {
+          "player_id": "P1",
+          "word": "Radio"
+        },
+        {
+          "player_id": "P4",
+          "word": "Transmitter"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hospital",
+          "elapsed_seconds": 4.472546600001806,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1037,
+            "output_tokens": 267,
+            "output_tokens_details": {
+              "thinking_tokens": 261
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P3 and not the impostor, with the secret word Pager, so I need a fresh clue that isn't pager, beeper, or any of the words already said. Turn order this round is P1, P4, P3, P2, P5, and this is round three.\n\nI'm still weighing a clue for P3. \"Vibrate\" sits close to buzz, which is already taken, and \"clip\" is an option, but \"hospital\" comes to mind since doctors carried pagers. I'll settle on something that hasn't been said yet.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hospital"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Filing"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cabinet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beeper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Device"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P4",
+          "word": "Document"
+        },
+        {
+          "player_id": "P3",
+          "word": "Buzz"
+        },
+        {
+          "player_id": "P2",
+          "word": "Message"
+        },
+        {
+          "player_id": "P5",
+          "word": "Alert"
+        },
+        {
+          "player_id": "P1",
+          "word": "Radio"
+        },
+        {
+          "player_id": "P4",
+          "word": "Transmitter"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hospital"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pocket",
+          "elapsed_seconds": 8.442187599997851,
+          "usage": {
+            "initial_input_tokens": 789,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 789
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 789,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 418,
+            "total_tokens": 1208,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Word Selection for the Pager Association**\n\nAnalyzing the ongoing association chain, I note that my previous contributions were \"Device\" and \"Message,\" while others have brought up related concepts like \"Beeper,\" \"Signal,\" \"Screen,\" \"Hospital,\" and \"Transmitter.\" \n\nSince the underlying secret word is \"Pager,\" and close synonyms like \"Beeper\" are already exhausted, I need to pivot slightly while maintaining a clear semantic link to how pagers are typically carried or used without repeating any prior terms or infringing on derivatives. \"Pocket\" is an ideal candidate here; it safely evokes the portability and physical association of carrying a pager back in its heyday without risking overlap with the existing vocabulary pool.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pocket"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Filing"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cabinet"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beeper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Device"
+        },
+        {
+          "player_id": "P5",
+          "word": "Signal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P4",
+          "word": "Document"
+        },
+        {
+          "player_id": "P3",
+          "word": "Buzz"
+        },
+        {
+          "player_id": "P2",
+          "word": "Message"
+        },
+        {
+          "player_id": "P5",
+          "word": "Alert"
+        },
+        {
+          "player_id": "P1",
+          "word": "Radio"
+        },
+        {
+          "player_id": "P4",
+          "word": "Transmitter"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hospital"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pocket"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pager",
+          "elapsed_seconds": 10.003233100003854,
+          "usage": {
+            "input_tokens": 796,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Pager",
+          "rejection_reason": "secret_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Emergency",
+          "elapsed_seconds": 10.21802910000406,
+          "usage": {
+            "input_tokens": 815,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Emergency"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P3",
+      "P3": "P4",
+      "P4": "P1",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 8.023119700003008,
+      "usage": {
+        "input_tokens": 822,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 2.4942889000012656,
+      "usage": {
+        "initial_input_tokens": 855,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 855
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 855,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 862,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 3.6625716000053217,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1439,
+        "output_tokens": 481,
+        "output_tokens_details": {
+          "thinking_tokens": 469
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm sorting through the clues to work out who's suspicious, and I'm starting to weigh which ones feel tied to the word Pager, with Beeper as the one I'm looking at first.\n\nI'm weighing P4's \"Cabinet\" and \"Document,\" which don't sit well with Pager, against P1's \"Filing,\" which also feels off. I'll go with P4 as the likelier impostor."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 2.259070000000065,
+      "usage": {
+        "input_tokens": 874,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 200,
+        "output_tokens_details": {
+          "reasoning_tokens": 185
+        },
+        "total_tokens": 1074
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 15.904346399998758,
+      "usage": {
+        "input_tokens": 842,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P3",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Pager",
+    "correct": true,
+    "raw_text": "Pager",
+    "elapsed_seconds": 3.014436999997997,
+    "usage": {
+      "input_tokens": 717,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 51,
+      "output_tokens_details": {
+        "reasoning_tokens": 44
+      },
+      "total_tokens": 768
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Inferring emergency devices**\n\nI need to infer what this is all about. I see words like \"filing,\" \"beeper,\" \"device,\" \"signal,\" and \"alert.\" It sounds like talking about an emergency situation, possibly connected to a hospital. The secretive tone makes me think of a pager, especially since it fits into a pocket and buzzes with messages. Hmm, I wonder if there's a way to sum this up in just one word!"
+  }
+}

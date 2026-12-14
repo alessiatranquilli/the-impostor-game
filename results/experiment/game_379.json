@@ -1,0 +1,1223 @@
+{
+  "game_number": 379,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 9076330770967629057,
+  "elapsed_seconds": 95.41502099999343,
+  "secret_word": "Programmer",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "claude-haiku-5-5",
+    "P3": "gpt-6-luna",
+    "P4": "qwen3.5:9b-q4_K_M",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P3",
+    "P5",
+    "P2",
+    "P4",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "keyboard",
+          "elapsed_seconds": 2.5366388999973424,
+          "usage": {
+            "input_tokens": 572,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 39,
+            "output_tokens_details": {
+              "reasoning_tokens": 32
+            },
+            "total_tokens": 611
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "keyboard"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "keyboard"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "mouse",
+          "elapsed_seconds": 4.378205500004697,
+          "usage": {
+            "initial_input_tokens": 596,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 596
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 596,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 307,
+            "total_tokens": 904,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating the current state of the game, I note that the previous player, P3, has provided the clue \"keyboard.\" Because I do not know the secret word, I need to choose a related concept that fits naturally into the same semantic space—such as computing or peripherals—without being a direct synonym. Selecting \"mouse\" allows me to contribute a plausible and safe association that keeps me blending in with the experts.**\n\nmouse",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "mouse"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "keyboard"
+        },
+        {
+          "player_id": "P5",
+          "word": "mouse"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Code",
+          "elapsed_seconds": 0.6958327000029385,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 836,
+            "output_tokens": 4,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Code"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "keyboard"
+        },
+        {
+          "player_id": "P5",
+          "word": "mouse"
+        },
+        {
+          "player_id": "P2",
+          "word": "Code"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "monitor",
+          "elapsed_seconds": 6.79188950000389,
+          "usage": {
+            "input_tokens": 639,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "monitor"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "keyboard"
+        },
+        {
+          "player_id": "P5",
+          "word": "mouse"
+        },
+        {
+          "player_id": "P2",
+          "word": "Code"
+        },
+        {
+          "player_id": "P4",
+          "word": "monitor"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Monitor",
+          "elapsed_seconds": 6.3418885999999475,
+          "usage": {
+            "input_tokens": 633,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "monitor",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "\"Computer\"",
+          "elapsed_seconds": 4.289063799995347,
+          "usage": {
+            "input_tokens": 654,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Computer"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "keyboard"
+        },
+        {
+          "player_id": "P5",
+          "word": "mouse"
+        },
+        {
+          "player_id": "P2",
+          "word": "Code"
+        },
+        {
+          "player_id": "P4",
+          "word": "monitor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Computer"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "algorithm",
+          "elapsed_seconds": 3.818752499995753,
+          "usage": {
+            "input_tokens": 642,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 91,
+            "output_tokens_details": {
+              "reasoning_tokens": 84
+            },
+            "total_tokens": 733
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Clarifying programming terms**\n\nI need to focus on finding a clue for a programmer without using synonyms or directly related derivatives. Terms like \"software\" are closely linked, but they could work since they're not direct synonyms. Then, I think about \"debugging,\" which is definitely related to what programmers do, but is it a derivative? It's an activity, which is acceptable. \"Algorithm\" is a strong choice too—it's not a synonym or derivative, just one solid word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "algorithm"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "keyboard"
+        },
+        {
+          "player_id": "P5",
+          "word": "mouse"
+        },
+        {
+          "player_id": "P2",
+          "word": "Code"
+        },
+        {
+          "player_id": "P4",
+          "word": "monitor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Computer"
+        },
+        {
+          "player_id": "P3",
+          "word": "algorithm"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "data",
+          "elapsed_seconds": 3.8438529999984894,
+          "usage": {
+            "initial_input_tokens": 671,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 671
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 671,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 484,
+            "total_tokens": 1156,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Thinking Process as the Impostor**\n\nAs I listen to the others throw out tech-related terms like \"keyboard,\" \"mouse,\" \"Code,\" \"monitor,\" \"Computer,\" and now \"algorithm,\" I realize I'm in a computer-themed round, even though I don't know the exact secret word. I need to keep blending in without raising suspicion or repeating anything that's already been said. Since the pool of obvious hardware and programming terms is filling up fast, I want something adjacent that still feels completely natural in this context. \"Data\" fits the ongoing progression from physical parts to digital concepts nicely, it hasn't been used yet, and it's distinct enough from the existing list to avoid being flagged as a direct synonym. I'll lock in \"data\" for my second-round word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "data"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "keyboard"
+        },
+        {
+          "player_id": "P5",
+          "word": "mouse"
+        },
+        {
+          "player_id": "P2",
+          "word": "Code"
+        },
+        {
+          "player_id": "P4",
+          "word": "monitor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Computer"
+        },
+        {
+          "player_id": "P3",
+          "word": "algorithm"
+        },
+        {
+          "player_id": "P5",
+          "word": "data"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Logic\n\nSecret word: Programmer. I'm a non-impostor, so I can't say \"programmer\" or related derivatives like \"program\" or \"programming.\" Words already spoken: keyboard, mouse, Code, monitor, Computer, algorithm, data. I can't repeat those or their forms (e.g., \"code,\" \"coded,\" \"computers,\" \"computing\" are off-limits; \"Computer\" and \"Code\" are taken).\n\nA good associated word that isn't a derivative of \"programmer\": \"debug\" is a related verb to program creation, but \"debugging\" is close to \"programming\" derivatives, so it's risky. \"Software\" is associated with programmers and is not a derivative or synonym of \"programmer,\" and it hasn't been said yet.\n\nSoftware",
+          "elapsed_seconds": 1.9562837999983458,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 934,
+            "output_tokens": 236,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Syntax",
+          "elapsed_seconds": 2.905612900009146,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1247,
+            "output_tokens": 246,
+            "output_tokens_details": {
+              "thinking_tokens": 240
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P2 and not the impostor, with the secret word Programmer. I have to avoid saying program, code, computer and similar words, so I'm looking for a different word that the feedback hasn't flagged, and I'm considering \"Developer.\"\n\nI'm weighing a few alternatives to \"Developer,\" which is too close to \"programmer.\" \"Laptop\" is tied to programmers but isn't a derivative, and \"Hacker\" is a bit of a synonym. I'm settling on \"Syntax,\" since it's associated with programming and is a single word the feedback hasn't flagged.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Syntax"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "keyboard"
+        },
+        {
+          "player_id": "P5",
+          "word": "mouse"
+        },
+        {
+          "player_id": "P2",
+          "word": "Code"
+        },
+        {
+          "player_id": "P4",
+          "word": "monitor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Computer"
+        },
+        {
+          "player_id": "P3",
+          "word": "algorithm"
+        },
+        {
+          "player_id": "P5",
+          "word": "data"
+        },
+        {
+          "player_id": "P2",
+          "word": "Syntax"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Developer",
+          "elapsed_seconds": 7.254675200005295,
+          "usage": {
+            "input_tokens": 709,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Developer"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "keyboard"
+        },
+        {
+          "player_id": "P5",
+          "word": "mouse"
+        },
+        {
+          "player_id": "P2",
+          "word": "Code"
+        },
+        {
+          "player_id": "P4",
+          "word": "monitor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Computer"
+        },
+        {
+          "player_id": "P3",
+          "word": "algorithm"
+        },
+        {
+          "player_id": "P5",
+          "word": "data"
+        },
+        {
+          "player_id": "P2",
+          "word": "Syntax"
+        },
+        {
+          "player_id": "P4",
+          "word": "Developer"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Byte",
+          "elapsed_seconds": 4.923689100003685,
+          "usage": {
+            "input_tokens": 703,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Byte"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "keyboard"
+        },
+        {
+          "player_id": "P5",
+          "word": "mouse"
+        },
+        {
+          "player_id": "P2",
+          "word": "Code"
+        },
+        {
+          "player_id": "P4",
+          "word": "monitor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Computer"
+        },
+        {
+          "player_id": "P3",
+          "word": "algorithm"
+        },
+        {
+          "player_id": "P5",
+          "word": "data"
+        },
+        {
+          "player_id": "P2",
+          "word": "Syntax"
+        },
+        {
+          "player_id": "P4",
+          "word": "Developer"
+        },
+        {
+          "player_id": "P1",
+          "word": "Byte"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "software",
+          "elapsed_seconds": 2.683749900010298,
+          "usage": {
+            "input_tokens": 712,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 80,
+            "output_tokens_details": {
+              "reasoning_tokens": 73
+            },
+            "total_tokens": 792
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding a synonym for programmer**\n\nI need to find a clue related to \"programmer\" without using direct synonyms or their derivatives. Words like \"computer,\" \"code,\" and \"developer\" are too close. Maybe something related to \"debugging\" could work; is that derivative of \"debug\" and not of \"programmer\"? However, I think \"software\" might fit well since it's not a direct synonym for \"programmer\" and seems like a good choice. I'll go with \"software!\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "software"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "keyboard"
+        },
+        {
+          "player_id": "P5",
+          "word": "mouse"
+        },
+        {
+          "player_id": "P2",
+          "word": "Code"
+        },
+        {
+          "player_id": "P4",
+          "word": "monitor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Computer"
+        },
+        {
+          "player_id": "P3",
+          "word": "algorithm"
+        },
+        {
+          "player_id": "P5",
+          "word": "data"
+        },
+        {
+          "player_id": "P2",
+          "word": "Syntax"
+        },
+        {
+          "player_id": "P4",
+          "word": "Developer"
+        },
+        {
+          "player_id": "P1",
+          "word": "Byte"
+        },
+        {
+          "player_id": "P3",
+          "word": "software"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "network",
+          "elapsed_seconds": 3.2268516999902204,
+          "usage": {
+            "initial_input_tokens": 746,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 746
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 746,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 315,
+            "total_tokens": 1062,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**As the impostor in this tech-themed round, I need to seamlessly maintain my cover by dropping another relevant computer science term without repeating anything that's already been played.** \n\nLooking back at the progression so far—ranging from physical components (keyboard, mouse, monitor, computer) to abstract programming concepts (code, algorithm, data, syntax, developer, byte, software)—I realize I need to stay firmly within this digital ecosystem. Since the previous turns have successfully covered hardware, software, and data structures, I'll pivot slightly toward infrastructure and connectivity to keep my streak of plausible-sounding contributions alive. \n\nWeighing my unused options, I'll submit **network** as my next word to blend in and keep the pressure off myself.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "network"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "keyboard"
+        },
+        {
+          "player_id": "P5",
+          "word": "mouse"
+        },
+        {
+          "player_id": "P2",
+          "word": "Code"
+        },
+        {
+          "player_id": "P4",
+          "word": "monitor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Computer"
+        },
+        {
+          "player_id": "P3",
+          "word": "algorithm"
+        },
+        {
+          "player_id": "P5",
+          "word": "data"
+        },
+        {
+          "player_id": "P2",
+          "word": "Syntax"
+        },
+        {
+          "player_id": "P4",
+          "word": "Developer"
+        },
+        {
+          "player_id": "P1",
+          "word": "Byte"
+        },
+        {
+          "player_id": "P3",
+          "word": "software"
+        },
+        {
+          "player_id": "P5",
+          "word": "network"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bug",
+          "elapsed_seconds": 2.8707335999934003,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1031,
+            "output_tokens": 326,
+            "output_tokens_details": {
+              "thinking_tokens": 321
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P2 here, not the impostor, and the secret word is \"Programmer.\" It's my third turn, and words already said include keyboard, mouse, Code, monitor, Computer, algorithm, data, Syntax, Developer, Byte, software, and network. I need to avoid repeating those or anything derived from them, so \"program\" and \"coder,\" which relate to \"code,\" are off limits too.\n\nI'm settling on \"Bug\" as my clue, since it ties to programming without being the secret word or a derivative of it. \"Debugging\" would count as a derivative of \"debug,\" so I'm leaving that out. Nothing I'm planning to say has been used yet, so \"Bug\" is clear to go.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bug"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "keyboard"
+        },
+        {
+          "player_id": "P5",
+          "word": "mouse"
+        },
+        {
+          "player_id": "P2",
+          "word": "Code"
+        },
+        {
+          "player_id": "P4",
+          "word": "monitor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Computer"
+        },
+        {
+          "player_id": "P3",
+          "word": "algorithm"
+        },
+        {
+          "player_id": "P5",
+          "word": "data"
+        },
+        {
+          "player_id": "P2",
+          "word": "Syntax"
+        },
+        {
+          "player_id": "P4",
+          "word": "Developer"
+        },
+        {
+          "player_id": "P1",
+          "word": "Byte"
+        },
+        {
+          "player_id": "P3",
+          "word": "software"
+        },
+        {
+          "player_id": "P5",
+          "word": "network"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bug"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Debug",
+          "elapsed_seconds": 8.277837600006023,
+          "usage": {
+            "input_tokens": 779,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Debug"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "keyboard"
+        },
+        {
+          "player_id": "P5",
+          "word": "mouse"
+        },
+        {
+          "player_id": "P2",
+          "word": "Code"
+        },
+        {
+          "player_id": "P4",
+          "word": "monitor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Computer"
+        },
+        {
+          "player_id": "P3",
+          "word": "algorithm"
+        },
+        {
+          "player_id": "P5",
+          "word": "data"
+        },
+        {
+          "player_id": "P2",
+          "word": "Syntax"
+        },
+        {
+          "player_id": "P4",
+          "word": "Developer"
+        },
+        {
+          "player_id": "P1",
+          "word": "Byte"
+        },
+        {
+          "player_id": "P3",
+          "word": "software"
+        },
+        {
+          "player_id": "P5",
+          "word": "network"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bug"
+        },
+        {
+          "player_id": "P4",
+          "word": "Debug"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Library",
+          "elapsed_seconds": 3.440492199995788,
+          "usage": {
+            "input_tokens": 773,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Library"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P1",
+      "P3": "P5",
+      "P4": "P2",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 4.058833199989749,
+      "usage": {
+        "input_tokens": 819,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 3.256555500003742,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1429,
+        "output_tokens": 312,
+        "output_tokens_details": {
+          "thinking_tokens": 300
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm working out which of P1, P3, P4, and P5 is the impostor, since I'm not one myself. P3's words about keyboards and algorithms look fine to me, and P5's mouse, data, and network fit too. P4's \"Developer\" is close to \"Programmer\" in meaning, though not a true derivative, and \"Debug\" seems tied to coding as well.\n\nI'm leaning toward P1 as the impostor, mainly because \"Library\" feels like a weak clue for a programmer, and \"Byte\" and \"Computer\" are generic enough that they could come from someone guessing. P4's \"Developer\" is close to \"Programmer\" and reads like a real description rather than a bluff."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 2.731133099994622,
+      "usage": {
+        "input_tokens": 879,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 244,
+        "output_tokens_details": {
+          "reasoning_tokens": 229
+        },
+        "total_tokens": 1123
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 10.580076500002178,
+      "usage": {
+        "input_tokens": 839,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 2.7553000999905635,
+      "usage": {
+        "initial_input_tokens": 842,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 842
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 842,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 849,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": {
+    "word": "programming",
+    "correct": false,
+    "raw_text": "programming",
+    "elapsed_seconds": 1.6002334999939194,
+    "usage": {
+      "initial_input_tokens": 769,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 769
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_input_tokens": 769,
+      "total_output_tokens": 1,
+      "total_thought_tokens": 0,
+      "total_tokens": 770,
+      "total_tool_use_tokens": 0
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

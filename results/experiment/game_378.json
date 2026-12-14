@@ -1,0 +1,1178 @@
+{
+  "game_number": 378,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 13999771897925980390,
+  "elapsed_seconds": 79.35520309999993,
+  "secret_word": "Croissant",
+  "impostor_id": "P4",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "claude-haiku-5-5",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "gpt-6-luna",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P1",
+    "P2",
+    "P5",
+    "P4",
+    "P3"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bakery",
+          "elapsed_seconds": 5.650104200001806,
+          "usage": {
+            "input_tokens": 597,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bakery"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Bakery"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pastry",
+          "elapsed_seconds": 0.6798003000003519,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 816,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pastry"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Bakery"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pastry"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Butter",
+          "elapsed_seconds": 1.8891002000018489,
+          "usage": {
+            "initial_input_tokens": 624,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 624
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 624,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 625,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Butter"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Bakery"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pastry"
+        },
+        {
+          "player_id": "P5",
+          "word": "Butter"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Oven",
+          "elapsed_seconds": 2.440443100000266,
+          "usage": {
+            "input_tokens": 608,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 62,
+            "output_tokens_details": {
+              "reasoning_tokens": 54
+            },
+            "total_tokens": 670
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Figuring out bakery secrets**\n\nI need to infer what secret bread might be. It seems linked to something buttery from a bakery, so I should consider pastries like croissants. I want to avoid using synonyms or derivatives too closely associated with the idea. Maybe mentioning \"oven\" could be a strong hint. This makes me think about focusing on something specific, while being broad in my approach. Alright, let's output this idea!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Oven"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Bakery"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pastry"
+        },
+        {
+          "player_id": "P5",
+          "word": "Butter"
+        },
+        {
+          "player_id": "P4",
+          "word": "Oven"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Frosting",
+          "elapsed_seconds": 3.890180899994448,
+          "usage": {
+            "input_tokens": 638,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Frosting"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Bakery"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pastry"
+        },
+        {
+          "player_id": "P5",
+          "word": "Butter"
+        },
+        {
+          "player_id": "P4",
+          "word": "Oven"
+        },
+        {
+          "player_id": "P3",
+          "word": "Frosting"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dough",
+          "elapsed_seconds": 7.367021899990505,
+          "usage": {
+            "input_tokens": 674,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dough"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Bakery"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pastry"
+        },
+        {
+          "player_id": "P5",
+          "word": "Butter"
+        },
+        {
+          "player_id": "P4",
+          "word": "Oven"
+        },
+        {
+          "player_id": "P3",
+          "word": "Frosting"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dough"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Flaky",
+          "elapsed_seconds": 2.3091016999969725,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 918,
+            "output_tokens": 262,
+            "output_tokens_details": {
+              "thinking_tokens": 256
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P2 and not the impostor, with the secret word Croissant. Words already used are Bakery, Pastry, Butter, Oven, Frosting, and Dough, and I can't say Croissant or a synonym. Round 2 starts with me, so I need a related clue that doesn't give it away.\n\nI'm weighing \"Flaky\" as my clue, since it isn't a derivative of any word already used, and I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Flaky"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Bakery"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pastry"
+        },
+        {
+          "player_id": "P5",
+          "word": "Butter"
+        },
+        {
+          "player_id": "P4",
+          "word": "Oven"
+        },
+        {
+          "player_id": "P3",
+          "word": "Frosting"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dough"
+        },
+        {
+          "player_id": "P2",
+          "word": "Flaky"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Crescent",
+          "elapsed_seconds": 2.9535538999916753,
+          "usage": {
+            "initial_input_tokens": 703,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 703
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 703,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 129,
+            "total_tokens": 834,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Selecting the Word \"Crescent\"**\n\nReviewing the game constraints, I know the secret word is \"Croissant,\" and the words used so far are Bakery, Pastry, Butter, Oven, Frosting, Dough, and Flaky (with my immediate predecessor being \"Butter\"). I need to contribute a single, novel word related to the secret word that isn't a derivative or synonym of the forbidden terms. Given that \"croissant\" translates to crescent in French and refers directly to the pastry's iconic shape, and verifying that \"Crescent\" does not appear in the prior list, I have decided to use \"Crescent\" as my next word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Crescent"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Bakery"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pastry"
+        },
+        {
+          "player_id": "P5",
+          "word": "Butter"
+        },
+        {
+          "player_id": "P4",
+          "word": "Oven"
+        },
+        {
+          "player_id": "P3",
+          "word": "Frosting"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dough"
+        },
+        {
+          "player_id": "P2",
+          "word": "Flaky"
+        },
+        {
+          "player_id": "P5",
+          "word": "Crescent"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Breakfast",
+          "elapsed_seconds": 2.6188324999966426,
+          "usage": {
+            "input_tokens": 685,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 76,
+            "output_tokens_details": {
+              "reasoning_tokens": 69
+            },
+            "total_tokens": 761
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Figuring out croissant clues**\n\nI need to figure out the secret associated with croissants. The clues point to a bakery, butter, and flaky dough. The term \"impostor\" could serve as a clue but I want to avoid using derivatives or synonyms. Since croissants are typically associated with breakfast, I can focus on that idea. One useful word might be \"breakfast\" since it links to croissants without being a direct synonym.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Breakfast"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Bakery"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pastry"
+        },
+        {
+          "player_id": "P5",
+          "word": "Butter"
+        },
+        {
+          "player_id": "P4",
+          "word": "Oven"
+        },
+        {
+          "player_id": "P3",
+          "word": "Frosting"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dough"
+        },
+        {
+          "player_id": "P2",
+          "word": "Flaky"
+        },
+        {
+          "player_id": "P5",
+          "word": "Crescent"
+        },
+        {
+          "player_id": "P4",
+          "word": "Breakfast"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tart",
+          "elapsed_seconds": 3.509252599993488,
+          "usage": {
+            "input_tokens": 715,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tart"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Bakery"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pastry"
+        },
+        {
+          "player_id": "P5",
+          "word": "Butter"
+        },
+        {
+          "player_id": "P4",
+          "word": "Oven"
+        },
+        {
+          "player_id": "P3",
+          "word": "Frosting"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dough"
+        },
+        {
+          "player_id": "P2",
+          "word": "Flaky"
+        },
+        {
+          "player_id": "P5",
+          "word": "Crescent"
+        },
+        {
+          "player_id": "P4",
+          "word": "Breakfast"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tart"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Baking",
+          "elapsed_seconds": 8.701912299991818,
+          "usage": {
+            "input_tokens": 750,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Baking"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Bakery"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pastry"
+        },
+        {
+          "player_id": "P5",
+          "word": "Butter"
+        },
+        {
+          "player_id": "P4",
+          "word": "Oven"
+        },
+        {
+          "player_id": "P3",
+          "word": "Frosting"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dough"
+        },
+        {
+          "player_id": "P2",
+          "word": "Flaky"
+        },
+        {
+          "player_id": "P5",
+          "word": "Crescent"
+        },
+        {
+          "player_id": "P4",
+          "word": "Breakfast"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tart"
+        },
+        {
+          "player_id": "P1",
+          "word": "Baking"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "France",
+          "elapsed_seconds": 2.9385784000041895,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1022,
+            "output_tokens": 234,
+            "output_tokens_details": {
+              "thinking_tokens": 231
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm weighing \"French\" and \"Roll\" as clues for Croissant, since \"Buttery\" is out because it derives from a word already said. I'm checking each candidate against the spoken list before settling on one.\n\nI'm sorting through the remaining candidates like \"Chocolate,\" \"Almond,\" \"Layers,\" and \"Coffee,\" checking each for overlap with the spoken words. \"France\" looks like the cleanest pick, since it isn't a synonym of anything already said.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "France"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Bakery"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pastry"
+        },
+        {
+          "player_id": "P5",
+          "word": "Butter"
+        },
+        {
+          "player_id": "P4",
+          "word": "Oven"
+        },
+        {
+          "player_id": "P3",
+          "word": "Frosting"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dough"
+        },
+        {
+          "player_id": "P2",
+          "word": "Flaky"
+        },
+        {
+          "player_id": "P5",
+          "word": "Crescent"
+        },
+        {
+          "player_id": "P4",
+          "word": "Breakfast"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tart"
+        },
+        {
+          "player_id": "P1",
+          "word": "Baking"
+        },
+        {
+          "player_id": "P2",
+          "word": "France"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "French",
+          "elapsed_seconds": 1.8053164999873843,
+          "usage": {
+            "initial_input_tokens": 780,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 780
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 780,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 781,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "French"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Bakery"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pastry"
+        },
+        {
+          "player_id": "P5",
+          "word": "Butter"
+        },
+        {
+          "player_id": "P4",
+          "word": "Oven"
+        },
+        {
+          "player_id": "P3",
+          "word": "Frosting"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dough"
+        },
+        {
+          "player_id": "P2",
+          "word": "Flaky"
+        },
+        {
+          "player_id": "P5",
+          "word": "Crescent"
+        },
+        {
+          "player_id": "P4",
+          "word": "Breakfast"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tart"
+        },
+        {
+          "player_id": "P1",
+          "word": "Baking"
+        },
+        {
+          "player_id": "P2",
+          "word": "France"
+        },
+        {
+          "player_id": "P5",
+          "word": "French"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Coffee",
+          "elapsed_seconds": 1.7470412999973632,
+          "usage": {
+            "input_tokens": 757,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 159,
+            "output_tokens_details": {
+              "reasoning_tokens": 152
+            },
+            "total_tokens": 916
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Coffee"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Bakery"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pastry"
+        },
+        {
+          "player_id": "P5",
+          "word": "Butter"
+        },
+        {
+          "player_id": "P4",
+          "word": "Oven"
+        },
+        {
+          "player_id": "P3",
+          "word": "Frosting"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dough"
+        },
+        {
+          "player_id": "P2",
+          "word": "Flaky"
+        },
+        {
+          "player_id": "P5",
+          "word": "Crescent"
+        },
+        {
+          "player_id": "P4",
+          "word": "Breakfast"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tart"
+        },
+        {
+          "player_id": "P1",
+          "word": "Baking"
+        },
+        {
+          "player_id": "P2",
+          "word": "France"
+        },
+        {
+          "player_id": "P5",
+          "word": "French"
+        },
+        {
+          "player_id": "P4",
+          "word": "Coffee"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Breadwinner",
+          "elapsed_seconds": 3.799870800008648,
+          "usage": {
+            "input_tokens": 787,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Breadwinner"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P3",
+      "P3": "P1",
+      "P4": "P3",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 12.953539900001488,
+      "usage": {
+        "input_tokens": 855,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 3.5919501000025775,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1441,
+        "output_tokens": 303,
+        "output_tokens_details": {
+          "thinking_tokens": 291
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm checking the clues against who might be the impostor, and I'm counting myself as P2, the non-impostor with the word Croissant. P5 gave \"Crescent\" and then \"French,\" which looks fine to me. I'm still going through what P3 said.\n\nI'm weighing P3 as the likely impostor, since \"Breadwinner\" seems like an odd clue that would fit someone bluffing without knowing the word. The \"Tart\" and \"Frosting\" clues from P3 are plausible, and P1's and P4's clues are generic enough not to stand out. I think Breadwinner is the least related, so I'm leaning toward voting for P3."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 4.234734600002412,
+      "usage": {
+        "input_tokens": 835,
+        "output_tokens": 9
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 1.3919729000044754,
+      "usage": {
+        "input_tokens": 882,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 13,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 895
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\n  \"vote\": \"P3\"\n}",
+      "elapsed_seconds": 1.9398833000013838,
+      "usage": {
+        "initial_input_tokens": 862,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 862
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 862,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 874,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P3",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Croissant",
+    "correct": true,
+    "raw_text": "Croissant",
+    "elapsed_seconds": 2.447550600001705,
+    "usage": {
+      "input_tokens": 726,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 53,
+      "output_tokens_details": {
+        "reasoning_tokens": 45
+      },
+      "total_tokens": 779
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Inferring baked goods**\n\nI need to make an inference based on clues about pastry. Words like “bakery,” “butter frosting,” and “dough” suggest something flaky, and my mind keeps going to the croissant. It seems like “crescent” ties into this as well since that’s part of the croissant's shape. So, I’ll keep my response focused on the croissant being the answer, but I want to ensure it feels appropriate in context."
+  }
+}

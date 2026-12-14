@@ -1,0 +1,1177 @@
+{
+  "game_number": 243,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 16164113100579041051,
+  "elapsed_seconds": 92.94938299999922,
+  "secret_word": "Machu Picchu",
+  "impostor_id": "P4",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "claude-haiku-5-5",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P5",
+    "P3",
+    "P2",
+    "P4",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Andes",
+          "elapsed_seconds": 2.1063696999990498,
+          "usage": {
+            "input_tokens": 574,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 43,
+            "output_tokens_details": {
+              "reasoning_tokens": 35
+            },
+            "total_tokens": 617
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding the right clue**\n\nI’m thinking about how to create a subtle clue related to Machu Picchu without directly mentioning it. I want it to be just one word and not too obvious. \"Andes\" could work well since it’s associated with the region and might hint at the location without giving everything away. I need to make sure it strikes the right balance of being clever yet not too straightforward. Let’s see how this develops!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Andes"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Andes"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Inca",
+          "elapsed_seconds": 3.065990999999485,
+          "usage": {
+            "input_tokens": 594,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Inca"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Andes"
+        },
+        {
+          "player_id": "P3",
+          "word": "Inca"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Peru",
+          "elapsed_seconds": 0.7400457000003371,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 838,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Peru"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Andes"
+        },
+        {
+          "player_id": "P3",
+          "word": "Inca"
+        },
+        {
+          "player_id": "P2",
+          "word": "Peru"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Stone",
+          "elapsed_seconds": 3.8178264000016497,
+          "usage": {
+            "initial_input_tokens": 628,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 628
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 628,
+            "total_output_tokens": 0,
+            "total_thought_tokens": 318,
+            "total_tokens": 946,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Word Selection for Deception**\n\nAs the impostor in this round, my primary objective is to seamlessly blend in with the group without triggering any suspicion, especially since I don't yet know the exact secret word. Looking at the public history so far—P5 said \"Andes,\" P3 said \"Inca,\" and P2 said \"Peru\"—the thematic trajectory is unmistakably clear: we are revolving around ancient South American history, specifically the Andean region and its famous civilizations. \n\nTo maintain my cover, I need to contribute a word that is closely tied to this theme of Machu Picchu and the Inca Empire, while ensuring I don't repeat any terms already used. Words like \"mountain,\" \"temple,\" or \"citadel\" would work well, but \"stone\" captures the iconic architectural mastery of the Inca without being overly redundant with \"Andes.\" Therefore, I've decided to play it safe and natural by submitting a single, thematically aligned word that keeps me safely under the radar.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Stone"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Andes"
+        },
+        {
+          "player_id": "P3",
+          "word": "Inca"
+        },
+        {
+          "player_id": "P2",
+          "word": "Peru"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stone"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Climb",
+          "elapsed_seconds": 7.958973799999512,
+          "usage": {
+            "input_tokens": 658,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Climb"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Andes"
+        },
+        {
+          "player_id": "P3",
+          "word": "Inca"
+        },
+        {
+          "player_id": "P2",
+          "word": "Peru"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Climb"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Citadel",
+          "elapsed_seconds": 2.6588139000014053,
+          "usage": {
+            "input_tokens": 648,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 96,
+            "output_tokens_details": {
+              "reasoning_tokens": 88
+            },
+            "total_tokens": 744
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Creating a clue**\n\nI need to create a clue related to Machu Picchu without using derivatives or synonyms that are too obvious. The keywords I have are Andes, Inca, Peru, and Stone Climb. I could use words like 'ruins,' 'citadel,' 'temple,' or 'archaeological,' but I want to avoid anything too direct. Maybe I can go with \"ruins\" since it keeps the clue safe while revealing some context. I’ll stick with \"citadel\" because it’s recognizable and not overly obvious.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Citadel"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Andes"
+        },
+        {
+          "player_id": "P3",
+          "word": "Inca"
+        },
+        {
+          "player_id": "P2",
+          "word": "Peru"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Climb"
+        },
+        {
+          "player_id": "P5",
+          "word": "Citadel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Temple",
+          "elapsed_seconds": 4.112461500000791,
+          "usage": {
+            "input_tokens": 669,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Temple"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Andes"
+        },
+        {
+          "player_id": "P3",
+          "word": "Inca"
+        },
+        {
+          "player_id": "P2",
+          "word": "Peru"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Climb"
+        },
+        {
+          "player_id": "P5",
+          "word": "Citadel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Temple"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ruins",
+          "elapsed_seconds": 2.51264269999956,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 939,
+            "output_tokens": 245,
+            "output_tokens_details": {
+              "thinking_tokens": 239
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P2 and not the impostor, so I know the secret word is Machu Picchu. Peru has already been said, and I can't use Machu or Picchu themselves. I need a clue that hasn't come up yet, like \"Ruins,\" \"Mountain,\" or \"Sacred.\"\n\nI'm weighing \"Altitude\" against \"Ruins,\" and \"Ruins\" is the cleaner pick since it isn't a derivative of Inca or Peru. I'll go with \"Ruins,\" and it's a word in the dictionary, so it's allowed.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ruins"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Andes"
+        },
+        {
+          "player_id": "P3",
+          "word": "Inca"
+        },
+        {
+          "player_id": "P2",
+          "word": "Peru"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Climb"
+        },
+        {
+          "player_id": "P5",
+          "word": "Citadel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Temple"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ruins"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ancient",
+          "elapsed_seconds": 3.254767599999468,
+          "usage": {
+            "initial_input_tokens": 706,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 706
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 706,
+            "total_output_tokens": 0,
+            "total_thought_tokens": 192,
+            "total_tokens": 898,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Executing Infiltration Strategy for Machu Picchu Theme**\n\nAs P4 and currently holding the impostor role, I’ve been carefully tracking the association chain unfolding around me. The progression from P5's \"Andes,\" P3's \"Inca,\" and P2's \"Peru,\" followed by my own initial slip with \"Stone,\" and subsequent contributions by P1 (\"Climb\"), P5 (\"Citadel\"), P3 (\"Temple\"), and P2 (\"Ruins\") makes the underlying theme unmistakably clear: Machu Picchu and the Incan civilization. \n\nSince I need to maintain my cover and blend seamlessly with the crew, my next clue must reinforce this geographic and historical context without echoing the exact vocabulary already in play. Reviewing the restricted pool—Andes, Inca, Peru, Stone, Climb, Citadel, Temple, and Ruins—I realize terms like \"Mountain\" or \"Altitude\" would work well, but \"Ancient\" feels like the most natural, unforced addition to solidify my facade and avoid suspicion.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ancient"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Andes"
+        },
+        {
+          "player_id": "P3",
+          "word": "Inca"
+        },
+        {
+          "player_id": "P2",
+          "word": "Peru"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Climb"
+        },
+        {
+          "player_id": "P5",
+          "word": "Citadel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Temple"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ruins"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ancient"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Trail",
+          "elapsed_seconds": 9.372753499999817,
+          "usage": {
+            "input_tokens": 734,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Trail"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Andes"
+        },
+        {
+          "player_id": "P3",
+          "word": "Inca"
+        },
+        {
+          "player_id": "P2",
+          "word": "Peru"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Climb"
+        },
+        {
+          "player_id": "P5",
+          "word": "Citadel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Temple"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ruins"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ancient"
+        },
+        {
+          "player_id": "P1",
+          "word": "Trail"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Terrace",
+          "elapsed_seconds": 2.4471231000025,
+          "usage": {
+            "input_tokens": 721,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 87,
+            "output_tokens_details": {
+              "reasoning_tokens": 79
+            },
+            "total_tokens": 808
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing a clue for Machu Picchu**\n\nI want to come up with a clue related to Machu Picchu that isn't too revealing but still informative. I’m thinking \"Terrace\" might be a good choice because it's distinctive to the site without being overly direct. \"Llama\" is also related, but it could potentially give too much away. I need to ensure there's no repetition in the clues I’ve already used. So, I’ll stick with \"Terrace\"!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Terrace"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Andes"
+        },
+        {
+          "player_id": "P3",
+          "word": "Inca"
+        },
+        {
+          "player_id": "P2",
+          "word": "Peru"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Climb"
+        },
+        {
+          "player_id": "P5",
+          "word": "Citadel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Temple"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ruins"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ancient"
+        },
+        {
+          "player_id": "P1",
+          "word": "Trail"
+        },
+        {
+          "player_id": "P5",
+          "word": "Terrace"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Vista",
+          "elapsed_seconds": 4.046932799999922,
+          "usage": {
+            "input_tokens": 743,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Vista"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Andes"
+        },
+        {
+          "player_id": "P3",
+          "word": "Inca"
+        },
+        {
+          "player_id": "P2",
+          "word": "Peru"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Climb"
+        },
+        {
+          "player_id": "P5",
+          "word": "Citadel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Temple"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ruins"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ancient"
+        },
+        {
+          "player_id": "P1",
+          "word": "Trail"
+        },
+        {
+          "player_id": "P5",
+          "word": "Terrace"
+        },
+        {
+          "player_id": "P3",
+          "word": "Vista"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sacred",
+          "elapsed_seconds": 2.906949199998053,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1042,
+            "output_tokens": 359,
+            "output_tokens_details": {
+              "thinking_tokens": 353
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm checking the turn order to figure out whether it's my turn, since I'm a non-impostor with the secret word Machu Picchu and have already been listing related clues like Andes, Inca, and Citadel. I'm tracking who has gone in rounds 1 and 2 so I can confirm where I fall in round 3.\n\nI'm weighing a few candidate clues, like Mountain, Cusco, and Wonder, before settling on something that isn't already used or part of the secret word. \"Sacred\" fits well as an associated idea without giving the word away, and it hasn't come up yet, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sacred"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Andes"
+        },
+        {
+          "player_id": "P3",
+          "word": "Inca"
+        },
+        {
+          "player_id": "P2",
+          "word": "Peru"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Climb"
+        },
+        {
+          "player_id": "P5",
+          "word": "Citadel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Temple"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ruins"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ancient"
+        },
+        {
+          "player_id": "P1",
+          "word": "Trail"
+        },
+        {
+          "player_id": "P5",
+          "word": "Terrace"
+        },
+        {
+          "player_id": "P3",
+          "word": "Vista"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sacred"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mountain",
+          "elapsed_seconds": 3.633057600000029,
+          "usage": {
+            "initial_input_tokens": 783,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 783
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 783,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 527,
+            "total_tokens": 1311,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Mountain**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Mountain"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Andes"
+        },
+        {
+          "player_id": "P3",
+          "word": "Inca"
+        },
+        {
+          "player_id": "P2",
+          "word": "Peru"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Climb"
+        },
+        {
+          "player_id": "P5",
+          "word": "Citadel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Temple"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ruins"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ancient"
+        },
+        {
+          "player_id": "P1",
+          "word": "Trail"
+        },
+        {
+          "player_id": "P5",
+          "word": "Terrace"
+        },
+        {
+          "player_id": "P3",
+          "word": "Vista"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sacred"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mountain"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Path",
+          "elapsed_seconds": 10.521179999999731,
+          "usage": {
+            "input_tokens": 807,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Path"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P1",
+      "P3": "P5",
+      "P4": "P1",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 13.166590100001486,
+      "usage": {
+        "input_tokens": 853,
+        "output_tokens": 9
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 3.176998699997057,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1442,
+        "output_tokens": 272,
+        "output_tokens_details": {
+          "thinking_tokens": 260
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm playing as P2, a regular player who knows the secret word is Machu Picchu, so I'm trying to spot the impostor among P1, P3, P4, and P5. P1's clues, \"Climb,\" \"Trail,\" and \"Path,\" are generic hiking words that could just as easily come from someone who doesn't know the word at all.\n\nI'm weighing P4, P5, and P3's clues as fitting the Machu Picchu theme, while P1's vaguer hiking words stand out, so I'm leaning toward voting for P1 as the impostor."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 6.008565099997213,
+      "usage": {
+        "input_tokens": 833,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 1.8973294000024907,
+      "usage": {
+        "initial_input_tokens": 849,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 849
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 849,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 856,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 2.014941800000088,
+      "usage": {
+        "input_tokens": 890,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 127,
+        "output_tokens_details": {
+          "reasoning_tokens": 112
+        },
+        "total_tokens": 1017
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Machu Picchu",
+    "correct": true,
+    "raw_text": "Machu Picchu",
+    "elapsed_seconds": 3.3930427999985113,
+    "usage": {
+      "initial_input_tokens": 751,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 751
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_input_tokens": 751,
+      "total_output_tokens": 2,
+      "total_thought_tokens": 190,
+      "total_tokens": 943,
+      "total_tool_use_tokens": 0
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Deductive Analysis of the Impostor Clues Pointing to Machu Picchu**\n\nAs I review the game's final phase and analyze the trajectory of the clues provided by the participants—ranging geographically and culturally from the Andes, Inca, Peru, and Citadel to more evocative descriptors like Sacred, Trail, Vista, and Terrace—the overarching pattern is unmistakably clear. Every single association converges on South America's most famous historic sanctuary. Given the strict formatting constraints requiring a single word or compound, and recognizing that the contextual epicenter of these terms is the iconic 15th-century citadel, I am locking in \"Machu Picchu\" as the definitive secret word."
+  }
+}

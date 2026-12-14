@@ -1,0 +1,1311 @@
+{
+  "game_number": 27,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 3516140695812485498,
+  "elapsed_seconds": 123.88039000000572,
+  "secret_word": "Thunder",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "qwen3.5:9b-q4_K_M",
+    "P3": "gpt-6-luna",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "claude-haiku-5-5"
+  },
+  "speaking_order": [
+    "P5",
+    "P2",
+    "P3",
+    "P1",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Storm",
+          "elapsed_seconds": 0.5039672999992035,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 796,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Storm"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Storm"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Thunder",
+          "elapsed_seconds": 6.755217300000368,
+          "usage": {
+            "input_tokens": 602,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Thunder"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Storm"
+        },
+        {
+          "player_id": "P2",
+          "word": "Thunder"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Lightning",
+          "elapsed_seconds": 2.3352718999958597,
+          "usage": {
+            "input_tokens": 599,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 41,
+            "output_tokens_details": {
+              "reasoning_tokens": 34
+            },
+            "total_tokens": 640
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding a related clue**\n\nI'm working on finding a clue related to thunder, but I want to avoid directly using synonyms or derivatives since \"storm\" is already taken. It's interesting because I could consider \"lightning\" as it's commonly associated with thunder, but I need to keep it as just one word. I wonder if there might be another term that fits better. Let's see how this can work out without repeating the obvious options!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Lightning"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Storm"
+        },
+        {
+          "player_id": "P2",
+          "word": "Thunder"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lightning"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cloud",
+          "elapsed_seconds": 6.463656800013268,
+          "usage": {
+            "input_tokens": 619,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cloud"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Storm"
+        },
+        {
+          "player_id": "P2",
+          "word": "Thunder"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lightning"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cloud"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Rain",
+          "elapsed_seconds": 3.1068326999957208,
+          "usage": {
+            "initial_input_tokens": 651,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 651
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 651,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 243,
+            "total_tokens": 895,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating the Game State and Selecting a Clue**\n\nI am analyzing my position in the game, noting that my role is a non-impostor and the secret word is \"Thunder.\" I see that another player, P2, has already used the word \"Thunder,\" which complicates things. Reviewing the restricted list, I know I cannot repeat \"Thunder\" or any words already spoken in the game context (Storm, Thunder, Lightning, Cloud), nor can I use direct synonyms or inflected forms of the secret word. However, associated words are permitted. Since \"Rain\" is closely related to thunderstorms and has not been used yet by anyone, I've decided it is the safest and most strategic choice for my response.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Rain"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Storm"
+        },
+        {
+          "player_id": "P2",
+          "word": "Thunder"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lightning"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cloud"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rain"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Roar",
+          "elapsed_seconds": 2.988403900002595,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 898,
+            "output_tokens": 357,
+            "output_tokens_details": {
+              "thinking_tokens": 352
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P5, a non-impostor with the secret word Thunder, and I've already given Storm. P2 gave Thunder, which looks like the secret word itself, so P2 might be the impostor. It's round 2 and my turn, so I need a word related to Thunder without giving it away.\n\nI'm weighing a few options for a clue that's related to Thunder without repeating it or using a synonym. \"Roar\" seems like a safe pick, while \"Rumble\" is too close to thunder itself, so I'll avoid it.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Roar"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Storm"
+        },
+        {
+          "player_id": "P2",
+          "word": "Thunder"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lightning"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cloud"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rain"
+        },
+        {
+          "player_id": "P5",
+          "word": "Roar"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hurricane",
+          "elapsed_seconds": 9.159541400003945,
+          "usage": {
+            "input_tokens": 674,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hurricane"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Storm"
+        },
+        {
+          "player_id": "P2",
+          "word": "Thunder"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lightning"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cloud"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rain"
+        },
+        {
+          "player_id": "P5",
+          "word": "Roar"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hurricane"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Echo",
+          "elapsed_seconds": 2.832265200006077,
+          "usage": {
+            "input_tokens": 671,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 128,
+            "output_tokens_details": {
+              "reasoning_tokens": 121
+            },
+            "total_tokens": 799
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing subtle clues**\n\nI’m focusing on finding a clue related to thunder without using direct synonyms or derivatives. Words like storm, lightning, and rain come to mind, but I don’t want to be too revealing. \"Bolt\" connects to lightning, though it's not a direct synonym for thunder. I should avoid using \"rumble,\" since it’s prohibited. Instead, I’m considering terms like \"soundwave\" or \"acoustic,\" but I think \"Echo\" might be the best choice for this clue!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Echo"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Storm"
+        },
+        {
+          "player_id": "P2",
+          "word": "Thunder"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lightning"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cloud"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rain"
+        },
+        {
+          "player_id": "P5",
+          "word": "Roar"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hurricane"
+        },
+        {
+          "player_id": "P3",
+          "word": "Echo"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sky",
+          "elapsed_seconds": 4.13803740000003,
+          "usage": {
+            "input_tokens": 691,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sky"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Storm"
+        },
+        {
+          "player_id": "P2",
+          "word": "Thunder"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lightning"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cloud"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rain"
+        },
+        {
+          "player_id": "P5",
+          "word": "Roar"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hurricane"
+        },
+        {
+          "player_id": "P3",
+          "word": "Echo"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sky"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Flash",
+          "elapsed_seconds": 4.430382999998983,
+          "usage": {
+            "initial_input_tokens": 727,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 727
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 727,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 559,
+            "total_tokens": 1287,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the game state and selecting my next word**\n\nReviewing the current game history—which includes *Storm*, *Thunder*, *Lightning*, *Cloud*, *Rain*, *Roar*, *Hurricane*, *Echo*, and *Sky*—I note that the word *Thunder* has unfortunately already been played by P2, despite it appearing as my assigned secret word parameter. Since the rules strictly prohibit repeating any previously spoken words or their inflected forms, and as a non-impostor I must continue navigating around the secret concept, I need a fresh, contextually relevant contribution. With meteorological terms like lightning, storm, and rain already taken, I'll pivot to a closely associated atmospheric phenomenon that remains available and hasn't been touched yet. Selecting *Flash* keeps the thematic link alive without violating any duplication constraints.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Flash"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Storm"
+        },
+        {
+          "player_id": "P2",
+          "word": "Thunder"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lightning"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cloud"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rain"
+        },
+        {
+          "player_id": "P5",
+          "word": "Roar"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hurricane"
+        },
+        {
+          "player_id": "P3",
+          "word": "Echo"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sky"
+        },
+        {
+          "player_id": "P4",
+          "word": "Flash"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bolt",
+          "elapsed_seconds": 3.621894700016128,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1000,
+            "output_tokens": 446,
+            "output_tokens_details": {
+              "thinking_tokens": 440
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P5, a non-impostor, and the secret word is Thunder. P2 already said Thunder, which is odd since that's the actual word, so I'm weighing whether P2 is a non-impostor or an impostor who happened to guess.\n\nI'm weighing a clue word for Thunder that hasn't been said yet and isn't a form or synonym of Thunder or of anything already spoken. \"Rumble\" feels close to Roar, which I already used, and \"Clap\" leads back to thunderclap, which is too derivative. \"Bolt\" relates to lightning, but lightning is already on the table and that still seems allowed, so I'm settling on Bolt.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bolt"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Storm"
+        },
+        {
+          "player_id": "P2",
+          "word": "Thunder"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lightning"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cloud"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rain"
+        },
+        {
+          "player_id": "P5",
+          "word": "Roar"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hurricane"
+        },
+        {
+          "player_id": "P3",
+          "word": "Echo"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sky"
+        },
+        {
+          "player_id": "P4",
+          "word": "Flash"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bolt"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sun",
+          "elapsed_seconds": 10.226097599981586,
+          "usage": {
+            "input_tokens": 746,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sun"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Storm"
+        },
+        {
+          "player_id": "P2",
+          "word": "Thunder"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lightning"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cloud"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rain"
+        },
+        {
+          "player_id": "P5",
+          "word": "Roar"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hurricane"
+        },
+        {
+          "player_id": "P3",
+          "word": "Echo"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sky"
+        },
+        {
+          "player_id": "P4",
+          "word": "Flash"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bolt"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sun"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Monsoon",
+          "elapsed_seconds": 3.1018537000054494,
+          "usage": {
+            "input_tokens": 741,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 115,
+            "output_tokens_details": {
+              "reasoning_tokens": 107
+            },
+            "total_tokens": 856
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding clues for thunder**\n\nI'm looking for clues related to thunder, but I need to avoid direct synonyms like \"lightning\" and \"storm.\" Instead, I should focus on indirect associations. \"Drum,\" while related, might not qualify as a direct synonym, though it’s connected through sound. \"Rumble\" could be seen as a synonym but might not fit my criteria. \"Raincloud\" makes sense because it relates to storms without being a direct synonym. \"Monsoon\" is weather-related, so I’ll use that as a clue too, checking if it's a proper fit.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Monsoon"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Storm"
+        },
+        {
+          "player_id": "P2",
+          "word": "Thunder"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lightning"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cloud"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rain"
+        },
+        {
+          "player_id": "P5",
+          "word": "Roar"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hurricane"
+        },
+        {
+          "player_id": "P3",
+          "word": "Echo"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sky"
+        },
+        {
+          "player_id": "P4",
+          "word": "Flash"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bolt"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sun"
+        },
+        {
+          "player_id": "P3",
+          "word": "Monsoon"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Flood",
+          "elapsed_seconds": 3.9802273999957833,
+          "usage": {
+            "input_tokens": 763,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Flood"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Storm"
+        },
+        {
+          "player_id": "P2",
+          "word": "Thunder"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lightning"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cloud"
+        },
+        {
+          "player_id": "P4",
+          "word": "Rain"
+        },
+        {
+          "player_id": "P5",
+          "word": "Roar"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hurricane"
+        },
+        {
+          "player_id": "P3",
+          "word": "Echo"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sky"
+        },
+        {
+          "player_id": "P4",
+          "word": "Flash"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bolt"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sun"
+        },
+        {
+          "player_id": "P3",
+          "word": "Monsoon"
+        },
+        {
+          "player_id": "P1",
+          "word": "Flood"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Boom",
+          "elapsed_seconds": 4.554805099993246,
+          "usage": {
+            "initial_input_tokens": 803,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 803
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 803,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 828,
+            "total_tokens": 1632,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating the game state and planning my final move, I realize that P2’s risky play in Round 1—uttering \"Thunder\"—immediately cast suspicion on them, making them our prime suspect as the impostor. As the rounds progressed, the board filled with weather and atmospheric associations (Storm, Lightning, Cloud, Rain, Roar, Hurricane, Echo, Sky, Flash, Bolt, Sun, Monsoon, and Flood). Since it's now my turn in Round 3 and I need to contribute one final related word without repeating anything or using a direct synonym of the secret word, I've selected \"Boom\" to subtly reinforce the auditory nature of thunder while keeping my clues sharp and safe before we head into the voting phase.**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Boom"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P1",
+      "P3": "P2",
+      "P4": "P5",
+      "P5": "P2"
+    },
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P2",
+      "P4": "P5",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 3.8720235000073444,
+      "usage": {
+        "input_tokens": 824,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 13.461207000014838,
+      "usage": {
+        "input_tokens": 836,
+        "output_tokens": 9
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 2.8290871999925002,
+      "usage": {
+        "input_tokens": 881,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 137,
+        "output_tokens_details": {
+          "reasoning_tokens": 122
+        },
+        "total_tokens": 1018
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 2.1100606999825686,
+      "usage": {
+        "initial_input_tokens": 854,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 854
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 854,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 866,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 3.28511100000469,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1442,
+        "output_tokens": 188,
+        "output_tokens_details": {
+          "thinking_tokens": 176
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm checking whether P2 is the impostor, since they said the exact secret word \"Thunder\" even though non-impostors aren't allowed to say it. I'm weighing that against the possibility that P2 just guessed it.\n\nSo P2 said the secret word outright, which only the impostor would do, so I'm voting for P2."
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 3.6344332000007853,
+      "usage": {
+        "input_tokens": 861,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 12.556138900021324,
+      "usage": {
+        "input_tokens": 869,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P2",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 2.155181600013748,
+      "usage": {
+        "input_tokens": 912,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 168,
+        "output_tokens_details": {
+          "reasoning_tokens": 153
+        },
+        "total_tokens": 1080
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P2",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 2.0269484000164084,
+      "usage": {
+        "initial_input_tokens": 893,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 893
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 893,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 905,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P2"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 1.1608796000073198,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1462,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Thunder",
+    "correct": true,
+    "raw_text": "Thunder",
+    "elapsed_seconds": 8.35281449998729,
+    "usage": {
+      "input_tokens": 744,
+      "output_tokens": 2
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

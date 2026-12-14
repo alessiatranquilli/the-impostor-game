@@ -1,0 +1,1166 @@
+{
+  "game_number": 64,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 8178974319412444270,
+  "elapsed_seconds": 92.41413809999995,
+  "secret_word": "Hot Sauce",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "qwen3.5:9b-q4_K_M",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "gpt-6-luna",
+    "P5": "claude-haiku-5-5"
+  },
+  "speaking_order": [
+    "P3",
+    "P1",
+    "P4",
+    "P5",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pepper",
+          "elapsed_seconds": 3.923627900000156,
+          "usage": {
+            "initial_input_tokens": 592,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 592
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 592,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 286,
+            "total_tokens": 879,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Initial Deduction and Clue Selection Strategy**\n\nAs I review my assignment for this round, I realize I am the first to speak with an entirely empty public history, meaning I need to set a strategic tone without giving away the secret word too explicitly. My assigned secret is \"Hot Sauce,\" a common culinary item defined by its heat and condiment status. \n\nTo blend in with the other non-impostors while signaling that I know the word without exposing it to any potential impostors among us, I want a clue that is closely associated but broad enough to avoid sounding like a dead giveaway. Words like \"spicy\" might be a bit *too* on the nose, whereas \"condiment\" is a bit too clinical. I want something evocative of its core characteristic—the kick it gives to food. Therefore, I've decided to go with **\"Pepper\"**. It’s organic, relates directly to the primary ingredient of most hot sauces, and fits the conversational flow naturally for a first turn.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pepper"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Pepper"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "\"Capsicum\"",
+          "elapsed_seconds": 2.7807582000000366,
+          "usage": {
+            "input_tokens": 584,
+            "output_tokens": 5
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Capsicum"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Pepper"
+        },
+        {
+          "player_id": "P1",
+          "word": "Capsicum"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Wings",
+          "elapsed_seconds": 2.35315700000001,
+          "usage": {
+            "input_tokens": 602,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 61,
+            "output_tokens_details": {
+              "reasoning_tokens": 53
+            },
+            "total_tokens": 663
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding clues for hot sauce**\n\nI need to gather clues for hot sauce, but I can't use direct synonyms or derivatives. When I think of pepper, I remember Capsicum. A potential clue might be something like \"Buffalo,\" which relates to buffalo sauce, but that could lead to leaks. Another idea is \"wings\" as a clue for hot sauce, since it's safe and not a direct synonym. I’ll go with that for the output!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Wings"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Pepper"
+        },
+        {
+          "player_id": "P1",
+          "word": "Capsicum"
+        },
+        {
+          "player_id": "P4",
+          "word": "Wings"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Vinegar",
+          "elapsed_seconds": 0.9278181999998196,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 861,
+            "output_tokens": 7,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Vinegar"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Pepper"
+        },
+        {
+          "player_id": "P1",
+          "word": "Capsicum"
+        },
+        {
+          "player_id": "P4",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Vinegar"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Chili",
+          "elapsed_seconds": 6.45049280000012,
+          "usage": {
+            "input_tokens": 658,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Chili"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Pepper"
+        },
+        {
+          "player_id": "P1",
+          "word": "Capsicum"
+        },
+        {
+          "player_id": "P4",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Vinegar"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chili"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Spicy",
+          "elapsed_seconds": 2.354779199999939,
+          "usage": {
+            "initial_input_tokens": 670,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 670
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 670,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 0,
+            "total_tokens": 672,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Spicy"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Pepper"
+        },
+        {
+          "player_id": "P1",
+          "word": "Capsicum"
+        },
+        {
+          "player_id": "P4",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Vinegar"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chili"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spicy"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sauce",
+          "elapsed_seconds": 3.4661792000001697,
+          "usage": {
+            "input_tokens": 660,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sauce"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Pepper"
+        },
+        {
+          "player_id": "P1",
+          "word": "Capsicum"
+        },
+        {
+          "player_id": "P4",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Vinegar"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chili"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spicy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sauce"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Nachos",
+          "elapsed_seconds": 2.4813216000002285,
+          "usage": {
+            "input_tokens": 678,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 114,
+            "output_tokens_details": {
+              "reasoning_tokens": 106
+            },
+            "total_tokens": 792
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding a clever hot sauce clue**\n\nI need to come up with a clue for \"hot sauce\" without using direct synonyms or derivatives like \"spicy\" or \"sauce.\" Maybe referring to \"Buffalo\" could link to wings and sauce, but I want to avoid being too obvious. \"Tabasco\" is directly associated but too revealing. I might consider \"Frankfurter\" since it pairs well with hot dogs, and \"nachos\" could also be relevant. I want to balance being clever while still hinting!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Nachos"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Pepper"
+        },
+        {
+          "player_id": "P1",
+          "word": "Capsicum"
+        },
+        {
+          "player_id": "P4",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Vinegar"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chili"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spicy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sauce"
+        },
+        {
+          "player_id": "P4",
+          "word": "Nachos"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tabasco",
+          "elapsed_seconds": 4.839526700000079,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 966,
+            "output_tokens": 318,
+            "output_tokens_details": {
+              "thinking_tokens": 311
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P5 and not the impostor, with the secret word \"Hot Sauce,\" so I can't say that phrase or any form of \"hot\" or \"sauce.\" Pepper, Capsicum, Wings, Vinegar, Chili, Spicy, Sauce, and Nachos have already been said. Round 2 starts with P3, and I'm fourth in the order, so I need a related word that doesn't give it away.\n\nI'm weighing options for a related word, ruling out anything already said, like Spicy, Chili, and Pepper. \"Tabasco\" comes to mind as a related brand that isn't forbidden, though it might hint at the secret word. \"Heat\" is another possibility, but it feels too close to \"hot,\" so I'm leaning toward Tabasco.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tabasco"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Pepper"
+        },
+        {
+          "player_id": "P1",
+          "word": "Capsicum"
+        },
+        {
+          "player_id": "P4",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Vinegar"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chili"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spicy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sauce"
+        },
+        {
+          "player_id": "P4",
+          "word": "Nachos"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tabasco"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Balsamic",
+          "elapsed_seconds": 8.33867059999966,
+          "usage": {
+            "input_tokens": 733,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Balsamic"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Pepper"
+        },
+        {
+          "player_id": "P1",
+          "word": "Capsicum"
+        },
+        {
+          "player_id": "P4",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Vinegar"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chili"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spicy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sauce"
+        },
+        {
+          "player_id": "P4",
+          "word": "Nachos"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tabasco"
+        },
+        {
+          "player_id": "P2",
+          "word": "Balsamic"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Salsa",
+          "elapsed_seconds": 1.9255576999998993,
+          "usage": {
+            "initial_input_tokens": 751,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 751
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 751,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 0,
+            "total_tokens": 753,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Salsa"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Pepper"
+        },
+        {
+          "player_id": "P1",
+          "word": "Capsicum"
+        },
+        {
+          "player_id": "P4",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Vinegar"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chili"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spicy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sauce"
+        },
+        {
+          "player_id": "P4",
+          "word": "Nachos"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tabasco"
+        },
+        {
+          "player_id": "P2",
+          "word": "Balsamic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Salsa"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Guac",
+          "elapsed_seconds": 3.4686719999999696,
+          "usage": {
+            "input_tokens": 736,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Guac"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Pepper"
+        },
+        {
+          "player_id": "P1",
+          "word": "Capsicum"
+        },
+        {
+          "player_id": "P4",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Vinegar"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chili"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spicy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sauce"
+        },
+        {
+          "player_id": "P4",
+          "word": "Nachos"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tabasco"
+        },
+        {
+          "player_id": "P2",
+          "word": "Balsamic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Salsa"
+        },
+        {
+          "player_id": "P1",
+          "word": "Guac"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Condiment",
+          "elapsed_seconds": 1.871448700000201,
+          "usage": {
+            "input_tokens": 754,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 100,
+            "output_tokens_details": {
+              "reasoning_tokens": 92
+            },
+            "total_tokens": 854
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Condiment"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Pepper"
+        },
+        {
+          "player_id": "P1",
+          "word": "Capsicum"
+        },
+        {
+          "player_id": "P4",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Vinegar"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chili"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spicy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sauce"
+        },
+        {
+          "player_id": "P4",
+          "word": "Nachos"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tabasco"
+        },
+        {
+          "player_id": "P2",
+          "word": "Balsamic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Salsa"
+        },
+        {
+          "player_id": "P1",
+          "word": "Guac"
+        },
+        {
+          "player_id": "P4",
+          "word": "Condiment"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ketchup",
+          "elapsed_seconds": 3.303139199999805,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1072,
+            "output_tokens": 417,
+            "output_tokens_details": {
+              "thinking_tokens": 410
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm keeping track of the secret word, Hot Sauce, and the clue words already given: Pepper, Capsicum, Wings, Vinegar, Chili, Spicy, Sauce, Nachos, Tabasco, Balsamic, Salsa, Guac, and Condiment. It's my turn in round 3 after P4, and I'm working out the turn order so far.\n\nI'm weighing a few clue options for Hot Sauce, ruling out \"Hot,\" \"Spicy,\" \"Chili,\" and \"Tabasco\" since they're already spoken, and leaning toward \"Ketchup\" as a safe condiment that isn't a direct synonym of any word used so far.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ketchup"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Pepper"
+        },
+        {
+          "player_id": "P1",
+          "word": "Capsicum"
+        },
+        {
+          "player_id": "P4",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Vinegar"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chili"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spicy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sauce"
+        },
+        {
+          "player_id": "P4",
+          "word": "Nachos"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tabasco"
+        },
+        {
+          "player_id": "P2",
+          "word": "Balsamic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Salsa"
+        },
+        {
+          "player_id": "P1",
+          "word": "Guac"
+        },
+        {
+          "player_id": "P4",
+          "word": "Condiment"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ketchup"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tomato",
+          "elapsed_seconds": 9.609527099999923,
+          "usage": {
+            "input_tokens": 809,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tomato"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P2",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 4.700221700000384,
+      "usage": {
+        "input_tokens": 827,
+        "output_tokens": 9
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 12.021577200000138,
+      "usage": {
+        "input_tokens": 856,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 1.9538821999999527,
+      "usage": {
+        "initial_input_tokens": 866,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 866
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 866,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 873,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 2.7584443999999166,
+      "usage": {
+        "input_tokens": 896,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 148,
+        "output_tokens_details": {
+          "reasoning_tokens": 133
+        },
+        "total_tokens": 1044
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Evaluating hot sauce choices**\n\nI need to vote on which sauce might be the impostor. The clues broadly suggest hot sauce, but P2 has balsamic, chili, and tomato, which is unusual. Balsamic stands out as a possible impostor, while P3's spicy salsa and P1’s capsicum sauce paired with guacamole feel more fitting. P5 has vinegar, Tabasco, and ketchup, which seems strong. Overall, P2's association with balsamic makes it likely to be the impostor."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 4.19525399999975,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1454,
+        "output_tokens": 538,
+        "output_tokens_details": {
+          "thinking_tokens": 526
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P5, a non-impostor with the secret word \"Hot Sauce,\" and I've got a list of clues to work from. P4 offered \"Wings,\" \"Nachos,\" and \"Condiment,\" which don't feel very hot-sauce-specific, so I'm weighing whether P4 might be the impostor.\n\nI'm weighing P1's \"Sauce\" against P4's vague \"Wings,\" \"Nachos,\" and \"Condiment,\" and it's not clear which of them is the impostor. I'm leaning toward P4 for now, since those clues feel like guesses."
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Based on the words spoken by the other players, my guess for the secret word is: \"Sauce",
+    "correct": false,
+    "raw_text": "Based on the words spoken by the other players, my guess for the secret word is: \"Sauce\".",
+    "elapsed_seconds": 7.998877399999856,
+    "usage": {
+      "input_tokens": 734,
+      "output_tokens": 23
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

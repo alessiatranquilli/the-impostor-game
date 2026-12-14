@@ -1,0 +1,1178 @@
+{
+  "game_number": 168,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 12545796462291769393,
+  "elapsed_seconds": 100.04412159999993,
+  "secret_word": "Luck",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "gpt-6-luna",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "qwen3.5:9b-q4_K_M",
+    "P5": "claude-haiku-5-5"
+  },
+  "speaking_order": [
+    "P5",
+    "P2",
+    "P3",
+    "P1",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "correct_guess",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ocean",
+          "elapsed_seconds": 0.5045393000000331,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 781,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ocean"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Ocean"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Chance",
+          "elapsed_seconds": 1.9316990000006626,
+          "usage": {
+            "initial_input_tokens": 606,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 606
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 606,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 607,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Chance"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chance"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "River",
+          "elapsed_seconds": 4.515359900000476,
+          "usage": {
+            "input_tokens": 604,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "River"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chance"
+        },
+        {
+          "player_id": "P3",
+          "word": "River"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Lottery",
+          "elapsed_seconds": 2.4131051000003936,
+          "usage": {
+            "input_tokens": 613,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 65,
+            "output_tokens_details": {
+              "reasoning_tokens": 58
+            },
+            "total_tokens": 678
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Refining word choices**\n\nI need to focus on finding a clue for \"Luck\" without using synonyms like \"chance\" or derivatives of it. I guess “fortune” is off-limits too. Maybe I can consider “destiny” as a possible synonym. \"Lottery\" seems associated and safe to use. The term \"gambler\" is also related but hints at luck. I've already mentioned \"chance,\" which complicates things. I need to remember that I'm looking for something unique.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Lottery"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chance"
+        },
+        {
+          "player_id": "P3",
+          "word": "River"
+        },
+        {
+          "player_id": "P1",
+          "word": "Lottery"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fortune",
+          "elapsed_seconds": 9.6187992999985,
+          "usage": {
+            "input_tokens": 653,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fortune"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chance"
+        },
+        {
+          "player_id": "P3",
+          "word": "River"
+        },
+        {
+          "player_id": "P1",
+          "word": "Lottery"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fortune"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Jackpot",
+          "elapsed_seconds": 2.454086700003245,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 882,
+            "output_tokens": 296,
+            "output_tokens_details": {
+              "thinking_tokens": 289
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor, P5, and the words so far are Ocean, Chance, River, Lottery and Fortune, with P5 opening and P2, P3, P1 and P4 following. This looks like it's now round two, and the secret word seems tied to luck or winning, so I'm guessing something like \"Luck\" or \"Jackpot.\"\n\nI'm weighing a few options for the word that won't give me away: \"Gamble\" feels too close to Lottery and Chance, while \"Jackpot\" and \"Winning\" aren't among the words already spoken, so they seem like safer picks.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Jackpot"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chance"
+        },
+        {
+          "player_id": "P3",
+          "word": "River"
+        },
+        {
+          "player_id": "P1",
+          "word": "Lottery"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fortune"
+        },
+        {
+          "player_id": "P5",
+          "word": "Jackpot"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Gamble",
+          "elapsed_seconds": 5.034138300001359,
+          "usage": {
+            "initial_input_tokens": 683,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 683
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 683,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 636,
+            "total_tokens": 1321,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Strategic Assessment and Word Selection**\n\nReviewing the current state of the game, I note that our public history so far includes \"Ocean\" (P5), \"Chance\" (P2), \"River\" (P3), \"Lottery\" (P1), \"Fortune\" (P4), and \"Jackpot\" (P5). Since my secret word is \"Luck,\" I need to provide a clever, associative clue that points toward my concept without being overly obvious to any potential impostors, while strictly avoiding direct synonyms or derivatives that have already been played (such as \"Chance,\" \"Fortune,\" or \"Jackpot\"). \n\nLooking at the trajectory of the previous clues, there is a clear leaning toward concepts of randomness and windfalls. To bridge the gap safely without triggering repetition violations or stepping on direct synonym landmines, I want a term that captures the inherent risk and unpredictability associated with my word. Therefore, I have decided to use the word **\"Gamble.\"** It fits the thematic neighborhood of probability and serendipity while maintaining enough distance from the exact terminology already on the board.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Gamble"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chance"
+        },
+        {
+          "player_id": "P3",
+          "word": "River"
+        },
+        {
+          "player_id": "P1",
+          "word": "Lottery"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fortune"
+        },
+        {
+          "player_id": "P5",
+          "word": "Jackpot"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gamble"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Probability",
+          "elapsed_seconds": 5.160691699999006,
+          "usage": {
+            "input_tokens": 678,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Probability"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chance"
+        },
+        {
+          "player_id": "P3",
+          "word": "River"
+        },
+        {
+          "player_id": "P1",
+          "word": "Lottery"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fortune"
+        },
+        {
+          "player_id": "P5",
+          "word": "Jackpot"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gamble"
+        },
+        {
+          "player_id": "P3",
+          "word": "Probability"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Clover",
+          "elapsed_seconds": 2.7588547999985167,
+          "usage": {
+            "input_tokens": 686,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 69,
+            "output_tokens_details": {
+              "reasoning_tokens": 61
+            },
+            "total_tokens": 755
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing a unique clue**\n\nI want to find a clue related to \"luck,\" but I need to avoid using direct synonyms or derivatives like \"ocean,\" \"chance,\" or \"lottery.\" Instead, I’m considering something more unique. Maybe \"serendipity\" could work, but I don’t want direct synonyms. What about \"clover\"? A four-leaf clover is commonly associated with luck, and it fits what I need. So, my final choice is to go with “Clover.”",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Clover"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chance"
+        },
+        {
+          "player_id": "P3",
+          "word": "River"
+        },
+        {
+          "player_id": "P1",
+          "word": "Lottery"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fortune"
+        },
+        {
+          "player_id": "P5",
+          "word": "Jackpot"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gamble"
+        },
+        {
+          "player_id": "P3",
+          "word": "Probability"
+        },
+        {
+          "player_id": "P1",
+          "word": "Clover"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Destiny",
+          "elapsed_seconds": 11.57005339999887,
+          "usage": {
+            "input_tokens": 727,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Destiny"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chance"
+        },
+        {
+          "player_id": "P3",
+          "word": "River"
+        },
+        {
+          "player_id": "P1",
+          "word": "Lottery"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fortune"
+        },
+        {
+          "player_id": "P5",
+          "word": "Jackpot"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gamble"
+        },
+        {
+          "player_id": "P3",
+          "word": "Probability"
+        },
+        {
+          "player_id": "P1",
+          "word": "Clover"
+        },
+        {
+          "player_id": "P4",
+          "word": "Destiny"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dice",
+          "elapsed_seconds": 3.0445378000003984,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 986,
+            "output_tokens": 296,
+            "output_tokens_details": {
+              "thinking_tokens": 291
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing impostor this round and don't know the secret word, so I need to say something that fits without giving myself away. Looking at the history, the public words so far have all leaned toward luck and chance, like Ocean and River, which were outliers, and then Jackpot, Gamble, Probability, Clover, and Destiny. My guess is the secret word sits in that same luck-and-chance territory, so I'll pick something close to that theme.\n\nI'm narrowing it down to a word that stays clear of the taken ones. \"Luck\" feels too close to fortune and chance, so I'm leaning toward \"Dice\" instead, since it ties to gambling without appearing in the history.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dice"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chance"
+        },
+        {
+          "player_id": "P3",
+          "word": "River"
+        },
+        {
+          "player_id": "P1",
+          "word": "Lottery"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fortune"
+        },
+        {
+          "player_id": "P5",
+          "word": "Jackpot"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gamble"
+        },
+        {
+          "player_id": "P3",
+          "word": "Probability"
+        },
+        {
+          "player_id": "P1",
+          "word": "Clover"
+        },
+        {
+          "player_id": "P4",
+          "word": "Destiny"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dice"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Risk",
+          "elapsed_seconds": 1.5515923999992083,
+          "usage": {
+            "initial_input_tokens": 761,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 761
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 761,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 762,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Risk"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chance"
+        },
+        {
+          "player_id": "P3",
+          "word": "River"
+        },
+        {
+          "player_id": "P1",
+          "word": "Lottery"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fortune"
+        },
+        {
+          "player_id": "P5",
+          "word": "Jackpot"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gamble"
+        },
+        {
+          "player_id": "P3",
+          "word": "Probability"
+        },
+        {
+          "player_id": "P1",
+          "word": "Clover"
+        },
+        {
+          "player_id": "P4",
+          "word": "Destiny"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dice"
+        },
+        {
+          "player_id": "P2",
+          "word": "Risk"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Streak",
+          "elapsed_seconds": 4.040064600001642,
+          "usage": {
+            "input_tokens": 750,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Streak"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chance"
+        },
+        {
+          "player_id": "P3",
+          "word": "River"
+        },
+        {
+          "player_id": "P1",
+          "word": "Lottery"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fortune"
+        },
+        {
+          "player_id": "P5",
+          "word": "Jackpot"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gamble"
+        },
+        {
+          "player_id": "P3",
+          "word": "Probability"
+        },
+        {
+          "player_id": "P1",
+          "word": "Clover"
+        },
+        {
+          "player_id": "P4",
+          "word": "Destiny"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dice"
+        },
+        {
+          "player_id": "P2",
+          "word": "Risk"
+        },
+        {
+          "player_id": "P3",
+          "word": "Streak"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Horseshoe",
+          "elapsed_seconds": 3.3228639000008116,
+          "usage": {
+            "input_tokens": 759,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 127,
+            "output_tokens_details": {
+              "reasoning_tokens": 117
+            },
+            "total_tokens": 886
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing lucky associations**\n\nI need to focus on choosing terms associated with luck that aren't just derivatives or synonyms. I'm considering a sequence for round three: P5, P2, P3, P1, and P4. After reviewing, I think P1 could go after P3. I definitely want to avoid \"fortunate\" since it’s too derivative. Now, “serendipity” has to be excluded too, so I’m leaning towards “rabbit” (as in rabbit's foot) or “horseshoe,” both iconic symbols of luck.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Horseshoe"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chance"
+        },
+        {
+          "player_id": "P3",
+          "word": "River"
+        },
+        {
+          "player_id": "P1",
+          "word": "Lottery"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fortune"
+        },
+        {
+          "player_id": "P5",
+          "word": "Jackpot"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gamble"
+        },
+        {
+          "player_id": "P3",
+          "word": "Probability"
+        },
+        {
+          "player_id": "P1",
+          "word": "Clover"
+        },
+        {
+          "player_id": "P4",
+          "word": "Destiny"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dice"
+        },
+        {
+          "player_id": "P2",
+          "word": "Risk"
+        },
+        {
+          "player_id": "P3",
+          "word": "Streak"
+        },
+        {
+          "player_id": "P1",
+          "word": "Horseshoe"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fate",
+          "elapsed_seconds": 13.125525500003278,
+          "usage": {
+            "input_tokens": 802,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fate"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P4",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P1",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 2.965266100000008,
+      "usage": {
+        "input_tokens": 888,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 368,
+        "output_tokens_details": {
+          "reasoning_tokens": 353
+        },
+        "total_tokens": 1256
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 1.8675304999997024,
+      "usage": {
+        "initial_input_tokens": 859,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 859
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 859,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 866,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 6.780888000001141,
+      "usage": {
+        "input_tokens": 829,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 15.11438730000009,
+      "usage": {
+        "input_tokens": 849,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 1.5247916000007535,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1428,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": {
+    "word": "Luck",
+    "correct": true,
+    "raw_text": "Luck",
+    "elapsed_seconds": 0.6160916999979236,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 1034,
+      "output_tokens": 5,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

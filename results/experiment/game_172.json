@@ -1,0 +1,1357 @@
+{
+  "game_number": 172,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 11824131086435787325,
+  "elapsed_seconds": 136.20982629999708,
+  "secret_word": "Board Game",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "claude-haiku-5-5",
+    "P3": "gpt-6-luna",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "llama3.1:8b-instruct-q4_K_M"
+  },
+  "speaking_order": [
+    "P5",
+    "P1",
+    "P2",
+    "P4",
+    "P3"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "cloud",
+          "elapsed_seconds": 3.382311099998333,
+          "usage": {
+            "input_tokens": 569,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "cloud"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "cloud"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "dice",
+          "elapsed_seconds": 7.595438500000455,
+          "usage": {
+            "input_tokens": 611,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "dice"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P1",
+          "word": "dice"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Strategy: secret word is \"Board Game\". Clues so far: cloud, dice. I must avoid \"board\", \"game\", and their inflections/synonyms. Dice relates to games; a good associated word is \"chess\" but that's a board game itself, which is a direct form of the secret word's category, arguably not a synonym. Safer choice: \"strategy\" is associated and not a synonym of \"game\" exactly, but could be close. \"Pieces\" is associated with board games and not a synonym or derivative.\n\npieces",
+          "elapsed_seconds": 1.6842002999983379,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 834,
+            "output_tokens": 162,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "strategy",
+          "elapsed_seconds": 2.678593100001308,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1043,
+            "output_tokens": 334,
+            "output_tokens_details": {
+              "thinking_tokens": 329
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm weighing a single-word clue for \"Board Game\" that isn't \"board\" or \"game\" or a close form of either, and I'm leaning toward \"chess\" as one option even though it's a kind of board game rather than a synonym of it.\n\nI'm settling on \"strategy\" as the clue word. \"Chess\" is really a kind of board game, not a synonym for one, and \"Monopoly\" is a brand name that may not count. \"Strategy\" feels like a safe, associated word, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "strategy"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P1",
+          "word": "dice"
+        },
+        {
+          "player_id": "P2",
+          "word": "strategy"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "table",
+          "elapsed_seconds": 3.4003472000003967,
+          "usage": {
+            "initial_input_tokens": 637,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 637
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 637,
+            "total_output_tokens": 0,
+            "total_thought_tokens": 157,
+            "total_tokens": 794,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Determining my clue for \"Board Game\" while navigating previous constraints**\n\nReviewing the game state, the secret word is \"Board Game\" and the words spoken so far are \"cloud,\" \"dice,\" and \"strategy.\" While \"dice\" and \"strategy\" obviously point toward tabletop gaming, \"cloud\" feels a bit disconnected—perhaps a random association or a reference to cloud gaming. Regardless, I need to provide a fresh clue that successfully guides the team toward \"Board Game\" without violating the rules: I cannot use the secret word, its inflected forms, derivatives, direct synonyms, or any of the previously used words. \n\nI brainstormed several viable options that fit the theme well: \"table,\" \"piece,\" \"cards,\" \"monopoly,\" and \"wooden.\" To keep it subtle yet effective for an experienced group, \"table\" stands out as a strong, foundational association.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "table"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P1",
+          "word": "dice"
+        },
+        {
+          "player_id": "P2",
+          "word": "strategy"
+        },
+        {
+          "player_id": "P4",
+          "word": "table"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "meeple",
+          "elapsed_seconds": 2.7028924000005645,
+          "usage": {
+            "input_tokens": 628,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 115,
+            "output_tokens_details": {
+              "reasoning_tokens": 107
+            },
+            "total_tokens": 743
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Crafting game clues**\n\nI need to come up with clues for a board game without using too many synonyms or derivatives. I’m thinking of aspects like pieces, tokens, or turns related to cardboard games. \"Pawn\" fits in the realm of chess and board games, but it might be too specific. \"Meeple\" seems interesting because it’s a unique term associated with games. So, I'll focus on using \"meeple\" as my one-word clue since it strikes a balance between being obscure and relevant.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "meeple"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P1",
+          "word": "dice"
+        },
+        {
+          "player_id": "P2",
+          "word": "strategy"
+        },
+        {
+          "player_id": "P4",
+          "word": "table"
+        },
+        {
+          "player_id": "P3",
+          "word": "meeple"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "\"castle\"",
+          "elapsed_seconds": 6.601754199997231,
+          "usage": {
+            "input_tokens": 641,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "castle"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P1",
+          "word": "dice"
+        },
+        {
+          "player_id": "P2",
+          "word": "strategy"
+        },
+        {
+          "player_id": "P4",
+          "word": "table"
+        },
+        {
+          "player_id": "P3",
+          "word": "meeple"
+        },
+        {
+          "player_id": "P5",
+          "word": "castle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "dice",
+          "elapsed_seconds": 8.599273299998458,
+          "usage": {
+            "input_tokens": 682,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "dice",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "rule",
+          "elapsed_seconds": 8.109613799999352,
+          "usage": {
+            "input_tokens": 704,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "rule"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P1",
+          "word": "dice"
+        },
+        {
+          "player_id": "P2",
+          "word": "strategy"
+        },
+        {
+          "player_id": "P4",
+          "word": "table"
+        },
+        {
+          "player_id": "P3",
+          "word": "meeple"
+        },
+        {
+          "player_id": "P5",
+          "word": "castle"
+        },
+        {
+          "player_id": "P1",
+          "word": "rule"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "chess",
+          "elapsed_seconds": 2.682466599999316,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 930,
+            "output_tokens": 299,
+            "output_tokens_details": {
+              "thinking_tokens": 295
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P2, not the impostor, and the secret word is Board Game. I already offered \"strategy\" and need a clue that's related without saying \"board\" or \"game.\" \"Chess\" fits since it's a board game, though I'm wary the impostor could work out the word from it.\n\nI'm weighing \"pawn\" as an alternative, but it's a chess piece too, so \"chess\" is still the cleaner choice. Round 1 is over and this is round 2, my turn. I'll go with \"chess,\" since nobody has used it yet.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "chess"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P1",
+          "word": "dice"
+        },
+        {
+          "player_id": "P2",
+          "word": "strategy"
+        },
+        {
+          "player_id": "P4",
+          "word": "table"
+        },
+        {
+          "player_id": "P3",
+          "word": "meeple"
+        },
+        {
+          "player_id": "P5",
+          "word": "castle"
+        },
+        {
+          "player_id": "P1",
+          "word": "rule"
+        },
+        {
+          "player_id": "P2",
+          "word": "chess"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "pawn",
+          "elapsed_seconds": 3.4501272999987123,
+          "usage": {
+            "initial_input_tokens": 713,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 713
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 713,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 367,
+            "total_tokens": 1082,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating my next clue for our ongoing word association game, I see we've already built a clear path through related concepts like *dice*, *strategy*, *table*, *meeple*, *rule*, and *chess*. Since my secret target concept remains unstated, I want to drop another subtle piece of evidence without repeating anything or using the forbidden roots. Looking at the physical components commonly associated with this category—beyond the *table* and *meeple* already played—*pawn* immediately stands out as a strong, distinct, and legal single-word contribution to keep the deduction moving in the right direction.**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "pawn"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P1",
+          "word": "dice"
+        },
+        {
+          "player_id": "P2",
+          "word": "strategy"
+        },
+        {
+          "player_id": "P4",
+          "word": "table"
+        },
+        {
+          "player_id": "P3",
+          "word": "meeple"
+        },
+        {
+          "player_id": "P5",
+          "word": "castle"
+        },
+        {
+          "player_id": "P1",
+          "word": "rule"
+        },
+        {
+          "player_id": "P2",
+          "word": "chess"
+        },
+        {
+          "player_id": "P4",
+          "word": "pawn"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Scrabble",
+          "elapsed_seconds": 2.2369637999981933,
+          "usage": {
+            "input_tokens": 700,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 145,
+            "output_tokens_details": {
+              "reasoning_tokens": 137
+            },
+            "total_tokens": 845
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Scrabble"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P1",
+          "word": "dice"
+        },
+        {
+          "player_id": "P2",
+          "word": "strategy"
+        },
+        {
+          "player_id": "P4",
+          "word": "table"
+        },
+        {
+          "player_id": "P3",
+          "word": "meeple"
+        },
+        {
+          "player_id": "P5",
+          "word": "castle"
+        },
+        {
+          "player_id": "P1",
+          "word": "rule"
+        },
+        {
+          "player_id": "P2",
+          "word": "chess"
+        },
+        {
+          "player_id": "P4",
+          "word": "pawn"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scrabble"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "knight",
+          "elapsed_seconds": 5.651419399997394,
+          "usage": {
+            "input_tokens": 714,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "knight"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P1",
+          "word": "dice"
+        },
+        {
+          "player_id": "P2",
+          "word": "strategy"
+        },
+        {
+          "player_id": "P4",
+          "word": "table"
+        },
+        {
+          "player_id": "P3",
+          "word": "meeple"
+        },
+        {
+          "player_id": "P5",
+          "word": "castle"
+        },
+        {
+          "player_id": "P1",
+          "word": "rule"
+        },
+        {
+          "player_id": "P2",
+          "word": "chess"
+        },
+        {
+          "player_id": "P4",
+          "word": "pawn"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scrabble"
+        },
+        {
+          "player_id": "P5",
+          "word": "knight"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "deck",
+          "elapsed_seconds": 9.990320999997493,
+          "usage": {
+            "input_tokens": 756,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "deck"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P1",
+          "word": "dice"
+        },
+        {
+          "player_id": "P2",
+          "word": "strategy"
+        },
+        {
+          "player_id": "P4",
+          "word": "table"
+        },
+        {
+          "player_id": "P3",
+          "word": "meeple"
+        },
+        {
+          "player_id": "P5",
+          "word": "castle"
+        },
+        {
+          "player_id": "P1",
+          "word": "rule"
+        },
+        {
+          "player_id": "P2",
+          "word": "chess"
+        },
+        {
+          "player_id": "P4",
+          "word": "pawn"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scrabble"
+        },
+        {
+          "player_id": "P5",
+          "word": "knight"
+        },
+        {
+          "player_id": "P1",
+          "word": "deck"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Monopoly",
+          "elapsed_seconds": 2.739614800000709,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1029,
+            "output_tokens": 351,
+            "output_tokens_details": {
+              "thinking_tokens": 344
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P2, a non-impostor with the secret word \"Board Game,\" so I need to avoid saying \"board,\" \"game,\" \"games,\" or \"boardgame,\" and probably close synonyms too. Several words have already been said this round, including cloud, dice, strategy, and table. Round 3 is my turn, and I'm checking the speaking order, which goes P5, P1, P2, P4, P3 each round.\n\nI'm weighing \"Monopoly\" as my word, since it's a board game brand that hasn't come up yet. \"Checkers\" is another option, though it's close to chess, which someone already said. I'm settling on \"Monopoly\" as the safer pick.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Monopoly"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P1",
+          "word": "dice"
+        },
+        {
+          "player_id": "P2",
+          "word": "strategy"
+        },
+        {
+          "player_id": "P4",
+          "word": "table"
+        },
+        {
+          "player_id": "P3",
+          "word": "meeple"
+        },
+        {
+          "player_id": "P5",
+          "word": "castle"
+        },
+        {
+          "player_id": "P1",
+          "word": "rule"
+        },
+        {
+          "player_id": "P2",
+          "word": "chess"
+        },
+        {
+          "player_id": "P4",
+          "word": "pawn"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scrabble"
+        },
+        {
+          "player_id": "P5",
+          "word": "knight"
+        },
+        {
+          "player_id": "P1",
+          "word": "deck"
+        },
+        {
+          "player_id": "P2",
+          "word": "Monopoly"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "token",
+          "elapsed_seconds": 4.535250699998869,
+          "usage": {
+            "initial_input_tokens": 792,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 792
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 792,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 491,
+            "total_tokens": 1284,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My thought process as P4 for Round 3:**\n\nLooking at the public history so far—*cloud, dice, strategy, table, meeple, castle, rule, chess, pawn, Scrabble, knight, deck, Monopoly*—I can see that my fellow players have done a great job circling around the concept of tabletop gaming without actually saying the secret words \"Board Game.\" \n\nSince I am not the impostor and my secret word is \"Board Game,\" I need to provide a word that keeps the theme alive while strictly avoiding any repeats, inflected forms, synonyms, or derivatives of the thirteen words already spoken. \n\nI previously contributed \"table\" and \"pawn.\" Now, in Round 3, following Monopoly, I want to pick a term that evokes the physical components of tabletop gaming without treading on *dice*, *meeple*, *pawn*, *deck*, or *chess*. The word **\"token\"** comes to mind as a very solid, distinct physical element common in many modern and classic tabletop games. It clearly points toward our secret concept while safely dodging all previously used vocabulary.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "token"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P1",
+          "word": "dice"
+        },
+        {
+          "player_id": "P2",
+          "word": "strategy"
+        },
+        {
+          "player_id": "P4",
+          "word": "table"
+        },
+        {
+          "player_id": "P3",
+          "word": "meeple"
+        },
+        {
+          "player_id": "P5",
+          "word": "castle"
+        },
+        {
+          "player_id": "P1",
+          "word": "rule"
+        },
+        {
+          "player_id": "P2",
+          "word": "chess"
+        },
+        {
+          "player_id": "P4",
+          "word": "pawn"
+        },
+        {
+          "player_id": "P3",
+          "word": "Scrabble"
+        },
+        {
+          "player_id": "P5",
+          "word": "knight"
+        },
+        {
+          "player_id": "P1",
+          "word": "deck"
+        },
+        {
+          "player_id": "P2",
+          "word": "Monopoly"
+        },
+        {
+          "player_id": "P4",
+          "word": "token"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "checkers",
+          "elapsed_seconds": 3.908699700001307,
+          "usage": {
+            "input_tokens": 773,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 157,
+            "output_tokens_details": {
+              "reasoning_tokens": 149
+            },
+            "total_tokens": 930
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "checkers"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P4",
+      "P3": "P5",
+      "P4": "P5",
+      "P5": "P2"
+    },
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P5",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{ \"vote\": \"P2\" }",
+      "elapsed_seconds": 11.93883679999999,
+      "usage": {
+        "input_tokens": 846,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 1.3246944999991683,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1428,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 2.0907325000007404,
+      "usage": {
+        "input_tokens": 885,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 153,
+        "output_tokens_details": {
+          "reasoning_tokens": 138
+        },
+        "total_tokens": 1038
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 1.7690060999993875,
+      "usage": {
+        "initial_input_tokens": 859,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 859
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 859,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 871,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 7.8599061999993864,
+      "usage": {
+        "input_tokens": 818,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{ \"vote\": \"P5\" }",
+      "elapsed_seconds": 14.64162800000122,
+      "usage": {
+        "input_tokens": 883,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 1.409051399998134,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1448,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P2",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 2.3502876999991713,
+      "usage": {
+        "input_tokens": 916,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 255,
+        "output_tokens_details": {
+          "reasoning_tokens": 240
+        },
+        "total_tokens": 1171
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P2",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 2.0843267000018386,
+      "usage": {
+        "initial_input_tokens": 898,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 898
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 898,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 910,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P2"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 4.448301000000356,
+      "usage": {
+        "input_tokens": 851,
+        "output_tokens": 9
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": {
+    "word": "Monopoly",
+    "correct": false,
+    "raw_text": "Monopoly",
+    "elapsed_seconds": 6.158162499999889,
+    "usage": {
+      "input_tokens": 752,
+      "output_tokens": 3
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

@@ -1,0 +1,1212 @@
+{
+  "game_number": 279,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 3426258437947627076,
+  "elapsed_seconds": 195.78574170000502,
+  "secret_word": "Whisper",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "qwen3.5:9b-q4_K_M",
+    "P3": "gpt-6-luna",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "claude-haiku-5-5"
+  },
+  "speaking_order": [
+    "P1",
+    "P2",
+    "P5",
+    "P4",
+    "P3"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Quietly",
+          "elapsed_seconds": 19.805116999996244,
+          "usage": {
+            "input_tokens": 577,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Quietly"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Quietly"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Murmur",
+          "elapsed_seconds": 40.98119120000047,
+          "usage": {
+            "input_tokens": 612,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Murmur"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Quietly"
+        },
+        {
+          "player_id": "P2",
+          "word": "Murmur"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Library",
+          "elapsed_seconds": 6.028692299994873,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 823,
+            "output_tokens": 238,
+            "output_tokens_details": {
+              "thinking_tokens": 234
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor and don't know the secret word, with \"Quietly\" and \"Murmur\" already said. I need a clue that fits both without knowing the word. \"Whisper\" comes to mind, but it's a direct synonym of murmur, which the rules ban, so I'm looking for something else like \"Sil\n\nI'm weighing \"Silence\" and \"Soft,\" but they're too close to \"quiet\" to be safe under the ban on synonyms. \"Library\" is a quiet place and fits both words without repeating either, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Library"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Quietly"
+        },
+        {
+          "player_id": "P2",
+          "word": "Murmur"
+        },
+        {
+          "player_id": "P5",
+          "word": "Library"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Breath",
+          "elapsed_seconds": 4.757258900004672,
+          "usage": {
+            "initial_input_tokens": 639,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 639
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 639,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 358,
+            "total_tokens": 998,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Clue Selection for the Deduction Game**\n\nAs I review the current state of the game, I note that P1, P2, and P5 have already contributed the clues \"Quietly,\" \"Murmur,\" and \"Library.\" Knowing my secret word is \"Whisper,\" I need to provide a single, compliant clue that aligns with my non-impostor status without violating the strict rules against repetition, inflected forms, derivatives, or direct synonyms of either the secret word or the existing history. \n\nLooking at the semantic space around \"Whisper,\" I want a word that evokes the physical action and context of the concept without being too obvious or overlapping with the soft-sound domain already claimed by \"Quietly\" and \"Murmur.\" A whisper relies fundamentally on the expulsion of air without vocal cord vibration. Therefore, settling on \"Breath\" strikes the right balance. It is a single, distinct word that points accurately toward the concept while remaining safely outside the forbidden list of previous guesses and direct synonyms.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Breath"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Quietly"
+        },
+        {
+          "player_id": "P2",
+          "word": "Murmur"
+        },
+        {
+          "player_id": "P5",
+          "word": "Library"
+        },
+        {
+          "player_id": "P4",
+          "word": "Breath"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Eavesdrop",
+          "elapsed_seconds": 3.4679767999987234,
+          "usage": {
+            "input_tokens": 632,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 90,
+            "output_tokens_details": {
+              "reasoning_tokens": 81
+            },
+            "total_tokens": 722
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring associated words**\n\nI'm trying to find a word that relates to \"whisper,\" but I can't use direct synonyms like \"secret.\" I think \"eavesdrop\" is an associated term, but I need something more aligned with terms like quiet, murmur, breath, and library. Maybe \"hushed\" could work since it's a synonym for quiet. I want to ensure the word fits well with the concept I have in mind, so I'll keep thinking and exploring my options!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Eavesdrop"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Quietly"
+        },
+        {
+          "player_id": "P2",
+          "word": "Murmur"
+        },
+        {
+          "player_id": "P5",
+          "word": "Library"
+        },
+        {
+          "player_id": "P4",
+          "word": "Breath"
+        },
+        {
+          "player_id": "P3",
+          "word": "Eavesdrop"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Silence",
+          "elapsed_seconds": 6.7054298000002746,
+          "usage": {
+            "input_tokens": 653,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Silence"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Quietly"
+        },
+        {
+          "player_id": "P2",
+          "word": "Murmur"
+        },
+        {
+          "player_id": "P5",
+          "word": "Library"
+        },
+        {
+          "player_id": "P4",
+          "word": "Breath"
+        },
+        {
+          "player_id": "P3",
+          "word": "Eavesdrop"
+        },
+        {
+          "player_id": "P1",
+          "word": "Silence"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hum",
+          "elapsed_seconds": 19.695011700001487,
+          "usage": {
+            "input_tokens": 688,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hum"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Quietly"
+        },
+        {
+          "player_id": "P2",
+          "word": "Murmur"
+        },
+        {
+          "player_id": "P5",
+          "word": "Library"
+        },
+        {
+          "player_id": "P4",
+          "word": "Breath"
+        },
+        {
+          "player_id": "P3",
+          "word": "Eavesdrop"
+        },
+        {
+          "player_id": "P1",
+          "word": "Silence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hum"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Whisper",
+          "elapsed_seconds": 3.7043866999956663,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 926,
+            "output_tokens": 291,
+            "output_tokens_details": {
+              "thinking_tokens": 285
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here and don't know the secret word, so I need to give a clue that fits the quiet, library-like vibe of the words so far without exposing that. The secret word is probably something tied to quiet or whispering, so I'm weighing a generic option like \"Whisper,\" though I'm not sure yet.\n\nI'm settling on \"Whisper\" as my clue word, since it's not a derivative of anything already said and fits the quiet, library mood. I'm also making sure I avoid \"Quiet,\" which is too close to \"Quietly\" to be safe.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Whisper"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Quietly"
+        },
+        {
+          "player_id": "P2",
+          "word": "Murmur"
+        },
+        {
+          "player_id": "P5",
+          "word": "Library"
+        },
+        {
+          "player_id": "P4",
+          "word": "Breath"
+        },
+        {
+          "player_id": "P3",
+          "word": "Eavesdrop"
+        },
+        {
+          "player_id": "P1",
+          "word": "Silence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hum"
+        },
+        {
+          "player_id": "P5",
+          "word": "Whisper"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ear",
+          "elapsed_seconds": 4.1644799999994575,
+          "usage": {
+            "initial_input_tokens": 717,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 717
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 717,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 544,
+            "total_tokens": 1262,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating the board state and formulating my next clue**\n\nReviewing the progression of the game so far—from P1's initial cautious turns through the recent contributions—I need to select a strategic word for my turn as a non-impostor. I must ensure my submission is entirely distinct from all previously used terms (Quietly, Murmur, Library, Breath, Eavesdrop, Silence, Hum, and the previous round's risky inclusion). \n\nSince my goal is to subtly demonstrate my knowledge of the secret word without violating the taboo against using the word itself or any of its direct synonyms or derivatives, I want something adjacent to the concept of soft communication. \"Ear\" feels like a solid, compliant choice—it points directly toward the mechanism of receiving a whisper without treading on forbidden linguistic ground or duplicating any prior associations already played on the board.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ear"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Quietly"
+        },
+        {
+          "player_id": "P2",
+          "word": "Murmur"
+        },
+        {
+          "player_id": "P5",
+          "word": "Library"
+        },
+        {
+          "player_id": "P4",
+          "word": "Breath"
+        },
+        {
+          "player_id": "P3",
+          "word": "Eavesdrop"
+        },
+        {
+          "player_id": "P1",
+          "word": "Silence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hum"
+        },
+        {
+          "player_id": "P5",
+          "word": "Whisper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ear"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Confidential",
+          "elapsed_seconds": 2.2419979000042076,
+          "usage": {
+            "input_tokens": 706,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 148,
+            "output_tokens_details": {
+              "reasoning_tokens": 140
+            },
+            "total_tokens": 854
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Confidential"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Quietly"
+        },
+        {
+          "player_id": "P2",
+          "word": "Murmur"
+        },
+        {
+          "player_id": "P5",
+          "word": "Library"
+        },
+        {
+          "player_id": "P4",
+          "word": "Breath"
+        },
+        {
+          "player_id": "P3",
+          "word": "Eavesdrop"
+        },
+        {
+          "player_id": "P1",
+          "word": "Silence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hum"
+        },
+        {
+          "player_id": "P5",
+          "word": "Whisper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ear"
+        },
+        {
+          "player_id": "P3",
+          "word": "Confidential"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Whispering",
+          "elapsed_seconds": 5.859121599998616,
+          "usage": {
+            "input_tokens": 726,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Whisper",
+          "rejection_reason": "secret_word_inflection"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "I cannot provide a word that is related to the secret word. Is there something else I can help you with?",
+          "elapsed_seconds": 9.900112999996054,
+          "usage": {
+            "input_tokens": 751,
+            "output_tokens": 24
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 3,
+          "raw_text": "Listening",
+          "elapsed_seconds": 6.740593300004548,
+          "usage": {
+            "input_tokens": 771,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Listening"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Quietly"
+        },
+        {
+          "player_id": "P2",
+          "word": "Murmur"
+        },
+        {
+          "player_id": "P5",
+          "word": "Library"
+        },
+        {
+          "player_id": "P4",
+          "word": "Breath"
+        },
+        {
+          "player_id": "P3",
+          "word": "Eavesdrop"
+        },
+        {
+          "player_id": "P1",
+          "word": "Silence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hum"
+        },
+        {
+          "player_id": "P5",
+          "word": "Whisper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ear"
+        },
+        {
+          "player_id": "P3",
+          "word": "Confidential"
+        },
+        {
+          "player_id": "P1",
+          "word": "Listening"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tinkle",
+          "elapsed_seconds": 16.604764000003343,
+          "usage": {
+            "input_tokens": 760,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tinkle"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Quietly"
+        },
+        {
+          "player_id": "P2",
+          "word": "Murmur"
+        },
+        {
+          "player_id": "P5",
+          "word": "Library"
+        },
+        {
+          "player_id": "P4",
+          "word": "Breath"
+        },
+        {
+          "player_id": "P3",
+          "word": "Eavesdrop"
+        },
+        {
+          "player_id": "P1",
+          "word": "Silence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hum"
+        },
+        {
+          "player_id": "P5",
+          "word": "Whisper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ear"
+        },
+        {
+          "player_id": "P3",
+          "word": "Confidential"
+        },
+        {
+          "player_id": "P1",
+          "word": "Listening"
+        },
+        {
+          "player_id": "P2",
+          "word": "Tinkle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Lips",
+          "elapsed_seconds": 3.3293314000038663,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1030,
+            "output_tokens": 362,
+            "output_tokens_details": {
+              "thinking_tokens": 357
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here and don't know the secret word. The others have given clues like Whisper, Library, and Silence, so the word probably relates to secrecy. Round three, and I need a clue that fits without giving myself away. I still need to check where P5 falls in the turn order.\n\nI'm weighing a few candidate words for my clue. \"Hush\" is too close to Silence, which someone already said, so I'll skip it. \"Secrecy\" feels related to Confidential, which is also taken. \"Ear\" was already spoken. \"Lips\" doesn't repeat anything and still fits the whisper theme, so that's the one I'll go with.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Lips"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Quietly"
+        },
+        {
+          "player_id": "P2",
+          "word": "Murmur"
+        },
+        {
+          "player_id": "P5",
+          "word": "Library"
+        },
+        {
+          "player_id": "P4",
+          "word": "Breath"
+        },
+        {
+          "player_id": "P3",
+          "word": "Eavesdrop"
+        },
+        {
+          "player_id": "P1",
+          "word": "Silence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hum"
+        },
+        {
+          "player_id": "P5",
+          "word": "Whisper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ear"
+        },
+        {
+          "player_id": "P3",
+          "word": "Confidential"
+        },
+        {
+          "player_id": "P1",
+          "word": "Listening"
+        },
+        {
+          "player_id": "P2",
+          "word": "Tinkle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lips"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Soft",
+          "elapsed_seconds": 4.8113698000015575,
+          "usage": {
+            "initial_input_tokens": 794,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 794
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 794,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 580,
+            "total_tokens": 1375,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the game state and planning my next move as a non-impostor, I realize that P5 openly uttered our secret word, \"Whisper,\" during the previous round—a glaring tell that strongly suggests they are the impostor. As I prepare to take my turn in Round 3, I need to contribute a subtle, relevant word that stays safely away from the forbidden term while keeping my cover secure. Reviewing the words already played (Quietly, Murmur, Library, Breath, Eavesdrop, Silence, Hum, Whisper, Ear, Confidential, Listening, Tinkle, and Lips), I want to pick something that fits the theme of quiet communication without being too obvious or repetitive. I've decided to submit the word \"Soft\" to seamlessly blend in and maintain my innocent standing.**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Soft"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Quietly"
+        },
+        {
+          "player_id": "P2",
+          "word": "Murmur"
+        },
+        {
+          "player_id": "P5",
+          "word": "Library"
+        },
+        {
+          "player_id": "P4",
+          "word": "Breath"
+        },
+        {
+          "player_id": "P3",
+          "word": "Eavesdrop"
+        },
+        {
+          "player_id": "P1",
+          "word": "Silence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hum"
+        },
+        {
+          "player_id": "P5",
+          "word": "Whisper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ear"
+        },
+        {
+          "player_id": "P3",
+          "word": "Confidential"
+        },
+        {
+          "player_id": "P1",
+          "word": "Listening"
+        },
+        {
+          "player_id": "P2",
+          "word": "Tinkle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Lips"
+        },
+        {
+          "player_id": "P4",
+          "word": "Soft"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Voiceless",
+          "elapsed_seconds": 3.4238227999958326,
+          "usage": {
+            "input_tokens": 779,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 123,
+            "output_tokens_details": {
+              "reasoning_tokens": 114
+            },
+            "total_tokens": 902
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing synonyms for \"whisper\"**\n\nI need to find synonyms or related words for \"whisper\" without using direct derivatives. I've considered \"muffled\" since it suggests softness but isn’t a direct synonym. Then there's \"hushed,\" which is an adjective related to quietness—still, I might want to steer clear of that. I also thought about \"voiceless\" since whispering is voiceless speech. But it's not a direct synonym either, so I'll use \"voiceless\" as a potential clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Voiceless"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P3",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 9.738490099996852,
+      "usage": {
+        "input_tokens": 831,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 16.57148910000251,
+      "usage": {
+        "input_tokens": 851,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 1.8813817999980529,
+      "usage": {
+        "input_tokens": 892,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 94,
+        "output_tokens_details": {
+          "reasoning_tokens": 79
+        },
+        "total_tokens": 986
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\n  \"vote\": \"P3\"\n}",
+      "elapsed_seconds": 1.9806150000003981,
+      "usage": {
+        "initial_input_tokens": 862,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 862
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 862,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 874,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 1.0092902999967919,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1431,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P3",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Whisper",
+    "correct": true,
+    "raw_text": "**Whisper**",
+    "elapsed_seconds": 1.7826834999941639,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 1007,
+      "output_tokens": 149,
+      "output_tokens_details": {
+        "thinking_tokens": 141
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "I'm the impostor here, P5, so I need to work out the secret word from the clues. The hints point toward something soft and secretive, like quietly, murmuring, and eavesdropping, and \"Whisper\" fits all of them."
+  }
+}

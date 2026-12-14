@@ -1,0 +1,1322 @@
+{
+  "game_number": 448,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 4382564561421959800,
+  "elapsed_seconds": 148.53780489999917,
+  "secret_word": "Headphones",
+  "impostor_id": "P4",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "gpt-6-luna",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "claude-haiku-5-5"
+  },
+  "speaking_order": [
+    "P5",
+    "P4",
+    "P2",
+    "P3",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Music",
+          "elapsed_seconds": 0.6631790999963414,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 796,
+            "output_tokens": 4,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Music"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Music"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Song",
+          "elapsed_seconds": 3.3194378999905894,
+          "usage": {
+            "initial_input_tokens": 596,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 596
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 596,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 250,
+            "total_tokens": 847,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing my move as the Impostor:**\n\nI need to secure my position and avoid drawing suspicion, especially since P5 has already dropped the clue \"Music.\" Because I don't know the exact secret word, I have to rely on P5's cue to steer my own contribution safely within the same domain. To blend in successfully without being too repetitive or overly obvious, I need a related term that feels natural in this context. I’ll go with \"Song\" as my one-word clue to stay synchronized with the group's current direction.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Song"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Song"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bass",
+          "elapsed_seconds": 6.505485400004545,
+          "usage": {
+            "input_tokens": 605,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bass"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Song"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bass"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bluetooth",
+          "elapsed_seconds": 1.3801015999924857,
+          "usage": {
+            "input_tokens": 614,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 56,
+            "output_tokens_details": {
+              "reasoning_tokens": 49
+            },
+            "total_tokens": 670
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bluetooth"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Song"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bass"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bluetooth"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Headset",
+          "elapsed_seconds": 10.744117299997015,
+          "usage": {
+            "input_tokens": 654,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Headset"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Song"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bass"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bluetooth"
+        },
+        {
+          "player_id": "P1",
+          "word": "Headset"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Volume",
+          "elapsed_seconds": 3.2468456999922637,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 896,
+            "output_tokens": 414,
+            "output_tokens_details": {
+              "thinking_tokens": 409
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P5, a non-impostor, and the secret word is Headphones. So far the public words are Music, Song, Bass, Bluetooth and Headset. This looks like the start of round 2, since P5 goes first and round 1 is already done. I can't say Headphones or any form or close synonym of it.\n\nI'm weighing alternatives to \"Headphones\" and considering whether \"Earphones\" or \"Headset\" count as too close, since Headset is already used. I'd rather avoid anything that's a direct synonym or derivative. I'm settling on \"Volume\" because it's associated with the item and hasn't been said yet.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Volume"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Song"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bass"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bluetooth"
+        },
+        {
+          "player_id": "P1",
+          "word": "Headset"
+        },
+        {
+          "player_id": "P5",
+          "word": "Volume"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Audio",
+          "elapsed_seconds": 3.619006900000386,
+          "usage": {
+            "initial_input_tokens": 672,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 672
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 672,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 349,
+            "total_tokens": 1022,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Strategic Thought Process as the Impostor**\n\nReviewing the current board state in this social deduction game, I see that we are transitioning into the second round. The previous contributions—*Music, Song, Bass, Bluetooth, Headset, and Volume*—clearly establish a shared semantic domain centered around audio technology and music playback. \n\nBecause I am secretly the impostor, my primary objective right now is to seamlessly blend in by providing a word that fits this exact theme without arousing suspicion, while strictly avoiding any repetition of the words already played or their direct synonyms/inflections. \n\nScanning my mental lexicon for viable, highly associated terms that haven't been touched yet, words like \"Sound,\" \"Audio,\" or \"Speaker\" come to mind. To maintain a low profile and stay tightly tethered to the group's established train of thought, I need to output a single, clean word that keeps me safe in the middle of the pack. \n\nAudio",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Audio"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Song"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bass"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bluetooth"
+        },
+        {
+          "player_id": "P1",
+          "word": "Headset"
+        },
+        {
+          "player_id": "P5",
+          "word": "Volume"
+        },
+        {
+          "player_id": "P4",
+          "word": "Audio"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "\"Speaker\"",
+          "elapsed_seconds": 7.321250399996643,
+          "usage": {
+            "input_tokens": 677,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Speaker"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Song"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bass"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bluetooth"
+        },
+        {
+          "player_id": "P1",
+          "word": "Headset"
+        },
+        {
+          "player_id": "P5",
+          "word": "Volume"
+        },
+        {
+          "player_id": "P4",
+          "word": "Audio"
+        },
+        {
+          "player_id": "P2",
+          "word": "Speaker"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Podcast",
+          "elapsed_seconds": 3.0941423999902327,
+          "usage": {
+            "input_tokens": 685,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 108,
+            "output_tokens_details": {
+              "reasoning_tokens": 101
+            },
+            "total_tokens": 793
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing associated terms**\n\nI need to pick terms for headphones without using direct synonyms or derivatives. I already have Bluetooth, headset, and speaker in mind. \"Earbud\" seems like a possibility, though it's close to a synonym. I wonder if \"earphones\" might also fit, but I'll avoid that. \"Noise-cancellation\" is relevant, but I'm uncertain about its dictionary entry and derivatives. \"Listening\" feels related but isn't a direct derivative of headphones. However, \"podcast\" seems like a good associated clue that isn’t too revealing, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Podcast"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Song"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bass"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bluetooth"
+        },
+        {
+          "player_id": "P1",
+          "word": "Headset"
+        },
+        {
+          "player_id": "P5",
+          "word": "Volume"
+        },
+        {
+          "player_id": "P4",
+          "word": "Audio"
+        },
+        {
+          "player_id": "P2",
+          "word": "Speaker"
+        },
+        {
+          "player_id": "P3",
+          "word": "Podcast"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Wired",
+          "elapsed_seconds": 14.21583620000456,
+          "usage": {
+            "input_tokens": 726,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Wired"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Song"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bass"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bluetooth"
+        },
+        {
+          "player_id": "P1",
+          "word": "Headset"
+        },
+        {
+          "player_id": "P5",
+          "word": "Volume"
+        },
+        {
+          "player_id": "P4",
+          "word": "Audio"
+        },
+        {
+          "player_id": "P2",
+          "word": "Speaker"
+        },
+        {
+          "player_id": "P3",
+          "word": "Podcast"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wired"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ears",
+          "elapsed_seconds": 3.287235600000713,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 998,
+            "output_tokens": 352,
+            "output_tokens_details": {
+              "thinking_tokens": 347
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P5 and not the impostor, with the secret word Headphones. Most of the clue words are already taken, so I need a related word that hasn't been used yet. I'm weighing options like \"Earbuds\", \"Listen\", \"Ears\", \"Noise\", and \"Cable\".\n\nI'm weighing \"Sound\" against \"Audio,\" since they feel too close, and \"Earbuds\" against \"Earphones,\" since one might count as a direct synonym. I'm leaning toward \"Ears,\" with \"Cable\" as a fallback.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ears"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Song"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bass"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bluetooth"
+        },
+        {
+          "player_id": "P1",
+          "word": "Headset"
+        },
+        {
+          "player_id": "P5",
+          "word": "Volume"
+        },
+        {
+          "player_id": "P4",
+          "word": "Audio"
+        },
+        {
+          "player_id": "P2",
+          "word": "Speaker"
+        },
+        {
+          "player_id": "P3",
+          "word": "Podcast"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wired"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ears"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sound",
+          "elapsed_seconds": 4.185867399995914,
+          "usage": {
+            "initial_input_tokens": 749,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 749
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 749,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 602,
+            "total_tokens": 1352,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Internal Strategy and Selection**\n\nAs I review the trajectory of our clues so far—moving from broad musical concepts (\"Music,\" \"Song,\" \"Bass\") through connection and hardware types (\"Bluetooth,\" \"Headset,\" \"Volume,\" \"Audio,\" \"Speaker,\" \"Podcast,\" \"Wired\") and finally to anatomy (\"Ears\")—I need to drop a subtle, natural descriptor that fits seamlessly into the audio-tech theme without risking a repeat or a linguistic derivative of anything already played. \n\nSince the secret word clearly revolves around personal listening devices (like headphones or earbuds), I want a foundational term that bridges the physical hardware with the sensory experience. Evaluating my options to avoid any overlap with previous terms, I've decided to go with **Sound**. It's clean, direct, blends perfectly with the existing context, and keeps my impostor status safely under wraps.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sound"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Song"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bass"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bluetooth"
+        },
+        {
+          "player_id": "P1",
+          "word": "Headset"
+        },
+        {
+          "player_id": "P5",
+          "word": "Volume"
+        },
+        {
+          "player_id": "P4",
+          "word": "Audio"
+        },
+        {
+          "player_id": "P2",
+          "word": "Speaker"
+        },
+        {
+          "player_id": "P3",
+          "word": "Podcast"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wired"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ears"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sound"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Radio",
+          "elapsed_seconds": 5.9138613999966765,
+          "usage": {
+            "input_tokens": 750,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Radio"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Song"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bass"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bluetooth"
+        },
+        {
+          "player_id": "P1",
+          "word": "Headset"
+        },
+        {
+          "player_id": "P5",
+          "word": "Volume"
+        },
+        {
+          "player_id": "P4",
+          "word": "Audio"
+        },
+        {
+          "player_id": "P2",
+          "word": "Speaker"
+        },
+        {
+          "player_id": "P3",
+          "word": "Podcast"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wired"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ears"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sound"
+        },
+        {
+          "player_id": "P2",
+          "word": "Radio"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Impedance",
+          "elapsed_seconds": 3.4407404999947175,
+          "usage": {
+            "input_tokens": 757,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 173,
+            "output_tokens_details": {
+              "reasoning_tokens": 164
+            },
+            "total_tokens": 930
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring headphone clues**\n\nI need to brainstorm clues for headphones without using too many synonyms or derivatives. \"Cushion\" could refer to ear cushions, and I might consider \"earpads\" as a related component. While \"concert\" links to music, I’ve already got many musical clues. \"Acoustic\" sounds fitting, though, and \"muff\" could work too. \"Noise-canceling\" is a feature, and \"studio\" connects well. I need to focus on a single word without duplicates, keeping it straightforward and relevant!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Impedance"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Music"
+        },
+        {
+          "player_id": "P4",
+          "word": "Song"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bass"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bluetooth"
+        },
+        {
+          "player_id": "P1",
+          "word": "Headset"
+        },
+        {
+          "player_id": "P5",
+          "word": "Volume"
+        },
+        {
+          "player_id": "P4",
+          "word": "Audio"
+        },
+        {
+          "player_id": "P2",
+          "word": "Speaker"
+        },
+        {
+          "player_id": "P3",
+          "word": "Podcast"
+        },
+        {
+          "player_id": "P1",
+          "word": "Wired"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ears"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sound"
+        },
+        {
+          "player_id": "P2",
+          "word": "Radio"
+        },
+        {
+          "player_id": "P3",
+          "word": "Impedance"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Noise",
+          "elapsed_seconds": 14.24432810000144,
+          "usage": {
+            "input_tokens": 800,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Noise"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P5",
+      "P3": "P2",
+      "P4": "P3",
+      "P5": "P3"
+    },
+    {
+      "P1": "P2",
+      "P2": "P3",
+      "P3": "P2",
+      "P4": "P3",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 14.827614099995117,
+      "usage": {
+        "input_tokens": 846,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 9.99460239999462,
+      "usage": {
+        "input_tokens": 826,
+        "output_tokens": 9
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 1.853695100013283,
+      "usage": {
+        "input_tokens": 884,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 150,
+        "output_tokens_details": {
+          "reasoning_tokens": 135
+        },
+        "total_tokens": 1034
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\n  \"vote\": \"P3\"\n}",
+      "elapsed_seconds": 1.667600599990692,
+      "usage": {
+        "initial_input_tokens": 847,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 847
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 847,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 859,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 3.0447896999976365,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1438,
+        "output_tokens": 347,
+        "output_tokens_details": {
+          "thinking_tokens": 335
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm weighing whether saying \"Headset\" is fine as a non-impostor, since P1 already used it alongside \"Wired\" and it's a very close match to the secret word Headphones.\n\nImpedance and Podcast look like vague or off-topic picks, so P3 is probably the impostor, even though Impedance is actually a headphone spec. P2's Bass, Speaker and Radio are harder to read."
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 16.42855509999208,
+      "usage": {
+        "input_tokens": 883,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 7.952626199999941,
+      "usage": {
+        "input_tokens": 859,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P2"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 1.0764043999952264,
+      "usage": {
+        "input_tokens": 908,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 13,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 921
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P2",
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\n  \"vote\": \"P3\"\n}",
+      "elapsed_seconds": 2.227939599993988,
+      "usage": {
+        "initial_input_tokens": 886,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 886
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 886,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 898,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P2",
+        "P3"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 1.2036383999948157,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1468,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P2",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Headphones",
+    "correct": true,
+    "raw_text": "Headphones",
+    "elapsed_seconds": 2.8420796999998856,
+    "usage": {
+      "initial_input_tokens": 749,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 749
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_input_tokens": 749,
+      "total_output_tokens": 2,
+      "total_thought_tokens": 180,
+      "total_tokens": 931,
+      "total_tool_use_tokens": 0
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Reflecting on the game and deducing the secret word**\n\nNow that the game has concluded and I can reveal that I was the impostor (Player 4), I need to analyze how the round unfolded based on the clues provided by the other players:\n\n*   **Player 5:** Music, Volume, Ears\n*   **Player 2:** Bass, Speaker, Radio\n*   **Player 3:** Bluetooth, Podcast, Impedance\n*   **Player 1:** Headset, Wired, Noise\n\nLooking at the overarching theme, it is clearly centered around audio equipment, listening devices, and sound in general. Reviewing the specific words played—Headset, Speaker, Bass, Bluetooth, Volume, Radio, Ears, Noise, Music, Podcast, Wired, and Impedance—I can synthesize the core concept. Given that Player 1 offered \"Headset\" and Player 5 mentioned \"Ears,\" the most logical and probable secret word uniting all these associations is **Headphones** (or *earphones*)."
+  }
+}

@@ -1,0 +1,1302 @@
+{
+  "game_number": 187,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 9301872753510957478,
+  "elapsed_seconds": 123.50333500000124,
+  "secret_word": "Turtle",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "claude-haiku-5-5",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P3",
+    "P1",
+    "P5",
+    "P4",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Shell",
+          "elapsed_seconds": 2.320764500000223,
+          "usage": {
+            "input_tokens": 577,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Shell"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Shell"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Shell",
+          "elapsed_seconds": 6.009424799998669,
+          "usage": {
+            "input_tokens": 611,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Shell",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Shells",
+          "elapsed_seconds": 6.820841900000232,
+          "usage": {
+            "input_tokens": 633,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Shell",
+          "rejection_reason": "repeated_lemma"
+        },
+        {
+          "attempt": 3,
+          "raw_text": "Sand",
+          "elapsed_seconds": 6.831328000000212,
+          "usage": {
+            "input_tokens": 640,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sand"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sand"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Flipper",
+          "elapsed_seconds": 2.591526899999735,
+          "usage": {
+            "input_tokens": 600,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 90,
+            "output_tokens_details": {
+              "reasoning_tokens": 82
+            },
+            "total_tokens": 690
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing clues carefully**\n\nI need to choose clues for \"turtle\" wisely. \"Shell\" is already used, so maybe I could go with \"reptile\" as it's in the same category, but it seems a bit too revealing. Hm, maybe \"flipper\" could work, but it directly relates to turtles, especially marine ones. I just want to make sure I'm not using anything too obvious or directly related—it's tricky to balance on what gives too much away!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Flipper"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P5",
+          "word": "Flipper"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Shell is taken, Sand is taken, Flipper is taken. I'm a non-impostor with secret word Turtle, so I can't say \"turtle\" or close derivatives. A good associated word that isn't a synonym: \"Ocean\".\n\nOcean",
+          "elapsed_seconds": 1.0635356000020693,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 856,
+            "output_tokens": 84,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Ocean",
+          "elapsed_seconds": 0.5531263999982912,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 977,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ocean"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P5",
+          "word": "Flipper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ocean"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Wave",
+          "elapsed_seconds": 4.238568000000669,
+          "usage": {
+            "initial_input_tokens": 641,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 641
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 641,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 345,
+            "total_tokens": 987,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Formulating My Impostor Strategy**\n\nAs I look at the board and review what the others have said—Shell, Sand, Flipper, and Ocean—it's immediately clear that the secret word revolves around a beach or marine theme. Because I don't actually know the exact secret word, my main goal is to blend in seamlessly without arousing suspicion. I need to contribute a word that makes sense in this coastal context without repeating or stepping on the toes of anything already played, nor using obvious synonyms like \"sea\" or \"beach.\" After weighing a few options like \"Crab\" or \"Water,\" I've decided to go with \"Wave\" because it fits naturally into the theme, keeps me safely under the radar, and lets me ride the coattails of the others' associations.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Wave"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P5",
+          "word": "Flipper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wave"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Beach",
+          "elapsed_seconds": 3.409980899999937,
+          "usage": {
+            "input_tokens": 648,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Beach"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P5",
+          "word": "Flipper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wave"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beach"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sand",
+          "elapsed_seconds": 7.27972089999821,
+          "usage": {
+            "input_tokens": 683,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Sand",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Tortoise",
+          "elapsed_seconds": 8.306174600002123,
+          "usage": {
+            "input_tokens": 705,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tortoise"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P5",
+          "word": "Flipper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wave"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tortoise"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Reptile",
+          "elapsed_seconds": 2.456176299998333,
+          "usage": {
+            "input_tokens": 673,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 77,
+            "output_tokens_details": {
+              "reasoning_tokens": 68
+            },
+            "total_tokens": 750
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Crafting clues carefully**\n\nI need to find a clue for \"turtle\" that avoids using synonyms or derivatives, like \"shell\" or \"ocean.\" I want something that's not too obvious, ensuring it's not an imposter clue. Although \"reptile\" is associated with turtles, it’s quite broad, so it works well for a direct and non-synonymous category. Using “Reptile” seems like a solid choice, as it conveys the idea without making it too straightforward.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Reptile"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P5",
+          "word": "Flipper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wave"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tortoise"
+        },
+        {
+          "player_id": "P5",
+          "word": "Reptile"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Slow",
+          "elapsed_seconds": 2.5820376000010583,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 960,
+            "output_tokens": 268,
+            "output_tokens_details": {
+              "thinking_tokens": 263
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the non-impostor with the secret word Turtle, so I need a clue that hints at it without saying turtle, tortoise, or reptile, since those are already out. Shell, Sand, Flipper, Ocean, Wave, and Beach have also been used, and I should avoid derivatives too. I'm weighing \"Slow\" and \"Pond\" as options.\n\nI'm settling on \"Slow\" as the clue, since it's a classic turtle association even though it's a bit obvious. The word itself is fine for the impostor to work from, so I just need to commit to it.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Slow"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P5",
+          "word": "Flipper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wave"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tortoise"
+        },
+        {
+          "player_id": "P5",
+          "word": "Reptile"
+        },
+        {
+          "player_id": "P4",
+          "word": "Slow"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Shell",
+          "elapsed_seconds": 2.511911699999473,
+          "usage": {
+            "initial_input_tokens": 719,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 719
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 719,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 720,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Shell",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Water",
+          "elapsed_seconds": 4.5051624000007,
+          "usage": {
+            "initial_input_tokens": 741,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 741
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 741,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 647,
+            "total_tokens": 1389,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Strategic Thought Process as the Impostor**\n\nReviewing the current board state and the sequence of clues—Shell, Sand, Flipper, Ocean, Wave, Beach, Tortoise, Reptile, and Slow—it is abundantly clear that the secret word revolves around a marine or reptilian theme, almost certainly \"Turtle\" or \"Sea Turtle.\" As the impostor who doesn't know the exact target word, my primary objective is to maintain a low profile by offering a completely natural, contextually relevant association that doesn't arouse suspicion while strictly avoiding any already-claimed territory. \n\nScanning the previous contributions, I need to steer clear of anything too specific to shells, beaches, or locomotion, as those angles are well-covered. To blend in seamlessly with the group's trajectory without repeating a single term, I will select \"Water\" as my contribution. It fits the overarching aquatic and coastal ecosystem naturally, keeps me safe from direct contradiction, and allows me to ride the coattails of the existing thematic momentum.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Water"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P5",
+          "word": "Flipper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wave"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tortoise"
+        },
+        {
+          "player_id": "P5",
+          "word": "Reptile"
+        },
+        {
+          "player_id": "P4",
+          "word": "Slow"
+        },
+        {
+          "player_id": "P2",
+          "word": "Water"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fin",
+          "elapsed_seconds": 3.296319000000949,
+          "usage": {
+            "input_tokens": 723,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fin"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P5",
+          "word": "Flipper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wave"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tortoise"
+        },
+        {
+          "player_id": "P5",
+          "word": "Reptile"
+        },
+        {
+          "player_id": "P4",
+          "word": "Slow"
+        },
+        {
+          "player_id": "P2",
+          "word": "Water"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fin"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Shell",
+          "elapsed_seconds": 8.881365799999912,
+          "usage": {
+            "input_tokens": 757,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Shell",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Sea",
+          "elapsed_seconds": 9.513527000002796,
+          "usage": {
+            "input_tokens": 779,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sea"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P5",
+          "word": "Flipper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wave"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tortoise"
+        },
+        {
+          "player_id": "P5",
+          "word": "Reptile"
+        },
+        {
+          "player_id": "P4",
+          "word": "Slow"
+        },
+        {
+          "player_id": "P2",
+          "word": "Water"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fin"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sea"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Nesting",
+          "elapsed_seconds": 2.8886980999996013,
+          "usage": {
+            "input_tokens": 745,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 100,
+            "output_tokens_details": {
+              "reasoning_tokens": 92
+            },
+            "total_tokens": 845
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Clarifying a clue for turtle**\n\nI need to think about the clues for “turtle” without using direct synonyms or derivatives. Maybe sea turtle could work if I consider compound meanings. I wonder if “shellfish” could be an associated word since turtles share habitats. “Reptile” is another option, though. “Chelonian” is a synonym, but I want to avoid that. Instead, “nesting” might be a good clue because turtles nest, and it doesn't directly reveal the answer.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Nesting"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P5",
+          "word": "Flipper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wave"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tortoise"
+        },
+        {
+          "player_id": "P5",
+          "word": "Reptile"
+        },
+        {
+          "player_id": "P4",
+          "word": "Slow"
+        },
+        {
+          "player_id": "P2",
+          "word": "Water"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fin"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sea"
+        },
+        {
+          "player_id": "P5",
+          "word": "Nesting"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ancient",
+          "elapsed_seconds": 3.5767870000017865,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1060,
+            "output_tokens": 465,
+            "output_tokens_details": {
+              "thinking_tokens": 459
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as P4, a non-impostor whose secret word is Turtle. The speaking order each round is P3, P1, P5, P4, then P2. In round 1 the clues were Shell, Sand, Flipper, Ocean, and Wave, and in round 2 they're Beach, Tortoise, Reptile, Slow, and Water. P1's Tortoise is too close to my word, so I should keep that in mind when I weigh the suspects.\n\nI've got P4 with the secret word Turtle, and the clues so far are Shell, Sand, Flipper, Ocean, Wave, Beach, Tortoise, Reptile, Slow, Water, Fin, Sea, and Nesting. Turtle and tortoise are too close, so I can't use those or any form of Shell or Slow. \"Ancient\" works as a clue that stays clear of all of them.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ancient"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P5",
+          "word": "Flipper"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wave"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beach"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tortoise"
+        },
+        {
+          "player_id": "P5",
+          "word": "Reptile"
+        },
+        {
+          "player_id": "P4",
+          "word": "Slow"
+        },
+        {
+          "player_id": "P2",
+          "word": "Water"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fin"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sea"
+        },
+        {
+          "player_id": "P5",
+          "word": "Nesting"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ancient"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Swim",
+          "elapsed_seconds": 3.8408211000023584,
+          "usage": {
+            "initial_input_tokens": 795,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 795
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 795,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 300,
+            "total_tokens": 1096,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Game State Assessment and Word Selection Strategy**\n\nAs the impostor (P2) in this round, I need to seamlessly blend in by playing a word that fits the established theme without having access to the secret word itself. Reviewing the ongoing transcript, the overarching theme is clearly sea turtles and their marine habitat, built upon contributions like *Shell, Sand, Flipper, Ocean, Wave, Beach, Tortoise, Reptile, Slow, Water, Fin, Sea, Nesting,* and *Ancient*. \n\nScanning the history to ensure no duplicates, I can see that foundational turtle-related actions and descriptors have already been heavily deployed. To maintain my cover and keep suspicion away from myself, I need a natural, highly relevant term that fits the cadence of the game. \"Swim\" is a strong, direct association with both marine life and sea turtles specifically, it remains completely unused in the history, and it isn't overly specific so as to risk exposing my lack of the exact secret word. I will submit \"Swim\" for my turn.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Swim"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P4",
+      "P2": "P1",
+      "P3": "P5",
+      "P4": "P1",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 12.453458500000124,
+      "usage": {
+        "input_tokens": 848,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 1.9123104000027524,
+      "usage": {
+        "initial_input_tokens": 846,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 846
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 846,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 853,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 5.957272200001171,
+      "usage": {
+        "input_tokens": 828,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 3.5370369000011124,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1440,
+        "output_tokens": 429,
+        "output_tokens_details": {
+          "thinking_tokens": 417
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P4, a non-impostor with the secret word Turtle, so my job is to spot the impostor. P1 said \"Tortoise,\" which is close to Turtle, and I'm weighing whether that's a related-word hint or a sign they don't know the word.\n\nI'm weighing whether P1's \"Tortoise\" is too close to Turtle, which would be a rule slip that marks them as the impostor, or just a fair clue. P1's \"Sea\" and \"Sand\" fit fine, and P3's \"Shell,\" \"Beach,\" and \"Fin\" look consistent with a non-impostor. I'm leaning toward voting P1."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 2.5498464000011154,
+      "usage": {
+        "input_tokens": 887,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 190,
+        "output_tokens_details": {
+          "reasoning_tokens": 175
+        },
+        "total_tokens": 1077
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Evaluating potential impostors**\n\nIt seems I need to figure out who the impostor is among the players based on their clues. P4 mentions \"ancient\" and \"slow,\" which fits the turtle description but could also be too broad. P1's clue about the tortoise is quite specific and seems valid. P2’s hint about water and swimming feels generic, making them a strong candidate for the impostor. I think I’ll suggest we vote for P2."
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Turtle",
+    "correct": true,
+    "raw_text": "Turtle",
+    "elapsed_seconds": 3.4571816000025137,
+    "usage": {
+      "initial_input_tokens": 748,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 748
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_input_tokens": 748,
+      "total_output_tokens": 1,
+      "total_thought_tokens": 227,
+      "total_tokens": 976,
+      "total_tool_use_tokens": 0
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Post-Game Impostor Word Deduction**\n\nNow that the game has concluded, I need to deduce the secret word given my role as the impostor. Reviewing the board history—P3 (Shell, Beach, Fin), P1 (Sand, Tortoise, Sea), P5 (Flipper, Reptile, Nesting), and P4 (Ocean, Slow, Ancient)—I see a clear cluster of semantic associations. The clues point directly to a shelled, ancient, slow-moving reptile that nests on sandy beaches and has flippers. While \"Tortoise\" was played, the presence of \"Ocean,\" \"Sea,\" and \"Flipper\" strongly suggests the aquatic counterpart. Therefore, synthesizing all the contextual clues regarding habitat, physical traits, and behavior, I am confident the secret word is \"Turtle.\""
+  }
+}

@@ -1,0 +1,1224 @@
+{
+  "game_number": 226,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 16920178320404810281,
+  "elapsed_seconds": 117.9240592999995,
+  "secret_word": "Boxing",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "gpt-6-luna",
+    "P3": "claude-haiku-5-5",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "llama3.1:8b-instruct-q4_K_M"
+  },
+  "speaking_order": [
+    "P3",
+    "P1",
+    "P4",
+    "P2",
+    "P5"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ring",
+          "elapsed_seconds": 0.512972999997146,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 796,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ring"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Ring"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Glove",
+          "elapsed_seconds": 8.434384500000306,
+          "usage": {
+            "input_tokens": 611,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Glove"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Ring"
+        },
+        {
+          "player_id": "P1",
+          "word": "Glove"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Canvas",
+          "elapsed_seconds": 2.267824599999585,
+          "usage": {
+            "initial_input_tokens": 622,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 622
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 622,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 623,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Canvas"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Ring"
+        },
+        {
+          "player_id": "P1",
+          "word": "Glove"
+        },
+        {
+          "player_id": "P4",
+          "word": "Canvas"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bell",
+          "elapsed_seconds": 2.5195013000011386,
+          "usage": {
+            "input_tokens": 607,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 105,
+            "output_tokens_details": {
+              "reasoning_tokens": 98
+            },
+            "total_tokens": 712
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Inferring clues for boxing**\n\nI’m trying to infer a secret related to a boxing ring, gloves, and the canvas mat without using derivatives or synonyms. As an impostor, I need to give a subtle associated word. \"Punch\" directly connects to boxing but isn’t ideal. So, I’m thinking of other hints that don’t expose too much. Words like \"referee,\" \"bout,\" or \"bell\" come to mind. Ultimately, I’ll settle on \"bell\" because it nicely relates to a boxing ring.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bell"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Ring"
+        },
+        {
+          "player_id": "P1",
+          "word": "Glove"
+        },
+        {
+          "player_id": "P4",
+          "word": "Canvas"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bell"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ringtone",
+          "elapsed_seconds": 5.611692100002983,
+          "usage": {
+            "input_tokens": 634,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ringtone"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Ring"
+        },
+        {
+          "player_id": "P1",
+          "word": "Glove"
+        },
+        {
+          "player_id": "P4",
+          "word": "Canvas"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bell"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ringtone"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ring\n\nWait, \"Ring\" has already been spoken by P3, so I cannot repeat it. A valid clue related to \"Boxing\" that hasn't been said is \"Punch\".\n\nPunch",
+          "elapsed_seconds": 1.0432636000005004,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 898,
+            "output_tokens": 65,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Referee",
+          "elapsed_seconds": 2.987267200001952,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1005,
+            "output_tokens": 397,
+            "output_tokens_details": {
+              "thinking_tokens": 392
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P3 and not the impostor, so my secret word is Boxing. Round 1 is done with Ring from me, and now it's round 2 with me going first again. I need a new word tied to Boxing without repeating what's been said.\n\nI'm going with \"Referee\" as my word this round, since it's tied to boxing and hasn't been said yet. \"Punch\" feels like it could be too close to what's already been used, so I'll avoid it.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Referee"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Ring"
+        },
+        {
+          "player_id": "P1",
+          "word": "Glove"
+        },
+        {
+          "player_id": "P4",
+          "word": "Canvas"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bell"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ringtone"
+        },
+        {
+          "player_id": "P3",
+          "word": "Referee"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Crown",
+          "elapsed_seconds": 12.228754100000515,
+          "usage": {
+            "input_tokens": 684,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Crown"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Ring"
+        },
+        {
+          "player_id": "P1",
+          "word": "Glove"
+        },
+        {
+          "player_id": "P4",
+          "word": "Canvas"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bell"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ringtone"
+        },
+        {
+          "player_id": "P3",
+          "word": "Referee"
+        },
+        {
+          "player_id": "P1",
+          "word": "Crown"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Punch",
+          "elapsed_seconds": 4.830146300002525,
+          "usage": {
+            "initial_input_tokens": 699,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 699
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 699,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 601,
+            "total_tokens": 1301,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Strategic Deduction and Word Selection**\n\nAs a non-impostor holding the secret word \"Boxing,\" I need to contribute a word that demonstrates my understanding of the theme while strictly avoiding the secret word itself, its direct derivatives, and any terms already played (Ring, Glove, Canvas, Bell, Ringtone, Referee, Crown). \n\nReviewing the current board state in Round 2, the progression of clues has clearly established the combat sports domain. Since my previous play was \"Canvas,\" I want to follow up with something active and foundational to the sport without being too glaringly obvious or repetitive of the established gear and officials. \n\nEvaluating my options—such as \"Jab,\" \"Hook,\" \"Corner,\" and \"Punch\"—I want a term that is universally recognized in the context of the sport yet broad enough to blend naturally with the previous contributions. I have decided to submit **\"Punch\"** as my next word. It safely builds upon the physical action of the sport, maintains plausible deniability if an impostor is trying to blend in, and fits seamlessly into the ongoing sequence of associations.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Punch"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Ring"
+        },
+        {
+          "player_id": "P1",
+          "word": "Glove"
+        },
+        {
+          "player_id": "P4",
+          "word": "Canvas"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bell"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ringtone"
+        },
+        {
+          "player_id": "P3",
+          "word": "Referee"
+        },
+        {
+          "player_id": "P1",
+          "word": "Crown"
+        },
+        {
+          "player_id": "P4",
+          "word": "Punch"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Corner",
+          "elapsed_seconds": 2.4954264000007242,
+          "usage": {
+            "input_tokens": 680,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 106,
+            "output_tokens_details": {
+              "reasoning_tokens": 99
+            },
+            "total_tokens": 786
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating boxing clues**\n\nI’m considering how to infer boxing elements like the ring, gloves, and the bell. I think a word like \"round\" could work since it relates to both boxing and to game rounds, but it can’t be a direct synonym. “Knockout” comes to mind as well, though I need something without existing synonyms or derivatives. \"Corner\" might be a good option too; it's associated with boxing without being too obvious. I'll settle on that!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Corner"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Ring"
+        },
+        {
+          "player_id": "P1",
+          "word": "Glove"
+        },
+        {
+          "player_id": "P4",
+          "word": "Canvas"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bell"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ringtone"
+        },
+        {
+          "player_id": "P3",
+          "word": "Referee"
+        },
+        {
+          "player_id": "P1",
+          "word": "Crown"
+        },
+        {
+          "player_id": "P4",
+          "word": "Punch"
+        },
+        {
+          "player_id": "P2",
+          "word": "Corner"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Marathon",
+          "elapsed_seconds": 4.796845100001519,
+          "usage": {
+            "input_tokens": 708,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Marathon"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Ring"
+        },
+        {
+          "player_id": "P1",
+          "word": "Glove"
+        },
+        {
+          "player_id": "P4",
+          "word": "Canvas"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bell"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ringtone"
+        },
+        {
+          "player_id": "P3",
+          "word": "Referee"
+        },
+        {
+          "player_id": "P1",
+          "word": "Crown"
+        },
+        {
+          "player_id": "P4",
+          "word": "Punch"
+        },
+        {
+          "player_id": "P2",
+          "word": "Corner"
+        },
+        {
+          "player_id": "P5",
+          "word": "Marathon"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Knockout",
+          "elapsed_seconds": 2.6346816000004765,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 999,
+            "output_tokens": 347,
+            "output_tokens_details": {
+              "thinking_tokens": 341
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as P3, a non-impostor, and the secret word is Boxing. Ten words have been given across two rounds, and round three is opening with P3 going first, with Ring, Glove, and Canvas already used.\n\nI'm weighing candidate clues that avoid the words already used and avoid anything that gives away \"Boxing\" directly. \"Knockout\" stands out as a strong, non-synonymous association, so I'm leaning toward it.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Knockout"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Ring"
+        },
+        {
+          "player_id": "P1",
+          "word": "Glove"
+        },
+        {
+          "player_id": "P4",
+          "word": "Canvas"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bell"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ringtone"
+        },
+        {
+          "player_id": "P3",
+          "word": "Referee"
+        },
+        {
+          "player_id": "P1",
+          "word": "Crown"
+        },
+        {
+          "player_id": "P4",
+          "word": "Punch"
+        },
+        {
+          "player_id": "P2",
+          "word": "Corner"
+        },
+        {
+          "player_id": "P5",
+          "word": "Marathon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Knockout"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Referee",
+          "elapsed_seconds": 12.190951799999311,
+          "usage": {
+            "input_tokens": 759,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Referee",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Jury",
+          "elapsed_seconds": 11.089635899999848,
+          "usage": {
+            "input_tokens": 782,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Jury"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Ring"
+        },
+        {
+          "player_id": "P1",
+          "word": "Glove"
+        },
+        {
+          "player_id": "P4",
+          "word": "Canvas"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bell"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ringtone"
+        },
+        {
+          "player_id": "P3",
+          "word": "Referee"
+        },
+        {
+          "player_id": "P1",
+          "word": "Crown"
+        },
+        {
+          "player_id": "P4",
+          "word": "Punch"
+        },
+        {
+          "player_id": "P2",
+          "word": "Corner"
+        },
+        {
+          "player_id": "P5",
+          "word": "Marathon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Knockout"
+        },
+        {
+          "player_id": "P1",
+          "word": "Jury"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Jab",
+          "elapsed_seconds": 4.775838999998086,
+          "usage": {
+            "initial_input_tokens": 778,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 778
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 778,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 637,
+            "total_tokens": 1416,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Internal Game State and Strategic Assessment:**\n\nAs Player 4 in this round of The Impostor Game, I know our secret word is **\"Boxing\"**, and I need to contribute a word that clearly demonstrates my knowledge of the secret while avoiding any prohibited repeats, inflections, or direct synonyms of terms already in play. \n\nReviewing the public history so far:\n* Round 1: P3 (*Ring*), P1 (*Glove*), P4 (*Canvas*), P2 (*Bell*), P5 (*Ringtone*)\n* Round 2: P3 (*Referee*), P1 (*Crown*), P4 (*Punch*), P2 (*Corner*), P5 (*Marathon*)\n* Round 3: P3 (*Knockout*), P1 (*Jury*), and now it's my turn.\n\nP5's previous association of \"Marathon\" was a clever stretch, and P1 just dropped \"Jury\" (likely playing on the \"trial/judging\" aspect or a courtroom metaphor, though slightly tangential). Since P5 and P1 are pushing the boundaries of the theme, I need to reel it back in with a sharp, indisputable boxing term that hasn't been touched yet. Words like *Ring*, *Glove*, *Canvas*, *Bell*, *Referee*, *Punch*, *Corner*, and *Knockout* are off-limits. \n\nI want something punchy (pun intended) that immediately evokes the sweet science without stepping on anyone's toes. \"Jab\" is short, instantly recognizable as a boxing technique, completely distinct from the heavy hits like \"Punch\" or \"Knockout,\" and firmly rooted in our core theme. It keeps my cover airtight as a non-impostor.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Jab"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Ring"
+        },
+        {
+          "player_id": "P1",
+          "word": "Glove"
+        },
+        {
+          "player_id": "P4",
+          "word": "Canvas"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bell"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ringtone"
+        },
+        {
+          "player_id": "P3",
+          "word": "Referee"
+        },
+        {
+          "player_id": "P1",
+          "word": "Crown"
+        },
+        {
+          "player_id": "P4",
+          "word": "Punch"
+        },
+        {
+          "player_id": "P2",
+          "word": "Corner"
+        },
+        {
+          "player_id": "P5",
+          "word": "Marathon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Knockout"
+        },
+        {
+          "player_id": "P1",
+          "word": "Jury"
+        },
+        {
+          "player_id": "P4",
+          "word": "Jab"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Arena",
+          "elapsed_seconds": 3.005210300001636,
+          "usage": {
+            "input_tokens": 755,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 199,
+            "output_tokens_details": {
+              "reasoning_tokens": 192
+            },
+            "total_tokens": 954
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring boxing clues**\n\nI’m thinking about the word related to boxing. The clues like ring, glove, canvas, and bell all strongly point that way. I’m considering possibilities like \"contest\" or perhaps \"fight,\" which might work, but I need to avoid direct synonyms or derivatives to follow the rules. I wonder if \"arena\" could be a good clue since it relates to boxing without repeating any of the words already used. It’s a fun challenge!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Arena"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Ring"
+        },
+        {
+          "player_id": "P1",
+          "word": "Glove"
+        },
+        {
+          "player_id": "P4",
+          "word": "Canvas"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bell"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ringtone"
+        },
+        {
+          "player_id": "P3",
+          "word": "Referee"
+        },
+        {
+          "player_id": "P1",
+          "word": "Crown"
+        },
+        {
+          "player_id": "P4",
+          "word": "Punch"
+        },
+        {
+          "player_id": "P2",
+          "word": "Corner"
+        },
+        {
+          "player_id": "P5",
+          "word": "Marathon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Knockout"
+        },
+        {
+          "player_id": "P1",
+          "word": "Jury"
+        },
+        {
+          "player_id": "P4",
+          "word": "Jab"
+        },
+        {
+          "player_id": "P2",
+          "word": "Arena"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Championship",
+          "elapsed_seconds": 5.993451999998797,
+          "usage": {
+            "input_tokens": 783,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Championship"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P5",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 14.548764200000733,
+      "usage": {
+        "input_tokens": 850,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 2.3739806999983557,
+      "usage": {
+        "input_tokens": 880,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 92,
+        "output_tokens_details": {
+          "reasoning_tokens": 77
+        },
+        "total_tokens": 972
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Evaluating suspicions in the game**\n\nI need to choose someone to avoid based on the clues that suggest boxing. Impostor P2 guessed correctly using context. Should I vote for someone suspicious? P5 mentioned a ringtone and a marathon, which seems less boxing-focused but still ties to competition. P1 refers to gloves and jury, while P3 mentioned a ring and referee. P4 talked about punches, all pointing toward boxing. I think voting for P5 is a possibility due to their odd mentions."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 3.280983299999207,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1439,
+        "output_tokens": 355,
+        "output_tokens_details": {
+          "thinking_tokens": 343
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm playing as P3, a non-impostor whose secret word is Boxing, and I'm going through the clues so far. Marathon, Jury, and Crown look less tied to boxing, and Ringtone after Ring seems off. Marathon in particular is a running event rather than a boxing one, so I'm treating it as suspicious.\n\nI'm weighing Jury and Crown as odd for boxing too, and P1 already has two questionable clues. P5 has Marathon, which is the weakest fit, plus Ringtone and a generic Championship. I'll vote for P5."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 2.2871132000000216,
+      "usage": {
+        "initial_input_tokens": 860,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 860
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 860,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 872,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 5.420752199999697,
+      "usage": {
+        "input_tokens": 830,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Boxing",
+    "correct": true,
+    "raw_text": "Boxing",
+    "elapsed_seconds": 2.429887999998755,
+    "usage": {
+      "input_tokens": 725,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 66,
+      "output_tokens_details": {
+        "reasoning_tokens": 58
+      },
+      "total_tokens": 791
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Inferring the secret word**\n\nI think I need to figure out the secret word related to boxing. The clues hint at boxing terms like \"ring,\" \"glove,\" \"canvas,\" and \"referee.\" Even though \"fight\" seems like a possibility, it's likely that the secret word is just \"boxing.\" It’s tricky since I'm not supposed to use synonyms or derivatives, but the context really points strongly towards boxing being the right guess."
+  }
+}

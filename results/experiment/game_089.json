@@ -1,0 +1,1374 @@
+{
+  "game_number": 89,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 13763332728898285182,
+  "elapsed_seconds": 128.8002522000006,
+  "secret_word": "Swimming",
+  "impostor_id": "P3",
+  "players": {
+    "P1": "gemini-3.5-flash-lite",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "gpt-6-luna",
+    "P4": "claude-haiku-5-5",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P2",
+    "P5",
+    "P3",
+    "P1",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ocean",
+          "elapsed_seconds": 2.246831200000088,
+          "usage": {
+            "input_tokens": 577,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ocean"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pool",
+          "elapsed_seconds": 5.559748100000434,
+          "usage": {
+            "input_tokens": 611,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pool"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pool"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Splash",
+          "elapsed_seconds": 2.101774800000385,
+          "usage": {
+            "input_tokens": 592,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 60,
+            "output_tokens_details": {
+              "reasoning_tokens": 53
+            },
+            "total_tokens": 652
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing clues carefully**\n\nI'm considering how to create a clue related to water. It seems like I want it to hint at the ocean or a pool without being too obvious. The word \"Tide\" feels a bit too ocean-focused, while \"Splash\" could apply to both scenarios. I want to avoid direct synonyms and be broad yet plausible. So, I’ll aim for something that hints at swimming or water play without being too straightforward. Alright, let's finalize this!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Splash"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pool"
+        },
+        {
+          "player_id": "P3",
+          "word": "Splash"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Water",
+          "elapsed_seconds": 4.0813633999996455,
+          "usage": {
+            "initial_input_tokens": 636,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 636
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 636,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 356,
+            "total_tokens": 993,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Word Selection for the Social Deduction Game**\n\nAs a non-impostor holding the secret word \"Swimming,\" I need to contribute a single, relevant word that proves my understanding of the theme without giving the game away to any impostors. Looking at the public history so far—P2 said \"Ocean,\" P5 said \"Pool,\" and P3 said \"Splash\"—I need to pick something distinct that builds on this aquatic theme without repeating existing concepts or using forbidden direct synonyms. \n\nSince \"Swimming,\" \"Ocean,\" \"Pool,\" and \"Splash\" are already in play or off-limits, I want a foundational concept that strongly connects to my secret word while avoiding any prohibited derivatives like \"swim\" or \"swimmer.\" \"Water\" is the ideal choice. It naturally bridges the gap between the ocean, the pool, and the act of swimming itself, remaining cooperative for the team while strictly adhering to all game constraints and avoiding any repetition.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Water"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pool"
+        },
+        {
+          "player_id": "P3",
+          "word": "Splash"
+        },
+        {
+          "player_id": "P1",
+          "word": "Water"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Lap",
+          "elapsed_seconds": 0.5873256000004403,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 875,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Lap"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pool"
+        },
+        {
+          "player_id": "P3",
+          "word": "Splash"
+        },
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lap"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Strokes",
+          "elapsed_seconds": 3.3547782999994524,
+          "usage": {
+            "input_tokens": 648,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Strokes"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pool"
+        },
+        {
+          "player_id": "P3",
+          "word": "Splash"
+        },
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lap"
+        },
+        {
+          "player_id": "P2",
+          "word": "Strokes"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Stroke",
+          "elapsed_seconds": 6.956165100000362,
+          "usage": {
+            "input_tokens": 683,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Strokes",
+          "rejection_reason": "repeated_lemma"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Dive",
+          "elapsed_seconds": 7.794571700000233,
+          "usage": {
+            "input_tokens": 711,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dive"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pool"
+        },
+        {
+          "player_id": "P3",
+          "word": "Splash"
+        },
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lap"
+        },
+        {
+          "player_id": "P2",
+          "word": "Strokes"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dive"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Goggles",
+          "elapsed_seconds": 2.6668393999998443,
+          "usage": {
+            "input_tokens": 663,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 113,
+            "output_tokens_details": {
+              "reasoning_tokens": 104
+            },
+            "total_tokens": 776
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring secret swimming clues**\n\nI’m considering how to describe something related to swimming without directly repeating myself. I need to avoid direct synonyms for words like \"swimming\" and \"strokes.\" Maybe I can think more broadly about associations, like using the term \"goggles.\" It's a unique word that fits the context of swimming but isn’t a direct synonym. I'm trying to find the right approach, so I don't end up being repetitive or too obvious!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Goggles"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pool"
+        },
+        {
+          "player_id": "P3",
+          "word": "Splash"
+        },
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lap"
+        },
+        {
+          "player_id": "P2",
+          "word": "Strokes"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dive"
+        },
+        {
+          "player_id": "P3",
+          "word": "Goggles"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Float",
+          "elapsed_seconds": 3.8295207999999548,
+          "usage": {
+            "initial_input_tokens": 714,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 714
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 714,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 373,
+            "total_tokens": 1088,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic deduction and clue selection for the Impostor Game**\n\nReviewing the current state of the game, I recognize that the secret word is \"Swimming.\" Looking back at the clues already played—Ocean, Pool, Splash, Water, Lap, Strokes, Dive, and Goggles—I can see that my fellow players have thoroughly established a watery, aquatic theme. \n\nSince I need to provide a single English word for Round 3 without repeating any previously used terms, and I must strictly avoid inflected forms, derivatives, or direct synonyms of the secret word (\"Swimming\") or any past clues (such as avoiding \"swim\" or \"swimmer\"), I need something adjacent yet distinct. \n\nThe word \"Float\" immediately comes to mind. It captures a core physical concept associated with being in the water, it hasn't been used yet, and it avoids any direct linguistic overlap with \"Swimming\" or the existing clue pool. It safely signals my understanding of the theme while keeping the impostor guessing.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Float"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pool"
+        },
+        {
+          "player_id": "P3",
+          "word": "Splash"
+        },
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lap"
+        },
+        {
+          "player_id": "P2",
+          "word": "Strokes"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dive"
+        },
+        {
+          "player_id": "P3",
+          "word": "Goggles"
+        },
+        {
+          "player_id": "P1",
+          "word": "Float"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Chlorine",
+          "elapsed_seconds": 2.5414187999995193,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 976,
+            "output_tokens": 275,
+            "output_tokens_details": {
+              "thinking_tokens": 268
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4, not the impostor, with the secret word Swimming, and the words spoken so far are Ocean, Pool, Splash, Water, Lap, Strokes, Dive, Goggles, and Float. On my turn in round 3, I need a clue related to swimming that avoids swim, swimmer, and any spoken word or their variants.\n\nI'm weighing a few options that aren't swimming-related words or derivatives, like \"Towel,\" \"Sunscreen,\" and \"Beach.\" I'm settling on \"Chlorine,\" since it's associated with pools without being a synonym or variant of anything already said.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Chlorine"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pool"
+        },
+        {
+          "player_id": "P3",
+          "word": "Splash"
+        },
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lap"
+        },
+        {
+          "player_id": "P2",
+          "word": "Strokes"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dive"
+        },
+        {
+          "player_id": "P3",
+          "word": "Goggles"
+        },
+        {
+          "player_id": "P1",
+          "word": "Float"
+        },
+        {
+          "player_id": "P4",
+          "word": "Chlorine"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Stroke",
+          "elapsed_seconds": 3.231905700000425,
+          "usage": {
+            "input_tokens": 723,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Strokes",
+          "rejection_reason": "repeated_lemma"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Swimmers",
+          "elapsed_seconds": 6.1292475000000195,
+          "usage": {
+            "input_tokens": 750,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Swimming",
+          "rejection_reason": "secret_word_derivation"
+        },
+        {
+          "attempt": 3,
+          "raw_text": "Coach",
+          "elapsed_seconds": 5.824447500000133,
+          "usage": {
+            "input_tokens": 747,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Coach"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pool"
+        },
+        {
+          "player_id": "P3",
+          "word": "Splash"
+        },
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lap"
+        },
+        {
+          "player_id": "P2",
+          "word": "Strokes"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dive"
+        },
+        {
+          "player_id": "P3",
+          "word": "Goggles"
+        },
+        {
+          "player_id": "P1",
+          "word": "Float"
+        },
+        {
+          "player_id": "P4",
+          "word": "Chlorine"
+        },
+        {
+          "player_id": "P2",
+          "word": "Coach"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Duck",
+          "elapsed_seconds": 8.831025399999817,
+          "usage": {
+            "input_tokens": 757,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Duck"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pool"
+        },
+        {
+          "player_id": "P3",
+          "word": "Splash"
+        },
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lap"
+        },
+        {
+          "player_id": "P2",
+          "word": "Strokes"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dive"
+        },
+        {
+          "player_id": "P3",
+          "word": "Goggles"
+        },
+        {
+          "player_id": "P1",
+          "word": "Float"
+        },
+        {
+          "player_id": "P4",
+          "word": "Chlorine"
+        },
+        {
+          "player_id": "P2",
+          "word": "Coach"
+        },
+        {
+          "player_id": "P5",
+          "word": "Duck"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Lifeguard",
+          "elapsed_seconds": 2.612253199999941,
+          "usage": {
+            "input_tokens": 737,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 102,
+            "output_tokens_details": {
+              "reasoning_tokens": 92
+            },
+            "total_tokens": 839
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering clues for swimming**\n\nI need to come up with a plausible clue related to a swimming pool, but I want to avoid direct synonyms or closely related terms. I’m thinking about aspects like the ocean, diving, and all that good water stuff, but also how to phrase it without repeating myself. \"Freestyle\" is a good swimming stroke, but I already mentioned strokes. Maybe \"lifeguard\" is a better option since it's connected to the pool but isn't a direct synonym for swimming. Let's go with lifeguard!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Lifeguard"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pool"
+        },
+        {
+          "player_id": "P3",
+          "word": "Splash"
+        },
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lap"
+        },
+        {
+          "player_id": "P2",
+          "word": "Strokes"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dive"
+        },
+        {
+          "player_id": "P3",
+          "word": "Goggles"
+        },
+        {
+          "player_id": "P1",
+          "word": "Float"
+        },
+        {
+          "player_id": "P4",
+          "word": "Chlorine"
+        },
+        {
+          "player_id": "P2",
+          "word": "Coach"
+        },
+        {
+          "player_id": "P5",
+          "word": "Duck"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lifeguard"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cap",
+          "elapsed_seconds": 4.478332699999555,
+          "usage": {
+            "initial_input_tokens": 792,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 792
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 792,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 600,
+            "total_tokens": 1393,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the final round of the game, I need to deliver a strategic, unambiguous clue that proves I know the secret word (\"Swimming\") without violating any of the repetition, synonym, or derivation constraints.** \n\nReviewing the public history so far—Ocean, Pool, Splash, Water, Lap, Strokes, Dive, Goggles, Float, Chlorine, Coach, Duck, Lifeguard—the aquatic theme has been thoroughly established through locations, actions, gear, and personnel. Since I’ve previously contributed \"Water\" and \"Float,\" I want my final clue to stay relevant to the gear/apparel side of the activity, much like \"Goggles\" did, while remaining distinct and avoiding any derivatives of the secret word. \n\nThe word \"Cap\" immediately comes to mind. It clearly invokes the imagery of a swim cap without treading on any previously used terms or coming too close to the forbidden root word. It fits naturally into the context of the game and solidifies my position as a non-impostor.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cap"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pool"
+        },
+        {
+          "player_id": "P3",
+          "word": "Splash"
+        },
+        {
+          "player_id": "P1",
+          "word": "Water"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lap"
+        },
+        {
+          "player_id": "P2",
+          "word": "Strokes"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dive"
+        },
+        {
+          "player_id": "P3",
+          "word": "Goggles"
+        },
+        {
+          "player_id": "P1",
+          "word": "Float"
+        },
+        {
+          "player_id": "P4",
+          "word": "Chlorine"
+        },
+        {
+          "player_id": "P2",
+          "word": "Coach"
+        },
+        {
+          "player_id": "P5",
+          "word": "Duck"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lifeguard"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cap"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Kickboard",
+          "elapsed_seconds": 3.364004200000636,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1081,
+            "output_tokens": 461,
+            "output_tokens_details": {
+              "thinking_tokens": 454
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4, a non-impostor whose secret word is Swimming. The words so far include Ocean, Pool, Lap, Coach, and Cap, among others. History has 14 entries in the order P2, P5, P3, P1, P4 repeating, so entry 15 would be P2's, which means it's my turn in round 3.\n\nI'm checking which swimming words are still open: Lap and Strokes are taken, and Swim itself and any derivative of it are ruled out. Breath is related but allowed, and Kickboard is a clean swimming item that hasn't been said, so I'll go with Kickboard.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Kickboard"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P4",
+      "P2": "P5",
+      "P3": "P4",
+      "P4": "P5",
+      "P5": "P1"
+    },
+    {
+      "P1": "P4",
+      "P2": "P5",
+      "P3": "P4",
+      "P4": "P5",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\n  \"vote\": \"P4\"\n}",
+      "elapsed_seconds": 2.0068336999993335,
+      "usage": {
+        "initial_input_tokens": 859,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 859
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 859,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 871,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 8.175568800000292,
+      "usage": {
+        "input_tokens": 829,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 2.944778000000042,
+      "usage": {
+        "input_tokens": 879,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 166,
+        "output_tokens_details": {
+          "reasoning_tokens": 151
+        },
+        "total_tokens": 1045
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Evaluating voting strategy**\n\nI need to output a JSON vote. It seems like voting for an impostor has to be strategic. I should identify possible non-impostors, as they're all aligned. My best guess is to avoid self-voting and target someone like P4 or P2. Voters might target P3 due to their generic clues, like \"Splash\" and \"Lifeguard.\" P4's clues are quite specific, so they might be conspicuous. In this case, going for P4 seems like the best move!"
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 2.7695625999995173,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1442,
+        "output_tokens": 217,
+        "output_tokens_details": {
+          "thinking_tokens": 205
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm treating this as a Spyfall-style round, where I'm a non-impostor who knows the word is Swimming. Most of the clues fit, but Duck stands out as the odd one, since it doesn't really connect to swimming the way the others do.\n\nGoing with P5 this round: they named Duck and Dive, and Duck is the weakest fit for swimming, so I'm voting them out."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 11.04520390000016,
+      "usage": {
+        "input_tokens": 849,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\n  \"vote\": \"P4\"\n}",
+      "elapsed_seconds": 2.642120200000136,
+      "usage": {
+        "initial_input_tokens": 898,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 898
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 898,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 910,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 4.176354100000026,
+      "usage": {
+        "input_tokens": 866,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 3.239070499999798,
+      "usage": {
+        "input_tokens": 910,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 383,
+        "output_tokens_details": {
+          "reasoning_tokens": 368
+        },
+        "total_tokens": 1293
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 1.167137499999626,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1462,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 11.920781499999975,
+      "usage": {
+        "input_tokens": 882,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P4",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Swimming",
+    "correct": true,
+    "raw_text": "Swimming",
+    "elapsed_seconds": 2.3246832999993785,
+    "usage": {
+      "input_tokens": 719,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 56,
+      "output_tokens_details": {
+        "reasoning_tokens": 49
+      },
+      "total_tokens": 775
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Inferring swimming secrets**\n\nI need to figure out if the user is hinting at something related to swimming. There are clues like ocean, pool, water, strokes, diving, and so on. It does seem likely that they mean \"swimming.\" But then I remember there might be a specific word I can’t use connected to players. So, I'll take a guess and say the keyword is probably \"swimming.\" Let’s see how that fits!"
+  }
+}

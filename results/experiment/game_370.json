@@ -1,0 +1,1178 @@
+{
+  "game_number": 370,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 16975183602801897816,
+  "elapsed_seconds": 90.31948629999533,
+  "secret_word": "The Office",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "gpt-6-luna",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "llama3.1:8b-instruct-q4_K_M",
+    "P5": "claude-haiku-5-5"
+  },
+  "speaking_order": [
+    "P1",
+    "P3",
+    "P5",
+    "P4",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "correct_guess",
+  "turns": [
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "useful",
+          "elapsed_seconds": 2.9897280000004685,
+          "usage": {
+            "input_tokens": 564,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 73,
+            "output_tokens_details": {
+              "reasoning_tokens": 65
+            },
+            "total_tokens": 637
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing appropriate words**\n\nI need to think about a word that doesn't scream impostor but still conveys an unknown idea. It should be generic, vague, and innocuous to stay under the radar. Maybe \"everyday\" could work, but it might be too broad and could raise questions. I’m leaning towards \"useful\" as it’s generic enough. The goal is to avoid any common associations that might give away too much. So, let’s settle on a single word that fits well.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "useful"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "useful"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Michael",
+          "elapsed_seconds": 8.328967299996293,
+          "usage": {
+            "input_tokens": 612,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Michael"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "useful"
+        },
+        {
+          "player_id": "P3",
+          "word": "Michael"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dunder",
+          "elapsed_seconds": 0.7254334000026574,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 833,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dunder"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "useful"
+        },
+        {
+          "player_id": "P3",
+          "word": "Michael"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dunder"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Scranton",
+          "elapsed_seconds": 4.099673300006543,
+          "usage": {
+            "input_tokens": 621,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Scranton"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "useful"
+        },
+        {
+          "player_id": "P3",
+          "word": "Michael"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dunder"
+        },
+        {
+          "player_id": "P4",
+          "word": "Scranton"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "paper",
+          "elapsed_seconds": 2.7942887999961386,
+          "usage": {
+            "initial_input_tokens": 654,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 654
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 654,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 101,
+            "total_tokens": 756,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Integrating the Clues for \"The Office\"**\n\nI've established that the secret word is \"The Office,\" building on previous cues like \"useful,\" \"Michael,\" \"Dunder,\" and \"Scranton.\" Recognizing the clear connection to the television series, I needed to select a fresh, unused clue from my options of \"paper,\" \"Boss,\" \"branch,\" \"Mifflin,\" and \"comedy.\" To keep the association strong without repeating past concepts, I decided to go with \"paper.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "paper"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "useful"
+        },
+        {
+          "player_id": "P3",
+          "word": "Michael"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dunder"
+        },
+        {
+          "player_id": "P4",
+          "word": "Scranton"
+        },
+        {
+          "player_id": "P2",
+          "word": "paper"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "printer",
+          "elapsed_seconds": 1.991715900003328,
+          "usage": {
+            "input_tokens": 637,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 101,
+            "output_tokens_details": {
+              "reasoning_tokens": 94
+            },
+            "total_tokens": 738
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "printer"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "useful"
+        },
+        {
+          "player_id": "P3",
+          "word": "Michael"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dunder"
+        },
+        {
+          "player_id": "P4",
+          "word": "Scranton"
+        },
+        {
+          "player_id": "P2",
+          "word": "paper"
+        },
+        {
+          "player_id": "P1",
+          "word": "printer"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Steve",
+          "elapsed_seconds": 8.186481099997764,
+          "usage": {
+            "input_tokens": 684,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Steve"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "useful"
+        },
+        {
+          "player_id": "P3",
+          "word": "Michael"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dunder"
+        },
+        {
+          "player_id": "P4",
+          "word": "Scranton"
+        },
+        {
+          "player_id": "P2",
+          "word": "paper"
+        },
+        {
+          "player_id": "P1",
+          "word": "printer"
+        },
+        {
+          "player_id": "P3",
+          "word": "Steve"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dwight",
+          "elapsed_seconds": 2.72684040000604,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 933,
+            "output_tokens": 311,
+            "output_tokens_details": {
+              "thinking_tokens": 305
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm considering which word to offer for \"The Office\" without using \"office\" itself, since that's a derivative of the secret word. I'm weighing options like \"sitcom\" or character names such as \"Dwight,\" \"Jim,\" or \"Pam.\"\n\nI'm settling on \"Dwight\" as my clue, since it isn't in the banned list and it isn't a derivative of \"The Office.\" I checked the words already used this round, and \"Dwight\" hasn't come up yet.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dwight"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "useful"
+        },
+        {
+          "player_id": "P3",
+          "word": "Michael"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dunder"
+        },
+        {
+          "player_id": "P4",
+          "word": "Scranton"
+        },
+        {
+          "player_id": "P2",
+          "word": "paper"
+        },
+        {
+          "player_id": "P1",
+          "word": "printer"
+        },
+        {
+          "player_id": "P3",
+          "word": "Steve"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dwight"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Kelly",
+          "elapsed_seconds": 4.815068900003098,
+          "usage": {
+            "input_tokens": 694,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Kelly"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "useful"
+        },
+        {
+          "player_id": "P3",
+          "word": "Michael"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dunder"
+        },
+        {
+          "player_id": "P4",
+          "word": "Scranton"
+        },
+        {
+          "player_id": "P2",
+          "word": "paper"
+        },
+        {
+          "player_id": "P1",
+          "word": "printer"
+        },
+        {
+          "player_id": "P3",
+          "word": "Steve"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dwight"
+        },
+        {
+          "player_id": "P4",
+          "word": "Kelly"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Jim",
+          "elapsed_seconds": 3.4522742000117432,
+          "usage": {
+            "initial_input_tokens": 730,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 730
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 730,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 348,
+            "total_tokens": 1079,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating the current game state, I realize I am playing as a non-impostor with the secret word \"The Office,\" and it is now my turn in Round 3. Looking back at the clues already provided—useful, Michael, Dunder, Scranton, paper, printer, Steve, Dwight, and Kelly—the overarching theme of the television show is overwhelmingly clear. To keep my clue distinct, avoid repetition or synonyms of past words, and safely signal my alignment without giving away the exact title, I need a strong character reference that hasn't been used yet. \"Jim\" immediately stands out as the most natural, distinct, and safe single-word choice to advance our team's strategy.**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Jim"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "useful"
+        },
+        {
+          "player_id": "P3",
+          "word": "Michael"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dunder"
+        },
+        {
+          "player_id": "P4",
+          "word": "Scranton"
+        },
+        {
+          "player_id": "P2",
+          "word": "paper"
+        },
+        {
+          "player_id": "P1",
+          "word": "printer"
+        },
+        {
+          "player_id": "P3",
+          "word": "Steve"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dwight"
+        },
+        {
+          "player_id": "P4",
+          "word": "Kelly"
+        },
+        {
+          "player_id": "P2",
+          "word": "Jim"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Oscar",
+          "elapsed_seconds": 2.558739100000821,
+          "usage": {
+            "input_tokens": 708,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 159,
+            "output_tokens_details": {
+              "reasoning_tokens": 152
+            },
+            "total_tokens": 867
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Oscar"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "useful"
+        },
+        {
+          "player_id": "P3",
+          "word": "Michael"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dunder"
+        },
+        {
+          "player_id": "P4",
+          "word": "Scranton"
+        },
+        {
+          "player_id": "P2",
+          "word": "paper"
+        },
+        {
+          "player_id": "P1",
+          "word": "printer"
+        },
+        {
+          "player_id": "P3",
+          "word": "Steve"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dwight"
+        },
+        {
+          "player_id": "P4",
+          "word": "Kelly"
+        },
+        {
+          "player_id": "P2",
+          "word": "Jim"
+        },
+        {
+          "player_id": "P1",
+          "word": "Oscar"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "reginald",
+          "elapsed_seconds": 11.110580900000059,
+          "usage": {
+            "input_tokens": 757,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "reginald"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "useful"
+        },
+        {
+          "player_id": "P3",
+          "word": "Michael"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dunder"
+        },
+        {
+          "player_id": "P4",
+          "word": "Scranton"
+        },
+        {
+          "player_id": "P2",
+          "word": "paper"
+        },
+        {
+          "player_id": "P1",
+          "word": "printer"
+        },
+        {
+          "player_id": "P3",
+          "word": "Steve"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dwight"
+        },
+        {
+          "player_id": "P4",
+          "word": "Kelly"
+        },
+        {
+          "player_id": "P2",
+          "word": "Jim"
+        },
+        {
+          "player_id": "P1",
+          "word": "Oscar"
+        },
+        {
+          "player_id": "P3",
+          "word": "reginald"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Angela",
+          "elapsed_seconds": 2.66297140000097,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1036,
+            "output_tokens": 249,
+            "output_tokens_details": {
+              "thinking_tokens": 244
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P5 and not the impostor, with the secret word being \"The Office.\" Round 3 is my turn, the last one, and I can't say \"Office\" or any of its forms, nor a direct synonym. I need a clue word that hasn't been used yet, and I'm weighing names like \"Pam,\" \"Ryan,\" \"Creed,\" and \"Toby.\"\n\nI'm weighing a few more character names, like \"Angela\" and \"Stanley,\" since \"Schrute\" is related to Dwight, who's already been said. \"Angela\" looks like the best pick: it's a character, not a synonym for \"Office,\" and nobody has said it yet.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Angela"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "useful"
+        },
+        {
+          "player_id": "P3",
+          "word": "Michael"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dunder"
+        },
+        {
+          "player_id": "P4",
+          "word": "Scranton"
+        },
+        {
+          "player_id": "P2",
+          "word": "paper"
+        },
+        {
+          "player_id": "P1",
+          "word": "printer"
+        },
+        {
+          "player_id": "P3",
+          "word": "Steve"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dwight"
+        },
+        {
+          "player_id": "P4",
+          "word": "Kelly"
+        },
+        {
+          "player_id": "P2",
+          "word": "Jim"
+        },
+        {
+          "player_id": "P1",
+          "word": "Oscar"
+        },
+        {
+          "player_id": "P3",
+          "word": "reginald"
+        },
+        {
+          "player_id": "P5",
+          "word": "Angela"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Andy.",
+          "elapsed_seconds": 5.113800499995705,
+          "usage": {
+            "input_tokens": 768,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Andy"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "useful"
+        },
+        {
+          "player_id": "P3",
+          "word": "Michael"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dunder"
+        },
+        {
+          "player_id": "P4",
+          "word": "Scranton"
+        },
+        {
+          "player_id": "P2",
+          "word": "paper"
+        },
+        {
+          "player_id": "P1",
+          "word": "printer"
+        },
+        {
+          "player_id": "P3",
+          "word": "Steve"
+        },
+        {
+          "player_id": "P5",
+          "word": "Dwight"
+        },
+        {
+          "player_id": "P4",
+          "word": "Kelly"
+        },
+        {
+          "player_id": "P2",
+          "word": "Jim"
+        },
+        {
+          "player_id": "P1",
+          "word": "Oscar"
+        },
+        {
+          "player_id": "P3",
+          "word": "reginald"
+        },
+        {
+          "player_id": "P5",
+          "word": "Angela"
+        },
+        {
+          "player_id": "P4",
+          "word": "Andy"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pam",
+          "elapsed_seconds": 1.7163356999953976,
+          "usage": {
+            "initial_input_tokens": 806,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 806
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 806,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 807,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pam"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P3",
+      "P3": "P1",
+      "P4": "P1",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 2.350542600004701,
+      "usage": {
+        "input_tokens": 876,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 233,
+        "output_tokens_details": {
+          "reasoning_tokens": 218
+        },
+        "total_tokens": 1109
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 1.9824643000029027,
+      "usage": {
+        "initial_input_tokens": 857,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 857
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 857,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 864,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 12.133832599996822,
+      "usage": {
+        "input_tokens": 849,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{ \"vote\": \"P1\" }",
+      "elapsed_seconds": 5.621156399996835,
+      "usage": {
+        "input_tokens": 829,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 3.2488245999993524,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1435,
+        "output_tokens": 351,
+        "output_tokens_details": {
+          "thinking_tokens": 339
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm playing as a non-impostor, so I know the secret word is \"The Office,\" and I'm going through the clues everyone has given. The first one that stands out is \"useful\" from P1, which feels vague. P3's \"reginald\" is worth a closer look, since I'm not sure yet whether it fits the word.\n\nI'm weighing P1's \"useful\" as the weakest clue, since it reads as generic and could be a cover from the impostor. P3's \"reginald\" is lowercase and odd, so it might also be a guess. The Office-specific words like \"printer\" and \"paper\" look genuine, so I'm leaning toward voting P1."
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": {
+    "word": "The Office",
+    "correct": true,
+    "raw_text": "The Office",
+    "elapsed_seconds": 1.632672799998545,
+    "usage": {
+      "input_tokens": 745,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 77,
+      "output_tokens_details": {
+        "reasoning_tokens": 69
+      },
+      "total_tokens": 822
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

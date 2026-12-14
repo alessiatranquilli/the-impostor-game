@@ -1,0 +1,1323 @@
+{
+  "game_number": 176,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 8109290149817873881,
+  "elapsed_seconds": 127.23687570000038,
+  "secret_word": "Road Trip",
+  "impostor_id": "P4",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "claude-haiku-5-5",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "gpt-6-luna",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P5",
+    "P2",
+    "P3",
+    "P4",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "travel",
+          "elapsed_seconds": 6.838317099998676,
+          "usage": {
+            "input_tokens": 597,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "travel"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "travel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Journey",
+          "elapsed_seconds": 0.7573914999993576,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 815,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Journey"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "travel"
+        },
+        {
+          "player_id": "P2",
+          "word": "Journey"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Highway",
+          "elapsed_seconds": 4.269327599999087,
+          "usage": {
+            "initial_input_tokens": 622,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 622
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 622,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 349,
+            "total_tokens": 972,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Clue Selection Process**\n\nAs a crewmate who knows that our secret word is \"Road Trip,\" I need to provide a single, effective English word to prove my innocence without giving away the term. Looking at the public history, P5 already offered \"travel\" and P2 suggested \"journey.\" I must strictly avoid these, as well as any direct synonyms, derivatives, or inflections of both those words and our secret word (\"road\" and \"trip\"). \n\nI want a clue that strongly evokes the specific flavor of a road trip without crossing into forbidden territory. Options like \"car,\" \"map,\" \"drive,\" and \"highway\" all came to mind. \"Highway\" feels particularly evocative of long hours on the asphalt, distinct enough from the broader concept of \"travel\" or the experiential feel of a \"journey,\" and completely safe from our secret word. Therefore, I've decided to lock in \"Highway\" as my clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Highway"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "travel"
+        },
+        {
+          "player_id": "P2",
+          "word": "Journey"
+        },
+        {
+          "player_id": "P3",
+          "word": "Highway"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "passport",
+          "elapsed_seconds": 2.277098400001705,
+          "usage": {
+            "input_tokens": 607,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 101,
+            "output_tokens_details": {
+              "reasoning_tokens": 94
+            },
+            "total_tokens": 708
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Deciding on travel clues**\n\nI’m exploring clues related to travel without using synonyms or repeated words. It seems like we’re hinting at a secretive road trip. \"Vacation\" might come to mind, but that's too close. Instead, I want to think of plausible words that signal travel without being direct synonyms. For example, \"passport\" could imply travel quite safely. I need to ensure I'm sticking to the rules and not using derivatives or inflections, which can be tricky!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "passport"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "travel"
+        },
+        {
+          "player_id": "P2",
+          "word": "Journey"
+        },
+        {
+          "player_id": "P3",
+          "word": "Highway"
+        },
+        {
+          "player_id": "P4",
+          "word": "passport"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Caravan",
+          "elapsed_seconds": 4.5320405999991635,
+          "usage": {
+            "input_tokens": 635,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Caravan"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "travel"
+        },
+        {
+          "player_id": "P2",
+          "word": "Journey"
+        },
+        {
+          "player_id": "P3",
+          "word": "Highway"
+        },
+        {
+          "player_id": "P4",
+          "word": "passport"
+        },
+        {
+          "player_id": "P1",
+          "word": "Caravan"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Camper",
+          "elapsed_seconds": 9.872353999999177,
+          "usage": {
+            "input_tokens": 670,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Camper"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "travel"
+        },
+        {
+          "player_id": "P2",
+          "word": "Journey"
+        },
+        {
+          "player_id": "P3",
+          "word": "Highway"
+        },
+        {
+          "player_id": "P4",
+          "word": "passport"
+        },
+        {
+          "player_id": "P1",
+          "word": "Caravan"
+        },
+        {
+          "player_id": "P5",
+          "word": "Camper"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Gasoline",
+          "elapsed_seconds": 2.84393049999926,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 915,
+            "output_tokens": 369,
+            "output_tokens_details": {
+              "thinking_tokens": 362
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm going over the secret word, \"Road Trip,\" and checking which words I'm not allowed to say, including close variations of it and the words I've already used. Since Journey and travel are already out, I need a related word that doesn't give the secret away. Round 2 is starting, so I'm about to speak again.\n\nI'm weighing a few candidate words that stay clear of the secret phrase and everything already spoken, and I'm leaning toward \"Gasoline\" as the safest pick.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Gasoline"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "travel"
+        },
+        {
+          "player_id": "P2",
+          "word": "Journey"
+        },
+        {
+          "player_id": "P3",
+          "word": "Highway"
+        },
+        {
+          "player_id": "P4",
+          "word": "passport"
+        },
+        {
+          "player_id": "P1",
+          "word": "Caravan"
+        },
+        {
+          "player_id": "P5",
+          "word": "Camper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gasoline"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Map",
+          "elapsed_seconds": 3.888422799998807,
+          "usage": {
+            "initial_input_tokens": 700,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 700
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 700,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 426,
+            "total_tokens": 1127,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategizing My Next Clue for the Game**\n\nAs I prepare for my turn in Round 3, I need to analyze my position and constraints. I am a non-impostor, and my secret word is \"Road Trip.\" Looking back at the public history, the previous clues—travel, Journey, Highway, passport, Caravan, Camper, and Gasoline—have already established a clear vehicular and travel-oriented theme. \n\nTo ensure I follow the rules strictly, I must avoid repeating any previously used words, their inflected forms, derivatives, or direct synonyms, while also making sure not to blurt out the secret phrase itself. \n\nScanning my mental options, words like \"Interstate\" feel a bit too close to \"Highway,\" so I want to steer clear of anything that might cause confusion or border on repetition. Instead, I need a distinct, universally understood concept tied to the experience of a long-distance drive. \"Map\" comes to mind as a classic, safe, and distinct association that fits the theme without stepping on anyone's toes or violating the negative constraints. It keeps me safely in the game while adding a helpful, subtle nudge for the other non-impostors.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Map"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "travel"
+        },
+        {
+          "player_id": "P2",
+          "word": "Journey"
+        },
+        {
+          "player_id": "P3",
+          "word": "Highway"
+        },
+        {
+          "player_id": "P4",
+          "word": "passport"
+        },
+        {
+          "player_id": "P1",
+          "word": "Caravan"
+        },
+        {
+          "player_id": "P5",
+          "word": "Camper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gasoline"
+        },
+        {
+          "player_id": "P3",
+          "word": "Map"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "itinerary",
+          "elapsed_seconds": 2.527574200001254,
+          "usage": {
+            "input_tokens": 680,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 91,
+            "output_tokens_details": {
+              "reasoning_tokens": 83
+            },
+            "total_tokens": 771
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring travel clues**\n\nI’m thinking about how to hint at a road trip or camping without being too obvious. Words like \"journey,\" \"highway,\" or \"itinerary\" could work well to suggest travel without revealing too much. \"Tent\" is also a good camping association, but I need to steer clear of directly stating anything too specific. I want to keep the connections generic yet relevant, so it feels like a fun hint for a vacation or adventure!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "itinerary"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "travel"
+        },
+        {
+          "player_id": "P2",
+          "word": "Journey"
+        },
+        {
+          "player_id": "P3",
+          "word": "Highway"
+        },
+        {
+          "player_id": "P4",
+          "word": "passport"
+        },
+        {
+          "player_id": "P1",
+          "word": "Caravan"
+        },
+        {
+          "player_id": "P5",
+          "word": "Camper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gasoline"
+        },
+        {
+          "player_id": "P3",
+          "word": "Map"
+        },
+        {
+          "player_id": "P4",
+          "word": "itinerary"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hotel",
+          "elapsed_seconds": 6.210436800000025,
+          "usage": {
+            "input_tokens": 709,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hotel"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "travel"
+        },
+        {
+          "player_id": "P2",
+          "word": "Journey"
+        },
+        {
+          "player_id": "P3",
+          "word": "Highway"
+        },
+        {
+          "player_id": "P4",
+          "word": "passport"
+        },
+        {
+          "player_id": "P1",
+          "word": "Caravan"
+        },
+        {
+          "player_id": "P5",
+          "word": "Camper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gasoline"
+        },
+        {
+          "player_id": "P3",
+          "word": "Map"
+        },
+        {
+          "player_id": "P4",
+          "word": "itinerary"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hotel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Campervan",
+          "elapsed_seconds": 9.540300900000148,
+          "usage": {
+            "input_tokens": 743,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Campervan"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "travel"
+        },
+        {
+          "player_id": "P2",
+          "word": "Journey"
+        },
+        {
+          "player_id": "P3",
+          "word": "Highway"
+        },
+        {
+          "player_id": "P4",
+          "word": "passport"
+        },
+        {
+          "player_id": "P1",
+          "word": "Caravan"
+        },
+        {
+          "player_id": "P5",
+          "word": "Camper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gasoline"
+        },
+        {
+          "player_id": "P3",
+          "word": "Map"
+        },
+        {
+          "player_id": "P4",
+          "word": "itinerary"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hotel"
+        },
+        {
+          "player_id": "P5",
+          "word": "Campervan"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Snacks",
+          "elapsed_seconds": 3.260695900000428,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1019,
+            "output_tokens": 397,
+            "output_tokens_details": {
+              "thinking_tokens": 391
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm working out my turn as P2, a non-impostor who knows the secret word is \"Road Trip.\" Round 3 is mine, and the words already said are travel, Journey, Highway, passport, Caravan, Camper, Gasoline, Map, itinerary, Hotel, and Campervan. I need something related to Road Trip that hasn't been used and isn't a form or synonym of \"road\" or \"trip\".\n\nI'm weighing a few options for my word: \"Car,\" \"Drive,\" \"Route,\" \"Vehicle,\" and \"Driveway.\" I'm wary of \"Drive\" since it sits close to the secret phrase, and \"Vehicle\" is a broader category rather than a synonym. I'll go with \"Snacks,\" since they're tied to road trips without repeating anything already said, and gasoline is already taken.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Snacks"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "travel"
+        },
+        {
+          "player_id": "P2",
+          "word": "Journey"
+        },
+        {
+          "player_id": "P3",
+          "word": "Highway"
+        },
+        {
+          "player_id": "P4",
+          "word": "passport"
+        },
+        {
+          "player_id": "P1",
+          "word": "Caravan"
+        },
+        {
+          "player_id": "P5",
+          "word": "Camper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gasoline"
+        },
+        {
+          "player_id": "P3",
+          "word": "Map"
+        },
+        {
+          "player_id": "P4",
+          "word": "itinerary"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hotel"
+        },
+        {
+          "player_id": "P5",
+          "word": "Campervan"
+        },
+        {
+          "player_id": "P2",
+          "word": "Snacks"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Luggage",
+          "elapsed_seconds": 3.670005600000877,
+          "usage": {
+            "initial_input_tokens": 779,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 779
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 779,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 441,
+            "total_tokens": 1222,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Internal Thought Process:**\n\nAs I look at the progression of clues on the board—*travel, journey, highway, passport, caravan, camper, gasoline, map, itinerary, hotel, campervan, and snacks*—the underlying theme is undeniably clear to me. Having previously contributed \"Highway\" and \"Map,\" I need to offer a fresh, distinct association that keeps the momentum going without stepping on any previously used terms or getting too close to the forbidden core concept. \n\nReviewing my options, words like *destination*, *radio*, and *luggage* all fit well. Since others have covered the vehicle aspects (caravan, camper, campervan) and the planning/route aspects (map, itinerary, highway), focusing on what we pack for the journey feels like a natural and safe progression. Therefore, I've decided to provide **Luggage** as my next contribution.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Luggage"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "travel"
+        },
+        {
+          "player_id": "P2",
+          "word": "Journey"
+        },
+        {
+          "player_id": "P3",
+          "word": "Highway"
+        },
+        {
+          "player_id": "P4",
+          "word": "passport"
+        },
+        {
+          "player_id": "P1",
+          "word": "Caravan"
+        },
+        {
+          "player_id": "P5",
+          "word": "Camper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gasoline"
+        },
+        {
+          "player_id": "P3",
+          "word": "Map"
+        },
+        {
+          "player_id": "P4",
+          "word": "itinerary"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hotel"
+        },
+        {
+          "player_id": "P5",
+          "word": "Campervan"
+        },
+        {
+          "player_id": "P2",
+          "word": "Snacks"
+        },
+        {
+          "player_id": "P3",
+          "word": "Luggage"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sightseeing",
+          "elapsed_seconds": 2.65520319999996,
+          "usage": {
+            "input_tokens": 755,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 108,
+            "output_tokens_details": {
+              "reasoning_tokens": 100
+            },
+            "total_tokens": 863
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring travel clues**\n\nI’m wondering if the user wants a clue related to a secret road trip. There are lots of travel terms like journey, highway, passport, and more. I think the answer might hint at a vacation. I want to pick something that reflects a road trip without using any synonyms or derivatives. \"Sightseeing\" could work as a broad vacation-related clue — it aligns with the adventure of a road trip but doesn’t repeat any terms.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sightseeing"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "travel"
+        },
+        {
+          "player_id": "P2",
+          "word": "Journey"
+        },
+        {
+          "player_id": "P3",
+          "word": "Highway"
+        },
+        {
+          "player_id": "P4",
+          "word": "passport"
+        },
+        {
+          "player_id": "P1",
+          "word": "Caravan"
+        },
+        {
+          "player_id": "P5",
+          "word": "Camper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gasoline"
+        },
+        {
+          "player_id": "P3",
+          "word": "Map"
+        },
+        {
+          "player_id": "P4",
+          "word": "itinerary"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hotel"
+        },
+        {
+          "player_id": "P5",
+          "word": "Campervan"
+        },
+        {
+          "player_id": "P2",
+          "word": "Snacks"
+        },
+        {
+          "player_id": "P3",
+          "word": "Luggage"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sightseeing"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Accommodation",
+          "elapsed_seconds": 5.1002742999990005,
+          "usage": {
+            "input_tokens": 785,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Accommodation"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P4",
+      "P3": "P5",
+      "P4": "P1",
+      "P5": "P1"
+    },
+    {
+      "P1": "P5",
+      "P2": "P1",
+      "P3": "P5",
+      "P4": "P5",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 4.268833599999198,
+      "usage": {
+        "input_tokens": 833,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 3.9756899000021804,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1445,
+        "output_tokens": 473,
+        "output_tokens_details": {
+          "thinking_tokens": 461
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P2, not the impostor, and the secret word is \"Road Trip,\" so I need to figure out which of P1, P3, P4, or P5 is faking it. Looking at the clues, P5 keeps pointing at travel-related words like camper and campervan, P3 offers highway, map, and luggage, and P1 and P4 have their own travel-flavored hints.\n\nAccommodation looks like the right word for P1, but it's still generic enough to fit a road trip. \"Passport\" stands out more as a travel-not-road-trip word, so I'm leaning toward P4 as the impostor and voting for them."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 1.9362796999994316,
+      "usage": {
+        "initial_input_tokens": 862,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 862
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 862,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 874,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 2.9644355999989784,
+      "usage": {
+        "input_tokens": 880,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 128,
+        "output_tokens_details": {
+          "reasoning_tokens": 113
+        },
+        "total_tokens": 1008
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Deciding on a target**\n\nI need to choose who to vote for, weighing the safest option. Impostor votes might target someone suspicious. Specifically, there’s a clue about a highway map and luggage, which implies strong travel hints. P1 is linked to hotel accommodation, while P5 refers to a travel camper. P2 suggests a journey with gasoline and snacks. P4 could be suspicious too, but I can’t vote for myself. I’ll consider all this information in my decision. We need a clear output."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 14.491727399999945,
+      "usage": {
+        "input_tokens": 853,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 4.576926899997488,
+      "usage": {
+        "input_tokens": 866,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 3.934210700001131,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1475,
+        "output_tokens": 425,
+        "output_tokens_details": {
+          "thinking_tokens": 413
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm tallying the first-round votes: P1 and P5 are tied at two each, and P4 has one. Since I'm P2, a non-impostor, I need to work out which of those two is the impostor from the clues so far.\n\nI'm weighing P1 against P5 as the likely impostor. P1's mentions of Hotel and Accommodation seem off for a road trip, while P5's Camper and Campervan fit it closely, though they might be an impostor echoing Caravan. I'm leaning toward voting P1."
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 1.900751000001037,
+      "usage": {
+        "initial_input_tokens": 901,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 901
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 901,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 913,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 2.7662244999992254,
+      "usage": {
+        "input_tokens": 911,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 327,
+        "output_tokens_details": {
+          "reasoning_tokens": 312
+        },
+        "total_tokens": 1238
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 15.181949800000439,
+      "usage": {
+        "input_tokens": 886,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Road trip",
+    "correct": true,
+    "raw_text": "Road trip",
+    "elapsed_seconds": 2.786963700000342,
+    "usage": {
+      "input_tokens": 723,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 190,
+      "output_tokens_details": {
+        "reasoning_tokens": 182
+      },
+      "total_tokens": 913
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Inferring road trip clues**\n\nI’m piecing together clues related to travel, like caravan, gasoline, maps, and accommodation. It seems like the secret could be a “road trip,” especially since other players mentioned vacations and travel. The repetition of terms like camper and snacks points in that direction too. I’m thinking if it should be “Roadtrip” as one word or “road trip” with a space, but since the user asked for one word, I might simply go with “Road trip.”"
+  }
+}

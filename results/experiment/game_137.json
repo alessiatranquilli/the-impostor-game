@@ -1,0 +1,1026 @@
+{
+  "game_number": 137,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 15434164127695711938,
+  "elapsed_seconds": 126.87364569999954,
+  "secret_word": "Sydney",
+  "impostor_id": "P3",
+  "players": {
+    "P1": "gpt-6-luna",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "claude-haiku-5-5",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P3",
+    "P2",
+    "P4",
+    "P5",
+    "P1"
+  ],
+  "status": "incomplete",
+  "winner": null,
+  "end_reason": "speaking_attempts_exhausted",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "cloud",
+          "elapsed_seconds": 2.254479100000026,
+          "usage": {
+            "input_tokens": 569,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "cloud"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "cloud"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Opera",
+          "elapsed_seconds": 4.173329300001569,
+          "usage": {
+            "initial_input_tokens": 606,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 606
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 606,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 355,
+            "total_tokens": 962,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My reasoning for choosing the word \"Opera\"**\n\nAs I look at the game state and see that player P3 has already offered the word \"cloud\", I need to make sure my contribution is distinct, avoids any forbidden repetitions or derivatives, and safely guides my fellow non-impostors toward our secret word, \"Sydney\", without giving the game away to any potential impostors. \n\nSince \"Sydney\" is immediately brought to mind, my primary association is the city's most globally iconic architectural landmark. The Sydney Opera House is quintessential to the city's identity, making \"Opera\" a strong, highly relevant, and easily understood single-word clue for anyone on our team who holds the same context. It bridges the gap between our secret target and a safe, legal association that skirts around direct geographic names while still hitting the right conceptual mark. Therefore, adhering strictly to the single-word constraint and avoiding any direct synonyms of \"cloud\" or \"Sydney\", I am locking in my choice.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Opera"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P2",
+          "word": "Opera"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Harbour",
+          "elapsed_seconds": 0.7665195999998105,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 835,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Harbour"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P2",
+          "word": "Opera"
+        },
+        {
+          "player_id": "P4",
+          "word": "Harbour"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sydney",
+          "elapsed_seconds": 7.684351699999752,
+          "usage": {
+            "input_tokens": 640,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Sydney",
+          "rejection_reason": "secret_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Opera",
+          "elapsed_seconds": 7.9627534999999625,
+          "usage": {
+            "input_tokens": 660,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Opera",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 3,
+          "raw_text": "Blue",
+          "elapsed_seconds": 7.764634900000601,
+          "usage": {
+            "input_tokens": 662,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Blue"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P2",
+          "word": "Opera"
+        },
+        {
+          "player_id": "P4",
+          "word": "Harbour"
+        },
+        {
+          "player_id": "P5",
+          "word": "Blue"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "koala",
+          "elapsed_seconds": 2.490385700000843,
+          "usage": {
+            "input_tokens": 628,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 81,
+            "output_tokens_details": {
+              "reasoning_tokens": 73
+            },
+            "total_tokens": 709
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing clues carefully**\n\nI need to think about how to give a clue related to Sydney without being too direct or using synonyms. Some options could be koalas, Australia, the bridge, or beaches. I'm considering \"boomerang\" since it's a strong Australian reference, but I want to keep it vague. \"Didgeridoo\" also signals Australia well, so I think giving that as a single clue could work. It’s important to ensure there's no relation to spoken words!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "koala"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P2",
+          "word": "Opera"
+        },
+        {
+          "player_id": "P4",
+          "word": "Harbour"
+        },
+        {
+          "player_id": "P5",
+          "word": "Blue"
+        },
+        {
+          "player_id": "P1",
+          "word": "koala"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fjord",
+          "elapsed_seconds": 3.637912600001073,
+          "usage": {
+            "input_tokens": 641,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fjord"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P2",
+          "word": "Opera"
+        },
+        {
+          "player_id": "P4",
+          "word": "Harbour"
+        },
+        {
+          "player_id": "P5",
+          "word": "Blue"
+        },
+        {
+          "player_id": "P1",
+          "word": "koala"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fjord"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bridge",
+          "elapsed_seconds": 3.7852503999984037,
+          "usage": {
+            "initial_input_tokens": 684,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 684
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 684,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 434,
+            "total_tokens": 1119,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating My Next Clue for Sydney**\n\nReviewing the game so far, the table has already generated strong geographic and cultural associations with our secret word (\"Sydney\"): *cloud*, *Opera*, *Harbour*, *Blue*, *koala*, and *Fjord*. \n\nSince I need to provide a single, valid English word for my second turn, I want to build on the established landmarks without stepping on any restricted terms. *Opera* and *Harbour* are already out, but the other half of that iconic landmark pairing remains untouched. I'm zeroing in on \"Bridge\"—specifically invoking the Sydney Harbour Bridge—because it's immediately evocative of the city, distinct from the words already spoken, and safely distinct from direct synonyms or derivatives of \"Sydney\" itself. It fits the expert-level subtlety we're aiming for in this round.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bridge"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P2",
+          "word": "Opera"
+        },
+        {
+          "player_id": "P4",
+          "word": "Harbour"
+        },
+        {
+          "player_id": "P5",
+          "word": "Blue"
+        },
+        {
+          "player_id": "P1",
+          "word": "koala"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fjord"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bridge"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Harbour is already spoken, so I need a new clue. Sydney is a city known for its Opera House and harbour; \"Opera\" and \"Harbour\" are taken, and \"Bridge\" too. A fresh, related word: \"Australia\" is a direct association but not forbidden for non-impostors, and it isn't the secret word itself.\n\nAustralia",
+          "elapsed_seconds": 1.2748808999986068,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 937,
+            "output_tokens": 111,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Kangaroo",
+          "elapsed_seconds": 2.9881752999990567,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1091,
+            "output_tokens": 348,
+            "output_tokens_details": {
+              "thinking_tokens": 340
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4, not the impostor, and my secret word is Sydney, so I can't say Sydney or anything derived from it. Australia is allowed since it isn't the secret word, but I still need to check whether it counts as a direct derivative. I'm looking for a fresh clue that isn't a repeat, inflection, or synonym of the words already used, such as cloud, Opera, Harbour, Blue, koala, Fjord, or Bridge.\n\nI'm weighing whether \"Australia\" was rejected, since the user says it isn't a listed compound, but the prior reply was a sentence, so I need a single word now. \"Kangaroo\" fits: it's Australian but not Sydney, and \"Aussie\" feels too close to a derivative. I'll go with Kangaroo.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Kangaroo"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P2",
+          "word": "Opera"
+        },
+        {
+          "player_id": "P4",
+          "word": "Harbour"
+        },
+        {
+          "player_id": "P5",
+          "word": "Blue"
+        },
+        {
+          "player_id": "P1",
+          "word": "koala"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fjord"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bridge"
+        },
+        {
+          "player_id": "P4",
+          "word": "Kangaroo"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Opera",
+          "elapsed_seconds": 9.485514099998909,
+          "usage": {
+            "input_tokens": 714,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Opera",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Harbour",
+          "elapsed_seconds": 10.876179700000648,
+          "usage": {
+            "input_tokens": 736,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Harbour",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 3,
+          "raw_text": "Olympic",
+          "elapsed_seconds": 11.217149500000232,
+          "usage": {
+            "input_tokens": 737,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Olympic"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P2",
+          "word": "Opera"
+        },
+        {
+          "player_id": "P4",
+          "word": "Harbour"
+        },
+        {
+          "player_id": "P5",
+          "word": "Blue"
+        },
+        {
+          "player_id": "P1",
+          "word": "koala"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fjord"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bridge"
+        },
+        {
+          "player_id": "P4",
+          "word": "Kangaroo"
+        },
+        {
+          "player_id": "P5",
+          "word": "Olympic"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bondi",
+          "elapsed_seconds": 2.8352279999999155,
+          "usage": {
+            "input_tokens": 703,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 180,
+            "output_tokens_details": {
+              "reasoning_tokens": 172
+            },
+            "total_tokens": 883
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Identifying Sydney clues**\n\nI need to think of clues about Sydney without using too many direct synonyms or derivatives. It shouldn't be too obvious, right? Some ideas might include iconic things like the Opera House, Harbour, or even koalas and kangaroos, but I want to keep it subtle. A word like \"beach\" could work, but it's pretty broad. Mentioning \"Australia\" might be too direct since it's so strongly associated with Sydney, but it does work as a clue, doesn't it? I want good clues without being too obvious!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bondi"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P2",
+          "word": "Opera"
+        },
+        {
+          "player_id": "P4",
+          "word": "Harbour"
+        },
+        {
+          "player_id": "P5",
+          "word": "Blue"
+        },
+        {
+          "player_id": "P1",
+          "word": "koala"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fjord"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bridge"
+        },
+        {
+          "player_id": "P4",
+          "word": "Kangaroo"
+        },
+        {
+          "player_id": "P5",
+          "word": "Olympic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bondi"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tide",
+          "elapsed_seconds": 5.3107142000008025,
+          "usage": {
+            "input_tokens": 718,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tide"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P2",
+          "word": "Opera"
+        },
+        {
+          "player_id": "P4",
+          "word": "Harbour"
+        },
+        {
+          "player_id": "P5",
+          "word": "Blue"
+        },
+        {
+          "player_id": "P1",
+          "word": "koala"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fjord"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bridge"
+        },
+        {
+          "player_id": "P4",
+          "word": "Kangaroo"
+        },
+        {
+          "player_id": "P5",
+          "word": "Olympic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bondi"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tide"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ferry",
+          "elapsed_seconds": 4.009795399999348,
+          "usage": {
+            "initial_input_tokens": 762,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 762
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 762,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 381,
+            "total_tokens": 1145,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Formulating My Move in the Sydney Word Chain**\n\nLooking over the current board state and our progression through Round 3, I can clearly see that the collective theme centers squarely on Sydney, Australia. My previous contributions—\"Opera\" and \"Bridge\"—helped steer us down this iconic landmark path, while others have cleverly layered in geographic and cultural touchstones like \"Harbour,\" \"Koala,\" \"Kangaroo,\" \"Bondi,\" and \"Tide.\" \n\nSince I cannot repeat any word previously played by anyone in the game, and I need to maintain our subtle momentum without giving the game away too obviously to any potential impostors, I need a fresh yet unmistakably Sydney-centric term. Transport is a massive part of the city's identity, especially crossing the water. Therefore, my next contribution will be **\"Ferry.\"**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ferry"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P2",
+          "word": "Opera"
+        },
+        {
+          "player_id": "P4",
+          "word": "Harbour"
+        },
+        {
+          "player_id": "P5",
+          "word": "Blue"
+        },
+        {
+          "player_id": "P1",
+          "word": "koala"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fjord"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bridge"
+        },
+        {
+          "player_id": "P4",
+          "word": "Kangaroo"
+        },
+        {
+          "player_id": "P5",
+          "word": "Olympic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bondi"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tide"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ferry"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Quay",
+          "elapsed_seconds": 3.569039400001202,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1043,
+            "output_tokens": 289,
+            "output_tokens_details": {
+              "thinking_tokens": 284
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4 and not the impostor, with the secret word being Sydney. I've already mentioned Harbour and Kangaroo, so I need a fresh clue that avoids every word already spoken and anything too close to Sydney itself. \"Opera\" is taken, so I'm looking for another association.\n\nI'm weighing \"Skyline\" and \"Wharf\" against \"Australia,\" which feels too strongly tied to Sydney. \"Quay\" looks like a good fit, though it's close to \"Harbour,\" so I'm checking that it's a different word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Quay"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P2",
+          "word": "Opera"
+        },
+        {
+          "player_id": "P4",
+          "word": "Harbour"
+        },
+        {
+          "player_id": "P5",
+          "word": "Blue"
+        },
+        {
+          "player_id": "P1",
+          "word": "koala"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fjord"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bridge"
+        },
+        {
+          "player_id": "P4",
+          "word": "Kangaroo"
+        },
+        {
+          "player_id": "P5",
+          "word": "Olympic"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bondi"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tide"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ferry"
+        },
+        {
+          "player_id": "P4",
+          "word": "Quay"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sydney",
+          "elapsed_seconds": 11.076643200000035,
+          "usage": {
+            "input_tokens": 790,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Sydney",
+          "rejection_reason": "secret_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Harbour",
+          "elapsed_seconds": 12.125002200000381,
+          "usage": {
+            "input_tokens": 810,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Harbour",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 3,
+          "raw_text": "Sydney",
+          "elapsed_seconds": 11.473755799999708,
+          "usage": {
+            "input_tokens": 813,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Sydney",
+          "rejection_reason": "secret_word"
+        }
+      ],
+      "accepted_word": null
+    }
+  ],
+  "votes": [],
+  "vote_attempts": [],
+  "selected_player_id": null,
+  "final_guess": null,
+  "post_game_guess": null
+}

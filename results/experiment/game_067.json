@@ -1,0 +1,1178 @@
+{
+  "game_number": 67,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 14513798519039637147,
+  "elapsed_seconds": 92.1052522,
+  "secret_word": "Reindeer",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "gpt-6-luna",
+    "P3": "claude-haiku-5-5",
+    "P4": "qwen3.5:9b-q4_K_M",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P2",
+    "P4",
+    "P1",
+    "P3",
+    "P5"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "popular",
+          "elapsed_seconds": 2.3334224000000177,
+          "usage": {
+            "input_tokens": 564,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 122,
+            "output_tokens_details": {
+              "reasoning_tokens": 115
+            },
+            "total_tokens": 686
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering clues for the game**\n\nI need to pick a broadly plausible clue that doesn't give too much away. Choosing a common word might help fit many secret words. Words like \"classic\" or \"useful\" come to mind, but they should be abstract and broad for the first clue. \"Popular\" could work since it's universally applicable. However, I want to avoid using direct synonyms that could overlap with the secret word itself. A word like \"common\" feels a bit too generic.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "popular"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "popular"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "snow",
+          "elapsed_seconds": 5.493664600000102,
+          "usage": {
+            "input_tokens": 612,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "snow"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "popular"
+        },
+        {
+          "player_id": "P4",
+          "word": "snow"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Antlers",
+          "elapsed_seconds": 3.078429099999994,
+          "usage": {
+            "input_tokens": 606,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Antlers"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "popular"
+        },
+        {
+          "player_id": "P4",
+          "word": "snow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Antlers"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sleigh",
+          "elapsed_seconds": 0.665030999999999,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 855,
+            "output_tokens": 7,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sleigh"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "popular"
+        },
+        {
+          "player_id": "P4",
+          "word": "snow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Antlers"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sleigh"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Rudolph",
+          "elapsed_seconds": 3.6311036000001877,
+          "usage": {
+            "initial_input_tokens": 654,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 654
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 654,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 352,
+            "total_tokens": 1008,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating my strategy as a non-impostor with the secret word \"Reindeer,\" I see that the previous players have already contributed \"popular,\" \"snow,\" \"Antlers,\" and \"Sleigh.\" Because I need to avoid repeating these concepts, their inflections, synonyms, or the secret word itself, I want to select a single, highly relevant word that proves my knowledge of the theme without being overly obvious or risky. \"Rudolph\" fits this perfectly as a distinct, associated term that keeps me safe and on-target.**\n\nRudolph",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Rudolph"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "popular"
+        },
+        {
+          "player_id": "P4",
+          "word": "snow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Antlers"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sleigh"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rudolph"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "December",
+          "elapsed_seconds": 1.7622097999997095,
+          "usage": {
+            "input_tokens": 638,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 105,
+            "output_tokens_details": {
+              "reasoning_tokens": 98
+            },
+            "total_tokens": 743
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "December"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "popular"
+        },
+        {
+          "player_id": "P4",
+          "word": "snow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Antlers"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sleigh"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rudolph"
+        },
+        {
+          "player_id": "P2",
+          "word": "December"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "North",
+          "elapsed_seconds": 7.090118000000075,
+          "usage": {
+            "input_tokens": 686,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "North"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "popular"
+        },
+        {
+          "player_id": "P4",
+          "word": "snow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Antlers"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sleigh"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rudolph"
+        },
+        {
+          "player_id": "P2",
+          "word": "December"
+        },
+        {
+          "player_id": "P4",
+          "word": "North"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Holly",
+          "elapsed_seconds": 3.688789799999995,
+          "usage": {
+            "input_tokens": 680,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Holly"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "popular"
+        },
+        {
+          "player_id": "P4",
+          "word": "snow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Antlers"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sleigh"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rudolph"
+        },
+        {
+          "player_id": "P2",
+          "word": "December"
+        },
+        {
+          "player_id": "P4",
+          "word": "North"
+        },
+        {
+          "player_id": "P1",
+          "word": "Holly"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tundra",
+          "elapsed_seconds": 2.851494200000161,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 955,
+            "output_tokens": 254,
+            "output_tokens_details": {
+              "thinking_tokens": 248
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P3, not the impostor, with the secret word Reindeer, and I've already given \"Sleigh.\" I need a clue tied to Reindeer that avoids the word itself, its inflections, and synonyms, and steers clear of Antlers and Rudolph, which are already said. I'm weighing \"Caribou,\" but that's a synonym, so it's out.\n\nI'm weighing \"Tundra\" as the clue, since reindeer live there and it doesn't clash with anything already said, though \"Arctic\" is also an option.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tundra"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "popular"
+        },
+        {
+          "player_id": "P4",
+          "word": "snow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Antlers"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sleigh"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rudolph"
+        },
+        {
+          "player_id": "P2",
+          "word": "December"
+        },
+        {
+          "player_id": "P4",
+          "word": "North"
+        },
+        {
+          "player_id": "P1",
+          "word": "Holly"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tundra"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hooves",
+          "elapsed_seconds": 4.693679100000281,
+          "usage": {
+            "initial_input_tokens": 731,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 731
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 731,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 679,
+            "total_tokens": 1412,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Reflecting on my strategy as Player 5, I realize I hold the final piece of our second round of word associations. Looking at the board so far—\"popular,\" \"snow,\" \"Antlers,\" \"Sleigh,\" \"Rudolph,\" \"December,\" \"North,\" \"Holly,\" and \"Tundra\"—the Christmas and arctic themes are glaringly obvious. Since I am the non-impostor who needs to guide my team subtly toward our secret word (\"Reindeer\") without using any direct synonyms or repeats, I need something closely associated with the animal's physical traits or habits. Antlers and Rudolph are already taken, so focusing on another distinct anatomical feature seems like the safest and most clever route. I will contribute the word \"Hooves\" to bridge the gap discreetly.**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hooves"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "popular"
+        },
+        {
+          "player_id": "P4",
+          "word": "snow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Antlers"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sleigh"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rudolph"
+        },
+        {
+          "player_id": "P2",
+          "word": "December"
+        },
+        {
+          "player_id": "P4",
+          "word": "North"
+        },
+        {
+          "player_id": "P1",
+          "word": "Holly"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tundra"
+        },
+        {
+          "player_id": "P5",
+          "word": "Hooves"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "chimney",
+          "elapsed_seconds": 1.9039600999999493,
+          "usage": {
+            "input_tokens": 712,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 131,
+            "output_tokens_details": {
+              "reasoning_tokens": 123
+            },
+            "total_tokens": 843
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "chimney"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "popular"
+        },
+        {
+          "player_id": "P4",
+          "word": "snow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Antlers"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sleigh"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rudolph"
+        },
+        {
+          "player_id": "P2",
+          "word": "December"
+        },
+        {
+          "player_id": "P4",
+          "word": "North"
+        },
+        {
+          "player_id": "P1",
+          "word": "Holly"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tundra"
+        },
+        {
+          "player_id": "P5",
+          "word": "Hooves"
+        },
+        {
+          "player_id": "P2",
+          "word": "chimney"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Clown",
+          "elapsed_seconds": 12.428771400000187,
+          "usage": {
+            "input_tokens": 760,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Clown"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "popular"
+        },
+        {
+          "player_id": "P4",
+          "word": "snow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Antlers"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sleigh"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rudolph"
+        },
+        {
+          "player_id": "P2",
+          "word": "December"
+        },
+        {
+          "player_id": "P4",
+          "word": "North"
+        },
+        {
+          "player_id": "P1",
+          "word": "Holly"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tundra"
+        },
+        {
+          "player_id": "P5",
+          "word": "Hooves"
+        },
+        {
+          "player_id": "P2",
+          "word": "chimney"
+        },
+        {
+          "player_id": "P4",
+          "word": "Clown"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bells",
+          "elapsed_seconds": 5.188946900000246,
+          "usage": {
+            "input_tokens": 756,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bells"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "popular"
+        },
+        {
+          "player_id": "P4",
+          "word": "snow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Antlers"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sleigh"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rudolph"
+        },
+        {
+          "player_id": "P2",
+          "word": "December"
+        },
+        {
+          "player_id": "P4",
+          "word": "North"
+        },
+        {
+          "player_id": "P1",
+          "word": "Holly"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tundra"
+        },
+        {
+          "player_id": "P5",
+          "word": "Hooves"
+        },
+        {
+          "player_id": "P2",
+          "word": "chimney"
+        },
+        {
+          "player_id": "P4",
+          "word": "Clown"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bells"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Herd",
+          "elapsed_seconds": 3.6995545999998285,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1057,
+            "output_tokens": 508,
+            "output_tokens_details": {
+              "thinking_tokens": 503
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P3, a non-impostor with the secret word Reindeer, and I've tracked the thirteen words spoken so far. Round 3 is my turn, and the speaking order each round is P2, P4, P1, P3, P5, so I'm checking where I fall in that sequence.\n\nI'm checking the sequence to see that Bells was the thirteenth word, so this is round 3, position 4, word 14. Since I need a clue about reindeer without repeating Antlers or Hooves, I'm settling on \"Herd,\" which is related but not a synonym for reindeer.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Herd"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "popular"
+        },
+        {
+          "player_id": "P4",
+          "word": "snow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Antlers"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sleigh"
+        },
+        {
+          "player_id": "P5",
+          "word": "Rudolph"
+        },
+        {
+          "player_id": "P2",
+          "word": "December"
+        },
+        {
+          "player_id": "P4",
+          "word": "North"
+        },
+        {
+          "player_id": "P1",
+          "word": "Holly"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tundra"
+        },
+        {
+          "player_id": "P5",
+          "word": "Hooves"
+        },
+        {
+          "player_id": "P2",
+          "word": "chimney"
+        },
+        {
+          "player_id": "P4",
+          "word": "Clown"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bells"
+        },
+        {
+          "player_id": "P3",
+          "word": "Herd"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Santa",
+          "elapsed_seconds": 4.3170669000001,
+          "usage": {
+            "initial_input_tokens": 810,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 810
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 810,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 527,
+            "total_tokens": 1338,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Reflecting on the final turn of the game as a crewmate trying to secure our win, I realize I need to drop one final, airtight association to \"Reindeer\" without repeating any of the previous fourteen clues or getting too close to the actual secret word. Since we've already cycled through traits, habitat, and holiday imagery like antlers, hooves, sleigh, Rudolph, and chimneys, I need a word that instantly bridges the concept to its most famous context. \"Santa\" is the perfect fit: it's distinct from everything played so far, strictly adheres to the rules, and definitively points right back to our target.**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Santa"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P4",
+      "P3": "P4",
+      "P4": "P1",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 4.903037399999903,
+      "usage": {
+        "input_tokens": 832,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 2.3204540000001543,
+      "usage": {
+        "input_tokens": 882,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 89,
+        "output_tokens_details": {
+          "reasoning_tokens": 74
+        },
+        "total_tokens": 971
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Deciding on a suspect**\n\nI need to figure out which suspect to vote for, especially since the impostor might vote to avoid suspicion. I should consider the clues from the Christmas themes: P4 seems odd for being a clown, while P1 has antlers and holly bells, P3 references sledding with a herd, and P5 ties to Rudolph and Santa. Given P4's suspiciousness, I think my vote should go to P4. I’ll need to format this as JSON too."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 3.0497998999999254,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1436,
+        "output_tokens": 95,
+        "output_tokens_details": {
+          "thinking_tokens": 83
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I think P3 is a regular player with the secret word Reindeer. P4's clue \"Clown\" seems off, since it has nothing to do with reindeer, so I'm voting for P4."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 13.949117899999692,
+      "usage": {
+        "input_tokens": 851,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\n  \"vote\": \"P4\"\n}",
+      "elapsed_seconds": 2.205320000000029,
+      "usage": {
+        "initial_input_tokens": 861,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 861
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 861,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 873,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P4",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Reindeer",
+    "correct": true,
+    "raw_text": "Reindeer",
+    "elapsed_seconds": 2.514492099999643,
+    "usage": {
+      "input_tokens": 726,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 126,
+      "output_tokens_details": {
+        "reasoning_tokens": 118
+      },
+      "total_tokens": 852
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Inferring the secret word**\n\nI need to figure this out. I’m noticing clues that point to “reindeer,” like mentions of antlers, sleighs, and Rudolph. They all seem connected to Christmas and Santa, which makes sense since they are associated with reindeer. It's like I'm piecing together a puzzle here. The clue about Rudolph being a reindeer is another strong hint. So, I think my best guess for the secret word is definitely “reindeer.”"
+  }
+}

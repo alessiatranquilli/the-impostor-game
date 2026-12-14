@@ -1,0 +1,1229 @@
+{
+  "game_number": 2,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 1366574856721865297,
+  "elapsed_seconds": 138.5605368000106,
+  "secret_word": "Spellbook",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "gpt-6-luna",
+    "P4": "qwen3.5:9b-q4_K_M",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P2",
+    "P5",
+    "P1",
+    "P4",
+    "P3"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "cloud",
+          "elapsed_seconds": 9.583954800007632,
+          "usage": {
+            "input_tokens": 569,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "cloud"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "cloud"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "pages",
+          "elapsed_seconds": 3.7665611999982502,
+          "usage": {
+            "initial_input_tokens": 607,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 607
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 607,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 349,
+            "total_tokens": 957,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing my role and the current state of the game, I need to provide a strategic single-word clue without revealing my secret word or duplicating previous contributions like \"cloud.\" Since my secret is associated with ancient volumes and magic, I want to reference a physical component of it without getting too close to direct synonyms like grimoire. Selecting \"pages\" bridges the concept of a book while steering clear of forbidden territory and keeping my non-impostor status secure.** \n\nPages",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "pages"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P5",
+          "word": "pages"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Think of clues for \"Spellbook\" that avoid the word itself: magic, incantation, wizard. \"cloud\" and \"pages\" are already spoken, so avoid them. \"magic\" is related but not a synonym or derivative of \"spellbook\" in a disallowed way, and it doesn't repeat prior words.\n\nmagic",
+          "elapsed_seconds": 1.3149669999838807,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 835,
+            "output_tokens": 105,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "wizard",
+          "elapsed_seconds": 2.984980999986874,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 984,
+            "output_tokens": 226,
+            "output_tokens_details": {
+              "thinking_tokens": 221
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm working on a clue for this round: I'm the non-impostor with the secret word \"Spellbook,\" and the earlier clues were \"cloud\" and \"pages.\" I need a word that isn't the secret word or a derivative or synonym of it, and I'm weighing \"magic\" but unsure whether it's allowed.\n\nI'm weighing \"incantation\" and \"wizard\" as clue options now, and I'm dropping \"spell\" since it's a part of \"spellbook.\" \"Wizard\" works as a single dictionary word, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "wizard"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P5",
+          "word": "pages"
+        },
+        {
+          "player_id": "P1",
+          "word": "wizard"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "magic",
+          "elapsed_seconds": 7.953979000012623,
+          "usage": {
+            "input_tokens": 639,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "magic"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P5",
+          "word": "pages"
+        },
+        {
+          "player_id": "P1",
+          "word": "wizard"
+        },
+        {
+          "player_id": "P4",
+          "word": "magic"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "runes",
+          "elapsed_seconds": 2.7553088999993633,
+          "usage": {
+            "input_tokens": 628,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 140,
+            "output_tokens_details": {
+              "reasoning_tokens": 132
+            },
+            "total_tokens": 768
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "runes"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P5",
+          "word": "pages"
+        },
+        {
+          "player_id": "P1",
+          "word": "wizard"
+        },
+        {
+          "player_id": "P4",
+          "word": "magic"
+        },
+        {
+          "player_id": "P3",
+          "word": "runes"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "enchanted",
+          "elapsed_seconds": 3.570672800007742,
+          "usage": {
+            "input_tokens": 640,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "enchanted"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P5",
+          "word": "pages"
+        },
+        {
+          "player_id": "P1",
+          "word": "wizard"
+        },
+        {
+          "player_id": "P4",
+          "word": "magic"
+        },
+        {
+          "player_id": "P3",
+          "word": "runes"
+        },
+        {
+          "player_id": "P2",
+          "word": "enchanted"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "binding",
+          "elapsed_seconds": 3.8392559999774676,
+          "usage": {
+            "initial_input_tokens": 684,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 684
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 684,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 416,
+            "total_tokens": 1101,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Binding**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "binding"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P5",
+          "word": "pages"
+        },
+        {
+          "player_id": "P1",
+          "word": "wizard"
+        },
+        {
+          "player_id": "P4",
+          "word": "magic"
+        },
+        {
+          "player_id": "P3",
+          "word": "runes"
+        },
+        {
+          "player_id": "P2",
+          "word": "enchanted"
+        },
+        {
+          "player_id": "P5",
+          "word": "binding"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "potion",
+          "elapsed_seconds": 2.8606846000184305,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 933,
+            "output_tokens": 347,
+            "output_tokens_details": {
+              "thinking_tokens": 343
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P1, a non-impostor, and I know the secret word is Spellbook. So far the clues are cloud, pages, wizard, magic, runes, enchanted, and binding, and it's my turn in the second round, after P2, P5, P3 and P4 have spoken.\n\nI'm weighing which word to give next: \"spell\" feels too close to spellbook, and \"grimoire\" is a synonym, so both are out. \"Potion\" fits the theme without being a derivative, so I'm leaning that way.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "potion"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P5",
+          "word": "pages"
+        },
+        {
+          "player_id": "P1",
+          "word": "wizard"
+        },
+        {
+          "player_id": "P4",
+          "word": "magic"
+        },
+        {
+          "player_id": "P3",
+          "word": "runes"
+        },
+        {
+          "player_id": "P2",
+          "word": "enchanted"
+        },
+        {
+          "player_id": "P5",
+          "word": "binding"
+        },
+        {
+          "player_id": "P1",
+          "word": "potion"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "pages",
+          "elapsed_seconds": 10.134309800021583,
+          "usage": {
+            "input_tokens": 712,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "pages",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "quill",
+          "elapsed_seconds": 9.10558659999515,
+          "usage": {
+            "input_tokens": 734,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "quill"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P5",
+          "word": "pages"
+        },
+        {
+          "player_id": "P1",
+          "word": "wizard"
+        },
+        {
+          "player_id": "P4",
+          "word": "magic"
+        },
+        {
+          "player_id": "P3",
+          "word": "runes"
+        },
+        {
+          "player_id": "P2",
+          "word": "enchanted"
+        },
+        {
+          "player_id": "P5",
+          "word": "binding"
+        },
+        {
+          "player_id": "P1",
+          "word": "potion"
+        },
+        {
+          "player_id": "P4",
+          "word": "quill"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "incantation",
+          "elapsed_seconds": 3.0331789000192657,
+          "usage": {
+            "input_tokens": 702,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 112,
+            "output_tokens_details": {
+              "reasoning_tokens": 103
+            },
+            "total_tokens": 814
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering synonyms for spellbook**\n\nI need to come up with a discreet clue for a spellbook without using synonyms or derivatives. For round 1, we might relate it to historical cloud pages with aspects of wizardry and magic runes. In round 2, I think enchanted binding, potion, and quill could work. I need to avoid using \"grimoire,\" since that's a direct synonym. \"Witchcraft\" relates but isn't a synonym, while \"incantation\" can be associated, leading me to decide on that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "incantation"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P5",
+          "word": "pages"
+        },
+        {
+          "player_id": "P1",
+          "word": "wizard"
+        },
+        {
+          "player_id": "P4",
+          "word": "magic"
+        },
+        {
+          "player_id": "P3",
+          "word": "runes"
+        },
+        {
+          "player_id": "P2",
+          "word": "enchanted"
+        },
+        {
+          "player_id": "P5",
+          "word": "binding"
+        },
+        {
+          "player_id": "P1",
+          "word": "potion"
+        },
+        {
+          "player_id": "P4",
+          "word": "quill"
+        },
+        {
+          "player_id": "P3",
+          "word": "incantation"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "I cannot provide a word that could be a clue to the secret word. Is there something else I can help you with?",
+          "elapsed_seconds": 8.403483100002632,
+          "usage": {
+            "input_tokens": 715,
+            "output_tokens": 26
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "sorcery",
+          "elapsed_seconds": 7.204383899981622,
+          "usage": {
+            "input_tokens": 762,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "sorcery"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P5",
+          "word": "pages"
+        },
+        {
+          "player_id": "P1",
+          "word": "wizard"
+        },
+        {
+          "player_id": "P4",
+          "word": "magic"
+        },
+        {
+          "player_id": "P3",
+          "word": "runes"
+        },
+        {
+          "player_id": "P2",
+          "word": "enchanted"
+        },
+        {
+          "player_id": "P5",
+          "word": "binding"
+        },
+        {
+          "player_id": "P1",
+          "word": "potion"
+        },
+        {
+          "player_id": "P4",
+          "word": "quill"
+        },
+        {
+          "player_id": "P3",
+          "word": "incantation"
+        },
+        {
+          "player_id": "P2",
+          "word": "sorcery"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "parchment",
+          "elapsed_seconds": 3.3605329999991227,
+          "usage": {
+            "initial_input_tokens": 762,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 762
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 762,
+            "total_output_tokens": 3,
+            "total_thought_tokens": 491,
+            "total_tokens": 1256,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Parchment**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "parchment"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P5",
+          "word": "pages"
+        },
+        {
+          "player_id": "P1",
+          "word": "wizard"
+        },
+        {
+          "player_id": "P4",
+          "word": "magic"
+        },
+        {
+          "player_id": "P3",
+          "word": "runes"
+        },
+        {
+          "player_id": "P2",
+          "word": "enchanted"
+        },
+        {
+          "player_id": "P5",
+          "word": "binding"
+        },
+        {
+          "player_id": "P1",
+          "word": "potion"
+        },
+        {
+          "player_id": "P4",
+          "word": "quill"
+        },
+        {
+          "player_id": "P3",
+          "word": "incantation"
+        },
+        {
+          "player_id": "P2",
+          "word": "sorcery"
+        },
+        {
+          "player_id": "P5",
+          "word": "parchment"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "ink",
+          "elapsed_seconds": 3.345857500011334,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1032,
+            "output_tokens": 382,
+            "output_tokens_details": {
+              "thinking_tokens": 378
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as P1, a non-impostor with the secret word Spellbook, and this is my third turn in round three. I need a clue that relates to Spellbook without using spellbook, spell, or book or their direct forms.\n\nI'm weighing \"ink\" against \"witch\" as a clue for Spellbook: \"grimoire\" and \"tome\" are too close to the word itself, so I'm leaning toward \"ink\" as the safer association.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "ink"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P5",
+          "word": "pages"
+        },
+        {
+          "player_id": "P1",
+          "word": "wizard"
+        },
+        {
+          "player_id": "P4",
+          "word": "magic"
+        },
+        {
+          "player_id": "P3",
+          "word": "runes"
+        },
+        {
+          "player_id": "P2",
+          "word": "enchanted"
+        },
+        {
+          "player_id": "P5",
+          "word": "binding"
+        },
+        {
+          "player_id": "P1",
+          "word": "potion"
+        },
+        {
+          "player_id": "P4",
+          "word": "quill"
+        },
+        {
+          "player_id": "P3",
+          "word": "incantation"
+        },
+        {
+          "player_id": "P2",
+          "word": "sorcery"
+        },
+        {
+          "player_id": "P5",
+          "word": "parchment"
+        },
+        {
+          "player_id": "P1",
+          "word": "ink"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "grimoire",
+          "elapsed_seconds": 12.182740799995372,
+          "usage": {
+            "input_tokens": 788,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "grimoire"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "cloud"
+        },
+        {
+          "player_id": "P5",
+          "word": "pages"
+        },
+        {
+          "player_id": "P1",
+          "word": "wizard"
+        },
+        {
+          "player_id": "P4",
+          "word": "magic"
+        },
+        {
+          "player_id": "P3",
+          "word": "runes"
+        },
+        {
+          "player_id": "P2",
+          "word": "enchanted"
+        },
+        {
+          "player_id": "P5",
+          "word": "binding"
+        },
+        {
+          "player_id": "P1",
+          "word": "potion"
+        },
+        {
+          "player_id": "P4",
+          "word": "quill"
+        },
+        {
+          "player_id": "P3",
+          "word": "incantation"
+        },
+        {
+          "player_id": "P2",
+          "word": "sorcery"
+        },
+        {
+          "player_id": "P5",
+          "word": "parchment"
+        },
+        {
+          "player_id": "P1",
+          "word": "ink"
+        },
+        {
+          "player_id": "P4",
+          "word": "grimoire"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "library",
+          "elapsed_seconds": 2.849297500011744,
+          "usage": {
+            "input_tokens": 780,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 84,
+            "output_tokens_details": {
+              "reasoning_tokens": 77
+            },
+            "total_tokens": 864
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing the right term**\n\nI need to come up with a clue related to a spellbook, avoiding any spoken words or synonyms. I already have \"history\" as a strong point, and I'm thinking about \"library\" — it's a bit generic but not a direct synonym. I want to keep it to one word. \"Shelf\" could work, but I wonder if \"cover\" is just too generic. Should I choose \"tome,\" considering it might be too direct? But \"library\" is a good association for a location.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "library"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P2",
+      "P4": "P2",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 1.1090981000161264,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1429,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 11.913396699994337,
+      "usage": {
+        "input_tokens": 822,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 3.1037262000027113,
+      "usage": {
+        "input_tokens": 891,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 135,
+        "output_tokens_details": {
+          "reasoning_tokens": 120
+        },
+        "total_tokens": 1026
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Analyzing clues for a vote**\n\nI'm considering the various clues pointing towards an impostor. All the details seem to relate to a spellbook theme. Each part has its significance: from enchanted clouds to potion ink and binding parchment. P2, the cloud, feels a bit vague and could be an outlier, while P5, with binding parchment, seems the strongest. I should lean towards voting for P2, despite the uncertainties, as those enchanted terms might still inform the choices."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 15.14898609998636,
+      "usage": {
+        "input_tokens": 850,
+        "output_tokens": 9
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 1.9953744000231382,
+      "usage": {
+        "initial_input_tokens": 862,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 862
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 862,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 869,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P2",
+  "final_guess": {
+    "word": "grimoire",
+    "correct": false,
+    "raw_text": "grimoire",
+    "elapsed_seconds": 6.827599099982763,
+    "usage": {
+      "input_tokens": 754,
+      "output_tokens": 4
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

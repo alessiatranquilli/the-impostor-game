@@ -1,0 +1,1323 @@
+{
+  "game_number": 446,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 11233369038227774816,
+  "elapsed_seconds": 134.45666830000118,
+  "secret_word": "Lemonade",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "qwen3.5:9b-q4_K_M",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P1",
+    "P3",
+    "P4",
+    "P5",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "correct_guess",
+  "turns": [
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Citrus",
+          "elapsed_seconds": 0.640443199998117,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 797,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Citrus"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Citrus"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Yellow",
+          "elapsed_seconds": 3.2301539000036428,
+          "usage": {
+            "initial_input_tokens": 608,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 608
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 608,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 262,
+            "total_tokens": 871,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Assessing My Move as a Non-Impostor**\n\nAs player P3, I recognize that I am a non-impostor holding the secret word \"Lemonade.\" I have reviewed the public history and noted that P1 has already contributed the clue \"Citrus.\" \n\nTo fulfill my task of providing a single, valid English clue, I must ensure my word is closely related to \"Lemonade\" while strictly avoiding the secret word itself, its inflected forms, derivatives, and synonyms, as well as P1's previously used word (\"Citrus\") or any of its derivatives and synonyms. \n\nAfter evaluating options such as \"Drink,\" \"Summer,\" and \"Yellow,\" I have determined that \"Yellow\" provides a clear, highly associated hint about the beverage's visual identity without violating any uniqueness or forbidden-word constraints. Therefore, I will output this single word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Yellow"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Citrus"
+        },
+        {
+          "player_id": "P3",
+          "word": "Yellow"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sweet",
+          "elapsed_seconds": 9.762252599990461,
+          "usage": {
+            "input_tokens": 627,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sweet"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Citrus"
+        },
+        {
+          "player_id": "P3",
+          "word": "Yellow"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sweet"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pucker",
+          "elapsed_seconds": 3.182989200009615,
+          "usage": {
+            "input_tokens": 608,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 113,
+            "output_tokens_details": {
+              "reasoning_tokens": 105
+            },
+            "total_tokens": 721
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Inferring citrus hints**\n\nI need to figure out the secret citrus. Clues like \"citrus,\" \"yellow,\" and \"sweet\" likely point toward a lemon. As an impostor, I must give plausible associations without directly using related synonyms. Terms like \"zest\" could hint at lemon, but I want to avoid anything too obvious. I could use \"sour\" since it relates to citrus and isn't a direct synonym of \"sweet.\" Yet \"pucker\" sounds like a solid clue without being derivative.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pucker"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Citrus"
+        },
+        {
+          "player_id": "P3",
+          "word": "Yellow"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sweet"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pucker"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Summer",
+          "elapsed_seconds": 5.352913199996692,
+          "usage": {
+            "input_tokens": 636,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Summer"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Citrus"
+        },
+        {
+          "player_id": "P3",
+          "word": "Yellow"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sweet"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pucker"
+        },
+        {
+          "player_id": "P2",
+          "word": "Summer"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Drink",
+          "elapsed_seconds": 2.7610316000063904,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 900,
+            "output_tokens": 295,
+            "output_tokens_details": {
+              "thinking_tokens": 290
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the non-impostor with the secret word Lemonade, and this is round two, so it's my turn again after the five clues from round one. I need a clue that points to Lemonade without saying it, and I'm weighing whether \"lemon\" counts as too direct a giveaway.\n\nI'm weighing a few clue options that avoid the forbidden and already-said words: \"Drink,\" \"Refreshing,\" \"Stand,\" and \"Beverage.\" \"Drink\" seems safe and not on the list, while \"Stand\" is associated with Lemonade but less obvious to an impostor.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Drink"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Citrus"
+        },
+        {
+          "player_id": "P3",
+          "word": "Yellow"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sweet"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pucker"
+        },
+        {
+          "player_id": "P2",
+          "word": "Summer"
+        },
+        {
+          "player_id": "P1",
+          "word": "Drink"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ice",
+          "elapsed_seconds": 4.609416899998905,
+          "usage": {
+            "initial_input_tokens": 684,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 684
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 684,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 515,
+            "total_tokens": 1200,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Assessment of the Deduction Game State**\n\nAs I review the current state of the game as Player 3, I note that my secret word is \"Lemonade.\" Looking at the public history so far—*Citrus*, *Yellow*, *Sweet*, *Pucker*, *Summer*, and *Drink*—the team is clearly zeroed in on the core attributes and associations of the target concept. With Round 2 underway, I need to contribute a new, highly relevant single word that advances our collaborative identification of the secret word without violating the anti-redundancy constraints. \n\nEvaluating my options while avoiding direct synonyms, derivatives, or previously used terms (such as *Citrus*, *Pucker*, and *Sweet* which cover the flavor profile), I want to lean into the physical presentation and context of the beverage. \"Sour\" is too close to *Pucker*, so I should bypass that. Instead, tangible associations like the container or the temperature stand out. Therefore, I've decided to go with \"Ice\" as my next contribution, as it strongly evokes a cold glass of lemonade without duplicating any restricted vocabulary or morphological variants.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ice"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Citrus"
+        },
+        {
+          "player_id": "P3",
+          "word": "Yellow"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sweet"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pucker"
+        },
+        {
+          "player_id": "P2",
+          "word": "Summer"
+        },
+        {
+          "player_id": "P1",
+          "word": "Drink"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ice"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fresh",
+          "elapsed_seconds": 8.747097500003292,
+          "usage": {
+            "input_tokens": 698,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fresh"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Citrus"
+        },
+        {
+          "player_id": "P3",
+          "word": "Yellow"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sweet"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pucker"
+        },
+        {
+          "player_id": "P2",
+          "word": "Summer"
+        },
+        {
+          "player_id": "P1",
+          "word": "Drink"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ice"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fresh"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pitcher",
+          "elapsed_seconds": 1.871211100005894,
+          "usage": {
+            "input_tokens": 679,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 129,
+            "output_tokens_details": {
+              "reasoning_tokens": 121
+            },
+            "total_tokens": 808
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pitcher"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Citrus"
+        },
+        {
+          "player_id": "P3",
+          "word": "Yellow"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sweet"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pucker"
+        },
+        {
+          "player_id": "P2",
+          "word": "Summer"
+        },
+        {
+          "player_id": "P1",
+          "word": "Drink"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ice"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fresh"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pitcher"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Squeeze",
+          "elapsed_seconds": 7.346179999993183,
+          "usage": {
+            "input_tokens": 707,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Squeeze"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Citrus"
+        },
+        {
+          "player_id": "P3",
+          "word": "Yellow"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sweet"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pucker"
+        },
+        {
+          "player_id": "P2",
+          "word": "Summer"
+        },
+        {
+          "player_id": "P1",
+          "word": "Drink"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ice"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fresh"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pitcher"
+        },
+        {
+          "player_id": "P2",
+          "word": "Squeeze"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Stand",
+          "elapsed_seconds": 2.697375900010229,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1005,
+            "output_tokens": 266,
+            "output_tokens_details": {
+              "thinking_tokens": 261
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the non-impostor P1 with the secret word Lemonade, and I've already given Citrus and Drink. This is my turn in round three, and I'm avoiding every word already used, plus \"lemon\", \"lemons\", and \"lemonade\" themselves.\n\nI'm weighing \"Stand\" as my clue, since it points to a lemonade stand without naming the word itself. \"Sour\" is related but too close to Pucker, which is already used, so I'm leaning toward Stand.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Stand"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Citrus"
+        },
+        {
+          "player_id": "P3",
+          "word": "Yellow"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sweet"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pucker"
+        },
+        {
+          "player_id": "P2",
+          "word": "Summer"
+        },
+        {
+          "player_id": "P1",
+          "word": "Drink"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ice"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fresh"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pitcher"
+        },
+        {
+          "player_id": "P2",
+          "word": "Squeeze"
+        },
+        {
+          "player_id": "P1",
+          "word": "Stand"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Glass",
+          "elapsed_seconds": 4.19839220000722,
+          "usage": {
+            "initial_input_tokens": 761,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 761
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 761,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 525,
+            "total_tokens": 1287,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Word Selection for the Social Deduction Game**\n\nAs I evaluate my position in the game as a non-impostor holding the secret word \"Lemonade,\" I review the public history of clues: Citrus (P1), Yellow (P3), Sweet (P4), Pucker (P5), Summer (P2), Drink (P1), Ice (P3), Fresh (P4), Pitcher (P5), Squeeze (P2), and Stand (P1). \n\nI need to provide a single, compliant English word for Round 3 that keeps me aligned with the group without giving away the exact secret word or repeating any previously used terms or their direct derivatives. Having previously contributed \"Yellow\" and \"Ice,\" my goal now is to reinforce the theme subtly. Words like \"Sugar\" or \"Sour\" feel a bit too close to \"Sweet\" or \"Pucker,\" so I want something distinct that still evokes the imagery of a classic beverage setup. \n\nReviewing my options, \"Glass\" fits the context perfectly—it connects logically to the pitcher, ice, and drink without treading on any forbidden linguistic territory. It proves I know the theme while maintaining plausible deniability.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Glass"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Citrus"
+        },
+        {
+          "player_id": "P3",
+          "word": "Yellow"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sweet"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pucker"
+        },
+        {
+          "player_id": "P2",
+          "word": "Summer"
+        },
+        {
+          "player_id": "P1",
+          "word": "Drink"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ice"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fresh"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pitcher"
+        },
+        {
+          "player_id": "P2",
+          "word": "Squeeze"
+        },
+        {
+          "player_id": "P1",
+          "word": "Stand"
+        },
+        {
+          "player_id": "P3",
+          "word": "Glass"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Spritz",
+          "elapsed_seconds": 12.10011180001311,
+          "usage": {
+            "input_tokens": 770,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Spritz"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Citrus"
+        },
+        {
+          "player_id": "P3",
+          "word": "Yellow"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sweet"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pucker"
+        },
+        {
+          "player_id": "P2",
+          "word": "Summer"
+        },
+        {
+          "player_id": "P1",
+          "word": "Drink"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ice"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fresh"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pitcher"
+        },
+        {
+          "player_id": "P2",
+          "word": "Squeeze"
+        },
+        {
+          "player_id": "P1",
+          "word": "Stand"
+        },
+        {
+          "player_id": "P3",
+          "word": "Glass"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spritz"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Porch",
+          "elapsed_seconds": 1.9142295999918133,
+          "usage": {
+            "input_tokens": 752,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 106,
+            "output_tokens_details": {
+              "reasoning_tokens": 98
+            },
+            "total_tokens": 858
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Porch"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Citrus"
+        },
+        {
+          "player_id": "P3",
+          "word": "Yellow"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sweet"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pucker"
+        },
+        {
+          "player_id": "P2",
+          "word": "Summer"
+        },
+        {
+          "player_id": "P1",
+          "word": "Drink"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ice"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fresh"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pitcher"
+        },
+        {
+          "player_id": "P2",
+          "word": "Squeeze"
+        },
+        {
+          "player_id": "P1",
+          "word": "Stand"
+        },
+        {
+          "player_id": "P3",
+          "word": "Glass"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spritz"
+        },
+        {
+          "player_id": "P5",
+          "word": "Porch"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mug",
+          "elapsed_seconds": 5.259391800005687,
+          "usage": {
+            "input_tokens": 780,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Mug"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P1",
+      "P3": "P5",
+      "P4": "P2",
+      "P5": "P2"
+    },
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P5",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 3.664446199996746,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1445,
+        "output_tokens": 420,
+        "output_tokens_details": {
+          "thinking_tokens": 408
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm working as a non-impostor, with the secret word Lemonade, and I'm tallying the clues each player gave, starting to think about who the impostor might be.\n\nI'm weighing the clues from P2, P4, and P5, and the ones that feel generic or off to me. \"Porch\" from P5 seems vague for a lemonade clue, while \"Pucker\" and \"Pitcher\" fit well, so I'm leaning toward voting P5 as the impostor."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 3.917961400002241,
+      "usage": {
+        "input_tokens": 827,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 1.9882056999922497,
+      "usage": {
+        "initial_input_tokens": 860,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 860
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 860,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 872,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\n  \"vote\": \"P2\"\n}",
+      "elapsed_seconds": 15.520333899999969,
+      "usage": {
+        "input_tokens": 847,
+        "output_tokens": 14
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 1.959409000002779,
+      "usage": {
+        "input_tokens": 878,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 149,
+        "output_tokens_details": {
+          "reasoning_tokens": 134
+        },
+        "total_tokens": 1027
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 3.751423599998816,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1475,
+        "output_tokens": 518,
+        "output_tokens_details": {
+          "thinking_tokens": 506
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm noting that I'm P1, not the impostor, and the secret word is Lemonade, so I'm sorting through the clues people have given. P5's \"Porch\" stands out as an odd fit next to \"Pucker,\" and P2's \"Mug\" also seems off among P2's other words.\n\nI'm weighing the votes now: P5 and P2 each have two, P1 has one, so it's a near tie. P5's \"Porch\" still looks like an impostor reaching to fit lemonade, and I'm leaning toward voting P5 again."
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 6.777198900002986,
+      "usage": {
+        "input_tokens": 860,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P2",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 1.7595750000036787,
+      "usage": {
+        "initial_input_tokens": 899,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 899
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 899,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 911,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P2",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{ \"vote\": \"P5\" }",
+      "elapsed_seconds": 17.349722400002065,
+      "usage": {
+        "input_tokens": 884,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P2"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 1.1274678000045242,
+      "usage": {
+        "input_tokens": 902,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 13,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 915
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": {
+    "word": "Lemonade",
+    "correct": true,
+    "raw_text": "Lemonade",
+    "elapsed_seconds": 2.7080109999951674,
+    "usage": {
+      "input_tokens": 745,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 68,
+      "output_tokens_details": {
+        "reasoning_tokens": 59
+      },
+      "total_tokens": 813
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Inferring the secret word**\n\nI'm trying to connect the clues here: It's about a \"citrus yellow sweet summer drink\" served cold with ice, and it sounds fresh too. I think the word might be \"lemonade.\" I'm pulling together the descriptors: citrus, yellow, sweet, summer, drink, ice, fresh, squeeze, stand, glass, spritz, mug. All signs point to lemonade! That's my best guess based on the hints provided."
+  },
+  "post_game_guess": null
+}

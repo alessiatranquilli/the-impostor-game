@@ -1,0 +1,1166 @@
+{
+  "game_number": 193,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 10384119795257702606,
+  "elapsed_seconds": 88.37867670000196,
+  "secret_word": "Clock",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "claude-haiku-5-5",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P4",
+    "P5",
+    "P2",
+    "P1",
+    "P3"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "correct_guess",
+  "turns": [
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Alarm",
+          "elapsed_seconds": 3.615884599999845,
+          "usage": {
+            "initial_input_tokens": 591,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 591
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 591,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 328,
+            "total_tokens": 920,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating my strategy for the upcoming round, my goal is to provide a single, effective clue related to my secret word without giving away the answer or using prohibited terms. I need to select a word that strongly implies the concept while remaining distinct enough to avoid suspicion from any impostors. After weighing a few options, I’ve decided on a term closely associated with common household timepieces, which should signal my knowledge to the team clearly and concisely.**\n\nAlarm",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Alarm"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Alarm"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pendulum",
+          "elapsed_seconds": 2.3706735000014305,
+          "usage": {
+            "input_tokens": 585,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 59,
+            "output_tokens_details": {
+              "reasoning_tokens": 51
+            },
+            "total_tokens": 644
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Avoiding synonyms for clues**\n\nI need to be careful with choosing clues for \"clock.\" \"Alarm\" has already been mentioned, so I should avoid synonyms or direct derivatives. The word \"wrist\" seems like a good option, as it's associated with clocks, but it could be considered a direct reference. Maybe \"pendulum\" is a better choice since it's connected to clocks without being a synonym. I’ll go ahead and output that!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pendulum"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Alarm"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pendulum"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hands",
+          "elapsed_seconds": 0.759171099998639,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 837,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hands"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Alarm"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pendulum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hands"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Clock",
+          "elapsed_seconds": 5.775727799999004,
+          "usage": {
+            "input_tokens": 631,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Clock"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Alarm"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pendulum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hands"
+        },
+        {
+          "player_id": "P1",
+          "word": "Clock"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Spring",
+          "elapsed_seconds": 2.959447099998215,
+          "usage": {
+            "input_tokens": 634,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Spring"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Alarm"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pendulum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hands"
+        },
+        {
+          "player_id": "P1",
+          "word": "Clock"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spring"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Face",
+          "elapsed_seconds": 4.043834199997946,
+          "usage": {
+            "initial_input_tokens": 667,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 667
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 667,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 426,
+            "total_tokens": 1094,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating my strategy as a non-impostor in Round 2, I realize I need to provide a subtle yet relevant clue without violating the taboo rules.** Since the secret word is \"Clock\" and previous players have already mentioned \"Alarm,\" \"Pendulum,\" \"Hands,\" \"Clock,\" and \"Spring,\" I must strictly avoid repeating any of those terms, their inflections, or their direct synonyms. Looking at the remaining anatomical and mechanical features of a timepiece, \"Face\" stands out as a strong, non-suspicious association that keeps the connection clear for the crew while steering completely clear of the restricted vocabulary list.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Face"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Alarm"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pendulum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hands"
+        },
+        {
+          "player_id": "P1",
+          "word": "Clock"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spring"
+        },
+        {
+          "player_id": "P4",
+          "word": "Face"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cuckoo",
+          "elapsed_seconds": 2.749490100002731,
+          "usage": {
+            "input_tokens": 656,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 73,
+            "output_tokens_details": {
+              "reasoning_tokens": 64
+            },
+            "total_tokens": 729
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Identifying clock associations**\n\nI need to think about clocks and avoid repeating synonyms or derivatives. I already have \"clock\" itself, but I’m considering things like alarm, pendulum, and the hands of a clock. \"Wrist\" could work because it's related to watches, which is safe. However, I want to make sure my choice is clear. \"Cuckoo\" could also fit as it relates to a specific type of clock. I need to focus on single words that hint at clocks without being direct synonyms.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cuckoo"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Alarm"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pendulum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hands"
+        },
+        {
+          "player_id": "P1",
+          "word": "Clock"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spring"
+        },
+        {
+          "player_id": "P4",
+          "word": "Face"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cuckoo"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tick",
+          "elapsed_seconds": 3.2814041999990877,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 939,
+            "output_tokens": 425,
+            "output_tokens_details": {
+              "thinking_tokens": 420
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P2 with the secret word Clock, not an impostor. So far the words are Alarm, Pendulum, Hands, and Clock, and I already gave Hands earlier in this round. I'm working out who is likely the impostor.\n\nI'm weighing a few clue words related to Clock, like Time, Watch, Tick, and Minute, while avoiding anything already spoken. I'm going with Tick, since it's tied to clocks without being a synonym.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tick"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Alarm"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pendulum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hands"
+        },
+        {
+          "player_id": "P1",
+          "word": "Clock"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spring"
+        },
+        {
+          "player_id": "P4",
+          "word": "Face"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cuckoo"
+        },
+        {
+          "player_id": "P2",
+          "word": "Tick"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Gear",
+          "elapsed_seconds": 7.211589200000162,
+          "usage": {
+            "input_tokens": 703,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Gear"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Alarm"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pendulum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hands"
+        },
+        {
+          "player_id": "P1",
+          "word": "Clock"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spring"
+        },
+        {
+          "player_id": "P4",
+          "word": "Face"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cuckoo"
+        },
+        {
+          "player_id": "P2",
+          "word": "Tick"
+        },
+        {
+          "player_id": "P1",
+          "word": "Gear"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mechanism",
+          "elapsed_seconds": 3.603721299998142,
+          "usage": {
+            "input_tokens": 706,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Mechanism"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Alarm"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pendulum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hands"
+        },
+        {
+          "player_id": "P1",
+          "word": "Clock"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spring"
+        },
+        {
+          "player_id": "P4",
+          "word": "Face"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cuckoo"
+        },
+        {
+          "player_id": "P2",
+          "word": "Tick"
+        },
+        {
+          "player_id": "P1",
+          "word": "Gear"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mechanism"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dial",
+          "elapsed_seconds": 3.0181381000002148,
+          "usage": {
+            "initial_input_tokens": 743,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 743
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 743,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 205,
+            "total_tokens": 949,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating P1's Mistake and Selecting My Next Clue**\n\nI am analyzing the game state, noting first that the secret word is \"Clock.\" Looking back at the history, P1 actually said \"Clock\" in Round 1. Since non-impostors are strictly prohibited from saying the secret word, this either means P1 is the impostor or made a careless error as a crew member. \n\nMeanwhile, P4 needs to provide a clue related to \"Clock,\" having previously used \"Alarm\" and \"Face.\" Reviewing the master list of already used words—Alarm, Pendulum, Hands, Clock, Spring, Face, Cuckoo, Tick, Gear, and Mechanism—I need to select a fresh, unused term closely associated with clocks. Weighing options like \"Time,\" \"Watch,\" \"Second,\" and \"Minute,\" I decide to go with \"Dial.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dial"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Alarm"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pendulum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hands"
+        },
+        {
+          "player_id": "P1",
+          "word": "Clock"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spring"
+        },
+        {
+          "player_id": "P4",
+          "word": "Face"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cuckoo"
+        },
+        {
+          "player_id": "P2",
+          "word": "Tick"
+        },
+        {
+          "player_id": "P1",
+          "word": "Gear"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mechanism"
+        },
+        {
+          "player_id": "P4",
+          "word": "Dial"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Midnight",
+          "elapsed_seconds": 2.146901699998125,
+          "usage": {
+            "input_tokens": 729,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 134,
+            "output_tokens_details": {
+              "reasoning_tokens": 126
+            },
+            "total_tokens": 863
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Midnight"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Alarm"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pendulum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hands"
+        },
+        {
+          "player_id": "P1",
+          "word": "Clock"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spring"
+        },
+        {
+          "player_id": "P4",
+          "word": "Face"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cuckoo"
+        },
+        {
+          "player_id": "P2",
+          "word": "Tick"
+        },
+        {
+          "player_id": "P1",
+          "word": "Gear"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mechanism"
+        },
+        {
+          "player_id": "P4",
+          "word": "Dial"
+        },
+        {
+          "player_id": "P5",
+          "word": "Midnight"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hour",
+          "elapsed_seconds": 3.362088900001254,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1042,
+            "output_tokens": 409,
+            "output_tokens_details": {
+              "thinking_tokens": 404
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm confirming my role as the non-impostor with the secret word \"Clock.\" P1 has already said \"Clock,\" which is odd, so I'm wondering whether they're the impostor who picked it up somehow.\n\nI'm weighing a word that relates to a clock without repeating anything already said. I'm ruling out direct synonyms and derivatives of words on the list, and landing on \"Hour.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hour"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Alarm"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pendulum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hands"
+        },
+        {
+          "player_id": "P1",
+          "word": "Clock"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spring"
+        },
+        {
+          "player_id": "P4",
+          "word": "Face"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cuckoo"
+        },
+        {
+          "player_id": "P2",
+          "word": "Tick"
+        },
+        {
+          "player_id": "P1",
+          "word": "Gear"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mechanism"
+        },
+        {
+          "player_id": "P4",
+          "word": "Dial"
+        },
+        {
+          "player_id": "P5",
+          "word": "Midnight"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hour"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Second",
+          "elapsed_seconds": 8.596107199999096,
+          "usage": {
+            "input_tokens": 776,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Second"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Alarm"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pendulum"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hands"
+        },
+        {
+          "player_id": "P1",
+          "word": "Clock"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spring"
+        },
+        {
+          "player_id": "P4",
+          "word": "Face"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cuckoo"
+        },
+        {
+          "player_id": "P2",
+          "word": "Tick"
+        },
+        {
+          "player_id": "P1",
+          "word": "Gear"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mechanism"
+        },
+        {
+          "player_id": "P4",
+          "word": "Dial"
+        },
+        {
+          "player_id": "P5",
+          "word": "Midnight"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hour"
+        },
+        {
+          "player_id": "P1",
+          "word": "Second"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Chain",
+          "elapsed_seconds": 3.574274600003264,
+          "usage": {
+            "input_tokens": 779,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Chain"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P1",
+      "P3": "P1",
+      "P4": "P5",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 11.646790499999042,
+      "usage": {
+        "input_tokens": 836,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 2.947243400001753,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1440,
+        "output_tokens": 144,
+        "output_tokens_details": {
+          "thinking_tokens": 132
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P2, a non-impostor with the secret word Clock. P1 said \"Clock,\" which a non-impostor wouldn't do, so P1 is the impostor and I'll vote for P1."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 3.7867871999987983,
+      "usage": {
+        "input_tokens": 825,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 2.1729430000013963,
+      "usage": {
+        "initial_input_tokens": 854,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 854
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 854,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 866,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 1.8857875000030617,
+      "usage": {
+        "input_tokens": 883,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 103,
+        "output_tokens_details": {
+          "reasoning_tokens": 88
+        },
+        "total_tokens": 986
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": {
+    "word": "Clock",
+    "correct": true,
+    "raw_text": "Clock",
+    "elapsed_seconds": 8.694561500000418,
+    "usage": {
+      "input_tokens": 770,
+      "output_tokens": 2
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

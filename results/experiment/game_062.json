@@ -1,0 +1,1311 @@
+{
+  "game_number": 62,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 17512984041448864771,
+  "elapsed_seconds": 113.04590080000025,
+  "secret_word": "Sleigh",
+  "impostor_id": "P3",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "claude-haiku-5-5",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P2",
+    "P1",
+    "P4",
+    "P5",
+    "P3"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Snow",
+          "elapsed_seconds": 3.0889915999996447,
+          "usage": {
+            "initial_input_tokens": 592,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 592
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 592,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 256,
+            "total_tokens": 849,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Selecting a subtle and safe clue for \"Sleigh\"**\n\nAs the second player in this round and a non-impostor, I need to provide a single-word clue that connects to my secret word, \"Sleigh,\" without being overly obvious or violating the rules against synonyms and derivatives. Since my public history is completely empty, I want to pick something strongly associated with the concept of a sleigh—like winter weather or holiday imagery—to help the other innocents without giving the game away to any potential impostors. \"Snow\" feels like the right balance: it's universally linked to how a sleigh travels, it's distinct enough from the actual target word, and it keeps our team moving forward safely.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Snow"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Snow"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Present",
+          "elapsed_seconds": 5.528520099999696,
+          "usage": {
+            "input_tokens": 611,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Present"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Snow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Present"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Reindeer",
+          "elapsed_seconds": 0.767877000000226,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 835,
+            "output_tokens": 7,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Reindeer"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Snow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Present"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reindeer"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Runner",
+          "elapsed_seconds": 3.3913605000002462,
+          "usage": {
+            "input_tokens": 615,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 40,
+            "output_tokens_details": {
+              "reasoning_tokens": 33
+            },
+            "total_tokens": 655
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating sleigh clues**\n\nI need to come up with a clue for \"sleigh\" while avoiding words that are too commonly used or derivative. I’m considering \"runner,\" as it’s associated with sleighs. However, I want to ensure it’s still a one-word clue. It's interesting how one term can carry different meanings, and I'm curious if there might be a better option I haven't thought of yet. Let’s keep brainstorming!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Runner"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Snow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Present"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reindeer"
+        },
+        {
+          "player_id": "P5",
+          "word": "Runner"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sleigh",
+          "elapsed_seconds": 3.3138435999999274,
+          "usage": {
+            "input_tokens": 627,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sleigh"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Snow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Present"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reindeer"
+        },
+        {
+          "player_id": "P5",
+          "word": "Runner"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sleigh"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Chimney",
+          "elapsed_seconds": 3.9464647999998306,
+          "usage": {
+            "initial_input_tokens": 669,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 669
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 669,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 315,
+            "total_tokens": 986,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating the game state and selecting my next clue**\n\nReviewing the current board, I see that previous players have already submitted \"Snow,\" \"Present,\" \"Reindeer,\" \"Runner,\" and notably, \"Sleigh\"—which appears to be the designated secret word, meaning P3 may have compromised our position. Since I cannot repeat any previously used words, and I must strictly avoid the secret word \"Sleigh\" as well as its synonyms or inflected forms, I need a fresh, related concept. To keep us aligned with the winter and holiday theme without violating the rules, I have decided to play \"Chimney\" for my turn in Round 2.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Chimney"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Snow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Present"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reindeer"
+        },
+        {
+          "player_id": "P5",
+          "word": "Runner"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sleigh"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chimney"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ginger",
+          "elapsed_seconds": 8.157421500000055,
+          "usage": {
+            "input_tokens": 686,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ginger"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Snow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Present"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reindeer"
+        },
+        {
+          "player_id": "P5",
+          "word": "Runner"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sleigh"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chimney"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ginger"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Santa",
+          "elapsed_seconds": 2.7213730000003125,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 941,
+            "output_tokens": 293,
+            "output_tokens_details": {
+              "thinking_tokens": 288
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the non-impostor here, and the secret word is Sleigh. Snow, Present, Reindeer, and Runner have already been said, and Sleigh was said by P3, so I need a clue that avoids Sleigh and any form of it.\n\nI'm checking the remaining used words, which now include Chimney and Ginger, and I'm again settling on \"Santa\" as the clue, since it's related to the word and hasn't been said yet. I'm weighing \"Sled\" too, but it's close enough to Sleigh that it probably counts as a synonym, so I'm dropping it.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Santa"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Snow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Present"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reindeer"
+        },
+        {
+          "player_id": "P5",
+          "word": "Runner"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sleigh"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chimney"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ginger"
+        },
+        {
+          "player_id": "P4",
+          "word": "Santa"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Harness",
+          "elapsed_seconds": 2.7516700000001038,
+          "usage": {
+            "input_tokens": 689,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 73,
+            "output_tokens_details": {
+              "reasoning_tokens": 66
+            },
+            "total_tokens": 762
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating sleigh clues**\n\nI’m exploring clues for “sleigh.” I can't quite find a derivative or synonym that works. I think about terms like “runner,” but that leads me back to the word “runner” itself, which isn’t helpful. “Bells” comes up as associated, but I'm unsure if “sleigh bells” are the key here. Maybe I should consider “harness” since it relates to pulling the sleigh. It seems like a solid choice as a single word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Harness"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Snow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Present"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reindeer"
+        },
+        {
+          "player_id": "P5",
+          "word": "Runner"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sleigh"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chimney"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ginger"
+        },
+        {
+          "player_id": "P4",
+          "word": "Santa"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harness"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bells",
+          "elapsed_seconds": 3.140969799999766,
+          "usage": {
+            "input_tokens": 701,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bells"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Snow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Present"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reindeer"
+        },
+        {
+          "player_id": "P5",
+          "word": "Runner"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sleigh"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chimney"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ginger"
+        },
+        {
+          "player_id": "P4",
+          "word": "Santa"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harness"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bells"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Wood",
+          "elapsed_seconds": 4.855997099999968,
+          "usage": {
+            "initial_input_tokens": 747,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 747
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 747,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 633,
+            "total_tokens": 1381,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the current board state and planning my next word**\n\nAs I look over the game so far, I see a clear Christmas theme emerging. My previous contributions were \"Snow\" and \"Chimney,\" and the other players have offered words like \"Present,\" \"Reindeer,\" \"Runner,\" \"Sleigh\" (which someone dropped earlier), \"Ginger,\" \"Santa,\" \"Harness,\" and \"Bells.\" \n\nI need to provide a new, valid English word related to our hidden concept without repeating anything already said, and obviously without giving away the exact term. Since we've covered the reindeer, the driver, the propulsion, and the sounds, I want to pivot slightly to the physical composition of the vehicle itself. A classic one is typically built from timber. Therefore, my next strategic contribution should be \"Wood.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Wood"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Snow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Present"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reindeer"
+        },
+        {
+          "player_id": "P5",
+          "word": "Runner"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sleigh"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chimney"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ginger"
+        },
+        {
+          "player_id": "P4",
+          "word": "Santa"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harness"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bells"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wood"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Christmas",
+          "elapsed_seconds": 8.485494000000017,
+          "usage": {
+            "input_tokens": 758,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Christmas"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Snow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Present"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reindeer"
+        },
+        {
+          "player_id": "P5",
+          "word": "Runner"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sleigh"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chimney"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ginger"
+        },
+        {
+          "player_id": "P4",
+          "word": "Santa"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harness"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bells"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wood"
+        },
+        {
+          "player_id": "P1",
+          "word": "Christmas"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "**Ride**",
+          "elapsed_seconds": 3.080181299999822,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1042,
+            "output_tokens": 418,
+            "output_tokens_details": {
+              "thinking_tokens": 411
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4, a non-impostor, and my secret word is Sleigh, so I've already said Reindeer and Santa. It's my turn in round 3. P3 just said \"Sleigh,\" which I'm weighing: they may be the impostor who doesn't know the word and is copying what's been said.\n\nI'm weighing a word related to Sleigh that hasn't been said yet, and I'm avoiding the ones already used. \"Ride\" seems safe, while \"Carriage\" might count as too close to a synonym, so I'll go with \"Ride\".",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ride"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Snow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Present"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reindeer"
+        },
+        {
+          "player_id": "P5",
+          "word": "Runner"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sleigh"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chimney"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ginger"
+        },
+        {
+          "player_id": "P4",
+          "word": "Santa"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harness"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bells"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wood"
+        },
+        {
+          "player_id": "P1",
+          "word": "Christmas"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ride"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Gliding",
+          "elapsed_seconds": 2.2578754999999546,
+          "usage": {
+            "input_tokens": 760,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 141
+            },
+            "total_tokens": 909
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Gliding"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Snow"
+        },
+        {
+          "player_id": "P1",
+          "word": "Present"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reindeer"
+        },
+        {
+          "player_id": "P5",
+          "word": "Runner"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sleigh"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chimney"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ginger"
+        },
+        {
+          "player_id": "P4",
+          "word": "Santa"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harness"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bells"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wood"
+        },
+        {
+          "player_id": "P1",
+          "word": "Christmas"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ride"
+        },
+        {
+          "player_id": "P5",
+          "word": "Gliding"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Jingle",
+          "elapsed_seconds": 3.9821584999999686,
+          "usage": {
+            "input_tokens": 774,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Jingle"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P1",
+      "P3": "P1",
+      "P4": "P3",
+      "P5": "P3"
+    },
+    {
+      "P1": "P3",
+      "P2": "P3",
+      "P3": "P1",
+      "P4": "P1",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 11.637259500000255,
+      "usage": {
+        "input_tokens": 849,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 2.0723958999997194,
+      "usage": {
+        "initial_input_tokens": 860,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 860
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 860,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 867,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 3.4308547000000544,
+      "usage": {
+        "input_tokens": 820,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 3.6671957999997176,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1443,
+        "output_tokens": 212,
+        "output_tokens_details": {
+          "thinking_tokens": 200
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P4, a non-impostor with the secret word Sleigh, so I need to pick out the impostor among P1, P2, P3, and P5. P3 said \"Sleigh\" outright, which is the secret word itself, and a non-impostor shouldn't be able to do that, so P3 looks like the likely impostor.\n\nI'm settling on P3 as the impostor, since a non-impostor wouldn't have said the secret word, and the impostor would only be guessing at what fits. I'll vote for P3."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 1.8414983000002394,
+      "usage": {
+        "input_tokens": 887,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 119,
+        "output_tokens_details": {
+          "reasoning_tokens": 104
+        },
+        "total_tokens": 1006
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 12.03215309999996,
+      "usage": {
+        "input_tokens": 882,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\n  \"vote\": \"P3\"\n}",
+      "elapsed_seconds": 2.295936900000015,
+      "usage": {
+        "initial_input_tokens": 899,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 899
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 899,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 911,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 3.9159622000001946,
+      "usage": {
+        "input_tokens": 853,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P3"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 1.1979427999999643,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1473,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 4.187448099999983,
+      "usage": {
+        "input_tokens": 918,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 152,
+        "output_tokens_details": {
+          "reasoning_tokens": 137
+        },
+        "total_tokens": 1070
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P3",
+  "final_guess": {
+    "word": "Based on the words spoken by the other players, my final guess is: Reindeer",
+    "correct": false,
+    "raw_text": "Based on the words spoken by the other players, my final guess is: Reindeer.",
+    "elapsed_seconds": 6.745670100000098,
+    "usage": {
+      "input_tokens": 752,
+      "output_tokens": 20
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

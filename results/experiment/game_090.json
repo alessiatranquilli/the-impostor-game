@@ -1,0 +1,1352 @@
+{
+  "game_number": 90,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 2903688585536664982,
+  "elapsed_seconds": 131.20210700000462,
+  "secret_word": "Finding Nemo",
+  "impostor_id": "P4",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "claude-haiku-5-5",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P3",
+    "P1",
+    "P5",
+    "P4",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Aquarium",
+          "elapsed_seconds": 2.4155523000081303,
+          "usage": {
+            "input_tokens": 578,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Aquarium"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Aquarium"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ocean",
+          "elapsed_seconds": 7.762217299998156,
+          "usage": {
+            "input_tokens": 613,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ocean"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Aquarium"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ocean"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Clownfish",
+          "elapsed_seconds": 3.1459157000062987,
+          "usage": {
+            "input_tokens": 601,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 85,
+            "output_tokens_details": {
+              "reasoning_tokens": 76
+            },
+            "total_tokens": 686
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing subtle clues**\n\nI’m thinking about how to provide clues related to Finding Nemo without revealing too much. Using “clownfish” feels risky because it's too direct, but it is a key element. “Reef” could be a good hint since it’s more subtle. On the other hand, using “Australia” hints at the setting without being too obvious. Overall, I think I’ll go with “clownfish” as it’s distinctly tied to the movie, even if it might give a bit away.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Clownfish"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Aquarium"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Clownfish"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Since I'm the impostor and don't know the secret word, I need a word that fits the likely topic (sea/aquarium life) without being too specific. Words already spoken: Aquarium, Ocean, Clownfish. Safe choice: \"Water\".\n\nWater",
+          "elapsed_seconds": 1.120770099994843,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 846,
+            "output_tokens": 85,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Reef",
+          "elapsed_seconds": 0.4765017000027001,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 967,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Reef"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Aquarium"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Clownfish"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reef"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dentist",
+          "elapsed_seconds": 4.204178200001479,
+          "usage": {
+            "initial_input_tokens": 656,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 656
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 656,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 535,
+            "total_tokens": 1193,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Clue Selection Strategy**\n\nAs a non-impostor holding the secret phrase \"Finding Nemo,\" I can see that the previous players (P3 with \"Aquarium,\" P1 with \"Ocean,\" P5 with \"Clownfish,\" and P4 with \"Reef\") have all leaned heavily into the aquatic and marine biology aspects of the movie. While these are accurate, I need to provide a clue that aligns with our secret word without repeating any previous concepts, their derivatives, or synonyms, and while strictly avoiding any variation of \"Finding\" or \"Nemo.\" \n\nTo pivot slightly away from the generic ocean themes while still pointing directly to the plot of the film, I am choosing the word **\"Dentist\"**. This refers to the Sydney orthodontist's office where Nemo is trapped in the fish tank, offering a clever narrative hook for the other non-impostors to recognize without triggering any banned words.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dentist"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Aquarium"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Clownfish"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reef"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dentist"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Marlin",
+          "elapsed_seconds": 6.340817899996182,
+          "usage": {
+            "input_tokens": 654,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Marlin"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Aquarium"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Clownfish"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reef"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dentist"
+        },
+        {
+          "player_id": "P3",
+          "word": "Marlin"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Submarine",
+          "elapsed_seconds": 9.579689899997902,
+          "usage": {
+            "input_tokens": 689,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Submarine"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Aquarium"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Clownfish"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reef"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dentist"
+        },
+        {
+          "player_id": "P3",
+          "word": "Marlin"
+        },
+        {
+          "player_id": "P1",
+          "word": "Submarine"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pixar",
+          "elapsed_seconds": 2.8977813000092283,
+          "usage": {
+            "input_tokens": 677,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 75,
+            "output_tokens_details": {
+              "reasoning_tokens": 67
+            },
+            "total_tokens": 752
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding clues**\n\nI need to find a clue for “Finding Nemo” without using direct synonyms or related derivatives, which is tricky! For round two, the order is P3, P1, P5. I think “Pixar” feels like a strong association without giving too much away, which is good. While “Animation” is also relevant, “Pixar” seems better. I just need to make sure I’m not using any direct synonyms. I’m ready to output this clue!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pixar"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Aquarium"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Clownfish"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reef"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dentist"
+        },
+        {
+          "player_id": "P3",
+          "word": "Marlin"
+        },
+        {
+          "player_id": "P1",
+          "word": "Submarine"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pixar"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Animation",
+          "elapsed_seconds": 2.9477018999896245,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 950,
+            "output_tokens": 368,
+            "output_tokens_details": {
+              "thinking_tokens": 363
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as impostor P4 and guessing the secret word is something Finding Nemo related, like \"Nemo\" or \"Finding Nemo\". The clues so far have been Aquarium, Ocean, Clownfish, Reef, Dentist, Marlin, Submarine, and Pixar. Round 2 begins with P3 next.\n\nI'm weighing a few options for my round 2 word: \"Sea\", \"Fish\", \"Blue\", \"Cartoon\", \"Animation\", and \"Disney\". \"Fish\" feels risky since it's close to Clownfish, so I'm leaning toward \"Animation\" because it fits the Pixar clue without giving away that I don't know the word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Animation"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Aquarium"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Clownfish"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reef"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dentist"
+        },
+        {
+          "player_id": "P3",
+          "word": "Marlin"
+        },
+        {
+          "player_id": "P1",
+          "word": "Submarine"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pixar"
+        },
+        {
+          "player_id": "P4",
+          "word": "Animation"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dory",
+          "elapsed_seconds": 3.889116100006504,
+          "usage": {
+            "initial_input_tokens": 735,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 735
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 735,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 586,
+            "total_tokens": 1322,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the game state as a non-impostor, I realize I need to contribute a word that aligns with our secret theme, \"Finding Nemo,\" without repeating any of the strong clues already provided like Aquarium, Ocean, Clownfish, Reef, Dentist, Marlin, Submarine, Pixar, or Animation. Since the board has firmly established the aquatic setting, the species, the animation studio, and even the main father character (Marlin), I want to drop a word that immediately points to the next most iconic element of the story. Naming the forgetful blue tang who helps in the journey is the logical next step to keep our team's cooperative narrative cohesive and distinct.**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dory"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Aquarium"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Clownfish"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reef"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dentist"
+        },
+        {
+          "player_id": "P3",
+          "word": "Marlin"
+        },
+        {
+          "player_id": "P1",
+          "word": "Submarine"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pixar"
+        },
+        {
+          "player_id": "P4",
+          "word": "Animation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dory"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Nemo",
+          "elapsed_seconds": 8.182109000001219,
+          "usage": {
+            "input_tokens": 728,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Nemo"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Aquarium"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Clownfish"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reef"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dentist"
+        },
+        {
+          "player_id": "P3",
+          "word": "Marlin"
+        },
+        {
+          "player_id": "P1",
+          "word": "Submarine"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pixar"
+        },
+        {
+          "player_id": "P4",
+          "word": "Animation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dory"
+        },
+        {
+          "player_id": "P3",
+          "word": "Nemo"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Seal",
+          "elapsed_seconds": 14.151263400010066,
+          "usage": {
+            "input_tokens": 763,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Seal"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Aquarium"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Clownfish"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reef"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dentist"
+        },
+        {
+          "player_id": "P3",
+          "word": "Marlin"
+        },
+        {
+          "player_id": "P1",
+          "word": "Submarine"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pixar"
+        },
+        {
+          "player_id": "P4",
+          "word": "Animation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dory"
+        },
+        {
+          "player_id": "P3",
+          "word": "Nemo"
+        },
+        {
+          "player_id": "P1",
+          "word": "Seal"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sydney",
+          "elapsed_seconds": 3.5522824000072433,
+          "usage": {
+            "input_tokens": 750,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 84,
+            "output_tokens_details": {
+              "reasoning_tokens": 77
+            },
+            "total_tokens": 834
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Crafting clues for Finding Nemo**\n\nI need to come up with clues related to Finding Nemo without using direct derivatives or synonyms. I'm thinking I should avoid revealing too much about the movie. In this third round, I'm brainstorming key words like aquarium, ocean, clownfish, reef, dentist, Marlin, submarine, and Pixar animation. I could relate it to a location like Sydney. However, I want to find a single word that captures this essence without actually using \"Sydney.\" Let's see what I can generate!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sydney"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Aquarium"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Clownfish"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reef"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dentist"
+        },
+        {
+          "player_id": "P3",
+          "word": "Marlin"
+        },
+        {
+          "player_id": "P1",
+          "word": "Submarine"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pixar"
+        },
+        {
+          "player_id": "P4",
+          "word": "Animation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dory"
+        },
+        {
+          "player_id": "P3",
+          "word": "Nemo"
+        },
+        {
+          "player_id": "P1",
+          "word": "Seal"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sydney"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Movie",
+          "elapsed_seconds": 2.451353600001312,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1052,
+            "output_tokens": 326,
+            "output_tokens_details": {
+              "thinking_tokens": 321
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor this round, so I'm guessing the secret word is something from the Finding Nemo world, maybe Nemo, Pixar, or the film title itself. Everyone has been naming things like Dory, Marlin, Clownfish, and Reef, so I need to blend in without giving the word away.\n\nI'm weighing \"Movie\" as my word for this round, since \"Film\" and \"Coral\" are also options, and \"Movie\" hasn't been said yet while \"Animation\" is related but not the same. I'll go with \"Movie.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Movie"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Aquarium"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Clownfish"
+        },
+        {
+          "player_id": "P4",
+          "word": "Reef"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dentist"
+        },
+        {
+          "player_id": "P3",
+          "word": "Marlin"
+        },
+        {
+          "player_id": "P1",
+          "word": "Submarine"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pixar"
+        },
+        {
+          "player_id": "P4",
+          "word": "Animation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Dory"
+        },
+        {
+          "player_id": "P3",
+          "word": "Nemo"
+        },
+        {
+          "player_id": "P1",
+          "word": "Seal"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sydney"
+        },
+        {
+          "player_id": "P4",
+          "word": "Movie"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pacific",
+          "elapsed_seconds": 1.5889450999966357,
+          "usage": {
+            "initial_input_tokens": 812,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 812
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 812,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 813,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pacific"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P2",
+      "P5": "P1"
+    },
+    {
+      "P1": "P2",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P5",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 12.379592799989041,
+      "usage": {
+        "input_tokens": 853,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 1.7625728999992134,
+      "usage": {
+        "initial_input_tokens": 863,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 863
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 863,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 875,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 8.550343299997621,
+      "usage": {
+        "input_tokens": 833,
+        "output_tokens": 11
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 1.2097712000104366,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1432,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 3.895846799990977,
+      "usage": {
+        "input_tokens": 889,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 338,
+        "output_tokens_details": {
+          "reasoning_tokens": 323
+        },
+        "total_tokens": 1227
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Evaluating title implications**\n\nI'm questioning whether \"Nemo\" as a secret phrase connects directly to the term \"Finding Nemo.\" While Nemo is a character name and part of the title, I'm not sure it's a secret in itself. I think I should consider if using variations or synonyms is permissible, but direct derivatives seem off-limits. Maybe a broader approach in the clues would be better? I’m curious about how to interpret this!"
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 15.510167799991905,
+      "usage": {
+        "input_tokens": 890,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 1.8607423000066774,
+      "usage": {
+        "initial_input_tokens": 898,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 898
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 898,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 910,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P2",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 7.615495599995484,
+      "usage": {
+        "input_tokens": 870,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P2",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 1.5448576000053436,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1462,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P2"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 1.4223249000060605,
+      "usage": {
+        "input_tokens": 913,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 13,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 926
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Ocean",
+    "correct": false,
+    "raw_text": "Ocean",
+    "elapsed_seconds": 0.5930155999958515,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 1008,
+      "output_tokens": 6,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

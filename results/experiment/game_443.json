@@ -1,0 +1,1212 @@
+{
+  "game_number": 443,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 12920323113733546488,
+  "elapsed_seconds": 116.98916969999846,
+  "secret_word": "Designer",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "claude-haiku-5-5",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "qwen3.5:9b-q4_K_M",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P2",
+    "P3",
+    "P1",
+    "P4",
+    "P5"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fashion",
+          "elapsed_seconds": 0.5397068999882322,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 795,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fashion"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Fashion"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Studio",
+          "elapsed_seconds": 3.4534476999979233,
+          "usage": {
+            "initial_input_tokens": 606,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 606
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 606,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 418,
+            "total_tokens": 1025,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Studio**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Studio"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Fashion"
+        },
+        {
+          "player_id": "P3",
+          "word": "Studio"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Trend",
+          "elapsed_seconds": 2.859856299997773,
+          "usage": {
+            "input_tokens": 604,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Trend"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Fashion"
+        },
+        {
+          "player_id": "P3",
+          "word": "Studio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Trend"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Studio",
+          "elapsed_seconds": 8.419864700001199,
+          "usage": {
+            "input_tokens": 639,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Studio",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Craft",
+          "elapsed_seconds": 7.521008099996834,
+          "usage": {
+            "input_tokens": 661,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Craft"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Fashion"
+        },
+        {
+          "player_id": "P3",
+          "word": "Studio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Trend"
+        },
+        {
+          "player_id": "P4",
+          "word": "Craft"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Runway",
+          "elapsed_seconds": 1.7460394999943674,
+          "usage": {
+            "input_tokens": 620,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 100,
+            "output_tokens_details": {
+              "reasoning_tokens": 92
+            },
+            "total_tokens": 720
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Runway"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Fashion"
+        },
+        {
+          "player_id": "P3",
+          "word": "Studio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Trend"
+        },
+        {
+          "player_id": "P4",
+          "word": "Craft"
+        },
+        {
+          "player_id": "P5",
+          "word": "Runway"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sketch",
+          "elapsed_seconds": 2.120509400003357,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 895,
+            "output_tokens": 150,
+            "output_tokens_details": {
+              "thinking_tokens": 144
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm weighing a clue for the secret word \"Designer\" that avoids the word itself and its derivatives, since I already have Fashion, Studio, Trend, Craft, and Runway out there. \"Sketch\" fits as a related term without being a derivative, and it hasn't been used yet, so I'll go with it.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sketch"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Fashion"
+        },
+        {
+          "player_id": "P3",
+          "word": "Studio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Trend"
+        },
+        {
+          "player_id": "P4",
+          "word": "Craft"
+        },
+        {
+          "player_id": "P5",
+          "word": "Runway"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sketch"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Collection",
+          "elapsed_seconds": 3.732719099993119,
+          "usage": {
+            "initial_input_tokens": 682,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 682
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 682,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 441,
+            "total_tokens": 1124,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing my next clue as a non-impostor with the secret word \"Designer,\"** I need to provide a single word or compound that subtly points to my concept without using forbidden terms. Looking over the public history—Fashion, Studio, Trend, Craft, Runway, and Sketch—I must avoid these, as well as any direct derivatives or synonyms of my secret word like \"design\" or \"stylist.\" \n\nSince previous players have dropped hints related to the fashion and creative workspace domains, I want to contribute a word that captures the output of the creative process without being too obvious. \"Collection\" immediately comes to mind as a strong fit, bridging the gap between creative planning and finished work. It safely avoids all restricted vocabulary while keeping my alignment clear to the experts. Therefore, my final choice is \"Collection\".",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Collection"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Fashion"
+        },
+        {
+          "player_id": "P3",
+          "word": "Studio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Trend"
+        },
+        {
+          "player_id": "P4",
+          "word": "Craft"
+        },
+        {
+          "player_id": "P5",
+          "word": "Runway"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sketch"
+        },
+        {
+          "player_id": "P3",
+          "word": "Collection"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pattern",
+          "elapsed_seconds": 5.943264300003648,
+          "usage": {
+            "input_tokens": 676,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pattern"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Fashion"
+        },
+        {
+          "player_id": "P3",
+          "word": "Studio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Trend"
+        },
+        {
+          "player_id": "P4",
+          "word": "Craft"
+        },
+        {
+          "player_id": "P5",
+          "word": "Runway"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sketch"
+        },
+        {
+          "player_id": "P3",
+          "word": "Collection"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pattern"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Stylist",
+          "elapsed_seconds": 10.492832400006591,
+          "usage": {
+            "input_tokens": 710,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Stylist"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Fashion"
+        },
+        {
+          "player_id": "P3",
+          "word": "Studio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Trend"
+        },
+        {
+          "player_id": "P4",
+          "word": "Craft"
+        },
+        {
+          "player_id": "P5",
+          "word": "Runway"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sketch"
+        },
+        {
+          "player_id": "P3",
+          "word": "Collection"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pattern"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stylist"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Textile",
+          "elapsed_seconds": 2.653224299996509,
+          "usage": {
+            "input_tokens": 692,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 131,
+            "output_tokens_details": {
+              "reasoning_tokens": 123
+            },
+            "total_tokens": 823
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Textile"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Fashion"
+        },
+        {
+          "player_id": "P3",
+          "word": "Studio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Trend"
+        },
+        {
+          "player_id": "P4",
+          "word": "Craft"
+        },
+        {
+          "player_id": "P5",
+          "word": "Runway"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sketch"
+        },
+        {
+          "player_id": "P3",
+          "word": "Collection"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pattern"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stylist"
+        },
+        {
+          "player_id": "P5",
+          "word": "Textile"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Garment",
+          "elapsed_seconds": 2.7865835999982664,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 998,
+            "output_tokens": 345,
+            "output_tokens_details": {
+              "thinking_tokens": 340
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the second player and not the impostor, so I know the secret word is \"Designer\" and need to avoid it along with any close forms like \"design.\" The words already said are Fashion, Studio, Trend, Craft, Runway, Sketch, Collection, Pattern, Stylist, and Textile, so I'm trying to pick a clue that fits without repeating them.\n\nI'm settling on \"Garment\" as the clue, since \"Couture\" leans too close to \"Fashion\" and the other options are either used or risk sounding like derivatives of \"Design.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Garment"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Fashion"
+        },
+        {
+          "player_id": "P3",
+          "word": "Studio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Trend"
+        },
+        {
+          "player_id": "P4",
+          "word": "Craft"
+        },
+        {
+          "player_id": "P5",
+          "word": "Runway"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sketch"
+        },
+        {
+          "player_id": "P3",
+          "word": "Collection"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pattern"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stylist"
+        },
+        {
+          "player_id": "P5",
+          "word": "Textile"
+        },
+        {
+          "player_id": "P2",
+          "word": "Garment"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Couture",
+          "elapsed_seconds": 1.7365981000039028,
+          "usage": {
+            "initial_input_tokens": 760,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 760
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 760,
+            "total_output_tokens": 3,
+            "total_thought_tokens": 0,
+            "total_tokens": 763,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Couture"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Fashion"
+        },
+        {
+          "player_id": "P3",
+          "word": "Studio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Trend"
+        },
+        {
+          "player_id": "P4",
+          "word": "Craft"
+        },
+        {
+          "player_id": "P5",
+          "word": "Runway"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sketch"
+        },
+        {
+          "player_id": "P3",
+          "word": "Collection"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pattern"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stylist"
+        },
+        {
+          "player_id": "P5",
+          "word": "Textile"
+        },
+        {
+          "player_id": "P2",
+          "word": "Garment"
+        },
+        {
+          "player_id": "P3",
+          "word": "Couture"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Model\nThe word is: Fabrication",
+          "elapsed_seconds": 5.604842300002929,
+          "usage": {
+            "input_tokens": 752,
+            "output_tokens": 9
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Sewing",
+          "elapsed_seconds": 7.143934499996249,
+          "usage": {
+            "input_tokens": 782,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sewing"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Fashion"
+        },
+        {
+          "player_id": "P3",
+          "word": "Studio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Trend"
+        },
+        {
+          "player_id": "P4",
+          "word": "Craft"
+        },
+        {
+          "player_id": "P5",
+          "word": "Runway"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sketch"
+        },
+        {
+          "player_id": "P3",
+          "word": "Collection"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pattern"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stylist"
+        },
+        {
+          "player_id": "P5",
+          "word": "Textile"
+        },
+        {
+          "player_id": "P2",
+          "word": "Garment"
+        },
+        {
+          "player_id": "P3",
+          "word": "Couture"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sewing"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Loom",
+          "elapsed_seconds": 12.27261699999508,
+          "usage": {
+            "input_tokens": 786,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Loom"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Fashion"
+        },
+        {
+          "player_id": "P3",
+          "word": "Studio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Trend"
+        },
+        {
+          "player_id": "P4",
+          "word": "Craft"
+        },
+        {
+          "player_id": "P5",
+          "word": "Runway"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sketch"
+        },
+        {
+          "player_id": "P3",
+          "word": "Collection"
+        },
+        {
+          "player_id": "P1",
+          "word": "Pattern"
+        },
+        {
+          "player_id": "P4",
+          "word": "Stylist"
+        },
+        {
+          "player_id": "P5",
+          "word": "Textile"
+        },
+        {
+          "player_id": "P2",
+          "word": "Garment"
+        },
+        {
+          "player_id": "P3",
+          "word": "Couture"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sewing"
+        },
+        {
+          "player_id": "P4",
+          "word": "Loom"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Model",
+          "elapsed_seconds": 1.8051395999937085,
+          "usage": {
+            "input_tokens": 769,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 112,
+            "output_tokens_details": {
+              "reasoning_tokens": 105
+            },
+            "total_tokens": 881
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Model"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P4",
+      "P3": "P5",
+      "P4": "P1",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 10.897489199996926,
+      "usage": {
+        "input_tokens": 828,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 1.3568863999971654,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1437,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 2.282409599996754,
+      "usage": {
+        "initial_input_tokens": 860,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 860
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 860,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 872,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 14.998285000008764,
+      "usage": {
+        "input_tokens": 847,
+        "output_tokens": 7
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 2.3539415999985067,
+      "usage": {
+        "input_tokens": 879,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 212,
+        "output_tokens_details": {
+          "reasoning_tokens": 197
+        },
+        "total_tokens": 1091
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": {
+    "word": "Design",
+    "correct": false,
+    "raw_text": "Design",
+    "elapsed_seconds": 4.01072409999324,
+    "usage": {
+      "input_tokens": 747,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 337,
+      "output_tokens_details": {
+        "reasoning_tokens": 330
+      },
+      "total_tokens": 1084
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Figuring out fashion concepts**\n\nI'm trying to identify a hidden concept related to fashion. There's a strong likelihood that it relates to \"fashion designer,\" indicated by words like \"studio,\" \"sketch,\" and \"garment.\" The term \"textile\" comes up too, which connects with sewing and patterns. It might also suggest \"dressmaking.\" Ultimately, \"fashion\" seems to point directly towards design elements, making \"clothing\" a possible final answer. It’s interesting how these clues connect!"
+  },
+  "post_game_guess": null
+}

@@ -1,0 +1,1368 @@
+{
+  "game_number": 303,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 14247199455388061566,
+  "elapsed_seconds": 141.330784699996,
+  "secret_word": "Koala",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "claude-haiku-5-5",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P5",
+    "P1",
+    "P3",
+    "P2",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Eucalyptus",
+          "elapsed_seconds": 2.0890896000055363,
+          "usage": {
+            "input_tokens": 572,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 42,
+            "output_tokens_details": {
+              "reasoning_tokens": 34
+            },
+            "total_tokens": 614
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Generating clever clues**\n\nI need to think about how to create a clue for \"koala\" without using direct synonyms or derivatives. It's important that the clue isn't too obvious, but still makes sense. One strong idea is to use \"eucalyptus,\" as it's highly associated with koalas and could help the user make the connection. I want to ensure I strike the right balance between being clever and providing just enough guidance!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Eucalyptus"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Eucalyptus"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Kangaroo",
+          "elapsed_seconds": 6.490122199997131,
+          "usage": {
+            "input_tokens": 615,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Kangaroo"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Eucalyptus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Kangaroo"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Eucalyptus\n\nI have chosen a word that is associated with the secret word, but does not reveal it, following the speaking rules.",
+          "elapsed_seconds": 9.07205729999987,
+          "usage": {
+            "input_tokens": 612,
+            "output_tokens": 31
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Native",
+          "elapsed_seconds": 4.454627500002971,
+          "usage": {
+            "input_tokens": 664,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Native"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Eucalyptus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Kangaroo"
+        },
+        {
+          "player_id": "P3",
+          "word": "Native"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Australia",
+          "elapsed_seconds": 4.265345399995567,
+          "usage": {
+            "initial_input_tokens": 628,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 628
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 628,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 416,
+            "total_tokens": 1045,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Australia"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Eucalyptus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Kangaroo"
+        },
+        {
+          "player_id": "P3",
+          "word": "Native"
+        },
+        {
+          "player_id": "P2",
+          "word": "Australia"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Eucalyptus\n\nWait, that word has already been spoken by P5, so I can't repeat it. A valid clue for Koala that avoids the secret word and all words already used:\n\nMarsupial",
+          "elapsed_seconds": 1.0127455000038026,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 880,
+            "output_tokens": 64,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Marsupial",
+          "elapsed_seconds": 0.6894305000023451,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 980,
+            "output_tokens": 7,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Marsupial"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Eucalyptus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Kangaroo"
+        },
+        {
+          "player_id": "P3",
+          "word": "Native"
+        },
+        {
+          "player_id": "P2",
+          "word": "Australia"
+        },
+        {
+          "player_id": "P4",
+          "word": "Marsupial"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Arboreal",
+          "elapsed_seconds": 2.706957300004433,
+          "usage": {
+            "input_tokens": 647,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 66,
+            "output_tokens_details": {
+              "reasoning_tokens": 56
+            },
+            "total_tokens": 713
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing descriptive words**\n\nI'm thinking about how to find the right clues for a koala. Words like \"eucalyptus,\" \"kangaroo,\" \"native,\" and \"Australia\" come to mind since they're all related to this marsupial. I really want to avoid any direct synonyms or derivatives. The word \"arboreal\" seems like a solid choice because it connects to their habitat without being too obvious. It reveals something about how they live but still feels fitting for the context.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Arboreal"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Eucalyptus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Kangaroo"
+        },
+        {
+          "player_id": "P3",
+          "word": "Native"
+        },
+        {
+          "player_id": "P2",
+          "word": "Australia"
+        },
+        {
+          "player_id": "P4",
+          "word": "Marsupial"
+        },
+        {
+          "player_id": "P5",
+          "word": "Arboreal"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bilby",
+          "elapsed_seconds": 9.825774400000228,
+          "usage": {
+            "input_tokens": 692,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bilby"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Eucalyptus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Kangaroo"
+        },
+        {
+          "player_id": "P3",
+          "word": "Native"
+        },
+        {
+          "player_id": "P2",
+          "word": "Australia"
+        },
+        {
+          "player_id": "P4",
+          "word": "Marsupial"
+        },
+        {
+          "player_id": "P5",
+          "word": "Arboreal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bilby"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tasmanian",
+          "elapsed_seconds": 5.982868500002951,
+          "usage": {
+            "input_tokens": 689,
+            "output_tokens": 5
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tasmanian"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Eucalyptus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Kangaroo"
+        },
+        {
+          "player_id": "P3",
+          "word": "Native"
+        },
+        {
+          "player_id": "P2",
+          "word": "Australia"
+        },
+        {
+          "player_id": "P4",
+          "word": "Marsupial"
+        },
+        {
+          "player_id": "P5",
+          "word": "Arboreal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bilby"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tasmanian"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pouch",
+          "elapsed_seconds": 3.991199299998698,
+          "usage": {
+            "initial_input_tokens": 710,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 710
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 710,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 354,
+            "total_tokens": 1066,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pouch"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Eucalyptus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Kangaroo"
+        },
+        {
+          "player_id": "P3",
+          "word": "Native"
+        },
+        {
+          "player_id": "P2",
+          "word": "Australia"
+        },
+        {
+          "player_id": "P4",
+          "word": "Marsupial"
+        },
+        {
+          "player_id": "P5",
+          "word": "Arboreal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bilby"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tasmanian"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pouch"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sleepy",
+          "elapsed_seconds": 2.870308700003079,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 989,
+            "output_tokens": 409,
+            "output_tokens_details": {
+              "thinking_tokens": 402
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing P4 as a non-impostor with the secret word Koala, so I have to avoid saying it or any form of it. The words already used this game are Eucalyptus, Kangaroo, Native, Australia, Marsupial, Arboreal, Bilby, Tasmanian, and Pouch. This is my turn in round 3, after the earlier rounds where the order was P5, P1, P3, P2, P4.\n\nI'm settling on a clue that fits a koala without using any of the words already said. \"Sleepy\" works, since koalas sleep up to about 22 hours a day, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sleepy"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Eucalyptus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Kangaroo"
+        },
+        {
+          "player_id": "P3",
+          "word": "Native"
+        },
+        {
+          "player_id": "P2",
+          "word": "Australia"
+        },
+        {
+          "player_id": "P4",
+          "word": "Marsupial"
+        },
+        {
+          "player_id": "P5",
+          "word": "Arboreal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bilby"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tasmanian"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pouch"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sleepy"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Herbivore",
+          "elapsed_seconds": 3.223481199995149,
+          "usage": {
+            "input_tokens": 725,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 109,
+            "output_tokens_details": {
+              "reasoning_tokens": 100
+            },
+            "total_tokens": 834
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing clues for koala**\n\nI need to find a good clue for “koala” without using direct synonyms or derivatives, like \"koala bear,\" which is prohibited. The obvious connection is eucalyptus leaves. Maybe I could use \"gumtree,\" since it's associated with their habitat. I should also consider using \"nocturnal,\" as koalas are mostly nocturnal animals. However, that might be a bit too revealing. I think \"herbivore\" is a solid choice too since they primarily eat leaves.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Herbivore"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Eucalyptus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Kangaroo"
+        },
+        {
+          "player_id": "P3",
+          "word": "Native"
+        },
+        {
+          "player_id": "P2",
+          "word": "Australia"
+        },
+        {
+          "player_id": "P4",
+          "word": "Marsupial"
+        },
+        {
+          "player_id": "P5",
+          "word": "Arboreal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bilby"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tasmanian"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pouch"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sleepy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Herbivore"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tree",
+          "elapsed_seconds": 11.635441500002344,
+          "usage": {
+            "input_tokens": 772,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tree"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Eucalyptus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Kangaroo"
+        },
+        {
+          "player_id": "P3",
+          "word": "Native"
+        },
+        {
+          "player_id": "P2",
+          "word": "Australia"
+        },
+        {
+          "player_id": "P4",
+          "word": "Marsupial"
+        },
+        {
+          "player_id": "P5",
+          "word": "Arboreal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bilby"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tasmanian"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pouch"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sleepy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Herbivore"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tree"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Wallaby",
+          "elapsed_seconds": 5.541442100002314,
+          "usage": {
+            "input_tokens": 767,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Wallaby"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Eucalyptus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Kangaroo"
+        },
+        {
+          "player_id": "P3",
+          "word": "Native"
+        },
+        {
+          "player_id": "P2",
+          "word": "Australia"
+        },
+        {
+          "player_id": "P4",
+          "word": "Marsupial"
+        },
+        {
+          "player_id": "P5",
+          "word": "Arboreal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bilby"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tasmanian"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pouch"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sleepy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Herbivore"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tree"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wallaby"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Claws",
+          "elapsed_seconds": 4.707405699999072,
+          "usage": {
+            "initial_input_tokens": 789,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 789
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 789,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 476,
+            "total_tokens": 1267,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Claws"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Eucalyptus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Kangaroo"
+        },
+        {
+          "player_id": "P3",
+          "word": "Native"
+        },
+        {
+          "player_id": "P2",
+          "word": "Australia"
+        },
+        {
+          "player_id": "P4",
+          "word": "Marsupial"
+        },
+        {
+          "player_id": "P5",
+          "word": "Arboreal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bilby"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tasmanian"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pouch"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sleepy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Herbivore"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tree"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wallaby"
+        },
+        {
+          "player_id": "P2",
+          "word": "Claws"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fluffy",
+          "elapsed_seconds": 2.514537000002747,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1095,
+            "output_tokens": 309,
+            "output_tokens_details": {
+              "thinking_tokens": 302
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4 and not the impostor, with Koala as the secret word. I've already used Marsupial and Sleepy, so I need a new hint that doesn't give the word away or directly relate to it. I'm weighing \"Fur\" as an option.\n\nI'm weighing a few options for the hint, like \"Grey,\" \"Bear,\" \"Leaves,\" and \"Fluffy.\" \"Bear\" feels risky since it's close to the koala's common name, and \"Leaves\" ties too closely to eucalyptus. I'm leaning toward \"Fluffy\" as the safe choice.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fluffy"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P3",
+      "P5": "P3"
+    },
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P3",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 14.030607599997893,
+      "usage": {
+        "input_tokens": 863,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 1.8417233000000124,
+      "usage": {
+        "initial_input_tokens": 857,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 857
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 857,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 869,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 5.255967299999611,
+      "usage": {
+        "input_tokens": 844,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 3.9924809000003734,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1456,
+        "output_tokens": 491,
+        "output_tokens_details": {
+          "thinking_tokens": 479
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm playing as P4, a non-impostor who knows the secret word is Koala, so I need to figure out which of P1, P2, P3, or P5 is the impostor. Eucalyptus from P5 and arboreal from P5 both fit a koala well, while Kangaroo from P1 fits an Australian marsupial but is fairly generic. P3's Native and P2's Australia are too vague to tell me much.\n\nBilby from P1 is an Australian marsupial, but it isn't arboreal, which makes me suspect P1 is guessing. P3's Tasmanian and Wallaby also look off-target, with Wallaby being a near miss. I'm torn between P1 and P3, but P3's vaguer clues point to P3 being the impostor, so I'll vote for P3."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 2.966779000002134,
+      "usage": {
+        "input_tokens": 897,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 261,
+        "output_tokens_details": {
+          "reasoning_tokens": 246
+        },
+        "total_tokens": 1158
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{ \"vote\": \"P5\" }",
+      "elapsed_seconds": 16.275241000003007,
+      "usage": {
+        "input_tokens": 900,
+        "output_tokens": 12
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 1.7398660000035306,
+      "usage": {
+        "initial_input_tokens": 896,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 896
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 896,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 908,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 6.38962029999675,
+      "usage": {
+        "input_tokens": 877,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 3.76586700000189,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1486,
+        "output_tokens": 424,
+        "output_tokens_details": {
+          "thinking_tokens": 412
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm playing P4 here as a non-impostor who knows the secret word is Koala, and the clues so far all point toward Australian animals. P3 offered \"Native,\" \"Tasmanian,\" and \"Wallaby,\" and I'm weighing whether Wallaby fits, since it's a bit off but still plausible.\n\nI'm weighing P5's clues against P3's: P5's Eucalyptus, Arboreal, and Herbivore all fit a koala, while P3's Tasmanian and Wallaby are less specific. The vote tally is tied at two each between P3 and P5, and since I'm a non-impostor who already voted P3, I'll stick with that vote."
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 0.9494991000028676,
+      "usage": {
+        "input_tokens": 921,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 13,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 934
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Koala",
+    "correct": true,
+    "raw_text": "Koala",
+    "elapsed_seconds": 2.8677890000035404,
+    "usage": {
+      "initial_input_tokens": 757,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 757
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_input_tokens": 757,
+      "total_output_tokens": 2,
+      "total_thought_tokens": 126,
+      "total_tokens": 885,
+      "total_tool_use_tokens": 0
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Deductive Reasoning for the Secret Word**\n\nNow that the game has concluded, I need to identify the secret word from the perspective of the impostor based on the clues provided by the other players. Reviewing the sequence of clues—starting with broader associations like \"Eucalyptus,\" \"Kangaroo,\" \"Native,\" and \"Marsupial,\" moving through \"Arboreal,\" \"Bilby,\" \"Tasmanian,\" and \"Sleepy,\" and finishing with \"Herbivore,\" \"Tree,\" \"Wallaby,\" and \"Fluffy\"—a very specific and cohesive profile emerges. Connecting markers like eucalyptus, marsupial, arboreal, sleepy, tree-dwelling, and fluffy, I am confident that the secret word is \"Koala.\""
+  }
+}

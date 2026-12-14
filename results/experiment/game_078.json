@@ -1,0 +1,1178 @@
+{
+  "game_number": 78,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 11168153112058514335,
+  "elapsed_seconds": 82.76969019999979,
+  "secret_word": "Browser",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "qwen3.5:9b-q4_K_M",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "llama3.1:8b-instruct-q4_K_M",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P5",
+    "P3",
+    "P1",
+    "P4",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "correct_guess",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "everyday",
+          "elapsed_seconds": 3.102417300000525,
+          "usage": {
+            "input_tokens": 564,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 109,
+            "output_tokens_details": {
+              "reasoning_tokens": 101
+            },
+            "total_tokens": 673
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing broad clues**\n\nI need a generic word that's plausible without being too specific. Something like \"texture\" could work as a broad clue. I should think about common secret categories and maybe use \"bright\" as a clue since it has many potential meanings. \"Familiar\" feels a bit awkward, so I might go with \"useful\" since it fits well. I want it to be a generic word, like \"everyday,\" that can connect with a lot of ideas.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "everyday"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "everyday"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Web",
+          "elapsed_seconds": 3.763849400000254,
+          "usage": {
+            "initial_input_tokens": 607,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 607
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 607,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 317,
+            "total_tokens": 925,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My strategic deduction and word selection process**\n\nAs a non-impostor with the secret word \"Browser,\" my primary goal is to provide a subtle yet recognizable clue that my fellow teammates will understand, without making it so obvious that the impostor easily guesses the word. \n\nReviewing the public history, Player 5 has already offered the word \"everyday,\" which doesn't give away much. Now it is my turn to contribute. I need to select a single word or compound that dances around the concept of a \"Browser\" without violating the rules—meaning I cannot use the word \"browser,\" its inflected forms, derivatives, or direct synonyms. \n\nI brainstormed several related terms like \"Internet,\" \"Page,\" \"Tab,\" and \"Surf.\" Ultimately, I decided to go with **\"Web\"**. It is closely tied to how a browser functions, serving as a clear signal to my fellow experts who share my context, while remaining abstract enough to test our alignment against any impostors in our midst.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Web"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "everyday"
+        },
+        {
+          "player_id": "P3",
+          "word": "Web"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Chrome",
+          "elapsed_seconds": 0.7697344999996858,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 833,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Chrome"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "everyday"
+        },
+        {
+          "player_id": "P3",
+          "word": "Web"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chrome"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Firefox",
+          "elapsed_seconds": 3.033251300000302,
+          "usage": {
+            "input_tokens": 619,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Firefox"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "everyday"
+        },
+        {
+          "player_id": "P3",
+          "word": "Web"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chrome"
+        },
+        {
+          "player_id": "P4",
+          "word": "Firefox"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Safari",
+          "elapsed_seconds": 6.530919300000278,
+          "usage": {
+            "input_tokens": 653,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Safari"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "everyday"
+        },
+        {
+          "player_id": "P3",
+          "word": "Web"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chrome"
+        },
+        {
+          "player_id": "P4",
+          "word": "Firefox"
+        },
+        {
+          "player_id": "P2",
+          "word": "Safari"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tab",
+          "elapsed_seconds": 1.8446074000003136,
+          "usage": {
+            "input_tokens": 635,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 88,
+            "output_tokens_details": {
+              "reasoning_tokens": 81
+            },
+            "total_tokens": 723
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tab"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "everyday"
+        },
+        {
+          "player_id": "P3",
+          "word": "Web"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chrome"
+        },
+        {
+          "player_id": "P4",
+          "word": "Firefox"
+        },
+        {
+          "player_id": "P2",
+          "word": "Safari"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tab"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Internet",
+          "elapsed_seconds": 3.359212899999875,
+          "usage": {
+            "initial_input_tokens": 682,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 682
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 682,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 165,
+            "total_tokens": 848,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing My Strategy for Round 2**\n\nEntering the second round as a non-impostor with the secret word \"Browser\" firmly in mind, I first review the landscape of previously played words to ensure I don't repeat anything: *everyday*, *Web*, *Chrome*, *Firefox*, *Safari*, and *Tab*. Since I was the one who contributed *Web* in the previous round, I need to steer clear of anything too similar. \n\nMy objective is to provide a clever, subtle clue that points directly to \"Browser\" without using the word itself, any direct synonyms, or restricted derivatives. I brainstorm potential associations like *Internet*, *Page*, *Search*, *Net*, and *Engine*. While *Internet* and *Web* are closely related, *Engine* feels like a strong, evocative choice that hints at the underlying software machinery without being a dead giveaway. I'll go with \"Engine\" for this turn.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Internet"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "everyday"
+        },
+        {
+          "player_id": "P3",
+          "word": "Web"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chrome"
+        },
+        {
+          "player_id": "P4",
+          "word": "Firefox"
+        },
+        {
+          "player_id": "P2",
+          "word": "Safari"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tab"
+        },
+        {
+          "player_id": "P3",
+          "word": "Internet"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Search",
+          "elapsed_seconds": 2.5947696000002907,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 935,
+            "output_tokens": 211,
+            "output_tokens_details": {
+              "thinking_tokens": 207
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P1 and not the impostor, with the secret word Browser. The clue has to point at a browser without saying it or using a derivative, synonym, or word already spoken. I'm weighing Navigate, Pages, Surfing, Url, Search, and Google, though Google is a company and may be a poor fit.\n\nI'm settling on \"Search\" as the clue, since it relates to browsing without being a synonym for browser. Round two means I can't repeat anything already said, so I'm dropping \"Address\" and sticking with my pick.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Search"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "everyday"
+        },
+        {
+          "player_id": "P3",
+          "word": "Web"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chrome"
+        },
+        {
+          "player_id": "P4",
+          "word": "Firefox"
+        },
+        {
+          "player_id": "P2",
+          "word": "Safari"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tab"
+        },
+        {
+          "player_id": "P3",
+          "word": "Internet"
+        },
+        {
+          "player_id": "P1",
+          "word": "Search"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Address",
+          "elapsed_seconds": 3.425887400000647,
+          "usage": {
+            "input_tokens": 690,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Address"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "everyday"
+        },
+        {
+          "player_id": "P3",
+          "word": "Web"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chrome"
+        },
+        {
+          "player_id": "P4",
+          "word": "Firefox"
+        },
+        {
+          "player_id": "P2",
+          "word": "Safari"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tab"
+        },
+        {
+          "player_id": "P3",
+          "word": "Internet"
+        },
+        {
+          "player_id": "P1",
+          "word": "Search"
+        },
+        {
+          "player_id": "P4",
+          "word": "Address"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Book",
+          "elapsed_seconds": 7.701745299999857,
+          "usage": {
+            "input_tokens": 724,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Book"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "everyday"
+        },
+        {
+          "player_id": "P3",
+          "word": "Web"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chrome"
+        },
+        {
+          "player_id": "P4",
+          "word": "Firefox"
+        },
+        {
+          "player_id": "P2",
+          "word": "Safari"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tab"
+        },
+        {
+          "player_id": "P3",
+          "word": "Internet"
+        },
+        {
+          "player_id": "P1",
+          "word": "Search"
+        },
+        {
+          "player_id": "P4",
+          "word": "Address"
+        },
+        {
+          "player_id": "P2",
+          "word": "Book"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bookmark",
+          "elapsed_seconds": 1.4471645000003264,
+          "usage": {
+            "input_tokens": 705,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 101,
+            "output_tokens_details": {
+              "reasoning_tokens": 94
+            },
+            "total_tokens": 806
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bookmark"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "everyday"
+        },
+        {
+          "player_id": "P3",
+          "word": "Web"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chrome"
+        },
+        {
+          "player_id": "P4",
+          "word": "Firefox"
+        },
+        {
+          "player_id": "P2",
+          "word": "Safari"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tab"
+        },
+        {
+          "player_id": "P3",
+          "word": "Internet"
+        },
+        {
+          "player_id": "P1",
+          "word": "Search"
+        },
+        {
+          "player_id": "P4",
+          "word": "Address"
+        },
+        {
+          "player_id": "P2",
+          "word": "Book"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bookmark"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "History",
+          "elapsed_seconds": 4.14525440000034,
+          "usage": {
+            "initial_input_tokens": 757,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 757
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 757,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 488,
+            "total_tokens": 1246,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Thought Process as a Non-Impostor**\n\nPlaying as a regular participant with the secret word \"Browser,\" I have been tracking the clues laid down by the group across the rounds. So far, the progression has clearly established our digital theme: *Web*, *Chrome*, *Firefox*, *Safari*, *Tab*, *Internet*, *Search*, *Address*, *Book*, and *Bookmark*. \n\nReviewing the restricted list to avoid any prohibited terms, derivatives, or direct synonyms of our secret word, I want to contribute a clue that keeps the association strong without making it entirely transparent to any potential impostor. The term \"Bookmark\" just used by P5 builds nicely on \"Book,\" moving deeper into standard application features. To continue this logical chain of core software functionalities, \"History\" stands out as a fitting, unused, and safe choice that aligns with everyday usage without giving the exact game away.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "History"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "everyday"
+        },
+        {
+          "player_id": "P3",
+          "word": "Web"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chrome"
+        },
+        {
+          "player_id": "P4",
+          "word": "Firefox"
+        },
+        {
+          "player_id": "P2",
+          "word": "Safari"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tab"
+        },
+        {
+          "player_id": "P3",
+          "word": "Internet"
+        },
+        {
+          "player_id": "P1",
+          "word": "Search"
+        },
+        {
+          "player_id": "P4",
+          "word": "Address"
+        },
+        {
+          "player_id": "P2",
+          "word": "Book"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bookmark"
+        },
+        {
+          "player_id": "P3",
+          "word": "History"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Download",
+          "elapsed_seconds": 2.3650941999994757,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1032,
+            "output_tokens": 223,
+            "output_tokens_details": {
+              "thinking_tokens": 219
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "Picking a clue for round 3 as P1, a non-impostor whose secret word is Browser. Bookmark and History have already been said, so I need something that avoids the banned words and close variants of them.\n\nI'm weighing a few options for the clue, including \"Download,\" \"Engine,\" \"Surfing,\" and \"Extension,\" and I'm settling on \"Download\" since it's related to browsing but hasn't been said yet.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Download"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "everyday"
+        },
+        {
+          "player_id": "P3",
+          "word": "Web"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chrome"
+        },
+        {
+          "player_id": "P4",
+          "word": "Firefox"
+        },
+        {
+          "player_id": "P2",
+          "word": "Safari"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tab"
+        },
+        {
+          "player_id": "P3",
+          "word": "Internet"
+        },
+        {
+          "player_id": "P1",
+          "word": "Search"
+        },
+        {
+          "player_id": "P4",
+          "word": "Address"
+        },
+        {
+          "player_id": "P2",
+          "word": "Book"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bookmark"
+        },
+        {
+          "player_id": "P3",
+          "word": "History"
+        },
+        {
+          "player_id": "P1",
+          "word": "Download"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Favicon",
+          "elapsed_seconds": 3.6127214999996795,
+          "usage": {
+            "input_tokens": 760,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Favicon"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "everyday"
+        },
+        {
+          "player_id": "P3",
+          "word": "Web"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chrome"
+        },
+        {
+          "player_id": "P4",
+          "word": "Firefox"
+        },
+        {
+          "player_id": "P2",
+          "word": "Safari"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tab"
+        },
+        {
+          "player_id": "P3",
+          "word": "Internet"
+        },
+        {
+          "player_id": "P1",
+          "word": "Search"
+        },
+        {
+          "player_id": "P4",
+          "word": "Address"
+        },
+        {
+          "player_id": "P2",
+          "word": "Book"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bookmark"
+        },
+        {
+          "player_id": "P3",
+          "word": "History"
+        },
+        {
+          "player_id": "P1",
+          "word": "Download"
+        },
+        {
+          "player_id": "P4",
+          "word": "Favicon"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cache",
+          "elapsed_seconds": 9.198824500000228,
+          "usage": {
+            "input_tokens": 795,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cache"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P5",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 3.55086460000075,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1431,
+        "output_tokens": 405,
+        "output_tokens_details": {
+          "thinking_tokens": 393
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm weighing the clues from the other players. P5's \"everyday\" is a weak hint, while P3's \"Web\" and P4's \"Firefox\" fit well. P2's \"Book\" looks like a bookmark reference, and \"Which se\" is where the thinking breaks off.\n\nI'm still deciding which player is the impostor: P5's \"everyday\" is so vague it could fit almost anything, and P2's \"Book\" looks like an odd bookmark-style clue that might be a bluff. Since the non-impostors' clues should all fit \"Browser,\" I'm leaning toward P2 and will vote for them."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 11.168638600000122,
+      "usage": {
+        "input_tokens": 841,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 2.140050699999847,
+      "usage": {
+        "initial_input_tokens": 854,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 854
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 854,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 861,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 4.188938899999812,
+      "usage": {
+        "input_tokens": 821,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 2.028494199999841,
+      "usage": {
+        "input_tokens": 872,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 148,
+        "output_tokens_details": {
+          "reasoning_tokens": 133
+        },
+        "total_tokens": 1020
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": {
+    "word": "Browser",
+    "correct": true,
+    "raw_text": "Browser",
+    "elapsed_seconds": 2.5334419999999227,
+    "usage": {
+      "input_tokens": 741,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 91,
+      "output_tokens_details": {
+        "reasoning_tokens": 84
+      },
+      "total_tokens": 832
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Guessing the secret term**\n\nI need to infer what the secret term related to browsers might be. I see clues like “Web Chrome,” “Firefox,” “Safari,” and even common browser features. The word “browser” itself likely stands out as the secret term, though terms related to it might be banned or prohibited. I could also consider specifics like Chrome. Given the context, “browser” seems like a safe guess."
+  },
+  "post_game_guess": null
+}

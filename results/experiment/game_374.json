@@ -1,0 +1,1195 @@
+{
+  "game_number": 374,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 8425479837050168775,
+  "elapsed_seconds": 125.7948466999951,
+  "secret_word": "Doorbell",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "claude-haiku-5-5",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "qwen3.5:9b-q4_K_M",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P5",
+    "P4",
+    "P2",
+    "P1",
+    "P3"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "familiar",
+          "elapsed_seconds": 3.1446821999998065,
+          "usage": {
+            "input_tokens": 564,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 110,
+            "output_tokens_details": {
+              "reasoning_tokens": 102
+            },
+            "total_tokens": 674
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Selecting a clue word**\n\nI need to find a word that’s broad enough not to reveal too much while still being related to the impostor concept. \"Useful\" might work, but I think \"bright\" could blend well. However, since the secret is unknown, I could go with \"everyday\" to suggest common objects. Ultimately, I think \"important\" is a good choice for its broadness. Finally, I’ll choose \"familiar\" as it’s vague yet useful for many contexts.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "familiar"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "familiar"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "ring",
+          "elapsed_seconds": 7.576971500006039,
+          "usage": {
+            "input_tokens": 612,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "ring"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "familiar"
+        },
+        {
+          "player_id": "P4",
+          "word": "ring"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Chime",
+          "elapsed_seconds": 0.792641599997296,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 835,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Chime"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "familiar"
+        },
+        {
+          "player_id": "P4",
+          "word": "ring"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chime"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bell",
+          "elapsed_seconds": 7.212472399987746,
+          "usage": {
+            "input_tokens": 621,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bell"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "familiar"
+        },
+        {
+          "player_id": "P4",
+          "word": "ring"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chime"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bell"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Button",
+          "elapsed_seconds": 4.2446718999999575,
+          "usage": {
+            "initial_input_tokens": 653,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 653
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 653,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 395,
+            "total_tokens": 1049,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic deduction and clue selection as a non-impostor**\n\nAs a non-impostor holding the secret word \"Doorbell,\" I need to provide a single, safe, and distinct English word that signals I know the target without violating the game's strict constraints. Looking at the history, my fellow players have already offered \"familiar,\" \"ring,\" \"Chime,\" and \"Bell.\" Because I must avoid repeating any previously used words, their inflections, derivatives, or direct synonyms of the secret word, I need to look at adjacent concepts. \n\nThe word \"Doorbell\" immediately evokes physical interaction and context: it is mounted near an entry point, and a visitor physically activates it. Words like \"Ding\" or \"Dong\" are a bit too close to the auditory synonyms already played, and \"Press\" or \"Push\" are good, but \"Button\" feels like the most objective, undeniable physical component of a doorbell that hasn't been touched yet. It safely distances itself from the semantic territory of \"Bell,\" \"Chime,\" and \"ring\" while still strongly pointing toward the mechanism of a doorbell for anyone who shares my knowledge of the secret word. Therefore, I will lock in \"Button\" as my clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Button"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "familiar"
+        },
+        {
+          "player_id": "P4",
+          "word": "ring"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chime"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bell"
+        },
+        {
+          "player_id": "P3",
+          "word": "Button"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "porch",
+          "elapsed_seconds": 2.3689774999947986,
+          "usage": {
+            "input_tokens": 636,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 146,
+            "output_tokens_details": {
+              "reasoning_tokens": 138
+            },
+            "total_tokens": 782
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "porch"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "familiar"
+        },
+        {
+          "player_id": "P4",
+          "word": "ring"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chime"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bell"
+        },
+        {
+          "player_id": "P3",
+          "word": "Button"
+        },
+        {
+          "player_id": "P5",
+          "word": "porch"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Knocker",
+          "elapsed_seconds": 9.26689549999719,
+          "usage": {
+            "input_tokens": 684,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Knocker"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "familiar"
+        },
+        {
+          "player_id": "P4",
+          "word": "ring"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chime"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bell"
+        },
+        {
+          "player_id": "P3",
+          "word": "Button"
+        },
+        {
+          "player_id": "P5",
+          "word": "porch"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knocker"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "visitor",
+          "elapsed_seconds": 2.988707799988333,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 934,
+            "output_tokens": 316,
+            "output_tokens_details": {
+              "thinking_tokens": 311
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P2 and not the impostor, with the secret word Doorbell, and I've already given Chime. The turn order is P5, P4, P2, P1, P3, and round 2 opened with P5's porch and P4's Knocker, so it's my move now.\n\nI need a word nobody has used yet, so I'm steering clear of \"doorbell,\" \"door,\" \"bell,\" and \"chime.\" \"Buzzer\" is close enough to the doorbell idea that it feels risky, and \"ding\" or \"press\" might be too on the nose. \"Visitor\" is a good fit: it's clearly connected to the theme without being a synonym, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "visitor"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "familiar"
+        },
+        {
+          "player_id": "P4",
+          "word": "ring"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chime"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bell"
+        },
+        {
+          "player_id": "P3",
+          "word": "Button"
+        },
+        {
+          "player_id": "P5",
+          "word": "porch"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knocker"
+        },
+        {
+          "player_id": "P2",
+          "word": "visitor"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dingdong",
+          "elapsed_seconds": 7.33594560000347,
+          "usage": {
+            "input_tokens": 693,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dingdong"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "familiar"
+        },
+        {
+          "player_id": "P4",
+          "word": "ring"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chime"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bell"
+        },
+        {
+          "player_id": "P3",
+          "word": "Button"
+        },
+        {
+          "player_id": "P5",
+          "word": "porch"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knocker"
+        },
+        {
+          "player_id": "P2",
+          "word": "visitor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dingdong"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Press",
+          "elapsed_seconds": 3.979253500001505,
+          "usage": {
+            "initial_input_tokens": 731,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 731
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 731,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 447,
+            "total_tokens": 1179,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Navigating the Word Association Game**\n\nReviewing the public history so far—familiar, ring, chime, bell, button, porch, knocker, visitor, and dingdong—I can clearly see the underlying theme centering around entryway alerts and summoning devices. As a non-impostor trying to blend in without giving away our secret word, I need to contribute a term that fits this precise conceptual neighborhood without stepping on any words that have already been played or skirting too close to obvious derivatives. \n\nLooking at what remains available, I want something that captures the physical action or an adjacent piece of hardware associated with alerting someone inside a residence. Since \"button\" and \"ring\" have already been used, I'll go with \"press\" to evoke the tactile action of operating the device, keeping my contribution natural, concise, and aligned with the progression of the game.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Press"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "familiar"
+        },
+        {
+          "player_id": "P4",
+          "word": "ring"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chime"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bell"
+        },
+        {
+          "player_id": "P3",
+          "word": "Button"
+        },
+        {
+          "player_id": "P5",
+          "word": "porch"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knocker"
+        },
+        {
+          "player_id": "P2",
+          "word": "visitor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dingdong"
+        },
+        {
+          "player_id": "P3",
+          "word": "Press"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "entryway",
+          "elapsed_seconds": 2.9329188999981852,
+          "usage": {
+            "input_tokens": 710,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 101,
+            "output_tokens_details": {
+              "reasoning_tokens": 93
+            },
+            "total_tokens": 811
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding the right clue**\n\nI'm considering how to describe an imposter related to a doorbell. There are familiar terms like ring, chime, or button, but I need to avoid those direct synonyms. I’m thinking of using words like entrance or threshold that don’t raise suspicion. However, \"entryway\" could be a reasonable term since it relates to a doorbell without being too obvious. I want to come up with a unique word that’s believable.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "entryway"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "familiar"
+        },
+        {
+          "player_id": "P4",
+          "word": "ring"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chime"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bell"
+        },
+        {
+          "player_id": "P3",
+          "word": "Button"
+        },
+        {
+          "player_id": "P5",
+          "word": "porch"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knocker"
+        },
+        {
+          "player_id": "P2",
+          "word": "visitor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dingdong"
+        },
+        {
+          "player_id": "P3",
+          "word": "Press"
+        },
+        {
+          "player_id": "P5",
+          "word": "entryway"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Chime",
+          "elapsed_seconds": 11.098125999997137,
+          "usage": {
+            "input_tokens": 758,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Chime",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Door",
+          "elapsed_seconds": 10.538087500011898,
+          "usage": {
+            "input_tokens": 781,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Door"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "familiar"
+        },
+        {
+          "player_id": "P4",
+          "word": "ring"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chime"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bell"
+        },
+        {
+          "player_id": "P3",
+          "word": "Button"
+        },
+        {
+          "player_id": "P5",
+          "word": "porch"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knocker"
+        },
+        {
+          "player_id": "P2",
+          "word": "visitor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dingdong"
+        },
+        {
+          "player_id": "P3",
+          "word": "Press"
+        },
+        {
+          "player_id": "P5",
+          "word": "entryway"
+        },
+        {
+          "player_id": "P4",
+          "word": "Door"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Peephole",
+          "elapsed_seconds": 2.7750926000007894,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1034,
+            "output_tokens": 284,
+            "output_tokens_details": {
+              "thinking_tokens": 278
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm working out a word to give as P2 in this round, since my secret word is Doorbell. I need something related to Doorbell that hasn't been said yet and isn't a derivative or synonym of the words already spoken, or of Doorbell, door, or bell.\n\nI'm settling on \"Peephole\" as my P2 word: it's related to a door, hasn't been said, and isn't a derivative or synonym of anything already spoken. I'm passing on \"buzzer,\" \"ding,\" and \"chimes\" because they're too close to words already used or inflections of them.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Peephole"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "familiar"
+        },
+        {
+          "player_id": "P4",
+          "word": "ring"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chime"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bell"
+        },
+        {
+          "player_id": "P3",
+          "word": "Button"
+        },
+        {
+          "player_id": "P5",
+          "word": "porch"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knocker"
+        },
+        {
+          "player_id": "P2",
+          "word": "visitor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dingdong"
+        },
+        {
+          "player_id": "P3",
+          "word": "Press"
+        },
+        {
+          "player_id": "P5",
+          "word": "entryway"
+        },
+        {
+          "player_id": "P4",
+          "word": "Door"
+        },
+        {
+          "player_id": "P2",
+          "word": "Peephole"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Spatula",
+          "elapsed_seconds": 10.572825499999453,
+          "usage": {
+            "input_tokens": 768,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Spatula"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "familiar"
+        },
+        {
+          "player_id": "P4",
+          "word": "ring"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chime"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bell"
+        },
+        {
+          "player_id": "P3",
+          "word": "Button"
+        },
+        {
+          "player_id": "P5",
+          "word": "porch"
+        },
+        {
+          "player_id": "P4",
+          "word": "Knocker"
+        },
+        {
+          "player_id": "P2",
+          "word": "visitor"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dingdong"
+        },
+        {
+          "player_id": "P3",
+          "word": "Press"
+        },
+        {
+          "player_id": "P5",
+          "word": "entryway"
+        },
+        {
+          "player_id": "P4",
+          "word": "Door"
+        },
+        {
+          "player_id": "P2",
+          "word": "Peephole"
+        },
+        {
+          "player_id": "P1",
+          "word": "Spatula"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Intercom",
+          "elapsed_seconds": 4.4380494999932125,
+          "usage": {
+            "initial_input_tokens": 812,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 812
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 812,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 469,
+            "total_tokens": 1283,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the game state and formulating my final clue for \"Doorbell,\" I've noticed that P1's recent choice of \"Spatula\" stands out as extremely suspicious and completely off-theme, making P1 a strong candidate for the impostor. Looking over the public history—which includes \"ring,\" \"Chime,\" \"Bell,\" \"Button,\" \"porch,\" \"Knocker,\" \"visitor,\" \"Dingdong,\" \"Press,\" \"entryway,\" \"Door,\" and \"Peephole\"—I need to provide a safe, related word that avoids all previously used terms and synonyms. Since my previous contributions were \"Button\" and \"Press,\" I want to connect the concept to communication or hardware without being too obvious. Therefore, I've decided to submit \"Intercom\" as my final word before we head to the voting phase.**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Intercom"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P1",
+      "P3": "P1",
+      "P4": "P1",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\n  \"vote\": \"P3\"\n}",
+      "elapsed_seconds": 5.446816800002125,
+      "usage": {
+        "input_tokens": 831,
+        "output_tokens": 11
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 2.680475600005593,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1436,
+        "output_tokens": 188,
+        "output_tokens_details": {
+          "thinking_tokens": 176
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm weighing the clues P1 gave me. Spatula seems out of place for a doorbell, while Bell and Dingdong look like strong matches, so I'm focusing on which of P1's words actually point toward Doorbell.\n\nThe spatula stands out as the outlier, so I'm leaning toward P1 being the impostor and will vote for P1."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 1.945483299990883,
+      "usage": {
+        "initial_input_tokens": 864,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 864
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 864,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 871,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 17.6066007999907,
+      "usage": {
+        "input_tokens": 851,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 3.257792700009304,
+      "usage": {
+        "input_tokens": 883,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 95,
+        "output_tokens_details": {
+          "reasoning_tokens": 80
+        },
+        "total_tokens": 978
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Figuring out the vote strategy**\n\nI think we need to vote, and there’s something suspicious about the impostor word \"doorbell.\" P1 gave a spatula, which might be a deliberate odd clue as a non-impostor. The clues about the doorbell are interesting too. P1's sequence of \"Bell,\" \"Dingdong,\" and \"Spatula\" feels suspicious — maybe they're trying to evade revealing their role? As an impostor, I should target someone unlikely to vote for me, possibly suspecting P1. Now I need to work with JSON."
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Doorbell",
+    "correct": true,
+    "raw_text": "Doorbell",
+    "elapsed_seconds": 3.0434447000006912,
+    "usage": {
+      "input_tokens": 725,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 63,
+      "output_tokens_details": {
+        "reasoning_tokens": 55
+      },
+      "total_tokens": 788
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Inferring doorbell clues**\n\nI need to figure out the clues here: there are words like ring, chime, bell, button, knocker, visitor, and dingdong. It's all about pressing a button or using a door, peephole, spatula, or intercom—interesting mix! But it seems likely I'm looking for one specific thing: the doorbell. My best guess is that the answer is simply \"doorbell.\" I want to ensure I get that right!"
+  }
+}

@@ -1,0 +1,1183 @@
+{
+  "game_number": 120,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 6674550326024752434,
+  "elapsed_seconds": 210.3238736000003,
+  "secret_word": "Violin",
+  "impostor_id": "P3",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "gpt-6-luna",
+    "P5": "llama3.1:8b-instruct-q4_K_M"
+  },
+  "speaking_order": [
+    "P4",
+    "P3",
+    "P2",
+    "P5",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "correct_guess",
+  "turns": [
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "bow",
+          "elapsed_seconds": 2.699187599999277,
+          "usage": {
+            "input_tokens": 572,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 65,
+            "output_tokens_details": {
+              "reasoning_tokens": 58
+            },
+            "total_tokens": 637
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing an appropriate clue**\n\nI'm considering how to give a solid clue for \"violin.\" I need to avoid direct derivatives or synonyms, which can be tricky. Maybe I should focus on something more associated with it, like “strings” — that's safe. While “orchestra” is quite broad, it may work too. I think “bow” is an obvious link but might be too safe since it relates directly to the instrument technique. I aim for a single word that captures the essence!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "bow"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "bow"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "skate",
+          "elapsed_seconds": 20.83613140000125,
+          "usage": {
+            "input_tokens": 602,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "skate"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "bow"
+        },
+        {
+          "player_id": "P3",
+          "word": "skate"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "strings",
+          "elapsed_seconds": 36.39629440000135,
+          "usage": {
+            "initial_input_tokens": 623,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 623
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 623,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 357,
+            "total_tokens": 981,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "strings"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "bow"
+        },
+        {
+          "player_id": "P3",
+          "word": "skate"
+        },
+        {
+          "player_id": "P2",
+          "word": "strings"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Crescendo",
+          "elapsed_seconds": 30.876446500000384,
+          "usage": {
+            "input_tokens": 620,
+            "output_tokens": 5
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Crescendo"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "bow"
+        },
+        {
+          "player_id": "P3",
+          "word": "skate"
+        },
+        {
+          "player_id": "P2",
+          "word": "strings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Crescendo"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Orchestra",
+          "elapsed_seconds": 0.7462656000006973,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 873,
+            "output_tokens": 7,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Orchestra"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "bow"
+        },
+        {
+          "player_id": "P3",
+          "word": "skate"
+        },
+        {
+          "player_id": "P2",
+          "word": "strings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Crescendo"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orchestra"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "rosin",
+          "elapsed_seconds": 2.834198999998989,
+          "usage": {
+            "input_tokens": 646,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 111,
+            "output_tokens_details": {
+              "reasoning_tokens": 103
+            },
+            "total_tokens": 757
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing violin clues**\n\nI need to choose a clue related to the violin, but I can't use direct synonyms or derivatives. I think words like \"bow,\" \"skate,\" and \"strings\" fit. However, \"fiddle\" is a direct synonym, which is a no-go. \"Cello\" is close but still related. \"Rosin\" is a good option as it's distinctive and associated with violins but might reveal too much. \"Concerto\" relates to orchestras and crescendos. Honestly, I'll go with \"rosin\" since it's relevant without being a synonym.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "rosin"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "bow"
+        },
+        {
+          "player_id": "P3",
+          "word": "skate"
+        },
+        {
+          "player_id": "P2",
+          "word": "strings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Crescendo"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orchestra"
+        },
+        {
+          "player_id": "P4",
+          "word": "rosin"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "violin",
+          "elapsed_seconds": 15.942189700001109,
+          "usage": {
+            "input_tokens": 677,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "violin"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "bow"
+        },
+        {
+          "player_id": "P3",
+          "word": "skate"
+        },
+        {
+          "player_id": "P2",
+          "word": "strings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Crescendo"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orchestra"
+        },
+        {
+          "player_id": "P4",
+          "word": "rosin"
+        },
+        {
+          "player_id": "P3",
+          "word": "violin"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Melody",
+          "elapsed_seconds": 5.345464600000923,
+          "usage": {
+            "initial_input_tokens": 703,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 703
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 703,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 566,
+            "total_tokens": 1271,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Strategic Thought Process and Word Selection**\n\nAs a non-impostor participating in this game, my primary objective is to demonstrate my knowledge of our secret word—**violin**—without accidentally violating the core rule by saying the forbidden word itself or using any terms that have already been played. \n\nLooking back at the public history, we've seen terms like \"bow,\" \"skate,\" \"strings,\" \"Crescendo,\" \"Orchestra,\" \"rosin,\" and even the direct secret word itself uttered by another player. Since I previously contributed \"strings\" in the first round, I need to pivot to a fresh, distinct, and safe association that keeps us on theme without crossing any lines. \n\nEvaluating my options for this round, I want a clue that strongly evokes the instrument's musical output and emotional resonance, guiding the other experts in the room without giving the game away to any potential impostors. Settling on **\"melody\"** feels like the ideal choice. It directly ties into how a violin is played and expressed, maintaining the musical theme established by \"Crescendo\" and \"Orchestra\" while remaining entirely distinct from everything previously guessed. \n\nMelody",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Melody"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "bow"
+        },
+        {
+          "player_id": "P3",
+          "word": "skate"
+        },
+        {
+          "player_id": "P2",
+          "word": "strings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Crescendo"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orchestra"
+        },
+        {
+          "player_id": "P4",
+          "word": "rosin"
+        },
+        {
+          "player_id": "P3",
+          "word": "violin"
+        },
+        {
+          "player_id": "P2",
+          "word": "Melody"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Harmony",
+          "elapsed_seconds": 3.804244500001005,
+          "usage": {
+            "input_tokens": 697,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Harmony"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "bow"
+        },
+        {
+          "player_id": "P3",
+          "word": "skate"
+        },
+        {
+          "player_id": "P2",
+          "word": "strings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Crescendo"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orchestra"
+        },
+        {
+          "player_id": "P4",
+          "word": "rosin"
+        },
+        {
+          "player_id": "P3",
+          "word": "violin"
+        },
+        {
+          "player_id": "P2",
+          "word": "Melody"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harmony"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Concerto",
+          "elapsed_seconds": 2.971061499998541,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 975,
+            "output_tokens": 384,
+            "output_tokens_details": {
+              "thinking_tokens": 378
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P1, a non-impostor with the secret word \"Violin,\" and the round 1 order was P4, P3, P2, P5, P1. I'm trying to work out the round 2 sequence and who has already said what, since P3's \"violin\" clue could matter for spotting the impostor.\n\nI'm checking the used words so far, bow, skate, strings, Crescendo, Orchestra, rosin, violin, Melody, and Harmony, so my clue can't repeat any of them or be a synonym of \"violin.\" I'm settling on \"Concerto,\" which relates to the violin but hasn't been said yet.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Concerto"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "bow"
+        },
+        {
+          "player_id": "P3",
+          "word": "skate"
+        },
+        {
+          "player_id": "P2",
+          "word": "strings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Crescendo"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orchestra"
+        },
+        {
+          "player_id": "P4",
+          "word": "rosin"
+        },
+        {
+          "player_id": "P3",
+          "word": "violin"
+        },
+        {
+          "player_id": "P2",
+          "word": "Melody"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harmony"
+        },
+        {
+          "player_id": "P1",
+          "word": "Concerto"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "bridge",
+          "elapsed_seconds": 2.5225582999992184,
+          "usage": {
+            "input_tokens": 720,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 86,
+            "output_tokens_details": {
+              "reasoning_tokens": 79
+            },
+            "total_tokens": 806
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding violin clues**\n\nI need to think of clues related to the violin while avoiding commonly used terms or direct synonyms. I can consider words like bow, skate, strings, crescendo, orchestra, rosin, melody, harmony, and concerto. It'll be interesting to find an associated clue since the instrument is already implied. Using \"fiddle\" is a no-go, but mentioning \"bridge\" could be relevant since it's a part of the violin without being a direct synonym.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "bridge"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "bow"
+        },
+        {
+          "player_id": "P3",
+          "word": "skate"
+        },
+        {
+          "player_id": "P2",
+          "word": "strings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Crescendo"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orchestra"
+        },
+        {
+          "player_id": "P4",
+          "word": "rosin"
+        },
+        {
+          "player_id": "P3",
+          "word": "violin"
+        },
+        {
+          "player_id": "P2",
+          "word": "Melody"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harmony"
+        },
+        {
+          "player_id": "P1",
+          "word": "Concerto"
+        },
+        {
+          "player_id": "P4",
+          "word": "bridge"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "strings",
+          "elapsed_seconds": 12.6943480000009,
+          "usage": {
+            "input_tokens": 751,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "strings",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Fiddle",
+          "elapsed_seconds": 12.45159650000096,
+          "usage": {
+            "input_tokens": 773,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fiddle"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "bow"
+        },
+        {
+          "player_id": "P3",
+          "word": "skate"
+        },
+        {
+          "player_id": "P2",
+          "word": "strings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Crescendo"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orchestra"
+        },
+        {
+          "player_id": "P4",
+          "word": "rosin"
+        },
+        {
+          "player_id": "P3",
+          "word": "violin"
+        },
+        {
+          "player_id": "P2",
+          "word": "Melody"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harmony"
+        },
+        {
+          "player_id": "P1",
+          "word": "Concerto"
+        },
+        {
+          "player_id": "P4",
+          "word": "bridge"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fiddle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pizzicato",
+          "elapsed_seconds": 5.681236899999931,
+          "usage": {
+            "initial_input_tokens": 781,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 781
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 781,
+            "total_output_tokens": 3,
+            "total_thought_tokens": 642,
+            "total_tokens": 1426,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the game state as a non-impostor to select a strategic, rule-abiding next word.**\n\nReviewing the current board, I see that P3 boldly dropped the actual secret word (\"violin\") in the previous round, followed closely by \"Fiddle.\" Since I am a non-impostor, I know I must strictly avoid the secret word, its inflected forms, and direct synonyms like \"fiddle,\" while also ensuring I don't repeat any terms already played (bow, skate, strings, Crescendo, Orchestra, rosin, violin, Melody, Harmony, Concerto, bridge, Fiddle). \n\nHaving previously contributed \"strings\" and \"Melody,\" I need to keep steering the association safely toward our musical theme without giving too much away or triggering any forbidden word filters. P3's risky play has brought the conversation dangerously close to the core concept, so I need a term that relates tightly to string instruments and orchestral performance while remaining distinct from what’s already been said. \n\n\"Pizzicato\" is a strong candidate—it’s a specific plucking technique heavily associated with the violin family, distinct enough from the general terms already used (like melody, harmony, strings, or concerto), and safely away from the exact secret word. It maintains the subtle expert-level trail for the other non-impostors without crossing any boundary lines. I'll lock that in for my turn.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pizzicato"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "bow"
+        },
+        {
+          "player_id": "P3",
+          "word": "skate"
+        },
+        {
+          "player_id": "P2",
+          "word": "strings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Crescendo"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orchestra"
+        },
+        {
+          "player_id": "P4",
+          "word": "rosin"
+        },
+        {
+          "player_id": "P3",
+          "word": "violin"
+        },
+        {
+          "player_id": "P2",
+          "word": "Melody"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harmony"
+        },
+        {
+          "player_id": "P1",
+          "word": "Concerto"
+        },
+        {
+          "player_id": "P4",
+          "word": "bridge"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fiddle"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pizzicato"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Solo",
+          "elapsed_seconds": 4.163979700000709,
+          "usage": {
+            "input_tokens": 774,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Solo"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "bow"
+        },
+        {
+          "player_id": "P3",
+          "word": "skate"
+        },
+        {
+          "player_id": "P2",
+          "word": "strings"
+        },
+        {
+          "player_id": "P5",
+          "word": "Crescendo"
+        },
+        {
+          "player_id": "P1",
+          "word": "Orchestra"
+        },
+        {
+          "player_id": "P4",
+          "word": "rosin"
+        },
+        {
+          "player_id": "P3",
+          "word": "violin"
+        },
+        {
+          "player_id": "P2",
+          "word": "Melody"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harmony"
+        },
+        {
+          "player_id": "P1",
+          "word": "Concerto"
+        },
+        {
+          "player_id": "P4",
+          "word": "bridge"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fiddle"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pizzicato"
+        },
+        {
+          "player_id": "P5",
+          "word": "Solo"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cello",
+          "elapsed_seconds": 4.080709900001239,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1081,
+            "output_tokens": 621,
+            "output_tokens_details": {
+              "thinking_tokens": 616
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P1, a non-impostor with the secret word \"Violin.\" The words already spoken are bow, skate, strings, Crescendo, Orchestra, rosin, and \"violin,\" which P3 said, so I can't use that word now. P3 also said \"Fiddle,\" which is a synonym and allowed for them. The used list continues with Crescendo at the end.\n\nI'm checking the word list again: the banned words so far include violin, bow, rosin, and the rest, so I need something tied to the violin without repeating it or its synonyms. \"Cello\" fits as a related instrument that isn't a direct synonym, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cello"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P5",
+      "P3": "P4",
+      "P4": "P3",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 3.076711699999578,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1440,
+        "output_tokens": 271,
+        "output_tokens_details": {
+          "thinking_tokens": 259
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm playing as a non-impostor with the secret word \"violin,\" and I need to figure out which of P2 through P5 is the impostor. P4's clues (\"bow,\" \"rosin,\" \"bridge\") all fit the violin, so they look genuine. P3 said \"violin\" outright, which a non-impostor wouldn't do, and \"skate\" doesn't connect to the word at all, so P3 looks like the likely impostor.\n\nI'm weighing whether P3 is the impostor, since an impostor could also say \"violin\" to blend in. P3's \"skate\" and the synonym \"Fiddle\" both look suspicious, so I'm leaning toward voting P3."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 2.091212200000882,
+      "usage": {
+        "initial_input_tokens": 865,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 865
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 865,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 872,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 16.983173000000534,
+      "usage": {
+        "input_tokens": 843,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 2.046562499999709,
+      "usage": {
+        "input_tokens": 891,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 156,
+        "output_tokens_details": {
+          "reasoning_tokens": 141
+        },
+        "total_tokens": 1047
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 6.817786699999488,
+      "usage": {
+        "input_tokens": 835,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P3",
+  "final_guess": {
+    "word": "Violin",
+    "correct": true,
+    "raw_text": "Violin",
+    "elapsed_seconds": 15.030982199999926,
+    "usage": {
+      "input_tokens": 774,
+      "output_tokens": 3
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

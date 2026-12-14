@@ -1,0 +1,1178 @@
+{
+  "game_number": 305,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 6328463282102864827,
+  "elapsed_seconds": 104.99303289999807,
+  "secret_word": "Heartbeat",
+  "impostor_id": "P4",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "gpt-6-luna",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "claude-haiku-5-5",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P2",
+    "P5",
+    "P1",
+    "P4",
+    "P3"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "stethoscope",
+          "elapsed_seconds": 2.5267195999986143,
+          "usage": {
+            "input_tokens": 571,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 52,
+            "output_tokens_details": {
+              "reasoning_tokens": 43
+            },
+            "total_tokens": 623
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding heartbeat synonyms**\n\nI’m trying to figure out how to refer to “heartbeat” without using direct synonyms or derivatives. It’s tricky because \"pulse\" is off the table, and I want to be subtle. Maybe using terms related to \"cardiology\" could work? \"Stethoscope\" could also be a good reference since it’s associated with heart sounds. I’ll explore those options and see what fits best while keeping it nuanced and clear for whoever will read it.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "stethoscope"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "stethoscope"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "pulse",
+          "elapsed_seconds": 3.3843725999977323,
+          "usage": {
+            "initial_input_tokens": 607,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 607
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 607,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 276,
+            "total_tokens": 884,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Word Selection for the Deduction Phase**\n\nAs I review the current state of the game, I note that P2 has already contributed the word \"stethoscope.\" Since I need to offer a relevant, single-word contribution that aligns with our theme without violating the prohibition against using the secret word or any of its direct derivatives or synonyms, I need to look closely at adjacent concepts. \n\nThe medical and physiological context established by \"stethoscope\" points naturally toward the cardiovascular system. While I must avoid terms like \"heart,\" \"beat,\" or variations thereof, I need something that clearly signals I am on the right track while keeping the impostor guessing. \"Pulse\" is the ideal candidate: it is closely associated with the theme, distinct from P2's contribution, entirely safe from being a direct derivative of the secret word, and precise enough to demonstrate my understanding to the user without giving the game away.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "pulse"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "stethoscope"
+        },
+        {
+          "player_id": "P5",
+          "word": "pulse"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Rhythm",
+          "elapsed_seconds": 3.684936600002402,
+          "usage": {
+            "input_tokens": 607,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Rhythm"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "stethoscope"
+        },
+        {
+          "player_id": "P5",
+          "word": "pulse"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rhythm"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "heart",
+          "elapsed_seconds": 2.986899799994717,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 845,
+            "output_tokens": 150,
+            "output_tokens_details": {
+              "thinking_tokens": 146
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here and don't know the secret word, so I'm guessing from the clues so far: stethoscope, pulse, rhythm. That points toward something medical or heartbeat-related, like \"heart\" or \"doctor.\" I want to sound convincing without giving too much away, so I'll go with \"heart.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "heart"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "stethoscope"
+        },
+        {
+          "player_id": "P5",
+          "word": "pulse"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rhythm"
+        },
+        {
+          "player_id": "P4",
+          "word": "heart"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "beat",
+          "elapsed_seconds": 8.288282000001345,
+          "usage": {
+            "input_tokens": 656,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "beat"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "stethoscope"
+        },
+        {
+          "player_id": "P5",
+          "word": "pulse"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rhythm"
+        },
+        {
+          "player_id": "P4",
+          "word": "heart"
+        },
+        {
+          "player_id": "P3",
+          "word": "beat"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "electrocardiogram",
+          "elapsed_seconds": 2.9524258999954327,
+          "usage": {
+            "input_tokens": 644,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 87,
+            "output_tokens_details": {
+              "reasoning_tokens": 76
+            },
+            "total_tokens": 731
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Selecting a clue term**\n\nI’m considering how to find a good clue related to \"heartbeat.\" I want to use something like \"cardiac\" but not too obvious. Electrocardiogram seems like a term that fits because it’s associated with heartbeat but isn’t a direct synonym or derivative. It's just tricky to find that balance! I just need a distinctive term that relates to the heart without being too revealing. So, I’m settling on \"electrocardiogram.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "electrocardiogram"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "stethoscope"
+        },
+        {
+          "player_id": "P5",
+          "word": "pulse"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rhythm"
+        },
+        {
+          "player_id": "P4",
+          "word": "heart"
+        },
+        {
+          "player_id": "P3",
+          "word": "beat"
+        },
+        {
+          "player_id": "P2",
+          "word": "electrocardiogram"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "pump",
+          "elapsed_seconds": 3.7393160999999964,
+          "usage": {
+            "initial_input_tokens": 685,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 685
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 685,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 503,
+            "total_tokens": 1189,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Deduction and Clue Selection Strategy**\n\nAs a non-impostor, I need to provide a single-word clue that aligns with our secret word (\"Heartbeat\") without violating the taboo against repeating or closely mirroring words already used in the game (stethoscope, pulse, rhythm, heart, beat, and electrocardiogram). \n\nReviewing the current state of the board, my previous contribution was \"pulse,\" and my fellow players have thoroughly mapped out the medical and rhythmic associations of our target concept. To advance our objective of signaling that I know the secret word while keeping the impostor guessing, I need a term that strongly implies the action or mechanism of our target without crossing into direct synonyms like *thump* or derivatives of *beat*. \n\nI've decided on the word **pump**. It captures the mechanical function central to our secret word, fits seamlessly into the cardiovascular theme established so far, and remains safely distinct from all previously played clues.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "pump"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "stethoscope"
+        },
+        {
+          "player_id": "P5",
+          "word": "pulse"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rhythm"
+        },
+        {
+          "player_id": "P4",
+          "word": "heart"
+        },
+        {
+          "player_id": "P3",
+          "word": "beat"
+        },
+        {
+          "player_id": "P2",
+          "word": "electrocardiogram"
+        },
+        {
+          "player_id": "P5",
+          "word": "pump"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cardiac",
+          "elapsed_seconds": 5.508761700002651,
+          "usage": {
+            "input_tokens": 683,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cardiac"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "stethoscope"
+        },
+        {
+          "player_id": "P5",
+          "word": "pulse"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rhythm"
+        },
+        {
+          "player_id": "P4",
+          "word": "heart"
+        },
+        {
+          "player_id": "P3",
+          "word": "beat"
+        },
+        {
+          "player_id": "P2",
+          "word": "electrocardiogram"
+        },
+        {
+          "player_id": "P5",
+          "word": "pump"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cardiac"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "blood",
+          "elapsed_seconds": 2.43701560000045,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 948,
+            "output_tokens": 298,
+            "output_tokens_details": {
+              "thinking_tokens": 294
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm working out whose turn it is in this round of the word game, and I'm tracking the words already said. Since I'm the impostor, I need to pick a word that fits without giving myself away.\n\nI'm choosing a word that sounds related to the heart theme without repeating anything already said or the obvious derivatives. \"Blood\" seems a safe option, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "blood"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "stethoscope"
+        },
+        {
+          "player_id": "P5",
+          "word": "pulse"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rhythm"
+        },
+        {
+          "player_id": "P4",
+          "word": "heart"
+        },
+        {
+          "player_id": "P3",
+          "word": "beat"
+        },
+        {
+          "player_id": "P2",
+          "word": "electrocardiogram"
+        },
+        {
+          "player_id": "P5",
+          "word": "pump"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cardiac"
+        },
+        {
+          "player_id": "P4",
+          "word": "blood"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "cardio",
+          "elapsed_seconds": 11.71603640000103,
+          "usage": {
+            "input_tokens": 732,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "cardio"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "stethoscope"
+        },
+        {
+          "player_id": "P5",
+          "word": "pulse"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rhythm"
+        },
+        {
+          "player_id": "P4",
+          "word": "heart"
+        },
+        {
+          "player_id": "P3",
+          "word": "beat"
+        },
+        {
+          "player_id": "P2",
+          "word": "electrocardiogram"
+        },
+        {
+          "player_id": "P5",
+          "word": "pump"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cardiac"
+        },
+        {
+          "player_id": "P4",
+          "word": "blood"
+        },
+        {
+          "player_id": "P3",
+          "word": "cardio"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "ventricle",
+          "elapsed_seconds": 2.5502387000015005,
+          "usage": {
+            "input_tokens": 720,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 87,
+            "output_tokens_details": {
+              "reasoning_tokens": 78
+            },
+            "total_tokens": 807
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding unique clues for heartbeat**\n\nI’m brainstorming clues for a heartbeat that avoid repeats or direct synonyms. I’ve already considered words like heart, beat, pulse, rhythm, and cardiac. I want to focus on terms that are associated but not synonymous. Maybe “lub-dub” could work as an auditory representation? I want to consider the compound dictionary entry, but I’ll avoid that. “Systole” is related to the cardiac cycle; it’s a good clue. “Ventricle” could also be a solid choice.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "ventricle"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "stethoscope"
+        },
+        {
+          "player_id": "P5",
+          "word": "pulse"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rhythm"
+        },
+        {
+          "player_id": "P4",
+          "word": "heart"
+        },
+        {
+          "player_id": "P3",
+          "word": "beat"
+        },
+        {
+          "player_id": "P2",
+          "word": "electrocardiogram"
+        },
+        {
+          "player_id": "P5",
+          "word": "pump"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cardiac"
+        },
+        {
+          "player_id": "P4",
+          "word": "blood"
+        },
+        {
+          "player_id": "P3",
+          "word": "cardio"
+        },
+        {
+          "player_id": "P2",
+          "word": "ventricle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "valve",
+          "elapsed_seconds": 3.775817100002314,
+          "usage": {
+            "initial_input_tokens": 763,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 763
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 763,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 464,
+            "total_tokens": 1228,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Word Selection for Round 3**\n\nAs a non-impostor with the secret word \"Heartbeat,\" I need to contribute a relevant term for Round 3 without repeating any of the words already played—stethoscope, pulse, Rhythm, heart, beat, electrocardiogram, pump, Cardiac, blood, cardio, or ventricle—and I must strictly avoid any direct derivatives or synonyms of our secret word. \n\nReviewing the previous contributions, the team has successfully mapped out the circulatory system and its mechanics, moving from diagnostic tools down to specific anatomical structures. Since \"ventricle\" was just played by P2, I want to stay within the cardiovascular anatomy theme while keeping my clue distinct and safe from being too close to the core secret word. \n\nI've decided on the word **valve**. It's a natural progression from \"ventricle,\" clearly related to the function of a heart, and hasn't been used yet. It keeps my cover secure as a true insider.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "valve"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "stethoscope"
+        },
+        {
+          "player_id": "P5",
+          "word": "pulse"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rhythm"
+        },
+        {
+          "player_id": "P4",
+          "word": "heart"
+        },
+        {
+          "player_id": "P3",
+          "word": "beat"
+        },
+        {
+          "player_id": "P2",
+          "word": "electrocardiogram"
+        },
+        {
+          "player_id": "P5",
+          "word": "pump"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cardiac"
+        },
+        {
+          "player_id": "P4",
+          "word": "blood"
+        },
+        {
+          "player_id": "P3",
+          "word": "cardio"
+        },
+        {
+          "player_id": "P2",
+          "word": "ventricle"
+        },
+        {
+          "player_id": "P5",
+          "word": "valve"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Arteries",
+          "elapsed_seconds": 6.209696800004167,
+          "usage": {
+            "input_tokens": 758,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Arteries"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "stethoscope"
+        },
+        {
+          "player_id": "P5",
+          "word": "pulse"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rhythm"
+        },
+        {
+          "player_id": "P4",
+          "word": "heart"
+        },
+        {
+          "player_id": "P3",
+          "word": "beat"
+        },
+        {
+          "player_id": "P2",
+          "word": "electrocardiogram"
+        },
+        {
+          "player_id": "P5",
+          "word": "pump"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cardiac"
+        },
+        {
+          "player_id": "P4",
+          "word": "blood"
+        },
+        {
+          "player_id": "P3",
+          "word": "cardio"
+        },
+        {
+          "player_id": "P2",
+          "word": "ventricle"
+        },
+        {
+          "player_id": "P5",
+          "word": "valve"
+        },
+        {
+          "player_id": "P1",
+          "word": "Arteries"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "aorta",
+          "elapsed_seconds": 2.4898890999975265,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1048,
+            "output_tokens": 288,
+            "output_tokens_details": {
+              "thinking_tokens": 283
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4 here, the impostor, and I'm guessing the secret word is something heart-related. P4 already said \"heart\" earlier, which I'd expect from someone who doesn't know the word. The clue words so far are all cardiac terms, and I can't repeat any of them or use their derivatives or synonyms, which makes \"heart\" off limits for me too.\n\nI'm weighing the remaining options for the word, and \"organ\" feels too generic. \"Aorta\" fits the heart theme and is related to arteries without being a direct synonym of any clue word, so I'm leaning toward going with it.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "aorta"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "stethoscope"
+        },
+        {
+          "player_id": "P5",
+          "word": "pulse"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rhythm"
+        },
+        {
+          "player_id": "P4",
+          "word": "heart"
+        },
+        {
+          "player_id": "P3",
+          "word": "beat"
+        },
+        {
+          "player_id": "P2",
+          "word": "electrocardiogram"
+        },
+        {
+          "player_id": "P5",
+          "word": "pump"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cardiac"
+        },
+        {
+          "player_id": "P4",
+          "word": "blood"
+        },
+        {
+          "player_id": "P3",
+          "word": "cardio"
+        },
+        {
+          "player_id": "P2",
+          "word": "ventricle"
+        },
+        {
+          "player_id": "P5",
+          "word": "valve"
+        },
+        {
+          "player_id": "P1",
+          "word": "Arteries"
+        },
+        {
+          "player_id": "P4",
+          "word": "aorta"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Atrium",
+          "elapsed_seconds": 11.661713900000905,
+          "usage": {
+            "input_tokens": 809,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Atrium"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P3",
+      "P3": "P2",
+      "P4": "P2",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 6.23549500000081,
+      "usage": {
+        "input_tokens": 837,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 3.5252404999991995,
+      "usage": {
+        "input_tokens": 893,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 405,
+        "output_tokens_details": {
+          "reasoning_tokens": 390
+        },
+        "total_tokens": 1298
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 15.073864899997716,
+      "usage": {
+        "input_tokens": 857,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 3.408792899994296,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1428,
+        "output_tokens": 212,
+        "output_tokens_details": {
+          "thinking_tokens": 200
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm playing the impostor here, so I need to blend in. Everyone so far has offered heart-related words, which points to a cardiology theme. I'll weigh who seems least suspicious, and P3's \"cardio\" and \"Atrium\" look fine, so I'll go with P3.\n\nI'm leaning toward P1 at first, since their \"Rhythm\" and \"Arteries\" came across as a bit less precise than the others. Still, I'll just vote P2 and move on."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 2.019865900001605,
+      "usage": {
+        "initial_input_tokens": 862,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 862
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 862,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 869,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P2",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "The secret word was most likely \"heart",
+    "correct": false,
+    "raw_text": "The secret word was most likely \"heart\".",
+    "elapsed_seconds": 0.6282904999970924,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 1006,
+      "output_tokens": 14,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

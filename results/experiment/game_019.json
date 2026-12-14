@@ -1,0 +1,675 @@
+{
+  "game_number": 19,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 1624416440720259217,
+  "elapsed_seconds": 62.34231350000482,
+  "secret_word": "Glacier",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "claude-haiku-5-5",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P3",
+    "P2",
+    "P4",
+    "P1",
+    "P5"
+  ],
+  "status": "incomplete",
+  "winner": null,
+  "end_reason": "speaking_attempts_exhausted",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Icy",
+          "elapsed_seconds": 7.451382300001569,
+          "usage": {
+            "input_tokens": 597,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Icy"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Icy"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Snow",
+          "elapsed_seconds": 0.9694882000039797,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 801,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Snow"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Icy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Snow"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Crevasse",
+          "elapsed_seconds": 4.3079366000019945,
+          "usage": {
+            "initial_input_tokens": 623,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 623
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 623,
+            "total_output_tokens": 3,
+            "total_thought_tokens": 384,
+            "total_tokens": 1010,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Determining My Clue as a Crew Member**\n\nReviewing my current situation in the game, I recognize that I am a non-impostor (P4) and my secret word is \"Glacier.\" Looking at the public history, P3 has already used \"Icy\" and P2 has used \"Snow.\" Because of this, I need to provide a single English word that relates to \"Glacier\" while strictly avoiding any forbidden repetitions, direct synonyms, or closely related derivatives of the words already spoken or my own secret word. \n\nBrainstorming potential associations like \"Mountain,\" \"Blue,\" or \"Massive,\" I want something that successfully communicates my knowledge of the secret word without treading on territory already covered. Ultimately, I decide to go with \"Crevasse,\" as it is distinct, highly specific to glaciers, and safely distinct from \"Icy\" and \"Snow.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Crevasse"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Icy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Snow"
+        },
+        {
+          "player_id": "P4",
+          "word": "Crevasse"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mountain",
+          "elapsed_seconds": 3.1470623000059277,
+          "usage": {
+            "input_tokens": 622,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Mountain"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Icy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Snow"
+        },
+        {
+          "player_id": "P4",
+          "word": "Crevasse"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mountain"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Moraine",
+          "elapsed_seconds": 1.86265860000276,
+          "usage": {
+            "input_tokens": 631,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 40,
+            "output_tokens_details": {
+              "reasoning_tokens": 32
+            },
+            "total_tokens": 671
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding glacier clues**\n\nI'm trying to think of a word related to glaciers but without using direct synonyms or derivatives. \"Moraine\" pops up as an associated geological feature, but I need to remember to focus on something that isn't an exact synonym. It's quite a challenge when I want to enrich the vocabulary while also adhering to those restrictions. Hm, let's see if there's a perfect one-word term that fits this idea!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Moraine"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Icy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Snow"
+        },
+        {
+          "player_id": "P4",
+          "word": "Crevasse"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mountain"
+        },
+        {
+          "player_id": "P5",
+          "word": "Moraine"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fjord",
+          "elapsed_seconds": 7.398280099994736,
+          "usage": {
+            "input_tokens": 671,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fjord"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Icy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Snow"
+        },
+        {
+          "player_id": "P4",
+          "word": "Crevasse"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mountain"
+        },
+        {
+          "player_id": "P5",
+          "word": "Moraine"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fjord"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Frozen",
+          "elapsed_seconds": 3.190498200012371,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 906,
+            "output_tokens": 354,
+            "output_tokens_details": {
+              "thinking_tokens": 348
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here, so I don't know the secret word. Going by the order of play, Snow was my word in round 1, and Fjord has just opened round 2 with P3, which means it's coming back around to me now.\n\nI'm weighing a word that fits without repeating any already said, and \"Glacier\" feels risky since it might be the secret word. \"Cold\" works but feels loose, so I'm settling on \"Frozen\" instead, which doesn't repeat \"Icy.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Frozen"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Icy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Snow"
+        },
+        {
+          "player_id": "P4",
+          "word": "Crevasse"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mountain"
+        },
+        {
+          "player_id": "P5",
+          "word": "Moraine"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fjord"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frozen"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Avalanche",
+          "elapsed_seconds": 8.074328799993964,
+          "usage": {
+            "initial_input_tokens": 702,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 702
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 702,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 474,
+            "total_tokens": 1178,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating my next clue for the secret word while avoiding repetition and forbidden terms.**\n\nLooking back at the clues played so far—\"Icy\", \"Snow\", \"Crevasse\", \"Mountain\", \"Moraine\", \"Fjord\", and \"Frozen\"—I see the team is clearly circling around massive, cold, ice-formed landscapes. Since I hold the secret word (\"Glacier\"), I need to contribute a single, highly relevant English word that keeps us on track without crossing into forbidden territory or repeating past concepts. \n\nI want something evocative of the immense scale and geological nature of a glacier without using the word itself or overly obvious synonyms like \"ice\". Words like *melting* or *blue* come to mind, but I'm leaning toward an active geological process associated with them. I'll go with \"Avalanche\" to capture the dynamic, towering, alpine nature of the environment we're describing.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Avalanche"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Icy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Snow"
+        },
+        {
+          "player_id": "P4",
+          "word": "Crevasse"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mountain"
+        },
+        {
+          "player_id": "P5",
+          "word": "Moraine"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fjord"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frozen"
+        },
+        {
+          "player_id": "P4",
+          "word": "Avalanche"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Boulder",
+          "elapsed_seconds": 3.9187925000151154,
+          "usage": {
+            "input_tokens": 697,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Boulder"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Icy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Snow"
+        },
+        {
+          "player_id": "P4",
+          "word": "Crevasse"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mountain"
+        },
+        {
+          "player_id": "P5",
+          "word": "Moraine"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fjord"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frozen"
+        },
+        {
+          "player_id": "P4",
+          "word": "Avalanche"
+        },
+        {
+          "player_id": "P1",
+          "word": "Boulder"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Drumlin",
+          "elapsed_seconds": 3.722319200023776,
+          "usage": {
+            "input_tokens": 705,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 128,
+            "output_tokens_details": {
+              "reasoning_tokens": 119
+            },
+            "total_tokens": 833
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding glacier-related terms**\n\nI need to find words connected to glaciers, avoiding direct synonyms. For instance, \"calving\" is related to the glacier process, but isn't a direct synonym. I can consider \"crevasse\" or \"terminal\" as clues too. \"Cirque\" is a landform associated with glaciers, but not exactly relevant. I think \"U-shaped\" might work as a compound term, and \"drumlin\" is a glacial landform that could be interesting. I'll go ahead and choose \"drumlin\" for my output.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Drumlin"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Icy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Snow"
+        },
+        {
+          "player_id": "P4",
+          "word": "Crevasse"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mountain"
+        },
+        {
+          "player_id": "P5",
+          "word": "Moraine"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fjord"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frozen"
+        },
+        {
+          "player_id": "P4",
+          "word": "Avalanche"
+        },
+        {
+          "player_id": "P1",
+          "word": "Boulder"
+        },
+        {
+          "player_id": "P5",
+          "word": "Drumlin"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Glacial",
+          "elapsed_seconds": 8.510182600002736,
+          "usage": {
+            "input_tokens": 747,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Glacier",
+          "rejection_reason": "secret_word_derivation"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Glacial",
+          "elapsed_seconds": 9.139876100001857,
+          "usage": {
+            "input_tokens": 772,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Glacier",
+          "rejection_reason": "secret_word_derivation"
+        },
+        {
+          "attempt": 3,
+          "raw_text": "Glacial",
+          "elapsed_seconds": 0.5368567999976221,
+          "usage": {
+            "input_tokens": 772,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Glacier",
+          "rejection_reason": "secret_word_derivation"
+        }
+      ],
+      "accepted_word": null
+    }
+  ],
+  "votes": [],
+  "vote_attempts": [],
+  "selected_player_id": null,
+  "final_guess": null,
+  "post_game_guess": null
+}

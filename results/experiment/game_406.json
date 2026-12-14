@@ -1,0 +1,1328 @@
+{
+  "game_number": 406,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 5866145165251402718,
+  "elapsed_seconds": 124.8935696999979,
+  "secret_word": "Cuddle",
+  "impostor_id": "P4",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "claude-haiku-5-5",
+    "P3": "gpt-6-luna",
+    "P4": "qwen3.5:9b-q4_K_M",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P2",
+    "P3",
+    "P5",
+    "P4",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hug",
+          "elapsed_seconds": 0.66131639998639,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 797,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hug"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Hug"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Blanket",
+          "elapsed_seconds": 3.39919870000449,
+          "usage": {
+            "input_tokens": 587,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 96,
+            "output_tokens_details": {
+              "reasoning_tokens": 88
+            },
+            "total_tokens": 683
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Selecting a clue word**\n\nI’m trying to find a good clue for \"cuddle\" without using a prohibited direct synonym like \"hug.\" Maybe something like \"affection\" could work, but I want to consider alternatives like \"warmth.\" I need to steer clear of direct synonyms, so I think about using related terms like \"blanket\" for context. \"Cozy\" seems like a related adjective that fits, but it’s not quite a direct synonym. So, I’ll go with \"blanket.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Blanket"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Hug"
+        },
+        {
+          "player_id": "P3",
+          "word": "Blanket"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Spoon",
+          "elapsed_seconds": 3.776540399994701,
+          "usage": {
+            "initial_input_tokens": 623,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 623
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 623,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 371,
+            "total_tokens": 996,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Navigating the Clue Selection**\n\nAs I review the game so far, P2 offered \"Hug\" and P3 contributed \"Blanket.\" Since my secret word is \"Cuddle,\" I need to provide a subtle yet effective clue without repeating past contributions or using any direct synonyms or derivatives of those terms. I want a word that evokes the physical and emotional warmth associated with my secret word, while remaining distinct enough to prove I know the target concept. \"Spoon\" immediately comes to mind as a clever, specific descriptor that fits the physical action without violating any constraints.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Spoon"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Hug"
+        },
+        {
+          "player_id": "P3",
+          "word": "Blanket"
+        },
+        {
+          "player_id": "P5",
+          "word": "Spoon"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Warm",
+          "elapsed_seconds": 5.702059700008249,
+          "usage": {
+            "input_tokens": 633,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Warm"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Hug"
+        },
+        {
+          "player_id": "P3",
+          "word": "Blanket"
+        },
+        {
+          "player_id": "P5",
+          "word": "Spoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Warm"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Love",
+          "elapsed_seconds": 3.9072121999925002,
+          "usage": {
+            "input_tokens": 636,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Love"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Hug"
+        },
+        {
+          "player_id": "P3",
+          "word": "Blanket"
+        },
+        {
+          "player_id": "P5",
+          "word": "Spoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Warm"
+        },
+        {
+          "player_id": "P1",
+          "word": "Love"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Snuggle",
+          "elapsed_seconds": 0.774958100009826,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 897,
+            "output_tokens": 7,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Snuggle"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Hug"
+        },
+        {
+          "player_id": "P3",
+          "word": "Blanket"
+        },
+        {
+          "player_id": "P5",
+          "word": "Spoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Warm"
+        },
+        {
+          "player_id": "P1",
+          "word": "Love"
+        },
+        {
+          "player_id": "P2",
+          "word": "Snuggle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Teddy",
+          "elapsed_seconds": 3.056274200003827,
+          "usage": {
+            "input_tokens": 660,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 79,
+            "output_tokens_details": {
+              "reasoning_tokens": 71
+            },
+            "total_tokens": 739
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding affectionate clues**\n\nI need to think of a way to express \"cuddle\" without using direct synonyms or derivatives. I already have \"hug\" and \"snuggle\" in mind. I could use \"blanket\" or \"spoon,\" something warm and loving. Maybe \"affection\" could work, but it feels too direct. \"Bedtime\" has a cozy vibe, but I want just one word. I wonder if \"Teddy\" could evoke the idea of cuddling while staying clear of derivatives. Let's go with that!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Teddy"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Hug"
+        },
+        {
+          "player_id": "P3",
+          "word": "Blanket"
+        },
+        {
+          "player_id": "P5",
+          "word": "Spoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Warm"
+        },
+        {
+          "player_id": "P1",
+          "word": "Love"
+        },
+        {
+          "player_id": "P2",
+          "word": "Snuggle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Teddy"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Comfort",
+          "elapsed_seconds": 4.4631386999972165,
+          "usage": {
+            "initial_input_tokens": 701,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 701
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 701,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 377,
+            "total_tokens": 1079,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Comfort"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Hug"
+        },
+        {
+          "player_id": "P3",
+          "word": "Blanket"
+        },
+        {
+          "player_id": "P5",
+          "word": "Spoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Warm"
+        },
+        {
+          "player_id": "P1",
+          "word": "Love"
+        },
+        {
+          "player_id": "P2",
+          "word": "Snuggle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Teddy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Comfort"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cozy",
+          "elapsed_seconds": 7.08630140000605,
+          "usage": {
+            "input_tokens": 705,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cozy"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Hug"
+        },
+        {
+          "player_id": "P3",
+          "word": "Blanket"
+        },
+        {
+          "player_id": "P5",
+          "word": "Spoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Warm"
+        },
+        {
+          "player_id": "P1",
+          "word": "Love"
+        },
+        {
+          "player_id": "P2",
+          "word": "Snuggle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Teddy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Comfort"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cozy"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fuzzy",
+          "elapsed_seconds": 3.6689839999889955,
+          "usage": {
+            "input_tokens": 709,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fuzzy"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Hug"
+        },
+        {
+          "player_id": "P3",
+          "word": "Blanket"
+        },
+        {
+          "player_id": "P5",
+          "word": "Spoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Warm"
+        },
+        {
+          "player_id": "P1",
+          "word": "Love"
+        },
+        {
+          "player_id": "P2",
+          "word": "Snuggle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Teddy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Comfort"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cozy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fuzzy"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pillow",
+          "elapsed_seconds": 2.4515620000020135,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1005,
+            "output_tokens": 351,
+            "output_tokens_details": {
+              "thinking_tokens": 345
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P2, not the impostor, and the secret word is Cuddle. The clue order so far is Hug, Blanket, Spoon, Warm, Love in round 1, and Snuggle, Teddy, Comfort, Cozy, Fuzzy in round 2. Round 3 starts with me, so I'm working out a clue now.\n\nI'm settling on \"Pillow\" as my clue, since the used words rule out anything close to cuddle, hug, or snuggle, and \"sleep\" or \"bear\" don't feel right.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pillow"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Hug"
+        },
+        {
+          "player_id": "P3",
+          "word": "Blanket"
+        },
+        {
+          "player_id": "P5",
+          "word": "Spoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Warm"
+        },
+        {
+          "player_id": "P1",
+          "word": "Love"
+        },
+        {
+          "player_id": "P2",
+          "word": "Snuggle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Teddy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Comfort"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cozy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fuzzy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pillow"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Lap",
+          "elapsed_seconds": 3.070536400002311,
+          "usage": {
+            "input_tokens": 734,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 73,
+            "output_tokens_details": {
+              "reasoning_tokens": 66
+            },
+            "total_tokens": 807
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Selecting words carefully**\n\nI need to find a suitable term for \"cuddle\" without using too direct synonyms or derivatives. There are many options available. I'm thinking of \"affection,\" as it's related but not a direct synonym. \"Cuddle\" suggests embracing or snuggling, while \"affection\" conveys warmth. I want to avoid being too revealing with the choices. Maybe \"nursery\" could work? Still, \"lap\" might be a strong association that's valid, and it hasn't been used yet. Cuddling on the lap feels just right.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Lap"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Hug"
+        },
+        {
+          "player_id": "P3",
+          "word": "Blanket"
+        },
+        {
+          "player_id": "P5",
+          "word": "Spoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Warm"
+        },
+        {
+          "player_id": "P1",
+          "word": "Love"
+        },
+        {
+          "player_id": "P2",
+          "word": "Snuggle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Teddy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Comfort"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cozy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fuzzy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pillow"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lap"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bed",
+          "elapsed_seconds": 3.7284428999992087,
+          "usage": {
+            "initial_input_tokens": 779,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 779
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 779,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 367,
+            "total_tokens": 1147,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating my next word option while avoiding any direct synonyms of my secret word or previously used terms.**\n\nLooking back at the progression so far—from *Spoon* and *Comfort* in my previous turns, alongside everyone else's contributions like *Hug*, *Blanket*, *Snuggle*, *Pillow*, and *Lap*—I need to stay on theme without stepping on any landmines. Since words directly synonymous with my secret word (like *hug* or *snuggle*) are strictly off-limits, and terms closely orbiting the same concept have already been claimed, I need to pivot slightly toward the setting or physical association of the act itself. \n\nReviewing the used list: *Hug, Blanket, Spoon, Warm, Love, Snuggle, Teddy, Comfort, Cozy, Fuzzy, Pillow, Lap*. \n\nI want something that naturally evokes the environment of resting close to someone without being a direct synonym. \"Bed\" feels like a solid, grounded choice that ties together the pillows, blankets, and comforting physical proximity without repeating anything on the board.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bed"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Hug"
+        },
+        {
+          "player_id": "P3",
+          "word": "Blanket"
+        },
+        {
+          "player_id": "P5",
+          "word": "Spoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Warm"
+        },
+        {
+          "player_id": "P1",
+          "word": "Love"
+        },
+        {
+          "player_id": "P2",
+          "word": "Snuggle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Teddy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Comfort"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cozy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fuzzy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pillow"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lap"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bed"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cuddle",
+          "elapsed_seconds": 8.498251199998776,
+          "usage": {
+            "input_tokens": 779,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cuddle"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Hug"
+        },
+        {
+          "player_id": "P3",
+          "word": "Blanket"
+        },
+        {
+          "player_id": "P5",
+          "word": "Spoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Warm"
+        },
+        {
+          "player_id": "P1",
+          "word": "Love"
+        },
+        {
+          "player_id": "P2",
+          "word": "Snuggle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Teddy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Comfort"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cozy"
+        },
+        {
+          "player_id": "P1",
+          "word": "Fuzzy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Pillow"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lap"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bed"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cuddle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Snuggle",
+          "elapsed_seconds": 3.664275099989027,
+          "usage": {
+            "input_tokens": 783,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Snuggle",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Nest",
+          "elapsed_seconds": 7.448711899996852,
+          "usage": {
+            "input_tokens": 805,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Nest"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P4",
+      "P3": "P4",
+      "P4": "P1",
+      "P5": "P1"
+    },
+    {
+      "P1": "P4",
+      "P2": "P4",
+      "P3": "P4",
+      "P4": "P1",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 9.312502500004484,
+      "usage": {
+        "input_tokens": 830,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 2.9219999999913853,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1447,
+        "output_tokens": 235,
+        "output_tokens_details": {
+          "thinking_tokens": 223
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm checking the words spoken so far: Hug, Blanket, Spoon, Warm, Love, Snuggle, Teddy, Comfort, Cozy, Fuzzy, Pillow, Lap, and Bed. P4 just said Cuddle, which is the secret word, so P4 seems to be breaking the rules as a non-impostor, which points toward P4 being the imp.\n\nP4 is the likely impostor, since P4 said the secret word Cuddle, which a non-impostor wouldn't do. I'm going with a vote for P4."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 1.657175600004848,
+      "usage": {
+        "input_tokens": 888,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 97,
+        "output_tokens_details": {
+          "reasoning_tokens": 82
+        },
+        "total_tokens": 985
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 11.723046699989936,
+      "usage": {
+        "input_tokens": 841,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 1.898052499993355,
+      "usage": {
+        "initial_input_tokens": 861,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 861
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 861,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 868,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 3.962160099996254,
+      "usage": {
+        "input_tokens": 863,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 3.019485100012389,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1477,
+        "output_tokens": 273,
+        "output_tokens_details": {
+          "thinking_tokens": 261
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm checking the clue order for this round: P2, P3, P5, P4, P1. P4 gave \"Cozy\" in round 2 and \"Cuddle\" in round 3, which would mean P4 said the secret word, something a non-impostor shouldn't do, so I'm working out whether that's a real violation.\n\nI'm weighing P4 as the likely impostor, though I'm not sure, since an impostor wouldn't know the word and could only have said it by guessing. Either way P4 looks suspicious, and with P1 and P4 as the eligible votes, I'm settling on P4."
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 2.4583031000074698,
+      "usage": {
+        "input_tokens": 919,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 199,
+        "output_tokens_details": {
+          "reasoning_tokens": 184
+        },
+        "total_tokens": 1118
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 11.623172599996906,
+      "usage": {
+        "input_tokens": 874,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\n  \"vote\": \"P4\"\n}",
+      "elapsed_seconds": 1.8291863000049489,
+      "usage": {
+        "initial_input_tokens": 900,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 900
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 900,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 912,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P4",
+  "final_guess": {
+    "word": "Bedding",
+    "correct": false,
+    "raw_text": "Bedding",
+    "elapsed_seconds": 8.94715210000868,
+    "usage": {
+      "input_tokens": 773,
+      "output_tokens": 3
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

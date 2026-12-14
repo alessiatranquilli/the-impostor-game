@@ -1,0 +1,1357 @@
+{
+  "game_number": 407,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 17494311108027606896,
+  "elapsed_seconds": 187.31723630000488,
+  "secret_word": "Panda",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "gpt-6-luna",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "llama3.1:8b-instruct-q4_K_M"
+  },
+  "speaking_order": [
+    "P2",
+    "P4",
+    "P5",
+    "P1",
+    "P3"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "bamboo",
+          "elapsed_seconds": 2.4805185000004712,
+          "usage": {
+            "input_tokens": 572,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 36,
+            "output_tokens_details": {
+              "reasoning_tokens": 28
+            },
+            "total_tokens": 608
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Crafting a clue**\n\nI want to come up with a clue for \"panda\" without using direct synonyms or derivatives. It's important to keep things a bit vague, but I think mentioning something like \"bamboo\" could really stand out since it’s strongly associated with pandas. I just need to find a way to express that in one word, capturing the essence without giving it all away. I'm excited to see what I can come up with!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "bamboo"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "bamboo"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bear",
+          "elapsed_seconds": 3.404180699988501,
+          "usage": {
+            "initial_input_tokens": 608,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 608
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 608,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 312,
+            "total_tokens": 921,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Deductive Process and Clue Selection**\n\nAs player P4, I know I am not the impostor, and my secret word is \"Panda.\" Reviewing the public history, I see that P2 has already offered the word \"bamboo.\" Since I must avoid repeating that word, its derivatives, or synonyms, I need to take a different angle while still pointing toward my secret word without giving it away directly. \n\nLooking at the characteristics and classification of a panda, I want a single English word that captures its essence without being overly obvious or breaking any rules. \"Bear\" immediately comes to mind as a strong, accurate category that aligns with my word while remaining distinct from P2's previous clue. It safely guides my fellow players toward the right concept without using the forbidden term itself. Therefore, I will submit \"Bear\" as my clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bear"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "bamboo"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bear"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Elephant",
+          "elapsed_seconds": 3.031134800010477,
+          "usage": {
+            "input_tokens": 606,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Elephant"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "bamboo"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bear"
+        },
+        {
+          "player_id": "P5",
+          "word": "Elephant"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Zoo",
+          "elapsed_seconds": 2.2793410000012955,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 843,
+            "output_tokens": 214,
+            "output_tokens_details": {
+              "thinking_tokens": 208
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here and don't know the secret word. The clues so far are bamboo, Bear, and Elephant, which points toward an animal, and bamboo makes me think of a panda. I should give a vague hint that fits without being too obvious.\n\nI'm settling on \"Zoo\" as my hint, since it's generic enough to fit many animal words and doesn't commit to panda, which could look off if the secret word is something else.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Zoo"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "bamboo"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bear"
+        },
+        {
+          "player_id": "P5",
+          "word": "Elephant"
+        },
+        {
+          "player_id": "P1",
+          "word": "Zoo"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tiger",
+          "elapsed_seconds": 6.461028999998234,
+          "usage": {
+            "input_tokens": 656,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tiger"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "bamboo"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bear"
+        },
+        {
+          "player_id": "P5",
+          "word": "Elephant"
+        },
+        {
+          "player_id": "P1",
+          "word": "Zoo"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tiger"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "China",
+          "elapsed_seconds": 2.3806206000008387,
+          "usage": {
+            "input_tokens": 644,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 47,
+            "output_tokens_details": {
+              "reasoning_tokens": 40
+            },
+            "total_tokens": 691
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering clues for Panda**\n\nI’m thinking we need a good clue for “Panda.” I can’t use synonyms or direct derivatives. I want something distinct but still related. “China” feels like a decent clue, but it runs the risk of being too obvious. I’m aiming for one word that’s associated with a panda but not so straightforward that it gives everything away. This is a tricky balance to strike, so I’ll keep brainstorming!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "China"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "bamboo"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bear"
+        },
+        {
+          "player_id": "P5",
+          "word": "Elephant"
+        },
+        {
+          "player_id": "P1",
+          "word": "Zoo"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tiger"
+        },
+        {
+          "player_id": "P2",
+          "word": "China"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "White",
+          "elapsed_seconds": 4.086046299998998,
+          "usage": {
+            "initial_input_tokens": 683,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 683
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 683,
+            "total_output_tokens": 0,
+            "total_thought_tokens": 370,
+            "total_tokens": 1053,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Reflecting on the current state of the game, I realize I need to strategically drop another clue for my secret word, \"Panda,\" without breaking any rules.** \n\nLooking back at the public history, we've already cycled through \"bamboo,\" my initial clue \"Bear,\" \"Elephant,\" \"Zoo,\" \"Tiger,\" and \"China.\" Since I cannot repeat any previously spoken words or use direct synonyms and derivatives of my secret word, I need something closely associated that still keeps the non-impostor charade going. \n\nSince P2 already dropped \"bamboo\" and \"China,\" the association with my animal is getting pretty transparent to anyone paying attention, but I still need to play my part. To avoid stepping on any forbidden words while steering us subtly closer without giving the game away instantly, I'll go with \"White\" as my next contribution. It fits the visual description, doesn't violate the repetition rule, and keeps me safely in the game.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "White"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "bamboo"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bear"
+        },
+        {
+          "player_id": "P5",
+          "word": "Elephant"
+        },
+        {
+          "player_id": "P1",
+          "word": "Zoo"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tiger"
+        },
+        {
+          "player_id": "P2",
+          "word": "China"
+        },
+        {
+          "player_id": "P4",
+          "word": "White"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tent",
+          "elapsed_seconds": 3.6087389000022085,
+          "usage": {
+            "input_tokens": 679,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tent"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "bamboo"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bear"
+        },
+        {
+          "player_id": "P5",
+          "word": "Elephant"
+        },
+        {
+          "player_id": "P1",
+          "word": "Zoo"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tiger"
+        },
+        {
+          "player_id": "P2",
+          "word": "China"
+        },
+        {
+          "player_id": "P4",
+          "word": "White"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tent"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Black",
+          "elapsed_seconds": 2.3405663000012282,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 941,
+            "output_tokens": 238,
+            "output_tokens_details": {
+              "thinking_tokens": 234
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P1 and I'm the impostor, so I don't know the secret word. From the clues so far (bamboo, bear, white, China) it's probably panda, and I need a word that fits without being obvious or repeating what's already been said.\n\nI'm weighing \"Black\" as my clue, since panda has black and white markings and \"White\" has already been said. It fits without being obvious, so I'll go with it.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Black"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "bamboo"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bear"
+        },
+        {
+          "player_id": "P5",
+          "word": "Elephant"
+        },
+        {
+          "player_id": "P1",
+          "word": "Zoo"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tiger"
+        },
+        {
+          "player_id": "P2",
+          "word": "China"
+        },
+        {
+          "player_id": "P4",
+          "word": "White"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tent"
+        },
+        {
+          "player_id": "P1",
+          "word": "Black"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Black",
+          "elapsed_seconds": 7.5271020000072895,
+          "usage": {
+            "input_tokens": 728,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Black",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Giant",
+          "elapsed_seconds": 8.464287399998284,
+          "usage": {
+            "input_tokens": 750,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Giant"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "bamboo"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bear"
+        },
+        {
+          "player_id": "P5",
+          "word": "Elephant"
+        },
+        {
+          "player_id": "P1",
+          "word": "Zoo"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tiger"
+        },
+        {
+          "player_id": "P2",
+          "word": "China"
+        },
+        {
+          "player_id": "P4",
+          "word": "White"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tent"
+        },
+        {
+          "player_id": "P1",
+          "word": "Black"
+        },
+        {
+          "player_id": "P3",
+          "word": "Giant"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fur",
+          "elapsed_seconds": 3.3818710000050487,
+          "usage": {
+            "input_tokens": 715,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 92,
+            "output_tokens_details": {
+              "reasoning_tokens": 84
+            },
+            "total_tokens": 807
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Avoiding synonyms for panda clues**\n\nI need to come up with clues for \"panda\" without using direct synonyms or derivatives. I've considered related terms like \"bamboo,\" \"bear,\" \"elephant,\" \"zoo,\" \"tiger,\" \"China,\" \"white,\" \"tent,\" \"black,\" and \"giant.\" I think I should include distinctive terms like \"cub\" since \"bamboo\" is already mentioned. But using \"panda bear\" feels too obvious; \"bear\" has been addressed. \"Conservation\" feels too generic. \"Fur\" seems like a great clue. I'll go with \"fur.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fur"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "bamboo"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bear"
+        },
+        {
+          "player_id": "P5",
+          "word": "Elephant"
+        },
+        {
+          "player_id": "P1",
+          "word": "Zoo"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tiger"
+        },
+        {
+          "player_id": "P2",
+          "word": "China"
+        },
+        {
+          "player_id": "P4",
+          "word": "White"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tent"
+        },
+        {
+          "player_id": "P1",
+          "word": "Black"
+        },
+        {
+          "player_id": "P3",
+          "word": "Giant"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fur"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cub",
+          "elapsed_seconds": 35.04735589999473,
+          "usage": {
+            "initial_input_tokens": 758,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 758
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 758,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 482,
+            "total_tokens": 1241,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating the current board state and the trajectory of our clues, I realize we are painting a very clear picture of our secret word.** \n\nLooking back at our history—from *bamboo*, *Bear*, and *China* to *White*, *Black*, and *Giant*—the identity of our subject is practically an open secret among us non-impostors. P2 just added *Fur* to the mix, which reinforces our physical description. Since I need to contribute a relevant term that avoids any forbidden or repeated words, I want to home in on a developmental or ecological descriptor that stays safe while fitting the theme. \n\nMy word is **Cub**.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cub"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "bamboo"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bear"
+        },
+        {
+          "player_id": "P5",
+          "word": "Elephant"
+        },
+        {
+          "player_id": "P1",
+          "word": "Zoo"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tiger"
+        },
+        {
+          "player_id": "P2",
+          "word": "China"
+        },
+        {
+          "player_id": "P4",
+          "word": "White"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tent"
+        },
+        {
+          "player_id": "P1",
+          "word": "Black"
+        },
+        {
+          "player_id": "P3",
+          "word": "Giant"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fur"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cub"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Paw",
+          "elapsed_seconds": 3.489512200001627,
+          "usage": {
+            "input_tokens": 753,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Paw"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "bamboo"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bear"
+        },
+        {
+          "player_id": "P5",
+          "word": "Elephant"
+        },
+        {
+          "player_id": "P1",
+          "word": "Zoo"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tiger"
+        },
+        {
+          "player_id": "P2",
+          "word": "China"
+        },
+        {
+          "player_id": "P4",
+          "word": "White"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tent"
+        },
+        {
+          "player_id": "P1",
+          "word": "Black"
+        },
+        {
+          "player_id": "P3",
+          "word": "Giant"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fur"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cub"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paw"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Asia",
+          "elapsed_seconds": 3.518823099992005,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1040,
+            "output_tokens": 466,
+            "output_tokens_details": {
+              "thinking_tokens": 461
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P1 and I'm the impostor, so I don't know the secret word. The words spoken so far are bamboo, Bear, Elephant, Zoo, Tiger, China, White, Tent, Black, Giant, Fur, Cub and Paw, which points toward \"Panda\". Speaking order for this round is P2, P4, P5, P1, then P3, so I'm up fourth.\n\nI'm weighing a few words to say next, looking for one that's tied to panda but doesn't repeat or derive from anything already spoken. \"Panda\" itself is tempting but risky, so I'm leaning toward \"Asia\" as a safer clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Asia"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "bamboo"
+        },
+        {
+          "player_id": "P4",
+          "word": "Bear"
+        },
+        {
+          "player_id": "P5",
+          "word": "Elephant"
+        },
+        {
+          "player_id": "P1",
+          "word": "Zoo"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tiger"
+        },
+        {
+          "player_id": "P2",
+          "word": "China"
+        },
+        {
+          "player_id": "P4",
+          "word": "White"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tent"
+        },
+        {
+          "player_id": "P1",
+          "word": "Black"
+        },
+        {
+          "player_id": "P3",
+          "word": "Giant"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fur"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cub"
+        },
+        {
+          "player_id": "P5",
+          "word": "Paw"
+        },
+        {
+          "player_id": "P1",
+          "word": "Asia"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Black",
+          "elapsed_seconds": 8.612650000010035,
+          "usage": {
+            "input_tokens": 802,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Black",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Spotted",
+          "elapsed_seconds": 9.779049699995085,
+          "usage": {
+            "input_tokens": 824,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Spotted"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P1",
+      "P4": "P3",
+      "P5": "P3"
+    },
+    {
+      "P1": "P3",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P3",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 3.207802399992943,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1420,
+        "output_tokens": 274,
+        "output_tokens_details": {
+          "thinking_tokens": 262
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm weighing whether the word is likely \"Panda,\" since the clues so far point to bamboo, bears, China, and black-and-white fur. Elephant and Tiger feel off to me as clues, since neither really fits a panda.\n\nI'm still doubting Elephant and Spotted, since neither fits a panda, and Tiger is a different animal altogether. Tent also seems odd coming from P5. As the impostor I shouldn't vote for myself, and P5's Elephant and Tent both look suspicious, so I'll vote for P5."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 1.9649672000086866,
+      "usage": {
+        "input_tokens": 885,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 161,
+        "output_tokens_details": {
+          "reasoning_tokens": 146
+        },
+        "total_tokens": 1046
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 11.707107099995483,
+      "usage": {
+        "input_tokens": 849,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 1.6996786999952747,
+      "usage": {
+        "initial_input_tokens": 855,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 855
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 855,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 862,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 4.675501699995948,
+      "usage": {
+        "input_tokens": 829,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 4.340893200002029,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1450,
+        "output_tokens": 396,
+        "output_tokens_details": {
+          "thinking_tokens": 384
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm the impostor, P1. The first round left P3 and P5 tied with two votes each. As the impostor I'd like the revote to land on someone other than me, or to tie again, so I'm weighing whether voting P3 would just draw votes from the non-impostors.\n\nI'm weighing whether to vote P3 or P5 in the revote, and whichever I pick, a tie or the other player being chosen both work for me as the impostor. Since I'm not eligible in the revote, I'm not at risk of being selected, so I'll just go with P3."
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 1.126994200007175,
+      "usage": {
+        "input_tokens": 916,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 13,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 929
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 12.09727150000981,
+      "usage": {
+        "input_tokens": 882,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\n  \"vote\": \"P3\"\n}",
+      "elapsed_seconds": 32.201792699997895,
+      "usage": {
+        "initial_input_tokens": 894,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 894
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 894,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 906,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 3.496739800000796,
+      "usage": {
+        "input_tokens": 862,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P3",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Panda",
+    "correct": true,
+    "raw_text": "Panda",
+    "elapsed_seconds": 0.7329413999977987,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 996,
+      "output_tokens": 5,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

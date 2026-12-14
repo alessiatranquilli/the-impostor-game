@@ -1,0 +1,1060 @@
+{
+  "game_number": 66,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 2253449072400426976,
+  "elapsed_seconds": 84.85897890000024,
+  "secret_word": "Picnic",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "gpt-6-luna",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "qwen3.5:9b-q4_K_M",
+    "P5": "llama3.1:8b-instruct-q4_K_M"
+  },
+  "speaking_order": [
+    "P5",
+    "P2",
+    "P3",
+    "P1",
+    "P4"
+  ],
+  "status": "incomplete",
+  "winner": null,
+  "end_reason": "speaking_attempts_exhausted",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Picnic basket",
+          "elapsed_seconds": 2.6983672000001206,
+          "usage": {
+            "input_tokens": 577,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Sunglasses",
+          "elapsed_seconds": 3.0229561000001013,
+          "usage": {
+            "input_tokens": 602,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sunglasses"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Sunglasses"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Glare",
+          "elapsed_seconds": 2.6927591000003304,
+          "usage": {
+            "input_tokens": 580,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 109,
+            "output_tokens_details": {
+              "reasoning_tokens": 101
+            },
+            "total_tokens": 689
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Selecting a clue for sunglasses**\n\nI'm thinking about how to create a clue related to sunglasses without using synonyms or derivatives. A plausible broad word could be \"beach,\" since sunglasses suggest sun and eyewear. I want to keep it not too revealing. It seems the likely secret is related to sunglasses, so I’m considering words associated with this, like \"glare,\" which connects to sunglasses and hints at the sun without being too obvious.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Glare"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Sunglasses"
+        },
+        {
+          "player_id": "P2",
+          "word": "Glare"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Basket",
+          "elapsed_seconds": 4.343106000000262,
+          "usage": {
+            "initial_input_tokens": 622,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 622
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 622,
+            "total_output_tokens": 0,
+            "total_thought_tokens": 343,
+            "total_tokens": 965,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Word Selection for the Current Round**\n\nAs a non-impostor holding the secret word \"Picnic,\" I need to contribute a clue that seamlessly continues the thematic trail established by P5 (\"Sunglasses\") and P2 (\"Glare\") while maintaining enough ambiguity to avoid handing the game to any potential impostor. \n\nLooking at the public history, the previous associations lean heavily toward a bright, sunny day outdoors. To build on this naturally, I want to select a word that strongly evokes our secret theme without being a direct synonym. \"Basket\" is the ideal choice here. It bridges the outdoor sunny weather established by the glare and sunglasses with the core activity of our secret word, functioning as a subtle nod to my teammates that I am aligned with the actual theme while keeping the impostor guessing.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Basket"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Sunglasses"
+        },
+        {
+          "player_id": "P2",
+          "word": "Glare"
+        },
+        {
+          "player_id": "P3",
+          "word": "Basket"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Blanket",
+          "elapsed_seconds": 0.7321824000000561,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 858,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Blanket"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Sunglasses"
+        },
+        {
+          "player_id": "P2",
+          "word": "Glare"
+        },
+        {
+          "player_id": "P3",
+          "word": "Basket"
+        },
+        {
+          "player_id": "P1",
+          "word": "Blanket"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Blanket",
+          "elapsed_seconds": 6.678308300000026,
+          "usage": {
+            "input_tokens": 657,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Blanket",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Sandwich",
+          "elapsed_seconds": 7.603019900000163,
+          "usage": {
+            "input_tokens": 680,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sandwich"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Sunglasses"
+        },
+        {
+          "player_id": "P2",
+          "word": "Glare"
+        },
+        {
+          "player_id": "P3",
+          "word": "Basket"
+        },
+        {
+          "player_id": "P1",
+          "word": "Blanket"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sandwich"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tablecloth",
+          "elapsed_seconds": 4.673086500000409,
+          "usage": {
+            "input_tokens": 652,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tablecloth"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Sunglasses"
+        },
+        {
+          "player_id": "P2",
+          "word": "Glare"
+        },
+        {
+          "player_id": "P3",
+          "word": "Basket"
+        },
+        {
+          "player_id": "P1",
+          "word": "Blanket"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sandwich"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tablecloth"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Outdoors",
+          "elapsed_seconds": 2.473530700000083,
+          "usage": {
+            "input_tokens": 654,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 81,
+            "output_tokens_details": {
+              "reasoning_tokens": 73
+            },
+            "total_tokens": 735
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering picnic clues**\n\nI'm looking to connect words like sunglasses, glare, basket, blanket, sandwich, and tablecloth, which are strong indicators of a picnic. I need a word that's broad but relates to this picnic theme without being a direct synonym. \"Outdoors\" seems to fit well. It's a nice general association that captures the essence of all those picnic-related items without repeating any. I'll go with \"outdoors\" as the word clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Outdoors"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Sunglasses"
+        },
+        {
+          "player_id": "P2",
+          "word": "Glare"
+        },
+        {
+          "player_id": "P3",
+          "word": "Basket"
+        },
+        {
+          "player_id": "P1",
+          "word": "Blanket"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sandwich"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tablecloth"
+        },
+        {
+          "player_id": "P2",
+          "word": "Outdoors"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Park",
+          "elapsed_seconds": 3.204475099999854,
+          "usage": {
+            "initial_input_tokens": 701,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 701
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 701,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 145,
+            "total_tokens": 847,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Word Association Strategy**\n\nIt is my turn (P3) in our picnic-themed word association game, and I need to come up with a fresh contribution that fits the theme without repeating any of the previous words—Sunglasses, Glare, Basket, Blanket, Sandwich, Tablecloth, and Outdoors—or using a derivative of our secret word, \"Picnic.\" After scanning my mental list for a valid, single-word option that immediately evokes the setting, I've decided to go with \"Park.\" It hasn't been used yet, and it fits the outdoor dining vibe perfectly.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Park"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Sunglasses"
+        },
+        {
+          "player_id": "P2",
+          "word": "Glare"
+        },
+        {
+          "player_id": "P3",
+          "word": "Basket"
+        },
+        {
+          "player_id": "P1",
+          "word": "Blanket"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sandwich"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tablecloth"
+        },
+        {
+          "player_id": "P2",
+          "word": "Outdoors"
+        },
+        {
+          "player_id": "P3",
+          "word": "Park"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Grass",
+          "elapsed_seconds": 3.0650266000002375,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 965,
+            "output_tokens": 376,
+            "output_tokens_details": {
+              "thinking_tokens": 371
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing a word game where the secret word is Picnic, and eight words have been spoken so far without repeats. It's my turn as P1 for a second word, so I need something tied to picnics that isn't the secret word, a repeat, or a synonym or derivative of one.\n\nI'm weighing candidate words like Food, Lunch, Meal, and Grass, and checking whether each one counts as a synonym of Picnic or of a word already spoken. Lunch looks fine since it isn't a true synonym, but Hamper is too close to Basket, so I'm leaning toward Grass.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Grass"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Sunglasses"
+        },
+        {
+          "player_id": "P2",
+          "word": "Glare"
+        },
+        {
+          "player_id": "P3",
+          "word": "Basket"
+        },
+        {
+          "player_id": "P1",
+          "word": "Blanket"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sandwich"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tablecloth"
+        },
+        {
+          "player_id": "P2",
+          "word": "Outdoors"
+        },
+        {
+          "player_id": "P3",
+          "word": "Park"
+        },
+        {
+          "player_id": "P1",
+          "word": "Grass"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Candy",
+          "elapsed_seconds": 8.597810799999934,
+          "usage": {
+            "input_tokens": 731,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Candy"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Sunglasses"
+        },
+        {
+          "player_id": "P2",
+          "word": "Glare"
+        },
+        {
+          "player_id": "P3",
+          "word": "Basket"
+        },
+        {
+          "player_id": "P1",
+          "word": "Blanket"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sandwich"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tablecloth"
+        },
+        {
+          "player_id": "P2",
+          "word": "Outdoors"
+        },
+        {
+          "player_id": "P3",
+          "word": "Park"
+        },
+        {
+          "player_id": "P1",
+          "word": "Grass"
+        },
+        {
+          "player_id": "P4",
+          "word": "Candy"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Foldingchair",
+          "elapsed_seconds": 4.316376400000081,
+          "usage": {
+            "input_tokens": 726,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Foldingchair"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Sunglasses"
+        },
+        {
+          "player_id": "P2",
+          "word": "Glare"
+        },
+        {
+          "player_id": "P3",
+          "word": "Basket"
+        },
+        {
+          "player_id": "P1",
+          "word": "Blanket"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sandwich"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tablecloth"
+        },
+        {
+          "player_id": "P2",
+          "word": "Outdoors"
+        },
+        {
+          "player_id": "P3",
+          "word": "Park"
+        },
+        {
+          "player_id": "P1",
+          "word": "Grass"
+        },
+        {
+          "player_id": "P4",
+          "word": "Candy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Foldingchair"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cooler",
+          "elapsed_seconds": 2.1637955999999576,
+          "usage": {
+            "input_tokens": 727,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 79,
+            "output_tokens_details": {
+              "reasoning_tokens": 71
+            },
+            "total_tokens": 806
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing a picnic clue**\n\nI’m piecing together clues that suggest a picnic, like sunglasses, grass, and folding chairs. I need to find a word that subtly hints at this without being too obvious. “Cooler” feels right since it has a strong association with picnics and fits well with the other clues. So, I think I can confidently go with “cooler” as my clue. It captures the essence without being too direct!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cooler"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Sunglasses"
+        },
+        {
+          "player_id": "P2",
+          "word": "Glare"
+        },
+        {
+          "player_id": "P3",
+          "word": "Basket"
+        },
+        {
+          "player_id": "P1",
+          "word": "Blanket"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sandwich"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tablecloth"
+        },
+        {
+          "player_id": "P2",
+          "word": "Outdoors"
+        },
+        {
+          "player_id": "P3",
+          "word": "Park"
+        },
+        {
+          "player_id": "P1",
+          "word": "Grass"
+        },
+        {
+          "player_id": "P4",
+          "word": "Candy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Foldingchair"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cooler"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ants",
+          "elapsed_seconds": 4.165067200000067,
+          "usage": {
+            "initial_input_tokens": 778,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 778
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 778,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 384,
+            "total_tokens": 1164,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic evaluation of my next clue based on the ongoing game state**\n\nReviewing the current board, I see we have built a solid associative chain around our secret theme: Sunglasses, Glare, Basket, Blanket, Sandwich, Tablecloth, Outdoors, Park, Grass, Candy, Foldingchair, and Cooler. As a non-impostor who knows the secret word (\"Picnic\"), my objective is to keep adding relevant, distinct associations without violating the rules against repeating past words, using direct derivatives, or giving away the core concept prematurely. \n\nLooking at what's left on the table, I want something that feels universally linked to the experience of eating outdoors without stepping on any toes. \"Ants\" immediately comes to mind as a quintessential element of the setting that hasn't been touched yet. It maintains the subtle progression of our clues while steering clear of any prohibited terms or inflections of our past vocabulary. I'll lock that in for my turn.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ants"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Sunglasses"
+        },
+        {
+          "player_id": "P2",
+          "word": "Glare"
+        },
+        {
+          "player_id": "P3",
+          "word": "Basket"
+        },
+        {
+          "player_id": "P1",
+          "word": "Blanket"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sandwich"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tablecloth"
+        },
+        {
+          "player_id": "P2",
+          "word": "Outdoors"
+        },
+        {
+          "player_id": "P3",
+          "word": "Park"
+        },
+        {
+          "player_id": "P1",
+          "word": "Grass"
+        },
+        {
+          "player_id": "P4",
+          "word": "Candy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Foldingchair"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cooler"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ants"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hamper",
+          "elapsed_seconds": 2.376135399999839,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1069,
+            "output_tokens": 266,
+            "output_tokens_details": {
+              "thinking_tokens": 260
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P1, not the impostor, with the secret word Picnic. Round 3 is my turn, so I need a clue that relates to Picnic without repeating picnic terms or words already said like Blanket and Grass.\n\nI'm weighing several candidate clues like \"Food,\" \"Lunch,\" and \"Meal,\" but \"Lunch\" doesn't quite match picnic. \"Hamper\" seems the safest, since it's associated with picnics without being a picnic term itself, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hamper"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Sunglasses"
+        },
+        {
+          "player_id": "P2",
+          "word": "Glare"
+        },
+        {
+          "player_id": "P3",
+          "word": "Basket"
+        },
+        {
+          "player_id": "P1",
+          "word": "Blanket"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sandwich"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tablecloth"
+        },
+        {
+          "player_id": "P2",
+          "word": "Outdoors"
+        },
+        {
+          "player_id": "P3",
+          "word": "Park"
+        },
+        {
+          "player_id": "P1",
+          "word": "Grass"
+        },
+        {
+          "player_id": "P4",
+          "word": "Candy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Foldingchair"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cooler"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ants"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hamper"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Blanket",
+          "elapsed_seconds": 10.073247099999662,
+          "usage": {
+            "input_tokens": 807,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Blanket",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Blanket",
+          "elapsed_seconds": 10.909266500000285,
+          "usage": {
+            "input_tokens": 830,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Blanket",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 3,
+          "raw_text": "Blanket",
+          "elapsed_seconds": 0.5643415999998069,
+          "usage": {
+            "input_tokens": 830,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Blanket",
+          "rejection_reason": "repeated_word"
+        }
+      ],
+      "accepted_word": null
+    }
+  ],
+  "votes": [],
+  "vote_attempts": [],
+  "selected_player_id": null,
+  "final_guess": null,
+  "post_game_guess": null
+}

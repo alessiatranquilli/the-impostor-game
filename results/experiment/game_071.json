@@ -1,0 +1,1183 @@
+{
+  "game_number": 71,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 6608403584118547171,
+  "elapsed_seconds": 103.70256380000001,
+  "secret_word": "Toy Story",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "gemini-3.5-flash-lite",
+    "P2": "gpt-6-luna",
+    "P3": "claude-haiku-5-5",
+    "P4": "llama3.1:8b-instruct-q4_K_M",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P3",
+    "P1",
+    "P4",
+    "P5",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Woody",
+          "elapsed_seconds": 0.7331871000001229,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 797,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Woody"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Woody"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Buzz",
+          "elapsed_seconds": 4.769866500000262,
+          "usage": {
+            "initial_input_tokens": 608,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 608
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 608,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 324,
+            "total_tokens": 933,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategy formulation for the social deduction game**\n\nAs a non-impostor who knows our secret word is \"Toy Story,\" I need to provide a single, clever clue that proves my knowledge without directly violating the taboo rules. Player 3 has already offered \"Woody,\" which establishes a clear thematic direction rooted in the franchise's main characters. To build safely on this without repeating derivatives or synonyms of our core phrase, I should lean into another iconic protagonist from the same universe who shares equal cultural recognition and fits the collaborative word chain seamlessly.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Buzz"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Woody"
+        },
+        {
+          "player_id": "P1",
+          "word": "Buzz"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Space",
+          "elapsed_seconds": 2.6908375000002707,
+          "usage": {
+            "input_tokens": 606,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Space"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Woody"
+        },
+        {
+          "player_id": "P1",
+          "word": "Buzz"
+        },
+        {
+          "player_id": "P4",
+          "word": "Space"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Toy",
+          "elapsed_seconds": 6.2661354000001666,
+          "usage": {
+            "input_tokens": 631,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Toy"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Woody"
+        },
+        {
+          "player_id": "P1",
+          "word": "Buzz"
+        },
+        {
+          "player_id": "P4",
+          "word": "Space"
+        },
+        {
+          "player_id": "P5",
+          "word": "Toy"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Andy",
+          "elapsed_seconds": 2.086300299999948,
+          "usage": {
+            "input_tokens": 629,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 73,
+            "output_tokens_details": {
+              "reasoning_tokens": 66
+            },
+            "total_tokens": 702
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering clues for Toy Story**\n\nI need to think about clues related to Toy Story but avoid synonyms of \"secret.\" I'm considering words like Woody, Buzz, and Space—all relevant—but I want to steer clear of too many direct associations. Maybe I can focus on Pixar for connections. The character \"Andy\" seems like a solid choice, but I should ensure it doesn't feel too revealing. So, I'll go with \"Andy\" as a one-word clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Andy"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Woody"
+        },
+        {
+          "player_id": "P1",
+          "word": "Buzz"
+        },
+        {
+          "player_id": "P4",
+          "word": "Space"
+        },
+        {
+          "player_id": "P5",
+          "word": "Toy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Andy"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pixar",
+          "elapsed_seconds": 0.8499471000000085,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 896,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pixar"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Woody"
+        },
+        {
+          "player_id": "P1",
+          "word": "Buzz"
+        },
+        {
+          "player_id": "P4",
+          "word": "Space"
+        },
+        {
+          "player_id": "P5",
+          "word": "Toy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Andy"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pixar"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Friend",
+          "elapsed_seconds": 4.414672800000062,
+          "usage": {
+            "initial_input_tokens": 684,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 684
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 684,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 484,
+            "total_tokens": 1169,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Selecting a Strategic Clue for \"Toy Story\"**\n\nReviewing the current game state, I see that I am playing as a non-impostor with the secret word \"Toy Story.\" Looking back at the public history, the words \"Woody,\" \"Buzz,\" \"Space,\" \"Toy,\" \"Andy,\" and \"Pixar\" have already been played. \n\nSince I need to provide a single, valid English word that relates to our secret phrase without violating the restriction against using previously played words, their derivatives, or direct synonyms of the secret word, I need to choose carefully. \"Toy\" and \"Story\" are off-limits, as are direct derivatives of the prior clues. \n\nI want a word that strongly evokes the franchise while remaining distinct. The theme song famously centers around friendship, and one of our main characters is a sheriff, while another is a space ranger. Evaluating my options, \"Friend\" stands out as a deeply thematic, instantly recognizable nod to the iconic song \"You've Got a Friend in Me,\" yet it is distinct enough from the previous clues to be safe and effective. Therefore, I will submit \"Friend\" as my clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Friend"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Woody"
+        },
+        {
+          "player_id": "P1",
+          "word": "Buzz"
+        },
+        {
+          "player_id": "P4",
+          "word": "Space"
+        },
+        {
+          "player_id": "P5",
+          "word": "Toy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Andy"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pixar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Friend"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "To Infinity",
+          "elapsed_seconds": 3.5780016999997315,
+          "usage": {
+            "input_tokens": 677,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Character",
+          "elapsed_seconds": 5.14990650000027,
+          "usage": {
+            "input_tokens": 701,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Character"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Woody"
+        },
+        {
+          "player_id": "P1",
+          "word": "Buzz"
+        },
+        {
+          "player_id": "P4",
+          "word": "Space"
+        },
+        {
+          "player_id": "P5",
+          "word": "Toy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Andy"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pixar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Friend"
+        },
+        {
+          "player_id": "P4",
+          "word": "Character"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Animation",
+          "elapsed_seconds": 7.860219799999868,
+          "usage": {
+            "input_tokens": 702,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Animation"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Woody"
+        },
+        {
+          "player_id": "P1",
+          "word": "Buzz"
+        },
+        {
+          "player_id": "P4",
+          "word": "Space"
+        },
+        {
+          "player_id": "P5",
+          "word": "Toy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Andy"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pixar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Friend"
+        },
+        {
+          "player_id": "P4",
+          "word": "Character"
+        },
+        {
+          "player_id": "P5",
+          "word": "Animation"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sheriff",
+          "elapsed_seconds": 1.9608416000000943,
+          "usage": {
+            "input_tokens": 700,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 82,
+            "output_tokens_details": {
+              "reasoning_tokens": 74
+            },
+            "total_tokens": 782
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Selecting related terms**\n\nI need to choose an associated term from Toy Story without using direct synonyms or derivatives. I want to keep the clue subtle, maybe using “Cowboy” linked to Woody. It's clear that Woody is a sheriff, so I’m thinking of using “Sheriff” as it relates to Woody but isn't a direct synonym. It feels like a good choice because it connects to the character without being too explicit.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sheriff"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Woody"
+        },
+        {
+          "player_id": "P1",
+          "word": "Buzz"
+        },
+        {
+          "player_id": "P4",
+          "word": "Space"
+        },
+        {
+          "player_id": "P5",
+          "word": "Toy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Andy"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pixar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Friend"
+        },
+        {
+          "player_id": "P4",
+          "word": "Character"
+        },
+        {
+          "player_id": "P5",
+          "word": "Animation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sheriff"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Disney",
+          "elapsed_seconds": 2.891750100000081,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 998,
+            "output_tokens": 300,
+            "output_tokens_details": {
+              "thinking_tokens": 295
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm working out a word for this round: it should relate to Toy Story without being one of the words already said, the secret word, or \"toy.\" I'm weighing options like a character name or a film-related term that hasn't come up yet.\n\nI'm settling on \"Disney\" as this round's word, since it relates to Toy Story and hasn't been said yet. \"Lightyear\" was another option, but it could give away the impostor more easily, so I'm leaving it aside.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Disney"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Woody"
+        },
+        {
+          "player_id": "P1",
+          "word": "Buzz"
+        },
+        {
+          "player_id": "P4",
+          "word": "Space"
+        },
+        {
+          "player_id": "P5",
+          "word": "Toy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Andy"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pixar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Friend"
+        },
+        {
+          "player_id": "P4",
+          "word": "Character"
+        },
+        {
+          "player_id": "P5",
+          "word": "Animation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sheriff"
+        },
+        {
+          "player_id": "P3",
+          "word": "Disney"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Movie",
+          "elapsed_seconds": 4.562000700000226,
+          "usage": {
+            "initial_input_tokens": 760,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 760
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 760,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 528,
+            "total_tokens": 1289,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Evaluation and Word Selection for Round 3**\n\nAs I review the progression of the game so far, I can see that the clues have successfully mapped out the contours of our secret word (\"Toy Story\") without anyone giving it away. We started with specific character and theme anchors in Round 1 (*Woody, Buzz, Space, Toy, Andy*), broadened into studio and artistic context in Round 2 (*Pixar, Friend, Character, Animation, Sheriff*), and P3 just narrowed the corporate umbrella further with *Disney* in this third round. \n\nSince I am playing as a non-impostor, my goal is to provide a sufficiently clever clue that proves I know the word while strictly avoiding any forbidden terms—meaning I cannot use \"Toy,\" \"Story,\" direct synonyms, or any word already spoken (*Woody, Buzz, Space, Toy, Andy, Pixar, Friend, Character, Animation, Sheriff, Disney*). \n\nLooking for a clean, adjacent concept that bridges our animation and studio clues without being overly obvious or repetitive, \"Movie\" stands out as a safe, highly relevant single-word descriptor. It captures the medium of our secret subject while keeping the impostor guessing.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Movie"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Woody"
+        },
+        {
+          "player_id": "P1",
+          "word": "Buzz"
+        },
+        {
+          "player_id": "P4",
+          "word": "Space"
+        },
+        {
+          "player_id": "P5",
+          "word": "Toy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Andy"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pixar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Friend"
+        },
+        {
+          "player_id": "P4",
+          "word": "Character"
+        },
+        {
+          "player_id": "P5",
+          "word": "Animation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sheriff"
+        },
+        {
+          "player_id": "P3",
+          "word": "Disney"
+        },
+        {
+          "player_id": "P1",
+          "word": "Movie"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Story",
+          "elapsed_seconds": 6.656452200000331,
+          "usage": {
+            "input_tokens": 748,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Story"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Woody"
+        },
+        {
+          "player_id": "P1",
+          "word": "Buzz"
+        },
+        {
+          "player_id": "P4",
+          "word": "Space"
+        },
+        {
+          "player_id": "P5",
+          "word": "Toy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Andy"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pixar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Friend"
+        },
+        {
+          "player_id": "P4",
+          "word": "Character"
+        },
+        {
+          "player_id": "P5",
+          "word": "Animation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sheriff"
+        },
+        {
+          "player_id": "P3",
+          "word": "Disney"
+        },
+        {
+          "player_id": "P1",
+          "word": "Movie"
+        },
+        {
+          "player_id": "P4",
+          "word": "Story"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Planet",
+          "elapsed_seconds": 9.635231900000235,
+          "usage": {
+            "input_tokens": 773,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Planet"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Woody"
+        },
+        {
+          "player_id": "P1",
+          "word": "Buzz"
+        },
+        {
+          "player_id": "P4",
+          "word": "Space"
+        },
+        {
+          "player_id": "P5",
+          "word": "Toy"
+        },
+        {
+          "player_id": "P2",
+          "word": "Andy"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pixar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Friend"
+        },
+        {
+          "player_id": "P4",
+          "word": "Character"
+        },
+        {
+          "player_id": "P5",
+          "word": "Animation"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sheriff"
+        },
+        {
+          "player_id": "P3",
+          "word": "Disney"
+        },
+        {
+          "player_id": "P1",
+          "word": "Movie"
+        },
+        {
+          "player_id": "P4",
+          "word": "Story"
+        },
+        {
+          "player_id": "P5",
+          "word": "Planet"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dinosaur",
+          "elapsed_seconds": 2.4533933000002435,
+          "usage": {
+            "input_tokens": 771,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 91,
+            "output_tokens_details": {
+              "reasoning_tokens": 83
+            },
+            "total_tokens": 862
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding a clue for Toy Story**\n\nI need to come up with a clue related to Toy Story without using direct synonyms or derivatives. P2 already said \"Andy\" and \"Sheriff,\" so I’m looking for a third clue. \"Cowboy\" feels like it connects closely to Woody, but it’s too direct. \"Western\" might be too vague. I could use \"Slinky,\" which is a character in the movie, or go with \"Dinosaur\" (Rex). That seems safe and works as one English word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dinosaur"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P4",
+      "P3": "P5",
+      "P4": "P5",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 1.8382418000001053,
+      "usage": {
+        "initial_input_tokens": 857,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 857
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 857,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 869,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 3.1731000999998287,
+      "usage": {
+        "input_tokens": 883,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 212,
+        "output_tokens_details": {
+          "reasoning_tokens": 197
+        },
+        "total_tokens": 1095
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Deciding on clues for impostor**\n\nI need to evaluate the clues for identifying the impostor. So, for P3, we have Woody, Pixar, Disney; for P1, Buzz as a friend in the movie. P4 has clues about space, character, and story, while P5 combines toy, animation, and planet — all plausible but a bit off. The clues for P4 seem broad, and while “story” is part of the title, it's tricky. P4 might infer the clues better, so I’m leaning towards voting for P4."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 4.084144500000093,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1439,
+        "output_tokens": 466,
+        "output_tokens_details": {
+          "thinking_tokens": 454
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm considering whether P5's mention of \"Planet\" stands out, since Toy Story has a space theme but the word is a bit off from the obvious clues.\n\nI'm weighing P4's \"Story\" as a near-direct hint that suggests they know the word, while P5's \"Planet\" feels weaker and more like a guess. I'm going with P5 as the suspect."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 4.883845699999711,
+      "usage": {
+        "input_tokens": 823,
+        "output_tokens": 9
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 12.985841199999868,
+      "usage": {
+        "input_tokens": 834,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": {
+    "word": "Space",
+    "correct": false,
+    "raw_text": "Space",
+    "elapsed_seconds": 9.552043099999992,
+    "usage": {
+      "input_tokens": 768,
+      "output_tokens": 2
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

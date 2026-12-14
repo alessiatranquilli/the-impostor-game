@@ -1,0 +1,1241 @@
+{
+  "game_number": 129,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 1547222906880779216,
+  "elapsed_seconds": 112.19046280000111,
+  "secret_word": "Keys",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "claude-haiku-5-5",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "gpt-6-luna",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P3",
+    "P1",
+    "P2",
+    "P5",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Locks",
+          "elapsed_seconds": 5.992424400001255,
+          "usage": {
+            "input_tokens": 596,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Locks"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Locks"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Furniture",
+          "elapsed_seconds": 2.5409921999998915,
+          "usage": {
+            "input_tokens": 591,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Furniture"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Locks"
+        },
+        {
+          "player_id": "P1",
+          "word": "Furniture"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Since I am the impostor, I don't know the secret word. The history has \"Locks\" and \"Furniture,\" so the word is likely something household-related, such as a room item or a security item. A safe, plausible clue that fits both would be:\n\nDoor",
+          "elapsed_seconds": 1.1840962000005675,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 822,
+            "output_tokens": 75,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Doorway",
+          "elapsed_seconds": 0.6156397000013385,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 937,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Doorway"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Locks"
+        },
+        {
+          "player_id": "P1",
+          "word": "Furniture"
+        },
+        {
+          "player_id": "P2",
+          "word": "Doorway"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Metal",
+          "elapsed_seconds": 3.817999900000359,
+          "usage": {
+            "initial_input_tokens": 637,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 637
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 637,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 336,
+            "total_tokens": 974,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating My Clue Strategy for \"Keys\"**\n\nAs Player 5, I am a non-impostor and my secret word is \"Keys\". Looking at the public history so far, P3 said \"Locks\", P1 said \"Furniture\", and P2 said \"Doorway\". I need to provide a single English word that points toward \"Keys\" without violating the rules.\n\nI must avoid repeating previous clues (\"Locks\", \"Furniture\", \"Doorway\") and steer clear of any inflected forms, derivatives, or direct synonyms of \"Keys\" or those prior words. Since my word is \"Keys\", terms like \"locksmith\", \"unlock\", or \"keychain\" are too close and risky. \n\nI've considered options like \"ring,\" \"ignition,\" \"brass,\" and \"pocket.\" However, \"Metal\" stands out as a strong, subtle, and relevant attribute of physical keys that hasn't been touched upon by the table yet, while remaining distinct enough to avoid forbidden synonyms. It points directly to the material of the object without giving the game away too easily.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Metal"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Locks"
+        },
+        {
+          "player_id": "P1",
+          "word": "Furniture"
+        },
+        {
+          "player_id": "P2",
+          "word": "Doorway"
+        },
+        {
+          "player_id": "P5",
+          "word": "Metal"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Piano",
+          "elapsed_seconds": 2.4567583999996714,
+          "usage": {
+            "input_tokens": 628,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 92,
+            "output_tokens_details": {
+              "reasoning_tokens": 84
+            },
+            "total_tokens": 720
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring clue associations**\n\nI need to think of a clue related to \"keys\" without using direct synonyms or derivatives. \"Piano\" comes to mind since it's associated with keys, but it might be ambiguous. Considering \"keyboard\" could work since it's directly related, but I'm not sure if it's too derivative. It feels like a safe clue, but I need to be careful since \"locks\" have already been mentioned. \"Piano\" might still be a useful clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Piano"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Locks"
+        },
+        {
+          "player_id": "P1",
+          "word": "Furniture"
+        },
+        {
+          "player_id": "P2",
+          "word": "Doorway"
+        },
+        {
+          "player_id": "P5",
+          "word": "Metal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Piano"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bolt",
+          "elapsed_seconds": 7.072382899999866,
+          "usage": {
+            "input_tokens": 670,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bolt"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Locks"
+        },
+        {
+          "player_id": "P1",
+          "word": "Furniture"
+        },
+        {
+          "player_id": "P2",
+          "word": "Doorway"
+        },
+        {
+          "player_id": "P5",
+          "word": "Metal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Piano"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bolt"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hinges",
+          "elapsed_seconds": 3.6013335999996343,
+          "usage": {
+            "input_tokens": 665,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hinges"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Locks"
+        },
+        {
+          "player_id": "P1",
+          "word": "Furniture"
+        },
+        {
+          "player_id": "P2",
+          "word": "Doorway"
+        },
+        {
+          "player_id": "P5",
+          "word": "Metal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Piano"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bolt"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hinges"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Frame",
+          "elapsed_seconds": 2.8024060999996436,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 925,
+            "output_tokens": 288,
+            "output_tokens_details": {
+              "thinking_tokens": 283
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing the impostor here and don't know the secret word, so I'm working from the clues so far. Locks, Bolt, Hinges, and Doorway all seem door-related, while Piano, Furniture, and Metal fit less well. The word is probably \"Door.\"\n\nI'm settling on \"Frame\" for round 2, since it relates to the clues without repeating \"Door\" or \"Doorway.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Frame"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Locks"
+        },
+        {
+          "player_id": "P1",
+          "word": "Furniture"
+        },
+        {
+          "player_id": "P2",
+          "word": "Doorway"
+        },
+        {
+          "player_id": "P5",
+          "word": "Metal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Piano"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bolt"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hinges"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frame"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ring",
+          "elapsed_seconds": 5.814711499999248,
+          "usage": {
+            "initial_input_tokens": 714,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 714
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 714,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 185,
+            "total_tokens": 900,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Navigating Round 3 as Player 5 with \"Keys\" as the Secret Word**\n\nAs I prepare for my turn in Round 3, I first need to review the board and keep the established context in mind. The secret word is \"Keys,\" and the previous clues span a broad semantic territory: *Locks*, *Furniture*, *Doorway*, *Metal*, *Piano*, *Bolt*, *Hinges*, and *Frame*. \n\nI must carefully avoid all previously used terms—especially restricted ones like *Locks*, *Bolt*, *Hinges*, and *Frame*—while ensuring my chosen clue remains tightly bound to the core concept of \"Keys\" without violating any derivative rules. \n\nScanning potential candidates that fit the metal, security, and attachment associations of keys, I consider words like *Chain*, *Brass*, *Steel*, *House*, *Security*, and *Ring*. While *Security* is a bit too abstract and *Brass* or *Steel* lean heavily into material properties already touched upon by *Metal*, *Ring* strikes me as an effective, lateral semantic bridge that connects to key rings without stepping on any forbidden landmines. I'll go with \"Ring.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ring"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Locks"
+        },
+        {
+          "player_id": "P1",
+          "word": "Furniture"
+        },
+        {
+          "player_id": "P2",
+          "word": "Doorway"
+        },
+        {
+          "player_id": "P5",
+          "word": "Metal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Piano"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bolt"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hinges"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frame"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ring"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Password",
+          "elapsed_seconds": 2.3759941999996954,
+          "usage": {
+            "input_tokens": 701,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 114,
+            "output_tokens_details": {
+              "reasoning_tokens": 107
+            },
+            "total_tokens": 815
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding clue keys**\n\nI need to think about the clues for keys without being too revealing. I've considered terms like locks, furniture, and even piano keys, but I think \"locksmith\" could work since it's associated. Also, \"keyboard\" might be an interesting option, connecting to piano keys. \"Cryptography\" is a possibility too, but it's a bit ambiguous. I feel like using \"password\" could be strong, but I need to ensure it hasn't already been used.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Password"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Locks"
+        },
+        {
+          "player_id": "P1",
+          "word": "Furniture"
+        },
+        {
+          "player_id": "P2",
+          "word": "Doorway"
+        },
+        {
+          "player_id": "P5",
+          "word": "Metal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Piano"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bolt"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hinges"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frame"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ring"
+        },
+        {
+          "player_id": "P4",
+          "word": "Password"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Locks",
+          "elapsed_seconds": 9.177086699999563,
+          "usage": {
+            "input_tokens": 742,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Locks",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Cylinder",
+          "elapsed_seconds": 10.57938920000015,
+          "usage": {
+            "input_tokens": 765,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cylinder"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Locks"
+        },
+        {
+          "player_id": "P1",
+          "word": "Furniture"
+        },
+        {
+          "player_id": "P2",
+          "word": "Doorway"
+        },
+        {
+          "player_id": "P5",
+          "word": "Metal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Piano"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bolt"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hinges"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frame"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ring"
+        },
+        {
+          "player_id": "P4",
+          "word": "Password"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cylinder"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Keyed",
+          "elapsed_seconds": 4.3408609999987675,
+          "usage": {
+            "input_tokens": 737,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Keys",
+          "rejection_reason": "secret_word_inflection"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Safes",
+          "elapsed_seconds": 7.349356700000499,
+          "usage": {
+            "input_tokens": 761,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Safes"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Locks"
+        },
+        {
+          "player_id": "P1",
+          "word": "Furniture"
+        },
+        {
+          "player_id": "P2",
+          "word": "Doorway"
+        },
+        {
+          "player_id": "P5",
+          "word": "Metal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Piano"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bolt"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hinges"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frame"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ring"
+        },
+        {
+          "player_id": "P4",
+          "word": "Password"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cylinder"
+        },
+        {
+          "player_id": "P1",
+          "word": "Safes"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Key",
+          "elapsed_seconds": 2.7911628000001656,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1026,
+            "output_tokens": 383,
+            "output_tokens_details": {
+              "thinking_tokens": 379
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm keeping track of the words that have been said so far, and I'm trying to pin down which round this is and where my turn falls in the speaking order.\n\nI'm settling on \"Key\" as my word, since it fits a lock-and-safe theme without giving much away and hasn't been said yet.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Key"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Locks"
+        },
+        {
+          "player_id": "P1",
+          "word": "Furniture"
+        },
+        {
+          "player_id": "P2",
+          "word": "Doorway"
+        },
+        {
+          "player_id": "P5",
+          "word": "Metal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Piano"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bolt"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hinges"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frame"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ring"
+        },
+        {
+          "player_id": "P4",
+          "word": "Password"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cylinder"
+        },
+        {
+          "player_id": "P1",
+          "word": "Safes"
+        },
+        {
+          "player_id": "P2",
+          "word": "Key"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Latch",
+          "elapsed_seconds": 5.624885700000959,
+          "usage": {
+            "initial_input_tokens": 791,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 791
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 791,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 226,
+            "total_tokens": 1018,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Latch"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Locks"
+        },
+        {
+          "player_id": "P1",
+          "word": "Furniture"
+        },
+        {
+          "player_id": "P2",
+          "word": "Doorway"
+        },
+        {
+          "player_id": "P5",
+          "word": "Metal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Piano"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bolt"
+        },
+        {
+          "player_id": "P1",
+          "word": "Hinges"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frame"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ring"
+        },
+        {
+          "player_id": "P4",
+          "word": "Password"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cylinder"
+        },
+        {
+          "player_id": "P1",
+          "word": "Safes"
+        },
+        {
+          "player_id": "P2",
+          "word": "Key"
+        },
+        {
+          "player_id": "P5",
+          "word": "Latch"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ignition",
+          "elapsed_seconds": 2.7210519000000204,
+          "usage": {
+            "input_tokens": 772,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 105,
+            "output_tokens_details": {
+              "reasoning_tokens": 97
+            },
+            "total_tokens": 877
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Identifying clue keys**\n\nI'm considering different types of clue keys, but I can't just repeat synonyms or derivatives. I've got \"locks\" down, and I think \"keyboard\" might be a stretch because it could be too direct. Maybe \"cryptography\" could work since keys can refer to ciphers, but I've already used \"password.\" I'm also pondering \"wrench,\" which might mention keys, and things like \"ignition\" for car keys. I definitely need to avoid anything too obvious for the final output, so I'll choose \"ignition\".",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ignition"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P4",
+      "P3": "P1",
+      "P4": "P2",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 8.742482899999231,
+      "usage": {
+        "input_tokens": 828,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 3.687477299999955,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1425,
+        "output_tokens": 262,
+        "output_tokens_details": {
+          "thinking_tokens": 250
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm working out who the impostor is in this word game, and I'm leaning toward the secret word being \"Lock,\" given the clues the others have offered about locks, bolts, cylinders, and keys. Player 4's mention of Piano and Ignition seems off, since those don't really fit the Lock theme.\n\nI'm weighing whether Piano and Ignition are outliers that point to P4 holding a different word, or whether P4 is simply the impostor. P5's Ring and Latch fit fine, and P1's Furniture is too generic to count against anyone, so I'm settling on voting for P4."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 12.911562299999787,
+      "usage": {
+        "input_tokens": 848,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 1.9391295000004902,
+      "usage": {
+        "input_tokens": 884,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 147,
+        "output_tokens_details": {
+          "reasoning_tokens": 132
+        },
+        "total_tokens": 1031
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\n  \"vote\": \"P4\"\n}",
+      "elapsed_seconds": 2.219237499999508,
+      "usage": {
+        "initial_input_tokens": 858,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 858
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 858,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 870,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P4",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Clues: Locks, Furniture, Metal, Piano, Bolt, Hinges, Ring, Password, Cylinder, Safes, Latch, Ignition. The theme is clearly locks/security devices. Non-impostors would avoid saying \"lock\" directly, so the secret word is likely \"Lock\" or a close variant. \"Lock\" is the most likely.\n\nLock",
+    "correct": false,
+    "raw_text": "Clues: Locks, Furniture, Metal, Piano, Bolt, Hinges, Ring, Password, Cylinder, Safes, Latch, Ignition. The theme is clearly locks/security devices. Non-impostors would avoid saying \"lock\" directly, so the secret word is likely \"Lock\" or a close variant. \"Lock\" is the most likely.\n\nLock",
+    "elapsed_seconds": 1.5909976000002644,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 1001,
+      "output_tokens": 126,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

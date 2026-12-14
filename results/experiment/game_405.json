@@ -1,0 +1,1183 @@
+{
+  "game_number": 405,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 15615262684153417439,
+  "elapsed_seconds": 99.15233050000097,
+  "secret_word": "Tokyo",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "gemini-3.5-flash-lite",
+    "P2": "claude-haiku-5-5",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "gpt-6-luna",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P4",
+    "P2",
+    "P5",
+    "P1",
+    "P3"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "ward",
+          "elapsed_seconds": 3.4836415000027046,
+          "usage": {
+            "input_tokens": 571,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 169,
+            "output_tokens_details": {
+              "reasoning_tokens": 162
+            },
+            "total_tokens": 740
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering clues for Tokyo**\n\nI need to come up with a subtle clue related to Tokyo without being obvious. \"Shibuya\" is strong, but it might give too much away. \"Metro\" is too associated. Maybe \"crossing\" could work, but it also reveals too much. I want to avoid synonyms and direct associations. \"Ward\" is interesting since it refers to Tokyo’s administrative areas. \"Prefecture\" is directly linked too, but \"Skytree\" is distinctive. Perhaps I’ll use “Shinjuku” as it’s also a risk. I’ll go for \"ward\" since it's subtle.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "ward"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "ward"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Japan",
+          "elapsed_seconds": 0.5698529000073904,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 815,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Japan"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "ward"
+        },
+        {
+          "player_id": "P2",
+          "word": "Japan"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Japan",
+          "elapsed_seconds": 5.319294499990065,
+          "usage": {
+            "input_tokens": 616,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Japan",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "island",
+          "elapsed_seconds": 6.057061899991822,
+          "usage": {
+            "input_tokens": 638,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "island"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "ward"
+        },
+        {
+          "player_id": "P2",
+          "word": "Japan"
+        },
+        {
+          "player_id": "P5",
+          "word": "island"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Metropolis",
+          "elapsed_seconds": 4.545720299996901,
+          "usage": {
+            "initial_input_tokens": 636,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 636
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 636,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 458,
+            "total_tokens": 1096,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Word Choice Strategy for Tokyo**\n\nAs a non-impostor holding the secret word \"Tokyo,\" my objective is to provide a single, effective clue that proves my knowledge of the target without giving the game away to any impostors, while strictly adhering to the game's constraints. \n\nReviewing the public history so far, I see that P4 said \"ward,\" P2 said \"Japan,\" and P5 said \"island.\" I must avoid repeating these or using any closely related inflections, derivatives, or synonyms. Furthermore, I cannot use the word \"Tokyo\" itself or its direct equivalents. \n\nBrainstorming options like *capital*, *city*, *tower*, *neon*, and *metropolis*, I need to select a term that is undeniably associated with a massive global hub while steering clear of overly obvious giveaways. The word \"Metropolis\" strikes the right balance: it evokes the immense, sprawling urban nature of the secret location without trespassing on the restricted vocabulary pool or stepping on the toes of my teammates' previous clues. \n\nMetropolis",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Metropolis"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "ward"
+        },
+        {
+          "player_id": "P2",
+          "word": "Japan"
+        },
+        {
+          "player_id": "P5",
+          "word": "island"
+        },
+        {
+          "player_id": "P1",
+          "word": "Metropolis"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Shibuya",
+          "elapsed_seconds": 4.05438139999751,
+          "usage": {
+            "input_tokens": 635,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Shibuya"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "ward"
+        },
+        {
+          "player_id": "P2",
+          "word": "Japan"
+        },
+        {
+          "player_id": "P5",
+          "word": "island"
+        },
+        {
+          "player_id": "P1",
+          "word": "Metropolis"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shibuya"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sensoji",
+          "elapsed_seconds": 4.298990399998729,
+          "usage": {
+            "input_tokens": 645,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 155,
+            "output_tokens_details": {
+              "reasoning_tokens": 146
+            },
+            "total_tokens": 800
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing Tokyo clues**\n\nI’m thinking about how to provide clues for Tokyo without using direct synonyms. I might consider iconic symbols like \"skyscraper\" or the famous \"Shinkansen.\" However, I want to keep it distinctive and not obvious. \"Sensoji\" seems like a great option for a proper noun as a clue. I worry about referencing too many direct area names since Shibuya is already mentioned. So, I’ll stick with \"Sensoji\" as the clue for Tokyo.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sensoji"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "ward"
+        },
+        {
+          "player_id": "P2",
+          "word": "Japan"
+        },
+        {
+          "player_id": "P5",
+          "word": "island"
+        },
+        {
+          "player_id": "P1",
+          "word": "Metropolis"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shibuya"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sensoji"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "capital",
+          "elapsed_seconds": 2.4323333999927854,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 919,
+            "output_tokens": 280,
+            "output_tokens_details": {
+              "thinking_tokens": 276
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P2, a non-impostor with the secret word Tokyo, and the clues so far are ward, Japan, island, Metropolis, Shibuya and Sensoji. I already gave Japan and can't repeat it or Japanese, nor say Tokyo, so I need a related clue that doesn't break those rules.\n\nI'm weighing \"capital\" as my clue: it's related to Tokyo through Japan but isn't a synonym, and none of the words already spoken rule it out.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "capital"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "ward"
+        },
+        {
+          "player_id": "P2",
+          "word": "Japan"
+        },
+        {
+          "player_id": "P5",
+          "word": "island"
+        },
+        {
+          "player_id": "P1",
+          "word": "Metropolis"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shibuya"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sensoji"
+        },
+        {
+          "player_id": "P2",
+          "word": "capital"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tokyo",
+          "elapsed_seconds": 8.54180720000295,
+          "usage": {
+            "input_tokens": 692,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tokyo"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "ward"
+        },
+        {
+          "player_id": "P2",
+          "word": "Japan"
+        },
+        {
+          "player_id": "P5",
+          "word": "island"
+        },
+        {
+          "player_id": "P1",
+          "word": "Metropolis"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shibuya"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sensoji"
+        },
+        {
+          "player_id": "P2",
+          "word": "capital"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tokyo"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tower",
+          "elapsed_seconds": 4.0897665999946184,
+          "usage": {
+            "initial_input_tokens": 715,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 715
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 715,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 673,
+            "total_tokens": 1389,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tower"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "ward"
+        },
+        {
+          "player_id": "P2",
+          "word": "Japan"
+        },
+        {
+          "player_id": "P5",
+          "word": "island"
+        },
+        {
+          "player_id": "P1",
+          "word": "Metropolis"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shibuya"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sensoji"
+        },
+        {
+          "player_id": "P2",
+          "word": "capital"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tokyo"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tower"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ueno",
+          "elapsed_seconds": 4.361611000000266,
+          "usage": {
+            "input_tokens": 710,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ueno"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "ward"
+        },
+        {
+          "player_id": "P2",
+          "word": "Japan"
+        },
+        {
+          "player_id": "P5",
+          "word": "island"
+        },
+        {
+          "player_id": "P1",
+          "word": "Metropolis"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shibuya"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sensoji"
+        },
+        {
+          "player_id": "P2",
+          "word": "capital"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tokyo"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tower"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ueno"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Shinkansen",
+          "elapsed_seconds": 2.6860943000065163,
+          "usage": {
+            "input_tokens": 718,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 95,
+            "output_tokens_details": {
+              "reasoning_tokens": 86
+            },
+            "total_tokens": 813
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding clues about Tokyo**\n\nI need to come up with clues related to Tokyo, using associated terms and synonyms. I've got words like \"Japan,\" \"island,\" \"metropolis,\" \"Shibuya,\" \"Sensoji,\" \"capital,\" \"Tokyo,\" \"Tower,\" and \"Ueno.\" However, I need to be careful—like with the term \"secret.\" For the third clue, I think \"Shinkansen,\" which relates to Tokyo, could be a good option, but it seems like it's more of a direct reference rather than a single word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Shinkansen"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "ward"
+        },
+        {
+          "player_id": "P2",
+          "word": "Japan"
+        },
+        {
+          "player_id": "P5",
+          "word": "island"
+        },
+        {
+          "player_id": "P1",
+          "word": "Metropolis"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shibuya"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sensoji"
+        },
+        {
+          "player_id": "P2",
+          "word": "capital"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tokyo"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tower"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ueno"
+        },
+        {
+          "player_id": "P4",
+          "word": "Shinkansen"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "sushi",
+          "elapsed_seconds": 2.3095610000018496,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1024,
+            "output_tokens": 259,
+            "output_tokens_details": {
+              "thinking_tokens": 254
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P2, a non-impostor, and my secret word is Tokyo. Several words have already been said this round, and P5 said Tokyo outright, which makes P5 look suspicious or just careless. This is round 3 and it's my turn, so I need a clue that relates to Tokyo without giving it away.\n\nI'm weighing a few alternatives that relate to Tokyo without being Tokyo, Japan, or capital, since those have already been said. Sushi fits as a loosely associated word and hasn't come up yet, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "sushi"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "ward"
+        },
+        {
+          "player_id": "P2",
+          "word": "Japan"
+        },
+        {
+          "player_id": "P5",
+          "word": "island"
+        },
+        {
+          "player_id": "P1",
+          "word": "Metropolis"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shibuya"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sensoji"
+        },
+        {
+          "player_id": "P2",
+          "word": "capital"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tokyo"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tower"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ueno"
+        },
+        {
+          "player_id": "P4",
+          "word": "Shinkansen"
+        },
+        {
+          "player_id": "P2",
+          "word": "sushi"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "train",
+          "elapsed_seconds": 8.723957299996982,
+          "usage": {
+            "input_tokens": 767,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "train"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "ward"
+        },
+        {
+          "player_id": "P2",
+          "word": "Japan"
+        },
+        {
+          "player_id": "P5",
+          "word": "island"
+        },
+        {
+          "player_id": "P1",
+          "word": "Metropolis"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shibuya"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sensoji"
+        },
+        {
+          "player_id": "P2",
+          "word": "capital"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tokyo"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tower"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ueno"
+        },
+        {
+          "player_id": "P4",
+          "word": "Shinkansen"
+        },
+        {
+          "player_id": "P2",
+          "word": "sushi"
+        },
+        {
+          "player_id": "P5",
+          "word": "train"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "railway",
+          "elapsed_seconds": 1.6629035999940243,
+          "usage": {
+            "initial_input_tokens": 794,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 794
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 794,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 0,
+            "total_tokens": 796,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "railway"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "ward"
+        },
+        {
+          "player_id": "P2",
+          "word": "Japan"
+        },
+        {
+          "player_id": "P5",
+          "word": "island"
+        },
+        {
+          "player_id": "P1",
+          "word": "Metropolis"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shibuya"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sensoji"
+        },
+        {
+          "player_id": "P2",
+          "word": "capital"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tokyo"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tower"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ueno"
+        },
+        {
+          "player_id": "P4",
+          "word": "Shinkansen"
+        },
+        {
+          "player_id": "P2",
+          "word": "sushi"
+        },
+        {
+          "player_id": "P5",
+          "word": "train"
+        },
+        {
+          "player_id": "P1",
+          "word": "railway"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Yanaka",
+          "elapsed_seconds": 4.0844871000008425,
+          "usage": {
+            "input_tokens": 785,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Yanaka"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P5",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\n  \"vote\": \"P3\"\n}",
+      "elapsed_seconds": 1.9116498000075808,
+      "usage": {
+        "initial_input_tokens": 862,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 862
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 862,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 874,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 3.0193714999913936,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1442,
+        "output_tokens": 234,
+        "output_tokens_details": {
+          "thinking_tokens": 222
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm weighing whether P5 is the impostor, since a non-impostor wouldn't blurt out the secret word, though an impostor could have guessed it.\n\nSince a non-impostor wouldn't say the secret word, P5 is either the impostor or broke the rules, and \"island\" and \"train\" look fine, so I'm voting P5."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 3.68264270000509,
+      "usage": {
+        "input_tokens": 833,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 2.398212100000819,
+      "usage": {
+        "input_tokens": 890,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 247,
+        "output_tokens_details": {
+          "reasoning_tokens": 232
+        },
+        "total_tokens": 1137
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{ \"vote\": \"P4\" }",
+      "elapsed_seconds": 11.719089000005624,
+      "usage": {
+        "input_tokens": 844,
+        "output_tokens": 12
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": {
+    "word": "tofu",
+    "correct": false,
+    "raw_text": "tofu",
+    "elapsed_seconds": 9.066010799986543,
+    "usage": {
+      "input_tokens": 776,
+      "output_tokens": 3
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

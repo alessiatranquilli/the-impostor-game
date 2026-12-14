@@ -1,0 +1,1207 @@
+{
+  "game_number": 292,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 5795658588158452201,
+  "elapsed_seconds": 84.24189670000487,
+  "secret_word": "Detective",
+  "impostor_id": "P4",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "claude-haiku-5-5",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P5",
+    "P1",
+    "P4",
+    "P3",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "investigation",
+          "elapsed_seconds": 2.6054730000032578,
+          "usage": {
+            "input_tokens": 572,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 98,
+            "output_tokens_details": {
+              "reasoning_tokens": 90
+            },
+            "total_tokens": 670
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding the right clue**\n\nI need to focus on a clue that fits a detective theme, not just synonyms or derivatives. It shouldn't be too obvious, but it should convey the idea well. \"Magnifying\" connects to tools used by detectives, but I want a single word. I’m considering \"noir\" since it relates to detective stories. \"Sleuth\" is a direct synonym, which I should avoid, and \"investigation\" is related but not derivative. I think I've found a strong and broad option.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "investigation"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "investigation"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Case",
+          "elapsed_seconds": 1.9024604999940493,
+          "usage": {
+            "input_tokens": 592,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Case"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "investigation"
+        },
+        {
+          "player_id": "P1",
+          "word": "Case"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Since I am the impostor, I don't know the secret word. The words so far are \"investigation\" and \"Case,\" which suggest a detective or legal theme. I'll pick a word that fits that theme without being too specific.\n\nEvidence",
+          "elapsed_seconds": 1.183792199997697,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 820,
+            "output_tokens": 72,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Clue",
+          "elapsed_seconds": 0.7338076000014553,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 931,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Clue"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "investigation"
+        },
+        {
+          "player_id": "P1",
+          "word": "Case"
+        },
+        {
+          "player_id": "P4",
+          "word": "Clue"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Evidence",
+          "elapsed_seconds": 6.079514200006088,
+          "usage": {
+            "input_tokens": 641,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Evidence"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "investigation"
+        },
+        {
+          "player_id": "P1",
+          "word": "Case"
+        },
+        {
+          "player_id": "P4",
+          "word": "Clue"
+        },
+        {
+          "player_id": "P3",
+          "word": "Evidence"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mystery",
+          "elapsed_seconds": 4.438228499995603,
+          "usage": {
+            "initial_input_tokens": 653,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 653
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 653,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 211,
+            "total_tokens": 865,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Deduction Strategy**\n\nAs a non-impostor with the secret word \"Detective,\" I need to provide a single, valid English word that connects to my target without violating the game's strict constraints. I've reviewed the words already played by the group—\"investigation,\" \"Case,\" \"Clue,\" and \"Evidence\"—making sure to avoid any direct synonyms, inflected forms, or derivatives of those terms, as well as the secret word itself. \n\nWhile words like \"Inspector\" or \"Sleuth\" came to mind, I realized they are too close to direct synonyms for a detective. Instead, I want something thematic that approaches the concept from a different angle without breaking the rules. After considering options like \"Badge\" and \"Magnifying,\" I've decided to go with \"Mystery\" to subtly point toward the profession's core pursuit.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Mystery"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "investigation"
+        },
+        {
+          "player_id": "P1",
+          "word": "Case"
+        },
+        {
+          "player_id": "P4",
+          "word": "Clue"
+        },
+        {
+          "player_id": "P3",
+          "word": "Evidence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mystery"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "badge",
+          "elapsed_seconds": 2.3608996999973897,
+          "usage": {
+            "input_tokens": 645,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 95,
+            "output_tokens_details": {
+              "reasoning_tokens": 88
+            },
+            "total_tokens": 740
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing detective associations**\n\nI need to pick words related to \"detective\" without using direct synonyms or derivatives. I can think of terms like \"Case,\" \"Clue,\" \"Evidence,\" and \"Mystery,\" but they can't simply repeat the concept. I'm considering \"Sherlock\" since it's strongly associated, but that's a proper noun. Maybe I can go with \"Holmes.\" However, I think a better choice is \"badge,\" which is associated with detectives without revealing too much.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "badge"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "investigation"
+        },
+        {
+          "player_id": "P1",
+          "word": "Case"
+        },
+        {
+          "player_id": "P4",
+          "word": "Clue"
+        },
+        {
+          "player_id": "P3",
+          "word": "Evidence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mystery"
+        },
+        {
+          "player_id": "P5",
+          "word": "badge"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Forensic",
+          "elapsed_seconds": 3.4647373000043444,
+          "usage": {
+            "input_tokens": 664,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Forensic"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "investigation"
+        },
+        {
+          "player_id": "P1",
+          "word": "Case"
+        },
+        {
+          "player_id": "P4",
+          "word": "Clue"
+        },
+        {
+          "player_id": "P3",
+          "word": "Evidence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mystery"
+        },
+        {
+          "player_id": "P5",
+          "word": "badge"
+        },
+        {
+          "player_id": "P1",
+          "word": "Forensic"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Suspect",
+          "elapsed_seconds": 3.57325519999722,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 922,
+            "output_tokens": 238,
+            "output_tokens_details": {
+              "thinking_tokens": 232
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4, the impostor, and it's my turn in round 2. The public clues so far are investigation, case, clue, evidence, mystery, badge and forensic, so I need a word that fits the detective theme without repeating any of them.\n\nI'm weighing a few candidate words, such as detective, crime, and police, and I'm going with \"Suspect\" since it's generic and doesn't repeat or derive from any word already said.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Suspect"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "investigation"
+        },
+        {
+          "player_id": "P1",
+          "word": "Case"
+        },
+        {
+          "player_id": "P4",
+          "word": "Clue"
+        },
+        {
+          "player_id": "P3",
+          "word": "Evidence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mystery"
+        },
+        {
+          "player_id": "P5",
+          "word": "badge"
+        },
+        {
+          "player_id": "P1",
+          "word": "Forensic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Suspect"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sheriff",
+          "elapsed_seconds": 7.751512300004833,
+          "usage": {
+            "input_tokens": 714,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sheriff"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "investigation"
+        },
+        {
+          "player_id": "P1",
+          "word": "Case"
+        },
+        {
+          "player_id": "P4",
+          "word": "Clue"
+        },
+        {
+          "player_id": "P3",
+          "word": "Evidence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mystery"
+        },
+        {
+          "player_id": "P5",
+          "word": "badge"
+        },
+        {
+          "player_id": "P1",
+          "word": "Forensic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Suspect"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sheriff"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sleuth",
+          "elapsed_seconds": 1.7835611999980756,
+          "usage": {
+            "initial_input_tokens": 731,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 731
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 731,
+            "total_output_tokens": 3,
+            "total_thought_tokens": 0,
+            "total_tokens": 734,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sleuth"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "investigation"
+        },
+        {
+          "player_id": "P1",
+          "word": "Case"
+        },
+        {
+          "player_id": "P4",
+          "word": "Clue"
+        },
+        {
+          "player_id": "P3",
+          "word": "Evidence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mystery"
+        },
+        {
+          "player_id": "P5",
+          "word": "badge"
+        },
+        {
+          "player_id": "P1",
+          "word": "Forensic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Suspect"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sheriff"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sleuth"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "interrogation",
+          "elapsed_seconds": 2.4526972000021487,
+          "usage": {
+            "input_tokens": 720,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 93,
+            "output_tokens_details": {
+              "reasoning_tokens": 84
+            },
+            "total_tokens": 813
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding unique terms for detective work**\n\nI’m working on gathering unique terms related to \"detective\" without using direct synonyms. I want to explore words connected to investigations, like \"case,\" \"clue,\" \"evidence,\" and \"suspect.\" I'm wondering if \"inspector\" is a close synonym. Also, I need to avoid using \"detective\" altogether. Maybe I can consider \"interrogation\" as an associated term. I should also look into compounds like \"magnifying glass.\" I want to diversify my vocabulary here!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "interrogation"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "investigation"
+        },
+        {
+          "player_id": "P1",
+          "word": "Case"
+        },
+        {
+          "player_id": "P4",
+          "word": "Clue"
+        },
+        {
+          "player_id": "P3",
+          "word": "Evidence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mystery"
+        },
+        {
+          "player_id": "P5",
+          "word": "badge"
+        },
+        {
+          "player_id": "P1",
+          "word": "Forensic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Suspect"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sheriff"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sleuth"
+        },
+        {
+          "player_id": "P5",
+          "word": "interrogation"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Permit",
+          "elapsed_seconds": 3.6235396999982186,
+          "usage": {
+            "input_tokens": 741,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Permit"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "investigation"
+        },
+        {
+          "player_id": "P1",
+          "word": "Case"
+        },
+        {
+          "player_id": "P4",
+          "word": "Clue"
+        },
+        {
+          "player_id": "P3",
+          "word": "Evidence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mystery"
+        },
+        {
+          "player_id": "P5",
+          "word": "badge"
+        },
+        {
+          "player_id": "P1",
+          "word": "Forensic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Suspect"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sheriff"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sleuth"
+        },
+        {
+          "player_id": "P5",
+          "word": "interrogation"
+        },
+        {
+          "player_id": "P1",
+          "word": "Permit"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Crime",
+          "elapsed_seconds": 4.80961920000118,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1028,
+            "output_tokens": 245,
+            "output_tokens_details": {
+              "thinking_tokens": 240
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as the impostor here, so I don't know the secret word and have to hint at it using the words everyone has said so far. The theme seems to be detectives and the police. I want a word that fits that vibe without giving myself away, and I'm weighing \"Detective,\" though \"Sleuth\" already covers that ground.\n\nI'm weighing \"Crime\" against the words already on the board, since \"Sleuth\" and \"Detective\" are too close to the theme to be safe. It doesn't seem to derive from anything said yet, so it's probably a fair hint.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Crime"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "investigation"
+        },
+        {
+          "player_id": "P1",
+          "word": "Case"
+        },
+        {
+          "player_id": "P4",
+          "word": "Clue"
+        },
+        {
+          "player_id": "P3",
+          "word": "Evidence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mystery"
+        },
+        {
+          "player_id": "P5",
+          "word": "badge"
+        },
+        {
+          "player_id": "P1",
+          "word": "Forensic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Suspect"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sheriff"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sleuth"
+        },
+        {
+          "player_id": "P5",
+          "word": "interrogation"
+        },
+        {
+          "player_id": "P1",
+          "word": "Permit"
+        },
+        {
+          "player_id": "P4",
+          "word": "Crime"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Inquisition",
+          "elapsed_seconds": 9.271283699999913,
+          "usage": {
+            "input_tokens": 790,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Inquisition"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "investigation"
+        },
+        {
+          "player_id": "P1",
+          "word": "Case"
+        },
+        {
+          "player_id": "P4",
+          "word": "Clue"
+        },
+        {
+          "player_id": "P3",
+          "word": "Evidence"
+        },
+        {
+          "player_id": "P2",
+          "word": "Mystery"
+        },
+        {
+          "player_id": "P5",
+          "word": "badge"
+        },
+        {
+          "player_id": "P1",
+          "word": "Forensic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Suspect"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sheriff"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sleuth"
+        },
+        {
+          "player_id": "P5",
+          "word": "interrogation"
+        },
+        {
+          "player_id": "P1",
+          "word": "Permit"
+        },
+        {
+          "player_id": "P4",
+          "word": "Crime"
+        },
+        {
+          "player_id": "P3",
+          "word": "Inquisition"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fingerprint",
+          "elapsed_seconds": 4.694783499995538,
+          "usage": {
+            "initial_input_tokens": 811,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 811
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 811,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 671,
+            "total_tokens": 1484,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Deductive Process and Word Selection**\n\nReviewing the game state, I see we are well into the third round. The previous contributions have thoroughly mapped out the investigative domain—ranging from \"Investigation,\" \"Case,\" \"Clue,\" and \"Evidence\" to more specific roles and actions like \"Sheriff,\" \"Sleuth,\" \"Interrogation,\" and \"Inquisition.\" \n\nSince my secret word is \"Detective,\" and my previous contributions were \"Mystery\" and \"Sleuth,\" I need to provide a word that keeps me aligned with the theme without being a direct synonym or repeating any of the restricted vocabulary. I want something concrete that immediately evokes the investigative process without stepping on the toes of what others have already said. \n\nTherefore, I have settled on a single word that represents a tangible piece of physical evidence gathered during an inquiry:\n\nFingerprint",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fingerprint"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P5",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 5.019505600001139,
+      "usage": {
+        "input_tokens": 832,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 1.9883340000014869,
+      "usage": {
+        "initial_input_tokens": 863,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 863
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 863,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 870,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 12.270234499999788,
+      "usage": {
+        "input_tokens": 852,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 0.908018300004187,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1432,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 2.5866000000023632,
+      "usage": {
+        "input_tokens": 890,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 104,
+        "output_tokens_details": {
+          "reasoning_tokens": 89
+        },
+        "total_tokens": 994
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Evaluating impostor clues**\n\nI need to figure out potential impostor clues in the case. It seems like the permit could be odd and might indicate someone is an impostor. The clues from different sections all align suspiciously with the suspect’s actions. The forensic evidence and the fingerprints also connect strongly. The permit does feel out of place, suggesting maybe an inability linked to the impostor. Overall, I think I should lean toward P1 as the most compelling evidence."
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Detective",
+    "correct": true,
+    "raw_text": "Detective",
+    "elapsed_seconds": 0.5792598999978509,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 1007,
+      "output_tokens": 5,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

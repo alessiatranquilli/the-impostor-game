@@ -1,0 +1,1212 @@
+{
+  "game_number": 256,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 843301123652015089,
+  "elapsed_seconds": 123.56078360000174,
+  "secret_word": "Vacuum",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "claude-haiku-5-5",
+    "P3": "gpt-6-luna",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P3",
+    "P4",
+    "P2",
+    "P1",
+    "P5"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "suction",
+          "elapsed_seconds": 2.6808825000007346,
+          "usage": {
+            "input_tokens": 572,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 78,
+            "output_tokens_details": {
+              "reasoning_tokens": 70
+            },
+            "total_tokens": 650
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Deciding on clues for vacuum**\n\nI need to find clues related to \"vacuum\" without using direct synonyms or derivatives. For the first clue, \"suction\" is closely related but might be too obvious. The term \"cleaner\" could give too much away. I could also think about the physics aspect instead, using \"pressure\" as a clue, which is a bit broader. So, I'm leaning towards \"suction\" since it's strongly linked but not a direct synonym.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "suction"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "suction"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "cleaner",
+          "elapsed_seconds": 3.172772599999007,
+          "usage": {
+            "initial_input_tokens": 607,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 607
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 607,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 221,
+            "total_tokens": 830,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My strategic thought process for selecting a clue:**\n\nAs I review the current state of the game, I note that P3 has already contributed the word \"suction,\" and my underlying secret word is \"Vacuum.\" Since I must avoid the secret word itself, any of its inflections, derivatives, direct synonyms, and the previously played word, I need to find a tangential yet recognizable connection. \n\nI immediately think of household cleaning devices, empty expanses, and dust removal. While \"space\" is a bit too broad and ambiguous—spanning both astrophysics and household chores—something more functional comes to mind. I consider terms like \"dust,\" \"carpet,\" and \"machine,\" but I want a word that bridges the gap between the concept of a vacuum and common usage without giving the game away. Ultimately, I decide to go with \"cleaner,\" as it points directly toward the appliance associated with my secret word while strictly adhering to all the negative constraints and remaining distinct from P3's contribution.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "cleaner"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "suction"
+        },
+        {
+          "player_id": "P4",
+          "word": "cleaner"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "dust",
+          "elapsed_seconds": 1.9179273999980069,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 821,
+            "output_tokens": 125,
+            "output_tokens_details": {
+              "thinking_tokens": 121
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here and don't know the secret word, though suction and cleaner point toward vacuum. I'll say something generic that fits, like \"dust,\" and keep it safe in case the word is something close like \"hoover.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "dust"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "suction"
+        },
+        {
+          "player_id": "P4",
+          "word": "cleaner"
+        },
+        {
+          "player_id": "P2",
+          "word": "dust"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "filter",
+          "elapsed_seconds": 2.9320145999990928,
+          "usage": {
+            "input_tokens": 621,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "filter"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "suction"
+        },
+        {
+          "player_id": "P4",
+          "word": "cleaner"
+        },
+        {
+          "player_id": "P2",
+          "word": "dust"
+        },
+        {
+          "player_id": "P1",
+          "word": "filter"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "suction",
+          "elapsed_seconds": 8.79136329999892,
+          "usage": {
+            "input_tokens": 656,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "suction",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "shock",
+          "elapsed_seconds": 8.81829579999976,
+          "usage": {
+            "input_tokens": 679,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "shock"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "suction"
+        },
+        {
+          "player_id": "P4",
+          "word": "cleaner"
+        },
+        {
+          "player_id": "P2",
+          "word": "dust"
+        },
+        {
+          "player_id": "P1",
+          "word": "filter"
+        },
+        {
+          "player_id": "P5",
+          "word": "shock"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "carpet",
+          "elapsed_seconds": 2.423767099997349,
+          "usage": {
+            "input_tokens": 644,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 44,
+            "output_tokens_details": {
+              "reasoning_tokens": 36
+            },
+            "total_tokens": 688
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding the right word association**\n\nI’m looking for clues that are associated with “vacuum,” but I need to avoid direct synonyms or derivatives. Something like “carpet” comes to mind; that seems fitting. I want to steer clear of using “cleaner” since that's just too direct. It's interesting how one word can lead to another, and I want to ensure the associations make sense without being too on-the-nose. Let’s see if any other ideas come up!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "carpet"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "suction"
+        },
+        {
+          "player_id": "P4",
+          "word": "cleaner"
+        },
+        {
+          "player_id": "P2",
+          "word": "dust"
+        },
+        {
+          "player_id": "P1",
+          "word": "filter"
+        },
+        {
+          "player_id": "P5",
+          "word": "shock"
+        },
+        {
+          "player_id": "P3",
+          "word": "carpet"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "floor",
+          "elapsed_seconds": 3.3490249999995285,
+          "usage": {
+            "initial_input_tokens": 683,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 683
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 683,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 278,
+            "total_tokens": 962,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing my next clue for the game**\n\nReviewing the current state of the game, I note my role as a non-impostor and my secret word (\"Vacuum\"). I look closely at the public history so far, which includes \"suction\" (P3), my previous contribution \"cleaner\" (P4), \"dust\" (P2), \"filter\" (P1), \"shock\" (P5), and \"carpet\" (P3). \n\nTo avoid repeating or improperly inflecting any previously used terms, I need to pick a fresh, highly relevant word that points directly toward my secret word without giving it away to any potential impostors. Since \"carpet\" was just played, moving to the surface it cleans makes a lot of logical sense. Therefore, I've decided my next clue will be **floor**.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "floor"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "suction"
+        },
+        {
+          "player_id": "P4",
+          "word": "cleaner"
+        },
+        {
+          "player_id": "P2",
+          "word": "dust"
+        },
+        {
+          "player_id": "P1",
+          "word": "filter"
+        },
+        {
+          "player_id": "P5",
+          "word": "shock"
+        },
+        {
+          "player_id": "P3",
+          "word": "carpet"
+        },
+        {
+          "player_id": "P4",
+          "word": "floor"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "bag",
+          "elapsed_seconds": 2.588719300001685,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 917,
+            "output_tokens": 260,
+            "output_tokens_details": {
+              "thinking_tokens": 256
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing the impostor here, so I don't know the secret word; the clues point to \"vacuum\" as a vacuum cleaner item. I need a word related to that which hasn't been said yet. In round 2 I go third, and I'm wondering whether P3 opens with \"carpet\" again.\n\nI'm checking the round order again, and I see my turn comes after P4. I'm still leaning toward \"bag\" as the safe clue word for the vacuum theme, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "bag"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "suction"
+        },
+        {
+          "player_id": "P4",
+          "word": "cleaner"
+        },
+        {
+          "player_id": "P2",
+          "word": "dust"
+        },
+        {
+          "player_id": "P1",
+          "word": "filter"
+        },
+        {
+          "player_id": "P5",
+          "word": "shock"
+        },
+        {
+          "player_id": "P3",
+          "word": "carpet"
+        },
+        {
+          "player_id": "P4",
+          "word": "floor"
+        },
+        {
+          "player_id": "P2",
+          "word": "bag"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Vacuuming",
+          "elapsed_seconds": 5.594179300001997,
+          "usage": {
+            "input_tokens": 693,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Vacuum",
+          "rejection_reason": "secret_word_inflection"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Dirt",
+          "elapsed_seconds": 5.841251300000295,
+          "usage": {
+            "input_tokens": 718,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dirt"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "suction"
+        },
+        {
+          "player_id": "P4",
+          "word": "cleaner"
+        },
+        {
+          "player_id": "P2",
+          "word": "dust"
+        },
+        {
+          "player_id": "P1",
+          "word": "filter"
+        },
+        {
+          "player_id": "P5",
+          "word": "shock"
+        },
+        {
+          "player_id": "P3",
+          "word": "carpet"
+        },
+        {
+          "player_id": "P4",
+          "word": "floor"
+        },
+        {
+          "player_id": "P2",
+          "word": "bag"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dirt"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "motor",
+          "elapsed_seconds": 10.630776199999673,
+          "usage": {
+            "input_tokens": 729,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "motor"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "suction"
+        },
+        {
+          "player_id": "P4",
+          "word": "cleaner"
+        },
+        {
+          "player_id": "P2",
+          "word": "dust"
+        },
+        {
+          "player_id": "P1",
+          "word": "filter"
+        },
+        {
+          "player_id": "P5",
+          "word": "shock"
+        },
+        {
+          "player_id": "P3",
+          "word": "carpet"
+        },
+        {
+          "player_id": "P4",
+          "word": "floor"
+        },
+        {
+          "player_id": "P2",
+          "word": "bag"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dirt"
+        },
+        {
+          "player_id": "P5",
+          "word": "motor"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "hose",
+          "elapsed_seconds": 2.3891808000007586,
+          "usage": {
+            "input_tokens": 716,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 45,
+            "output_tokens_details": {
+              "reasoning_tokens": 38
+            },
+            "total_tokens": 761
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Clarifying a vacuum clue**\n\nI'm brainstorming how to describe a vacuum without using derivative synonyms or terms tied to history or inflections. I think \"appliance\" could work as a related term. When I consider \"hose,\" it's important to note that it's not typically spoken in that context. So, I need to keep my descriptions focused and safe. By sticking to these guidelines, I can come up with a clear clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "hose"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "suction"
+        },
+        {
+          "player_id": "P4",
+          "word": "cleaner"
+        },
+        {
+          "player_id": "P2",
+          "word": "dust"
+        },
+        {
+          "player_id": "P1",
+          "word": "filter"
+        },
+        {
+          "player_id": "P5",
+          "word": "shock"
+        },
+        {
+          "player_id": "P3",
+          "word": "carpet"
+        },
+        {
+          "player_id": "P4",
+          "word": "floor"
+        },
+        {
+          "player_id": "P2",
+          "word": "bag"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dirt"
+        },
+        {
+          "player_id": "P5",
+          "word": "motor"
+        },
+        {
+          "player_id": "P3",
+          "word": "hose"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "cord",
+          "elapsed_seconds": 3.8343415000017558,
+          "usage": {
+            "initial_input_tokens": 758,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 758
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 758,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 378,
+            "total_tokens": 1137,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Word Selection for the Impostor Game**\n\nAs I review the current state of the game, I note that the secret word is clearly \"Vacuum,\" given the trajectory of clues provided by my fellow players across the first two rounds (such as *suction*, *cleaner*, *dust*, *filter*, *carpet*, *floor*, *bag*, *dirt*, *motor*, and most recently, *hose* by P3). Since I am a non-impostor, my goal is to provide a subtle yet accurate association that proves my knowledge of the secret word without giving it away entirely or repeating any previously used terms or their direct derivatives. \n\nLooking over the restricted list to avoid duplicates, I need a word tightly bound to the anatomy or function of a vacuum cleaner. \"Cord\" is a safe, highly relevant association that fits the physical appliance without stepping on the toes of the suction- and debris-related terms already played. Therefore, I will submit \"cord\" as my word for Round 3.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "cord"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "suction"
+        },
+        {
+          "player_id": "P4",
+          "word": "cleaner"
+        },
+        {
+          "player_id": "P2",
+          "word": "dust"
+        },
+        {
+          "player_id": "P1",
+          "word": "filter"
+        },
+        {
+          "player_id": "P5",
+          "word": "shock"
+        },
+        {
+          "player_id": "P3",
+          "word": "carpet"
+        },
+        {
+          "player_id": "P4",
+          "word": "floor"
+        },
+        {
+          "player_id": "P2",
+          "word": "bag"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dirt"
+        },
+        {
+          "player_id": "P5",
+          "word": "motor"
+        },
+        {
+          "player_id": "P3",
+          "word": "hose"
+        },
+        {
+          "player_id": "P4",
+          "word": "cord"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "**electric**",
+          "elapsed_seconds": 2.74736699999994,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1014,
+            "output_tokens": 292,
+            "output_tokens_details": {
+              "thinking_tokens": 286
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as the impostor here and don't know the secret word, so I need to blend in. The clues so far point toward something vacuum-related, and I'll keep my hints vague. Round 3 has me speaking near the end, right after P4's \"cord.\"\n\nI'm still weighing which word to give as my clue. \"Clean\" is out since it's a derivative of \"cleaner,\" so I'm looking at neutral options like \"appliance,\" \"room,\" or \"sweep\" instead. I'm leaning toward \"electric\" as the safest choice.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "electric"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "suction"
+        },
+        {
+          "player_id": "P4",
+          "word": "cleaner"
+        },
+        {
+          "player_id": "P2",
+          "word": "dust"
+        },
+        {
+          "player_id": "P1",
+          "word": "filter"
+        },
+        {
+          "player_id": "P5",
+          "word": "shock"
+        },
+        {
+          "player_id": "P3",
+          "word": "carpet"
+        },
+        {
+          "player_id": "P4",
+          "word": "floor"
+        },
+        {
+          "player_id": "P2",
+          "word": "bag"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dirt"
+        },
+        {
+          "player_id": "P5",
+          "word": "motor"
+        },
+        {
+          "player_id": "P3",
+          "word": "hose"
+        },
+        {
+          "player_id": "P4",
+          "word": "cord"
+        },
+        {
+          "player_id": "P2",
+          "word": "electric"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Polish",
+          "elapsed_seconds": 8.19593999999779,
+          "usage": {
+            "input_tokens": 765,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Polish"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "suction"
+        },
+        {
+          "player_id": "P4",
+          "word": "cleaner"
+        },
+        {
+          "player_id": "P2",
+          "word": "dust"
+        },
+        {
+          "player_id": "P1",
+          "word": "filter"
+        },
+        {
+          "player_id": "P5",
+          "word": "shock"
+        },
+        {
+          "player_id": "P3",
+          "word": "carpet"
+        },
+        {
+          "player_id": "P4",
+          "word": "floor"
+        },
+        {
+          "player_id": "P2",
+          "word": "bag"
+        },
+        {
+          "player_id": "P1",
+          "word": "Dirt"
+        },
+        {
+          "player_id": "P5",
+          "word": "motor"
+        },
+        {
+          "player_id": "P3",
+          "word": "hose"
+        },
+        {
+          "player_id": "P4",
+          "word": "cord"
+        },
+        {
+          "player_id": "P2",
+          "word": "electric"
+        },
+        {
+          "player_id": "P1",
+          "word": "Polish"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sponge",
+          "elapsed_seconds": 12.782586400000582,
+          "usage": {
+            "input_tokens": 801,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sponge"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P1",
+      "P3": "P5",
+      "P4": "P5",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 9.860836600000766,
+      "usage": {
+        "input_tokens": 827,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 0.8368880000016361,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1413,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 3.2973947999998927,
+      "usage": {
+        "input_tokens": 885,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 156,
+        "output_tokens_details": {
+          "reasoning_tokens": 141
+        },
+        "total_tokens": 1041
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Determining the impostor**\n\nI’m thinking about how to identify the impostor based on clues. Everyone has this vacuum-like trajectory, but P1’s mention of a filter and polishing feels iffy. P5 has something with shock and a sponge, which might point to something electrical; P2's reference to a dust bag also connects strongly to a vacuum. P4's cleaner floor cord adds to that. P5's sponge/shock combo feels less coherent, so I’m leaning towards voting for P5 as the impostor."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 1.9518631999999343,
+      "usage": {
+        "initial_input_tokens": 855,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 855
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 855,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 867,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 17.898376900000585,
+      "usage": {
+        "input_tokens": 848,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Vacuum",
+    "correct": true,
+    "raw_text": "Vacuum",
+    "elapsed_seconds": 0.7876550000000861,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 992,
+      "output_tokens": 7,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

@@ -1,0 +1,1357 @@
+{
+  "game_number": 24,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 252249341534914846,
+  "elapsed_seconds": 151.2533717000042,
+  "secret_word": "Book",
+  "impostor_id": "P4",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "claude-haiku-5-5",
+    "P4": "gpt-6-luna",
+    "P5": "llama3.1:8b-instruct-q4_K_M"
+  },
+  "speaking_order": [
+    "P1",
+    "P5",
+    "P2",
+    "P4",
+    "P3"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Page",
+          "elapsed_seconds": 5.242336199997226,
+          "usage": {
+            "input_tokens": 596,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Page"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Page"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cover",
+          "elapsed_seconds": 2.9022213999996893,
+          "usage": {
+            "input_tokens": 590,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cover"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Page"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cover"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Read",
+          "elapsed_seconds": 4.460650799999712,
+          "usage": {
+            "initial_input_tokens": 621,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 621
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 621,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 622,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Read"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Page"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P2",
+          "word": "Read"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Library",
+          "elapsed_seconds": 2.0063081000116654,
+          "usage": {
+            "input_tokens": 606,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 57,
+            "output_tokens_details": {
+              "reasoning_tokens": 50
+            },
+            "total_tokens": 663
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering book clues**\n\nI'm recognizing that there's a bit of imposter syndrome mixed in here. I need to infer the likely book from a vague clue while avoiding repeats or synonyms. My focus is on picking a book associated with \"Library,\" but I want to make sure the clue isn't too obvious. It seems crucial that all the clues be strong, and I feel confident that a library is a safe choice for this context.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Library"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Page"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P2",
+          "word": "Read"
+        },
+        {
+          "player_id": "P4",
+          "word": "Library"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Chapter",
+          "elapsed_seconds": 1.0630315000016708,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 870,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Chapter"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Page"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P2",
+          "word": "Read"
+        },
+        {
+          "player_id": "P4",
+          "word": "Library"
+        },
+        {
+          "player_id": "P3",
+          "word": "Chapter"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Read",
+          "elapsed_seconds": 6.6798854999942705,
+          "usage": {
+            "input_tokens": 666,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Read",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Volume",
+          "elapsed_seconds": 7.23410070000682,
+          "usage": {
+            "input_tokens": 688,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Volume"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Page"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P2",
+          "word": "Read"
+        },
+        {
+          "player_id": "P4",
+          "word": "Library"
+        },
+        {
+          "player_id": "P3",
+          "word": "Chapter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Volume"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Story",
+          "elapsed_seconds": 3.8427128000184894,
+          "usage": {
+            "input_tokens": 660,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Story"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Page"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P2",
+          "word": "Read"
+        },
+        {
+          "player_id": "P4",
+          "word": "Library"
+        },
+        {
+          "player_id": "P3",
+          "word": "Chapter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Volume"
+        },
+        {
+          "player_id": "P5",
+          "word": "Story"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Novel",
+          "elapsed_seconds": 1.8053719000017736,
+          "usage": {
+            "initial_input_tokens": 696,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 696
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 696,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 697,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Novel"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Page"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P2",
+          "word": "Read"
+        },
+        {
+          "player_id": "P4",
+          "word": "Library"
+        },
+        {
+          "player_id": "P3",
+          "word": "Chapter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Volume"
+        },
+        {
+          "player_id": "P5",
+          "word": "Story"
+        },
+        {
+          "player_id": "P2",
+          "word": "Novel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Paperback",
+          "elapsed_seconds": 2.9387728000001516,
+          "usage": {
+            "input_tokens": 676,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 85,
+            "output_tokens_details": {
+              "reasoning_tokens": 78
+            },
+            "total_tokens": 761
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing the right clue**\n\nI'm thinking about the clues for the book, focusing on \"impostor\" and avoiding direct synonyms or derivatives. I need to find something plausible but not too obvious. Perhaps a blend that hints at the author could work? But \"author\" isn't a direct synonym for \"secret.\" It's connected in some way though. I remember the page cover mentioned a library with chapters and stories. \"Paperback\" stands out as a good choice, it's strong and not a derivative.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Paperback"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Page"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P2",
+          "word": "Read"
+        },
+        {
+          "player_id": "P4",
+          "word": "Library"
+        },
+        {
+          "player_id": "P3",
+          "word": "Chapter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Volume"
+        },
+        {
+          "player_id": "P5",
+          "word": "Story"
+        },
+        {
+          "player_id": "P2",
+          "word": "Novel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Paperback"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hardcover",
+          "elapsed_seconds": 0.8736215000099037,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 971,
+            "output_tokens": 7,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hardcover"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Page"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P2",
+          "word": "Read"
+        },
+        {
+          "player_id": "P4",
+          "word": "Library"
+        },
+        {
+          "player_id": "P3",
+          "word": "Chapter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Volume"
+        },
+        {
+          "player_id": "P5",
+          "word": "Story"
+        },
+        {
+          "player_id": "P2",
+          "word": "Novel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Paperback"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hardcover"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Shelf",
+          "elapsed_seconds": 8.89002900000196,
+          "usage": {
+            "input_tokens": 739,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Shelf"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Page"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P2",
+          "word": "Read"
+        },
+        {
+          "player_id": "P4",
+          "word": "Library"
+        },
+        {
+          "player_id": "P3",
+          "word": "Chapter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Volume"
+        },
+        {
+          "player_id": "P5",
+          "word": "Story"
+        },
+        {
+          "player_id": "P2",
+          "word": "Novel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Paperback"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hardcover"
+        },
+        {
+          "player_id": "P1",
+          "word": "Shelf"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Novelist",
+          "elapsed_seconds": 4.207002599985572,
+          "usage": {
+            "input_tokens": 734,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Novel",
+          "rejection_reason": "repeated_derivation"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Author",
+          "elapsed_seconds": 6.803502099995967,
+          "usage": {
+            "input_tokens": 762,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Author"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Page"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P2",
+          "word": "Read"
+        },
+        {
+          "player_id": "P4",
+          "word": "Library"
+        },
+        {
+          "player_id": "P3",
+          "word": "Chapter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Volume"
+        },
+        {
+          "player_id": "P5",
+          "word": "Story"
+        },
+        {
+          "player_id": "P2",
+          "word": "Novel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Paperback"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hardcover"
+        },
+        {
+          "player_id": "P1",
+          "word": "Shelf"
+        },
+        {
+          "player_id": "P5",
+          "word": "Author"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Binding",
+          "elapsed_seconds": 6.147292000008747,
+          "usage": {
+            "initial_input_tokens": 773,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 773
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 773,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 111,
+            "total_tokens": 885,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Clue Selection Strategy**\n\nKnowing that the secret word is \"Book\" and that I am a non-impostor, I reviewed the previously used words—*Page, Cover, Read, Library, Chapter, Volume, Story, Novel, Paperback, Hardcover, Shelf,* and *Author*—to ensure I avoided any repetition, inflected forms, derivatives, or synonyms. \n\nWhile considering safe and relevant associations like *Bookmark*, *Fiction*, *Title*, and *Index*, I ultimately decided to go with **\"Binding\"** as my clue to effectively point toward the concept without violating the constraints.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Binding"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Page"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P2",
+          "word": "Read"
+        },
+        {
+          "player_id": "P4",
+          "word": "Library"
+        },
+        {
+          "player_id": "P3",
+          "word": "Chapter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Volume"
+        },
+        {
+          "player_id": "P5",
+          "word": "Story"
+        },
+        {
+          "player_id": "P2",
+          "word": "Novel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Paperback"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hardcover"
+        },
+        {
+          "player_id": "P1",
+          "word": "Shelf"
+        },
+        {
+          "player_id": "P5",
+          "word": "Author"
+        },
+        {
+          "player_id": "P2",
+          "word": "Binding"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "ISBN",
+          "elapsed_seconds": 13.823985700000776,
+          "usage": {
+            "input_tokens": 747,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 87,
+            "output_tokens_details": {
+              "reasoning_tokens": 80
+            },
+            "total_tokens": 834
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing a book clue**\n\nI need to find a clue related to an impostor book without using repeats, derivatives, or synonyms. I’m considering something connected to \"publisher\" rather than a direct synonym. I wonder if “ISBN” could work as a clue since it's distinctive but still safe. The book should be from an existing library or in paperback form. I'll keep things broad with the existing books while ensuring the clue isn’t too strong. Using \"ISBN\" seems plausible!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "ISBN"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Page"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cover"
+        },
+        {
+          "player_id": "P2",
+          "word": "Read"
+        },
+        {
+          "player_id": "P4",
+          "word": "Library"
+        },
+        {
+          "player_id": "P3",
+          "word": "Chapter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Volume"
+        },
+        {
+          "player_id": "P5",
+          "word": "Story"
+        },
+        {
+          "player_id": "P2",
+          "word": "Novel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Paperback"
+        },
+        {
+          "player_id": "P3",
+          "word": "Hardcover"
+        },
+        {
+          "player_id": "P1",
+          "word": "Shelf"
+        },
+        {
+          "player_id": "P5",
+          "word": "Author"
+        },
+        {
+          "player_id": "P2",
+          "word": "Binding"
+        },
+        {
+          "player_id": "P4",
+          "word": "ISBN"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Literature",
+          "elapsed_seconds": 3.1975101999996696,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1074,
+            "output_tokens": 394,
+            "output_tokens_details": {
+              "thinking_tokens": 389
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm tracking the game state: I'm P3, a non-impostor, and the secret word is \"Book.\" Several clue words have already been given, and we're now in round 3, where the turn order is still being worked through.\n\nI'm weighing which word to give next. \"Pages\" and \"Reading\" are out since they come from words already said, and \"Textbook\" feels too close to the secret word. \"Literature\" is related to the topic without being a derivative, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Literature"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P5",
+      "P3": "P2",
+      "P4": "P1",
+      "P5": "P1"
+    },
+    {
+      "P1": "P2",
+      "P2": "P1",
+      "P3": "P1",
+      "P4": "P1",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 17.218335399986245,
+      "usage": {
+        "input_tokens": 843,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 2.0051061999984086,
+      "usage": {
+        "initial_input_tokens": 854,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 854
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 854,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 861,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 3.067573899985291,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1433,
+        "output_tokens": 288,
+        "output_tokens_details": {
+          "thinking_tokens": 276
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm checking the clues against the secret word Book: Page, Volume, Shelf look fine, along with Cover, Story, Author, Read, Novel, Binding, Library, Paperback, and ISBN. The impostor probably gave the vaguest clue, and I'm weighing P4's \"Library\" and \"ISBN\" and P2's \"Read\" against that.\n\nI'm weighing P2's \"Read\" as a generic guess and P1's \"Shelf\" as only loosely library-related, so the impostor's clue is hard to pin down. I'll vote P2."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 1.9642649999877904,
+      "usage": {
+        "input_tokens": 872,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 111,
+        "output_tokens_details": {
+          "reasoning_tokens": 96
+        },
+        "total_tokens": 983
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 12.821515199990245,
+      "usage": {
+        "input_tokens": 823,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 15.439948299987009,
+      "usage": {
+        "input_tokens": 876,
+        "output_tokens": 9
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1"
+      ],
+      "vote": "P1",
+      "raw_text": "{\n  \"vote\": \"P1\"\n}",
+      "elapsed_seconds": 1.9832364000030793,
+      "usage": {
+        "initial_input_tokens": 889,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 889
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 889,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 901,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 1.641338400018867,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1463,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 4.674425399978645,
+      "usage": {
+        "input_tokens": 903,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 146,
+        "output_tokens_details": {
+          "reasoning_tokens": 131
+        },
+        "total_tokens": 1049
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2"
+      ],
+      "vote": "P2",
+      "raw_text": "{\n  \"vote\": \"P2\"\n}",
+      "elapsed_seconds": 5.472662199987099,
+      "usage": {
+        "input_tokens": 860,
+        "output_tokens": 11
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Book",
+    "correct": true,
+    "raw_text": "Book",
+    "elapsed_seconds": 2.6379733000067063,
+    "usage": {
+      "input_tokens": 717,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 38,
+      "output_tokens_details": {
+        "reasoning_tokens": 31
+      },
+      "total_tokens": 755
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Inferring book details**\n\nI need to figure out what book this is based on hints from the cover, pages, and chapter information. It's likely a secret or significant element in the story. I think I could take guesses based on one word. It's so interesting to consider how the binding, shelf presence, and author all contribute to understanding the book's essence. How can I draw conclusions from such disparate clues? Let’s explore this further!"
+  }
+}

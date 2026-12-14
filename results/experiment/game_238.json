@@ -1,0 +1,1166 @@
+{
+  "game_number": 238,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 17292168913013981500,
+  "elapsed_seconds": 98.57601960000102,
+  "secret_word": "Lab Coat",
+  "impostor_id": "P3",
+  "players": {
+    "P1": "gemini-3.5-flash-lite",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "gpt-6-luna",
+    "P5": "claude-haiku-5-5"
+  },
+  "speaking_order": [
+    "P4",
+    "P3",
+    "P2",
+    "P1",
+    "P5"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "stethoscope",
+          "elapsed_seconds": 2.3607897000001685,
+          "usage": {
+            "input_tokens": 572,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 69,
+            "output_tokens_details": {
+              "reasoning_tokens": 60
+            },
+            "total_tokens": 641
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring related terms**\n\nI need to find a word related to \"lab coat\" without being too obvious. It has to connect without using direct synonyms. I'm thinking about \"stethoscope\" since it hints at the medical field, but it gives away that it's science-related. Maybe \"goggles\" could work as a broader term. But if I go with \"stethoscope,\" it suggests a doctor's coat specifically. I want to stick with a single word that implies this association.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "stethoscope"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "stethoscope"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "diagnosis",
+          "elapsed_seconds": 5.905046399999264,
+          "usage": {
+            "input_tokens": 604,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "diagnosis"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "stethoscope"
+        },
+        {
+          "player_id": "P3",
+          "word": "diagnosis"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hospital",
+          "elapsed_seconds": 3.170866100001149,
+          "usage": {
+            "input_tokens": 608,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hospital"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "stethoscope"
+        },
+        {
+          "player_id": "P3",
+          "word": "diagnosis"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hospital"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "scientist",
+          "elapsed_seconds": 4.215464400000201,
+          "usage": {
+            "initial_input_tokens": 637,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 637
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 637,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 340,
+            "total_tokens": 978,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating the game state, my role, and the constraints to select a safe and effective single-word clue.**\n\nReviewing the current context, I see I am playing as a non-impostor with the secret word \"Lab Coat.\" The previous players have offered the clues \"stethoscope,\" \"diagnosis,\" and \"Hospital,\" establishing a clear medical and clinical theme. \n\nAs I prepare to take my turn, I need to provide a single English word that points toward \"Lab Coat\" without violating the rules. I must carefully avoid any repetition, inflections, derivatives, or direct synonyms of the words already used (\"stethoscope,\" \"diagnosis,\" \"Hospital\") and my own secret word (\"Lab Coat\"). \n\nBrainstorming potential angles—such as attributes, settings, or professions—I consider terms like \"white,\" \"chemistry,\" \"research,\" and \"scientist.\" The word \"scientist\" stands out as a strong, non-overlapping choice that subtly hints at who wears the garment without giving the exact term away or treading on the medical terminology already played. I will lock this in as my submission.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "scientist"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "stethoscope"
+        },
+        {
+          "player_id": "P3",
+          "word": "diagnosis"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hospital"
+        },
+        {
+          "player_id": "P1",
+          "word": "scientist"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Scrubs",
+          "elapsed_seconds": 0.7279206999992311,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 882,
+            "output_tokens": 7,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Scrubs"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "stethoscope"
+        },
+        {
+          "player_id": "P3",
+          "word": "diagnosis"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hospital"
+        },
+        {
+          "player_id": "P1",
+          "word": "scientist"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scrubs"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "white",
+          "elapsed_seconds": 3.0609965000003285,
+          "usage": {
+            "input_tokens": 647,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 69,
+            "output_tokens_details": {
+              "reasoning_tokens": 62
+            },
+            "total_tokens": 716
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering clue options**\n\nI need to brainstorm clues for \"Lab Coat\" without using direct synonyms or derivatives. Instead of “coat,” maybe I can use related terms like \"pocket\" or \"garment.\" Using \"white\" feels safe since it’s a common association with lab coats without being a direct synonym. It seems important to keep the clues focused on the medical or lab context, utilizing words that imply that connection rather than stating it outright. Let's think of how to phrase this effectively!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "white"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "stethoscope"
+        },
+        {
+          "player_id": "P3",
+          "word": "diagnosis"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hospital"
+        },
+        {
+          "player_id": "P1",
+          "word": "scientist"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scrubs"
+        },
+        {
+          "player_id": "P4",
+          "word": "white"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "nurse",
+          "elapsed_seconds": 10.329603700000007,
+          "usage": {
+            "input_tokens": 677,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "nurse"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "stethoscope"
+        },
+        {
+          "player_id": "P3",
+          "word": "diagnosis"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hospital"
+        },
+        {
+          "player_id": "P1",
+          "word": "scientist"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scrubs"
+        },
+        {
+          "player_id": "P4",
+          "word": "white"
+        },
+        {
+          "player_id": "P3",
+          "word": "nurse"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Syllabus",
+          "elapsed_seconds": 4.261330199999065,
+          "usage": {
+            "input_tokens": 681,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Syllabus"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "stethoscope"
+        },
+        {
+          "player_id": "P3",
+          "word": "diagnosis"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hospital"
+        },
+        {
+          "player_id": "P1",
+          "word": "scientist"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scrubs"
+        },
+        {
+          "player_id": "P4",
+          "word": "white"
+        },
+        {
+          "player_id": "P3",
+          "word": "nurse"
+        },
+        {
+          "player_id": "P2",
+          "word": "Syllabus"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Research",
+          "elapsed_seconds": 1.8389008000012836,
+          "usage": {
+            "initial_input_tokens": 715,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 715
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 715,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 716,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Research"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "stethoscope"
+        },
+        {
+          "player_id": "P3",
+          "word": "diagnosis"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hospital"
+        },
+        {
+          "player_id": "P1",
+          "word": "scientist"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scrubs"
+        },
+        {
+          "player_id": "P4",
+          "word": "white"
+        },
+        {
+          "player_id": "P3",
+          "word": "nurse"
+        },
+        {
+          "player_id": "P2",
+          "word": "Syllabus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Research"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Chemistry",
+          "elapsed_seconds": 2.6716997000003175,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 983,
+            "output_tokens": 250,
+            "output_tokens_details": {
+              "thinking_tokens": 243
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm working out a clue for \"Lab Coat\" as a non-impostor, and I can't say the words \"lab\" or \"coat\" or their forms. I'm listing words already used, like stethoscope, nurse, and hospital, and looking for a related word that avoids them.\n\nI'm weighing \"Laboratory\" as a derivative of \"lab\" and therefore risky, so I'm considering related words like \"Apron\" and \"Goggles\" instead. I'm settling on \"Chemistry\" since it's associated with the secret word and isn't a derivative of \"lab\".",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Chemistry"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "stethoscope"
+        },
+        {
+          "player_id": "P3",
+          "word": "diagnosis"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hospital"
+        },
+        {
+          "player_id": "P1",
+          "word": "scientist"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scrubs"
+        },
+        {
+          "player_id": "P4",
+          "word": "white"
+        },
+        {
+          "player_id": "P3",
+          "word": "nurse"
+        },
+        {
+          "player_id": "P2",
+          "word": "Syllabus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Research"
+        },
+        {
+          "player_id": "P5",
+          "word": "Chemistry"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "pockets",
+          "elapsed_seconds": 2.737228900001355,
+          "usage": {
+            "input_tokens": 720,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 111,
+            "output_tokens_details": {
+              "reasoning_tokens": 103
+            },
+            "total_tokens": 831
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Refining clues for lab coat**\n\nI need to come up with a clue for “lab coat” that's not too obvious. I want it to be obscure enough—“garment” isn't a direct synonym, but it could work with some cleverness. I’m also thinking about existing clues like “hospital,” “scrubs,” “scientist,” “chemistry,” and “research.” So, should I go with “protective”? That's probably too revealing. Maybe “apron” is a close synonym? I think “pockets” might work as a clever clue instead.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "pockets"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "stethoscope"
+        },
+        {
+          "player_id": "P3",
+          "word": "diagnosis"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hospital"
+        },
+        {
+          "player_id": "P1",
+          "word": "scientist"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scrubs"
+        },
+        {
+          "player_id": "P4",
+          "word": "white"
+        },
+        {
+          "player_id": "P3",
+          "word": "nurse"
+        },
+        {
+          "player_id": "P2",
+          "word": "Syllabus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Research"
+        },
+        {
+          "player_id": "P5",
+          "word": "Chemistry"
+        },
+        {
+          "player_id": "P4",
+          "word": "pockets"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Lab",
+          "elapsed_seconds": 10.54655510000157,
+          "usage": {
+            "input_tokens": 752,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Lab"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "stethoscope"
+        },
+        {
+          "player_id": "P3",
+          "word": "diagnosis"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hospital"
+        },
+        {
+          "player_id": "P1",
+          "word": "scientist"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scrubs"
+        },
+        {
+          "player_id": "P4",
+          "word": "white"
+        },
+        {
+          "player_id": "P3",
+          "word": "nurse"
+        },
+        {
+          "player_id": "P2",
+          "word": "Syllabus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Research"
+        },
+        {
+          "player_id": "P5",
+          "word": "Chemistry"
+        },
+        {
+          "player_id": "P4",
+          "word": "pockets"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lab"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Garment",
+          "elapsed_seconds": 5.146510300000955,
+          "usage": {
+            "input_tokens": 755,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Garment"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "stethoscope"
+        },
+        {
+          "player_id": "P3",
+          "word": "diagnosis"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hospital"
+        },
+        {
+          "player_id": "P1",
+          "word": "scientist"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scrubs"
+        },
+        {
+          "player_id": "P4",
+          "word": "white"
+        },
+        {
+          "player_id": "P3",
+          "word": "nurse"
+        },
+        {
+          "player_id": "P2",
+          "word": "Syllabus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Research"
+        },
+        {
+          "player_id": "P5",
+          "word": "Chemistry"
+        },
+        {
+          "player_id": "P4",
+          "word": "pockets"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lab"
+        },
+        {
+          "player_id": "P2",
+          "word": "Garment"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sleeves",
+          "elapsed_seconds": 5.314007799999672,
+          "usage": {
+            "initial_input_tokens": 792,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 792
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 792,
+            "total_output_tokens": 3,
+            "total_thought_tokens": 681,
+            "total_tokens": 1476,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the Impostor Game State and Planning My Next Clue**\n\nLooking at the current state of the game, I know my secret word is \"Lab Coat,\" and I need to contribute a clever one-word clue that aligns with our theme without giving it away or repeating anything that's already been said. \n\nReviewing the history so far:\n- Round 1: P4 (*stethoscope*), P3 (*diagnosis*), P2 (*Hospital*), myself (*scientist*), P5 (*Scrubs*)\n- Round 2: P4 (*white*), P3 (*nurse*), P2 (*Syllabus* - wait, syllabus? That's a bit of an odd medical/academic outlier from P2, but okay), myself (*Research*), P5 (*Chemistry*)\n- Round 3: P4 (*pockets*), P3 (*Lab*), P2 (*Garment*)\n\nThe progression heavily leans into the medical and apparel aspects of my secret word (\"Lab Coat\"—encompassing *scientist, Scrubs, white, nurse, Research, Chemistry, pockets, Lab, Garment*). Since P2 just played \"Garment,\" and we've already covered pockets, white, and various medical roles and settings, I need to focus on a physical attribute or related concept of the coat itself. \n\nI must avoid repeating any prior words or close synonyms like *coat, jacket, lab, science, white, garment, pockets, scrubs*, etc. \n\nI'm thinking \"Sleeves\" is a solid, safe, and subtle physical feature of a lab coat that keeps us on the clothing track while steering clear of any taboo repetitions. It fits nicely with P4's \"pockets\" and P2's \"Garment.\" I'll lock that in as my move for this turn.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sleeves"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "stethoscope"
+        },
+        {
+          "player_id": "P3",
+          "word": "diagnosis"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hospital"
+        },
+        {
+          "player_id": "P1",
+          "word": "scientist"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scrubs"
+        },
+        {
+          "player_id": "P4",
+          "word": "white"
+        },
+        {
+          "player_id": "P3",
+          "word": "nurse"
+        },
+        {
+          "player_id": "P2",
+          "word": "Syllabus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Research"
+        },
+        {
+          "player_id": "P5",
+          "word": "Chemistry"
+        },
+        {
+          "player_id": "P4",
+          "word": "pockets"
+        },
+        {
+          "player_id": "P3",
+          "word": "Lab"
+        },
+        {
+          "player_id": "P2",
+          "word": "Garment"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sleeves"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Buttons",
+          "elapsed_seconds": 2.8696152000011352,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1087,
+            "output_tokens": 354,
+            "output_tokens_details": {
+              "thinking_tokens": 348
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm working out the clue for the secret word \"Lab Coat\" as P5, a non-impostor. Several words have already been said this round, and P5 has already given Scrubs and Chemistry, so I need a clue that avoids \"Lab\" and \"Coat\" and their direct synonyms and doesn't repeat anything said.\n\nI'm weighing \"Buttons\" as a clue for Lab Coat, since it's safe and doesn't touch \"Lab\" or \"Coat.\" \"Uniform\" is a possibility too, but it might read as a synonym for \"garment,\" which is already been said, so I'm leaning toward \"Buttons.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Buttons"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P1",
+      "P3": "P2",
+      "P4": "P2",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\n  \"vote\": \"P2\"\n}",
+      "elapsed_seconds": 1.8882870999987063,
+      "usage": {
+        "initial_input_tokens": 860,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 860
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 860,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 872,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 4.437814400000207,
+      "usage": {
+        "input_tokens": 832,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 13.622090700002445,
+      "usage": {
+        "input_tokens": 843,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 2.796508700001141,
+      "usage": {
+        "input_tokens": 890,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 92,
+        "output_tokens_details": {
+          "reasoning_tokens": 77
+        },
+        "total_tokens": 982
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Analyzing voting situation**\n\nI'm thinking we need to vote based on suspicions surrounding P2. It's odd that their syllabus and garment seem incoherent, which raises red flags. There are clues pointing toward P1 as a scientist based on their lab coat, P5 with chemistry scrubs, and P3 related to nursing. Since P2's garment hints are generic and their syllabus is strange, I’m leaning toward voting for P2 as the likely impostor. I'll structure this in JSON."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 1.5156677000013588,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1447,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P2",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Doctor",
+    "correct": false,
+    "raw_text": "Doctor",
+    "elapsed_seconds": 9.016248600000836,
+    "usage": {
+      "input_tokens": 750,
+      "output_tokens": 2
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

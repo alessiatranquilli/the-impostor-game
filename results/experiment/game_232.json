@@ -1,0 +1,1200 @@
+{
+  "game_number": 232,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 17225118829067337106,
+  "elapsed_seconds": 126.77587339999809,
+  "secret_word": "Stage",
+  "impostor_id": "P3",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "gpt-6-luna",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "llama3.1:8b-instruct-q4_K_M",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P5",
+    "P3",
+    "P1",
+    "P2",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Platform",
+          "elapsed_seconds": 2.1000910000002477,
+          "usage": {
+            "initial_input_tokens": 591,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 591
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 591,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 592,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Platform"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Platform"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Network",
+          "elapsed_seconds": 6.114274600000499,
+          "usage": {
+            "input_tokens": 602,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Network"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Platform"
+        },
+        {
+          "player_id": "P3",
+          "word": "Network"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Scene",
+          "elapsed_seconds": 0.6224759000033373,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 833,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Scene"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Platform"
+        },
+        {
+          "player_id": "P3",
+          "word": "Network"
+        },
+        {
+          "player_id": "P1",
+          "word": "Scene"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Curtain",
+          "elapsed_seconds": 2.2680043000000296,
+          "usage": {
+            "input_tokens": 613,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 62,
+            "output_tokens_details": {
+              "reasoning_tokens": 54
+            },
+            "total_tokens": 675
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Searching for subtle clues**\n\nI need to think about how to convey the concept of “stage” without using direct synonyms or derivatives. Words like “platform,” “network,” or “scene” come to mind, but I wonder if “theater” could be more fitting as an association. It feels like \"stage\" relates to \"platform\" or \"scene,\" but I want to be subtle about it. “Curtain” sounds intriguing as well; it could add depth to the idea without being overly obvious.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Curtain"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Platform"
+        },
+        {
+          "player_id": "P3",
+          "word": "Network"
+        },
+        {
+          "player_id": "P1",
+          "word": "Scene"
+        },
+        {
+          "player_id": "P2",
+          "word": "Curtain"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Spotlight",
+          "elapsed_seconds": 5.943798299998889,
+          "usage": {
+            "input_tokens": 634,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Spotlight"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Platform"
+        },
+        {
+          "player_id": "P3",
+          "word": "Network"
+        },
+        {
+          "player_id": "P1",
+          "word": "Scene"
+        },
+        {
+          "player_id": "P2",
+          "word": "Curtain"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spotlight"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Actor",
+          "elapsed_seconds": 3.7472912999983237,
+          "usage": {
+            "initial_input_tokens": 668,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 668
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 668,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 250,
+            "total_tokens": 919,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Planning and Clue Selection for Round 2**\n\nReviewing the current game state, I see that I am P5 and it's time for my second turn. The previous words played across the board—Platform, Network, Scene, Curtain, and Spotlight—establish a clear underlying theme of theater and presentation. My secret word is \"Stage,\" which fits right into this thematic web. \n\nI must carefully avoid all previously used words, my own past contribution (\"Platform\"), and the obvious synonyms, inflections, and derivatives associated with the secret word to prevent immediate detection. Since words like *platform*, *scene*, *curtain*, and *spotlight* are already off-limits, I need a subtler angle. \n\nI considered using terms like \"theater\" or \"drama,\" but those might be a bit too on-the-nose given the context. Instead, I've decided to go with **\"Actor\"** as my next clue. It cleverly evokes the physical space and the performance aspect of a \"Stage\" without stepping over the line into forbidden territory, keeping the deduction thread alive for my team while maintaining plausible deniability.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Actor"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Platform"
+        },
+        {
+          "player_id": "P3",
+          "word": "Network"
+        },
+        {
+          "player_id": "P1",
+          "word": "Scene"
+        },
+        {
+          "player_id": "P2",
+          "word": "Curtain"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spotlight"
+        },
+        {
+          "player_id": "P5",
+          "word": "Actor"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Spotlight",
+          "elapsed_seconds": 9.329385699998966,
+          "usage": {
+            "input_tokens": 675,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Spotlight",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Stage",
+          "elapsed_seconds": 9.299338900000294,
+          "usage": {
+            "input_tokens": 698,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Stage"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Platform"
+        },
+        {
+          "player_id": "P3",
+          "word": "Network"
+        },
+        {
+          "player_id": "P1",
+          "word": "Scene"
+        },
+        {
+          "player_id": "P2",
+          "word": "Curtain"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spotlight"
+        },
+        {
+          "player_id": "P5",
+          "word": "Actor"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stage"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Audience",
+          "elapsed_seconds": 3.8650134000017715,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 936,
+            "output_tokens": 356,
+            "output_tokens_details": {
+              "thinking_tokens": 351
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P1 with the non-impostor role, and my secret word is \"Stage,\" so I can't say that word or anything close to it. The words already spoken are Platform, Network, Scene, Curtain, Spotlight, Actor, and Stage, with P3 having said Stage, which is an odd slip. Round 2 should open with P5, and the order is P5, P3, P1, P2, P4, with P5 having given Platform and P3 still to go.\n\nI'm weighing a word that relates to the stage without repeating anything already said, since Scene, Actor, Stage, Platform, Curtain, Spotlight, and Network are all off the table. \"Theater,\" \"Drama,\" \"Performance,\" \"Audience,\" and \"Play\" are the candidates. \"Audience\" seems the safest pick, though \"Theatre\" might be read as a direct synonym of stage.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Audience"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Platform"
+        },
+        {
+          "player_id": "P3",
+          "word": "Network"
+        },
+        {
+          "player_id": "P1",
+          "word": "Scene"
+        },
+        {
+          "player_id": "P2",
+          "word": "Curtain"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spotlight"
+        },
+        {
+          "player_id": "P5",
+          "word": "Actor"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Audience"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Drama",
+          "elapsed_seconds": 2.465849000000162,
+          "usage": {
+            "input_tokens": 685,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 91,
+            "output_tokens_details": {
+              "reasoning_tokens": 84
+            },
+            "total_tokens": 776
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering synonyms for stage**\n\nI'm thinking about how to find a secret clue related to \"stage\" without using obvious synonyms. The word \"platform\" comes to mind, but \"stage\" in this context is more about a theatrical setting. I wonder if related terms like \"playwright\" could be useful as they connect back to \"stage,\" but I’m not sure they fit perfectly. Then I consider \"drama,\" which might be more appropriate. It's not a direct synonym but seems relevant.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Drama"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Platform"
+        },
+        {
+          "player_id": "P3",
+          "word": "Network"
+        },
+        {
+          "player_id": "P1",
+          "word": "Scene"
+        },
+        {
+          "player_id": "P2",
+          "word": "Curtain"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spotlight"
+        },
+        {
+          "player_id": "P5",
+          "word": "Actor"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Drama"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Script.",
+          "elapsed_seconds": 6.15065240000331,
+          "usage": {
+            "input_tokens": 707,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Script"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Platform"
+        },
+        {
+          "player_id": "P3",
+          "word": "Network"
+        },
+        {
+          "player_id": "P1",
+          "word": "Scene"
+        },
+        {
+          "player_id": "P2",
+          "word": "Curtain"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spotlight"
+        },
+        {
+          "player_id": "P5",
+          "word": "Actor"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Drama"
+        },
+        {
+          "player_id": "P4",
+          "word": "Script"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Director",
+          "elapsed_seconds": 3.8694648999990022,
+          "usage": {
+            "initial_input_tokens": 744,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 744
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 744,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 607,
+            "total_tokens": 1352,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Director**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Director"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Platform"
+        },
+        {
+          "player_id": "P3",
+          "word": "Network"
+        },
+        {
+          "player_id": "P1",
+          "word": "Scene"
+        },
+        {
+          "player_id": "P2",
+          "word": "Curtain"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spotlight"
+        },
+        {
+          "player_id": "P5",
+          "word": "Actor"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Drama"
+        },
+        {
+          "player_id": "P4",
+          "word": "Script"
+        },
+        {
+          "player_id": "P5",
+          "word": "Director"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Director",
+          "elapsed_seconds": 10.231377799998882,
+          "usage": {
+            "input_tokens": 747,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Director",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Theater",
+          "elapsed_seconds": 10.640840000000026,
+          "usage": {
+            "input_tokens": 769,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Theater"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Platform"
+        },
+        {
+          "player_id": "P3",
+          "word": "Network"
+        },
+        {
+          "player_id": "P1",
+          "word": "Scene"
+        },
+        {
+          "player_id": "P2",
+          "word": "Curtain"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spotlight"
+        },
+        {
+          "player_id": "P5",
+          "word": "Actor"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Drama"
+        },
+        {
+          "player_id": "P4",
+          "word": "Script"
+        },
+        {
+          "player_id": "P5",
+          "word": "Director"
+        },
+        {
+          "player_id": "P3",
+          "word": "Theater"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Performance",
+          "elapsed_seconds": 2.8112293999984104,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1034,
+            "output_tokens": 305,
+            "output_tokens_details": {
+              "thinking_tokens": 300
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as P1, a non-impostor, with the secret word \"Stage,\" so I can't say it or its forms or close synonyms. P3 already said \"Stage\" in round 2, so that's public history, and I'm checking which words the table has already used.\n\nI'm weighing a clue for P1 that avoids every word already spoken and any form of \"stage.\" \"Performance\" looks safe since nothing on the table has used it and it isn't a derivative of stage, so I'll settle on that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Performance"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Platform"
+        },
+        {
+          "player_id": "P3",
+          "word": "Network"
+        },
+        {
+          "player_id": "P1",
+          "word": "Scene"
+        },
+        {
+          "player_id": "P2",
+          "word": "Curtain"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spotlight"
+        },
+        {
+          "player_id": "P5",
+          "word": "Actor"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Drama"
+        },
+        {
+          "player_id": "P4",
+          "word": "Script"
+        },
+        {
+          "player_id": "P5",
+          "word": "Director"
+        },
+        {
+          "player_id": "P3",
+          "word": "Theater"
+        },
+        {
+          "player_id": "P1",
+          "word": "Performance"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Wardrobe",
+          "elapsed_seconds": 2.91240199999811,
+          "usage": {
+            "input_tokens": 756,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 132,
+            "output_tokens_details": {
+              "reasoning_tokens": 124
+            },
+            "total_tokens": 888
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Wardrobe"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Platform"
+        },
+        {
+          "player_id": "P3",
+          "word": "Network"
+        },
+        {
+          "player_id": "P1",
+          "word": "Scene"
+        },
+        {
+          "player_id": "P2",
+          "word": "Curtain"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spotlight"
+        },
+        {
+          "player_id": "P5",
+          "word": "Actor"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stage"
+        },
+        {
+          "player_id": "P1",
+          "word": "Audience"
+        },
+        {
+          "player_id": "P2",
+          "word": "Drama"
+        },
+        {
+          "player_id": "P4",
+          "word": "Script"
+        },
+        {
+          "player_id": "P5",
+          "word": "Director"
+        },
+        {
+          "player_id": "P3",
+          "word": "Theater"
+        },
+        {
+          "player_id": "P1",
+          "word": "Performance"
+        },
+        {
+          "player_id": "P2",
+          "word": "Wardrobe"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Set",
+          "elapsed_seconds": 5.906961500000762,
+          "usage": {
+            "input_tokens": 780,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Set"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P3",
+      "P3": "P4",
+      "P4": "P5",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 3.619412399999419,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1435,
+        "output_tokens": 174,
+        "output_tokens_details": {
+          "thinking_tokens": 162
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm checking P1's clues, which look like non-impostor clues for \"Stage\". P3 said \"Stage\" itself, and non-impostors can't say the secret word, so P3 is most likely the impostor.\n\nGoing with P3 as the impostor, so I'm voting for P3."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 2.2085261000029277,
+      "usage": {
+        "input_tokens": 882,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 172,
+        "output_tokens_details": {
+          "reasoning_tokens": 157
+        },
+        "total_tokens": 1054
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{ \"vote\": \"P4\" }",
+      "elapsed_seconds": 13.571879400002217,
+      "usage": {
+        "input_tokens": 838,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 5.642819900000177,
+      "usage": {
+        "input_tokens": 826,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\n  \"vote\": \"P3\"\n}",
+      "elapsed_seconds": 2.2414091999999073,
+      "usage": {
+        "initial_input_tokens": 856,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 856
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 856,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 868,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P3",
+  "final_guess": {
+    "word": "Crew",
+    "correct": false,
+    "raw_text": "Crew",
+    "elapsed_seconds": 11.023525399999926,
+    "usage": {
+      "input_tokens": 771,
+      "output_tokens": 3
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

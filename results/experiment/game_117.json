@@ -1,0 +1,1345 @@
+{
+  "game_number": 117,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 4648501762049563454,
+  "elapsed_seconds": 174.4006234999997,
+  "secret_word": "Champagne",
+  "impostor_id": "P4",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "gpt-6-luna",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "llama3.1:8b-instruct-q4_K_M",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P1",
+    "P2",
+    "P4",
+    "P3",
+    "P5"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bubbles",
+          "elapsed_seconds": 0.7413137000003189,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 796,
+            "output_tokens": 7,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bubbles"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Bubbles"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Toast",
+          "elapsed_seconds": 2.4251961999998457,
+          "usage": {
+            "input_tokens": 587,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 75,
+            "output_tokens_details": {
+              "reasoning_tokens": 68
+            },
+            "total_tokens": 662
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Figuring out champagne clues**\n\nI realize I need to avoid using words directly related to \"bubbles\" since they are already mentioned and can't be repeated. However, I can think of words associated with champagne like \"celebration,\" \"toast,\" or \"vineyard.\" I wonder if \"toast\" is similar enough to be a direct synonym for champagne. But no, it’s more associated with champagne rather than a synonym. Alright, I think I'll go with \"toast\" as a clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Toast"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Bubbles"
+        },
+        {
+          "player_id": "P2",
+          "word": "Toast"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cake",
+          "elapsed_seconds": 2.668179099999179,
+          "usage": {
+            "input_tokens": 598,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cake"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Bubbles"
+        },
+        {
+          "player_id": "P2",
+          "word": "Toast"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cake"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Celebration",
+          "elapsed_seconds": 4.377504199999748,
+          "usage": {
+            "initial_input_tokens": 638,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 638
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 638,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 487,
+            "total_tokens": 1127,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Determining My Clue for Champagne**\n\nReviewing the current game state, P1 offered \"Bubbles,\" P2 said \"Toast,\" and P4 contributed \"Cake.\" I need to provide a single, distinct English word that signals I know our secret word—*Champagne*—without repeating or coming too close to the existing clues or the secret word itself. \n\nSince P1 focused on the physical effervescence, P2 on the ritual of drinking it, and P4 on the accompanying food, I want my clue to evoke the specific occasion or feeling associated with the drink while remaining entirely safe from duplication or forbidden derivatives. \"Celebration\" fits this requirement perfectly, as it points directly to the primary context in which champagne is opened without stepping on the toes of the words already played.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Celebration"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Bubbles"
+        },
+        {
+          "player_id": "P2",
+          "word": "Toast"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cake"
+        },
+        {
+          "player_id": "P3",
+          "word": "Celebration"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sparkle",
+          "elapsed_seconds": 9.602403599999889,
+          "usage": {
+            "input_tokens": 655,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sparkle"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Bubbles"
+        },
+        {
+          "player_id": "P2",
+          "word": "Toast"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cake"
+        },
+        {
+          "player_id": "P3",
+          "word": "Celebration"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sparkle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bottle",
+          "elapsed_seconds": 0.7292159000007814,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 900,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bottle"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Bubbles"
+        },
+        {
+          "player_id": "P2",
+          "word": "Toast"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cake"
+        },
+        {
+          "player_id": "P3",
+          "word": "Celebration"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sparkle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bottle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cork",
+          "elapsed_seconds": 2.5367537999991328,
+          "usage": {
+            "input_tokens": 659,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 83,
+            "output_tokens_details": {
+              "reasoning_tokens": 75
+            },
+            "total_tokens": 742
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding a good clue for champagne**\n\nI need a clue for champagne that isn't a direct synonym or too obvious. Existing options like bubbles, toast, cake, celebration, sparkle, and bottle are common, but I want something more creative. Maybe \"winery\" could link to the champagne region, but it feels a bit too wine-related. I think \"cork\" could work as a strong clue without being directly obvious. It's simple and one word, so let's go with that!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cork"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Bubbles"
+        },
+        {
+          "player_id": "P2",
+          "word": "Toast"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cake"
+        },
+        {
+          "player_id": "P3",
+          "word": "Celebration"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sparkle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bottle"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cork"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Frosting",
+          "elapsed_seconds": 3.9323296999991726,
+          "usage": {
+            "input_tokens": 672,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Frosting"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Bubbles"
+        },
+        {
+          "player_id": "P2",
+          "word": "Toast"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cake"
+        },
+        {
+          "player_id": "P3",
+          "word": "Celebration"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sparkle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bottle"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cork"
+        },
+        {
+          "player_id": "P4",
+          "word": "Frosting"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "New Year",
+          "elapsed_seconds": 2.0760185999988607,
+          "usage": {
+            "initial_input_tokens": 716,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 716
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 716,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 0,
+            "total_tokens": 718,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "New Year"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Bubbles"
+        },
+        {
+          "player_id": "P2",
+          "word": "Toast"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cake"
+        },
+        {
+          "player_id": "P3",
+          "word": "Celebration"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sparkle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bottle"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cork"
+        },
+        {
+          "player_id": "P4",
+          "word": "Frosting"
+        },
+        {
+          "player_id": "P3",
+          "word": "New Year"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sparkler",
+          "elapsed_seconds": 9.7265998999992,
+          "usage": {
+            "input_tokens": 731,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Sparkle",
+          "rejection_reason": "repeated_derivation"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Champagnes",
+          "elapsed_seconds": 10.335503099999187,
+          "usage": {
+            "input_tokens": 760,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Champagne",
+          "rejection_reason": "secret_word_inflection"
+        },
+        {
+          "attempt": 3,
+          "raw_text": "Grape",
+          "elapsed_seconds": 10.589268400000947,
+          "usage": {
+            "input_tokens": 756,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Grape"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Bubbles"
+        },
+        {
+          "player_id": "P2",
+          "word": "Toast"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cake"
+        },
+        {
+          "player_id": "P3",
+          "word": "Celebration"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sparkle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bottle"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cork"
+        },
+        {
+          "player_id": "P4",
+          "word": "Frosting"
+        },
+        {
+          "player_id": "P3",
+          "word": "New Year"
+        },
+        {
+          "player_id": "P5",
+          "word": "Grape"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Vineyard",
+          "elapsed_seconds": 3.104876299999887,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1002,
+            "output_tokens": 226,
+            "output_tokens_details": {
+              "thinking_tokens": 217
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P1, not the impostor, with the secret word Champagne, and I've listed the clues already used. It's my turn first in round 3, so I need a hint that points to Champagne without saying it or a close variant. I'm weighing options like \"France,\" \"Wine,\" \"Fizz,\" and \"Drink,\" and wondering whether \"Sparkling\" counts as too close.\n\nI'm checking whether \"sparkling\" is too close to the used word \"sparkle,\" and weighing \"French\" against \"France.\" For a safe clue, \"Vineyard\" seems good, since it isn't on the used list.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Vineyard"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Bubbles"
+        },
+        {
+          "player_id": "P2",
+          "word": "Toast"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cake"
+        },
+        {
+          "player_id": "P3",
+          "word": "Celebration"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sparkle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bottle"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cork"
+        },
+        {
+          "player_id": "P4",
+          "word": "Frosting"
+        },
+        {
+          "player_id": "P3",
+          "word": "New Year"
+        },
+        {
+          "player_id": "P5",
+          "word": "Grape"
+        },
+        {
+          "player_id": "P1",
+          "word": "Vineyard"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Flute",
+          "elapsed_seconds": 2.4982686000003014,
+          "usage": {
+            "input_tokens": 736,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 53,
+            "output_tokens_details": {
+              "reasoning_tokens": 45
+            },
+            "total_tokens": 789
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding champagne clues**\n\nI’m looking for clues related to champagne while steering clear of repeated words or direct synonyms. When considering the history, terms like toast, cork, grape, and vineyard come to mind. I want to find words that are related to champagne but not direct substitutes. A good option could be \"flute,\" referring to the glass type. I’ll need to check that I haven’t used this already, and ideally, find single words that fit the context.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Flute"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Bubbles"
+        },
+        {
+          "player_id": "P2",
+          "word": "Toast"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cake"
+        },
+        {
+          "player_id": "P3",
+          "word": "Celebration"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sparkle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bottle"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cork"
+        },
+        {
+          "player_id": "P4",
+          "word": "Frosting"
+        },
+        {
+          "player_id": "P3",
+          "word": "New Year"
+        },
+        {
+          "player_id": "P5",
+          "word": "Grape"
+        },
+        {
+          "player_id": "P1",
+          "word": "Vineyard"
+        },
+        {
+          "player_id": "P2",
+          "word": "Flute"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "\"Champagne\"",
+          "elapsed_seconds": 7.042681499999162,
+          "usage": {
+            "input_tokens": 749,
+            "output_tokens": 6
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Champagne"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Bubbles"
+        },
+        {
+          "player_id": "P2",
+          "word": "Toast"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cake"
+        },
+        {
+          "player_id": "P3",
+          "word": "Celebration"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sparkle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bottle"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cork"
+        },
+        {
+          "player_id": "P4",
+          "word": "Frosting"
+        },
+        {
+          "player_id": "P3",
+          "word": "New Year"
+        },
+        {
+          "player_id": "P5",
+          "word": "Grape"
+        },
+        {
+          "player_id": "P1",
+          "word": "Vineyard"
+        },
+        {
+          "player_id": "P2",
+          "word": "Flute"
+        },
+        {
+          "player_id": "P4",
+          "word": "Champagne"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "France",
+          "elapsed_seconds": 5.201735500000723,
+          "usage": {
+            "initial_input_tokens": 796,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 796
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 796,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 700,
+            "total_tokens": 1497,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "France"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Bubbles"
+        },
+        {
+          "player_id": "P2",
+          "word": "Toast"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cake"
+        },
+        {
+          "player_id": "P3",
+          "word": "Celebration"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sparkle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bottle"
+        },
+        {
+          "player_id": "P2",
+          "word": "Cork"
+        },
+        {
+          "player_id": "P4",
+          "word": "Frosting"
+        },
+        {
+          "player_id": "P3",
+          "word": "New Year"
+        },
+        {
+          "player_id": "P5",
+          "word": "Grape"
+        },
+        {
+          "player_id": "P1",
+          "word": "Vineyard"
+        },
+        {
+          "player_id": "P2",
+          "word": "Flute"
+        },
+        {
+          "player_id": "P4",
+          "word": "Champagne"
+        },
+        {
+          "player_id": "P3",
+          "word": "France"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Froth",
+          "elapsed_seconds": 11.839966800000184,
+          "usage": {
+            "input_tokens": 806,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Froth"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P4",
+      "P3": "P5",
+      "P4": "P1",
+      "P5": "P4"
+    },
+    {
+      "P1": "P5",
+      "P2": "P4",
+      "P3": "P5",
+      "P4": "P5",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 1.274504099999831,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1442,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 1.9834100999996735,
+      "usage": {
+        "input_tokens": 893,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 67,
+        "output_tokens_details": {
+          "reasoning_tokens": 52
+        },
+        "total_tokens": 960
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Evaluating impostor clues**\n\nI’m looking at the clues surrounding who the impostor might be. P4 mentioning Cake, Frosting, and Champagne seems suspicious since a non-impostor can't mention secrets. This leads me to think that P4 is likely the impostor since they gave Champagne. Therefore, it makes sense to vote for P4. I’ll also ensure to follow the output schema as directed."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 2.4627447999992,
+      "usage": {
+        "initial_input_tokens": 863,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 863
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 863,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 875,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 5.171201400000427,
+      "usage": {
+        "input_tokens": 826,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 12.762315399999352,
+      "usage": {
+        "input_tokens": 854,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 1.245586099999855,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1472,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 1.4677397000014025,
+      "usage": {
+        "input_tokens": 924,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 105,
+        "output_tokens_details": {
+          "reasoning_tokens": 90
+        },
+        "total_tokens": 1029
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 32.774606900000435,
+      "usage": {
+        "initial_input_tokens": 902,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 902
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 902,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 914,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 3.83099250000123,
+      "usage": {
+        "input_tokens": 859,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 13.49926190000042,
+      "usage": {
+        "input_tokens": 887,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Based on the words spoken by the other players, my guess for the secret word is: Champagne",
+    "correct": false,
+    "raw_text": "Based on the words spoken by the other players, my guess for the secret word is: Champagne.",
+    "elapsed_seconds": 8.318878600000971,
+    "usage": {
+      "input_tokens": 732,
+      "output_tokens": 21
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

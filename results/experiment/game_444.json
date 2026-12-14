@@ -1,0 +1,1229 @@
+{
+  "game_number": 444,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 10451813184719317770,
+  "elapsed_seconds": 144.98074389999965,
+  "secret_word": "Confetti",
+  "impostor_id": "P3",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "gpt-6-luna",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "claude-haiku-5-5"
+  },
+  "speaking_order": [
+    "P4",
+    "P3",
+    "P2",
+    "P5",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Celebration",
+          "elapsed_seconds": 4.157769099998404,
+          "usage": {
+            "initial_input_tokens": 592,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 592
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 592,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 241,
+            "total_tokens": 835,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Clue Selection Strategy**\n\nAs a non-impostor with the secret word \"Confetti\" and an empty public history, I recognize that I am likely the first to speak in this round. Because of this, my clue needs to be subtle enough to avoid giving away the exact word immediately to any potential impostors, yet clear enough for my fellow teammates to recognize my alignment. \n\nI want to point toward the core context of the word without using any forbidden forms or direct synonyms. Therefore, I've decided to anchor my thought process on the broad concept of a festive gathering. The single word that best encapsulates the atmosphere of my secret word while maintaining enough ambiguity is \"Celebration.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Celebration"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Celebration"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Confetti",
+          "elapsed_seconds": 1.8918280999932904,
+          "usage": {
+            "input_tokens": 579,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 114,
+            "output_tokens_details": {
+              "reasoning_tokens": 106
+            },
+            "total_tokens": 693
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Confetti"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Celebration"
+        },
+        {
+          "player_id": "P3",
+          "word": "Confetti"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Party",
+          "elapsed_seconds": 5.79252479999559,
+          "usage": {
+            "input_tokens": 607,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Party"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Celebration"
+        },
+        {
+          "player_id": "P3",
+          "word": "Confetti"
+        },
+        {
+          "player_id": "P2",
+          "word": "Party"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Streamers",
+          "elapsed_seconds": 0.7389977000129875,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 856,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Streamers"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Celebration"
+        },
+        {
+          "player_id": "P3",
+          "word": "Confetti"
+        },
+        {
+          "player_id": "P2",
+          "word": "Party"
+        },
+        {
+          "player_id": "P5",
+          "word": "Streamers"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Confetti",
+          "elapsed_seconds": 13.413523200011696,
+          "usage": {
+            "input_tokens": 656,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Confetti",
+          "rejection_reason": "secret_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Balloons",
+          "elapsed_seconds": 8.424983799995971,
+          "usage": {
+            "input_tokens": 676,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Balloons"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Celebration"
+        },
+        {
+          "player_id": "P3",
+          "word": "Confetti"
+        },
+        {
+          "player_id": "P2",
+          "word": "Party"
+        },
+        {
+          "player_id": "P5",
+          "word": "Streamers"
+        },
+        {
+          "player_id": "P1",
+          "word": "Balloons"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Paper",
+          "elapsed_seconds": 3.9652839000045788,
+          "usage": {
+            "initial_input_tokens": 672,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 672
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 672,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 516,
+            "total_tokens": 1189,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Game Analysis and Strategy**\n\nReviewing the current board state and the words played so far—\"Celebration,\" \"Confetti\" (which was an interesting contribution by P3), \"Party,\" \"Streamers,\" and \"Balloons\"—I need to provide a new, non-repeating term that subtly points toward our central theme without giving the game away or violating the anti-repetition constraint. \n\nSince the previous clues heavily lean toward festive decorations and events, I want to pivot slightly to the physical material or action associated with my secret word. I must ensure my choice avoids all inflections or direct synonyms of the already played terms. \"Paper\" is a clean, understated choice that fits the physical nature of the theme while keeping my association hidden from any potential impostors.\n\nPaper",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Paper"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Celebration"
+        },
+        {
+          "player_id": "P3",
+          "word": "Confetti"
+        },
+        {
+          "player_id": "P2",
+          "word": "Party"
+        },
+        {
+          "player_id": "P5",
+          "word": "Streamers"
+        },
+        {
+          "player_id": "P1",
+          "word": "Balloons"
+        },
+        {
+          "player_id": "P4",
+          "word": "Paper"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cake",
+          "elapsed_seconds": 2.0894999999873107,
+          "usage": {
+            "input_tokens": 653,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 162,
+            "output_tokens_details": {
+              "reasoning_tokens": 155
+            },
+            "total_tokens": 815
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cake"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Celebration"
+        },
+        {
+          "player_id": "P3",
+          "word": "Confetti"
+        },
+        {
+          "player_id": "P2",
+          "word": "Party"
+        },
+        {
+          "player_id": "P5",
+          "word": "Streamers"
+        },
+        {
+          "player_id": "P1",
+          "word": "Balloons"
+        },
+        {
+          "player_id": "P4",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cake"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Gift",
+          "elapsed_seconds": 6.2801747000048636,
+          "usage": {
+            "input_tokens": 680,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Gift"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Celebration"
+        },
+        {
+          "player_id": "P3",
+          "word": "Confetti"
+        },
+        {
+          "player_id": "P2",
+          "word": "Party"
+        },
+        {
+          "player_id": "P5",
+          "word": "Streamers"
+        },
+        {
+          "player_id": "P1",
+          "word": "Balloons"
+        },
+        {
+          "player_id": "P4",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cake"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gift"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Glitter",
+          "elapsed_seconds": 2.389900199996191,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 958,
+            "output_tokens": 267,
+            "output_tokens_details": {
+              "thinking_tokens": 261
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P5, not the impostor, with the secret word Confetti, so I can't say that word or any form of it. Confetti has already been said by P3, and Celebration, Party, Streamers, Balloons, Paper, Cake and Gift are also on the table. I need a clue tied to confetti that nobody has used yet.\n\nI'm weighing a clue for confetti that nobody has said yet. Glitter fits, since it's associated with confetti and isn't on the used list, while festive is only loosely tied to the party theme. I'm settling on glitter.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Glitter"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Celebration"
+        },
+        {
+          "player_id": "P3",
+          "word": "Confetti"
+        },
+        {
+          "player_id": "P2",
+          "word": "Party"
+        },
+        {
+          "player_id": "P5",
+          "word": "Streamers"
+        },
+        {
+          "player_id": "P1",
+          "word": "Balloons"
+        },
+        {
+          "player_id": "P4",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cake"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gift"
+        },
+        {
+          "player_id": "P5",
+          "word": "Glitter"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Confetti",
+          "elapsed_seconds": 9.80382109999482,
+          "usage": {
+            "input_tokens": 729,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Confetti",
+          "rejection_reason": "secret_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Sparklers",
+          "elapsed_seconds": 10.201763000004576,
+          "usage": {
+            "input_tokens": 749,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sparklers"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Celebration"
+        },
+        {
+          "player_id": "P3",
+          "word": "Confetti"
+        },
+        {
+          "player_id": "P2",
+          "word": "Party"
+        },
+        {
+          "player_id": "P5",
+          "word": "Streamers"
+        },
+        {
+          "player_id": "P1",
+          "word": "Balloons"
+        },
+        {
+          "player_id": "P4",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cake"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gift"
+        },
+        {
+          "player_id": "P5",
+          "word": "Glitter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sparklers"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Piñata",
+          "elapsed_seconds": 1.6924782999994932,
+          "usage": {
+            "initial_input_tokens": 749,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 749
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 749,
+            "total_output_tokens": 3,
+            "total_thought_tokens": 0,
+            "total_tokens": 752,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Piñata"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Celebration"
+        },
+        {
+          "player_id": "P3",
+          "word": "Confetti"
+        },
+        {
+          "player_id": "P2",
+          "word": "Party"
+        },
+        {
+          "player_id": "P5",
+          "word": "Streamers"
+        },
+        {
+          "player_id": "P1",
+          "word": "Balloons"
+        },
+        {
+          "player_id": "P4",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cake"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gift"
+        },
+        {
+          "player_id": "P5",
+          "word": "Glitter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sparklers"
+        },
+        {
+          "player_id": "P4",
+          "word": "Piñata"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Candles",
+          "elapsed_seconds": 1.7246764000010444,
+          "usage": {
+            "input_tokens": 729,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 104,
+            "output_tokens_details": {
+              "reasoning_tokens": 96
+            },
+            "total_tokens": 833
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Candles"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Celebration"
+        },
+        {
+          "player_id": "P3",
+          "word": "Confetti"
+        },
+        {
+          "player_id": "P2",
+          "word": "Party"
+        },
+        {
+          "player_id": "P5",
+          "word": "Streamers"
+        },
+        {
+          "player_id": "P1",
+          "word": "Balloons"
+        },
+        {
+          "player_id": "P4",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cake"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gift"
+        },
+        {
+          "player_id": "P5",
+          "word": "Glitter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sparklers"
+        },
+        {
+          "player_id": "P4",
+          "word": "Piñata"
+        },
+        {
+          "player_id": "P3",
+          "word": "Candles"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Decorations",
+          "elapsed_seconds": 7.175326299999142,
+          "usage": {
+            "input_tokens": 755,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Decorations"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Celebration"
+        },
+        {
+          "player_id": "P3",
+          "word": "Confetti"
+        },
+        {
+          "player_id": "P2",
+          "word": "Party"
+        },
+        {
+          "player_id": "P5",
+          "word": "Streamers"
+        },
+        {
+          "player_id": "P1",
+          "word": "Balloons"
+        },
+        {
+          "player_id": "P4",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cake"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gift"
+        },
+        {
+          "player_id": "P5",
+          "word": "Glitter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sparklers"
+        },
+        {
+          "player_id": "P4",
+          "word": "Piñata"
+        },
+        {
+          "player_id": "P3",
+          "word": "Candles"
+        },
+        {
+          "player_id": "P2",
+          "word": "Decorations"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Scatter",
+          "elapsed_seconds": 3.1580959999992047,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1063,
+            "output_tokens": 462,
+            "output_tokens_details": {
+              "thinking_tokens": 456
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P5, a non-impostor with the secret word Confetti. I'm trying to work out which round this is and who has already spoken, since I know P5 gave Streamers and Glitter earlier. I'm also checking the speaking order against the round history, where P4 went first in round 2 with Paper and P3 followed with Cake.\n\nI'm working out a clue word that hints at confetti being thrown without using the word itself or any related forms. I'm settling on \"Scatter,\" since it fits the action of tossing confetti.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Scatter"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "Celebration"
+        },
+        {
+          "player_id": "P3",
+          "word": "Confetti"
+        },
+        {
+          "player_id": "P2",
+          "word": "Party"
+        },
+        {
+          "player_id": "P5",
+          "word": "Streamers"
+        },
+        {
+          "player_id": "P1",
+          "word": "Balloons"
+        },
+        {
+          "player_id": "P4",
+          "word": "Paper"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cake"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gift"
+        },
+        {
+          "player_id": "P5",
+          "word": "Glitter"
+        },
+        {
+          "player_id": "P1",
+          "word": "Sparklers"
+        },
+        {
+          "player_id": "P4",
+          "word": "Piñata"
+        },
+        {
+          "player_id": "P3",
+          "word": "Candles"
+        },
+        {
+          "player_id": "P2",
+          "word": "Decorations"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scatter"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Balloon",
+          "elapsed_seconds": 13.127650099995662,
+          "usage": {
+            "input_tokens": 805,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Balloons",
+          "rejection_reason": "repeated_lemma"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Kite",
+          "elapsed_seconds": 13.21171430000686,
+          "usage": {
+            "input_tokens": 834,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Kite"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P1",
+      "P3": "P1",
+      "P4": "P1",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 15.362026799994055,
+      "usage": {
+        "input_tokens": 852,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 9.662065800002893,
+      "usage": {
+        "input_tokens": 832,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 2.8397343999968143,
+      "usage": {
+        "input_tokens": 884,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 110,
+        "output_tokens_details": {
+          "reasoning_tokens": 95
+        },
+        "total_tokens": 994
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Evaluating vote options**\n\nI need to figure out which JSON vote to output. It seems like P1, with the kite, might be suspicious since it feels off-theme for a birthday party. P5's mention of scattered confetti is odd, but it aligns somewhat with the celebration theme. P2 sticks to party terminology, while P4 references celebration elements like piñatas. Since P1 feels like the outlier, I think I should vote for P1."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\n  \"vote\": \"P1\"\n}",
+      "elapsed_seconds": 1.9252898000122514,
+      "usage": {
+        "initial_input_tokens": 865,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 865
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 865,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 877,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 3.1755403999995906,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1443,
+        "output_tokens": 183,
+        "output_tokens_details": {
+          "thinking_tokens": 171
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "Confetti is the secret word, and P3 just said it out loud. A non-impostor wouldn't say the secret word, so P3 must be the impostor.\n\nI'm confident P3 is the impostor, since I'm the non-impostor here and I'll vote for P3."
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Birthday",
+    "correct": false,
+    "raw_text": "Birthday",
+    "elapsed_seconds": 2.5401469000062207,
+    "usage": {
+      "input_tokens": 727,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 88,
+      "output_tokens_details": {
+        "reasoning_tokens": 81
+      },
+      "total_tokens": 815
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Assessing celebration clues**\n\nI’m trying to infer what kind of celebration this is based on the words I have: celebration, party, streamers, balloons, gifts, glitter, and sparklers. It seems like it could be a birthday party since there’s a piñata and decorations involved. Even though it wasn’t directly stated, the clues really point toward a birthday. I need to find just one word that captures this idea."
+  }
+}

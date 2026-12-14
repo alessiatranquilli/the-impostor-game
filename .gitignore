@@ -6,6 +6,12 @@ __pycache__/
 .env
 .env.*
 !.env.example
-/data/processed/.embedding_cache/
+/data/processed/.embedding_cache/*
+!/data/processed/.embedding_cache/Qwen--Qwen3-Embedding-0.6B--plain-normalized.npz
 /data/raw/cc.en.300.bin
-/results/
+# Keep only the run analysed in the paper.
+/results/*
+!/results/experiment/
+/results/experiment/*
+!/results/experiment/run_plan.json
+!/results/experiment/game_[0-9][0-9][0-9].json

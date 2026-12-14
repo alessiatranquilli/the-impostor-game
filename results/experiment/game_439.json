@@ -1,0 +1,1229 @@
+{
+  "game_number": 439,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 13967667176077942038,
+  "elapsed_seconds": 129.19137990000308,
+  "secret_word": "Graffiti",
+  "impostor_id": "P3",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "gpt-6-luna",
+    "P3": "claude-haiku-5-5",
+    "P4": "qwen3.5:9b-q4_K_M",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P2",
+    "P3",
+    "P5",
+    "P4",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Aerosol",
+          "elapsed_seconds": 2.344737300009001,
+          "usage": {
+            "input_tokens": 572,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 67,
+            "output_tokens_details": {
+              "reasoning_tokens": 58
+            },
+            "total_tokens": 639
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering clue options**\n\nI need to think carefully about clues related to graffiti, avoiding derivatives or synonyms. For example, “mural” might be related but isn’t a direct synonym for graffiti. I could consider using \"spray paint\" as a clue, since it fits well with graffiti, but I need something a bit safer—like “aerosol,” as it’s associated without being a direct synonym. It’s important to find the right balance!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Aerosol"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Aerosol"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Spray",
+          "elapsed_seconds": 0.8137533000117401,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 803,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Spray"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Aerosol"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spray"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Wall",
+          "elapsed_seconds": 2.028261100000236,
+          "usage": {
+            "initial_input_tokens": 624,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 624
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 624,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 625,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Wall"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Aerosol"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spray"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wall"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Paint",
+          "elapsed_seconds": 6.185717400003341,
+          "usage": {
+            "input_tokens": 642,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Paint"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Aerosol"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spray"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wall"
+        },
+        {
+          "player_id": "P4",
+          "word": "Paint"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tag",
+          "elapsed_seconds": 6.1957299999921815,
+          "usage": {
+            "input_tokens": 637,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tag"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Aerosol"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spray"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wall"
+        },
+        {
+          "player_id": "P4",
+          "word": "Paint"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tag"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Stencil",
+          "elapsed_seconds": 3.5860798000067007,
+          "usage": {
+            "input_tokens": 645,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 102,
+            "output_tokens_details": {
+              "reasoning_tokens": 95
+            },
+            "total_tokens": 747
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Exploring graffiti clues**\n\nI need to come up with a clue for graffiti without using direct derivatives or synonyms of \"Aerosol Spray Wall Paint Tag.\" Maybe I could consider using \"mural,\" but that may not be a perfect synonym. I want to avoid any implications of vandalism and think about terms like \"urban\" and \"street art,” which are directly related. Using \"subway\" as a context might be strong yet discreet. I can also use \"stencil\" as an associated technique.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Stencil"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Aerosol"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spray"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wall"
+        },
+        {
+          "player_id": "P4",
+          "word": "Paint"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tag"
+        },
+        {
+          "player_id": "P2",
+          "word": "Stencil"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mural",
+          "elapsed_seconds": 2.694659099986893,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 904,
+            "output_tokens": 304,
+            "output_tokens_details": {
+              "thinking_tokens": 299
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm working out the turn order for round 2: after P1 Tag in round 1, P2 opened round 2 with Stencil, so it's my turn now as the impostor. I need to work out what the secret word might be from the clues so far, while keeping my own role hidden.\n\nI'm weighing \"Mural\" against other graffiti-related words like \"Artist\" or \"Street\", since none of the used clue words repeat. \"Art\" would be generic, but I'm leaning toward \"Mural\" as the word to go with.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Mural"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Aerosol"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spray"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wall"
+        },
+        {
+          "player_id": "P4",
+          "word": "Paint"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tag"
+        },
+        {
+          "player_id": "P2",
+          "word": "Stencil"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mural"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Canvas",
+          "elapsed_seconds": 1.8984816999873146,
+          "usage": {
+            "initial_input_tokens": 700,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 700
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 700,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 701,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Canvas"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Aerosol"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spray"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wall"
+        },
+        {
+          "player_id": "P4",
+          "word": "Paint"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tag"
+        },
+        {
+          "player_id": "P2",
+          "word": "Stencil"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mural"
+        },
+        {
+          "player_id": "P5",
+          "word": "Canvas"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sticker",
+          "elapsed_seconds": 8.834525099999155,
+          "usage": {
+            "input_tokens": 713,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sticker"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Aerosol"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spray"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wall"
+        },
+        {
+          "player_id": "P4",
+          "word": "Paint"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tag"
+        },
+        {
+          "player_id": "P2",
+          "word": "Stencil"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mural"
+        },
+        {
+          "player_id": "P5",
+          "word": "Canvas"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sticker"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "\"Art\"",
+          "elapsed_seconds": 7.323204500004067,
+          "usage": {
+            "input_tokens": 709,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Art"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Aerosol"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spray"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wall"
+        },
+        {
+          "player_id": "P4",
+          "word": "Paint"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tag"
+        },
+        {
+          "player_id": "P2",
+          "word": "Stencil"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mural"
+        },
+        {
+          "player_id": "P5",
+          "word": "Canvas"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sticker"
+        },
+        {
+          "player_id": "P1",
+          "word": "Art"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Alley",
+          "elapsed_seconds": 3.27856759999122,
+          "usage": {
+            "input_tokens": 716,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 84,
+            "output_tokens_details": {
+              "reasoning_tokens": 76
+            },
+            "total_tokens": 800
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing synonyms carefully**\n\nI need to be cautious about choosing associated synonyms rather than direct ones. When it comes to graffiti, I could think of terms like urban or vandalism, but I should avoid direct synonyms. For instance, \"street art\" might not be acceptable. Instead, I could consider \"alley\" as a location-related word and stick with existing terms like wall. \"Urban\" seems safe, but I want to ensure it’s not a direct derivative. I’m aiming for a single word like \"subway\" for context.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Alley"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Aerosol"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spray"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wall"
+        },
+        {
+          "player_id": "P4",
+          "word": "Paint"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tag"
+        },
+        {
+          "player_id": "P2",
+          "word": "Stencil"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mural"
+        },
+        {
+          "player_id": "P5",
+          "word": "Canvas"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sticker"
+        },
+        {
+          "player_id": "P1",
+          "word": "Art"
+        },
+        {
+          "player_id": "P2",
+          "word": "Alley"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Urban",
+          "elapsed_seconds": 2.3507722999929683,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1005,
+            "output_tokens": 274,
+            "output_tokens_details": {
+              "thinking_tokens": 269
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P3 and I'm the impostor, so I don't know the secret word and have to blend in. The clues so far all point to graffiti, with words like Spray, Stencil, and Mural. P2 said Alley last, and it's my turn next.\n\nI'm weighing a few one-word options that fit graffiti without repeating any of the words already used. \"Urban\" feels like the safest pick, though \"Street\" sits close to Alley.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Urban"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Aerosol"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spray"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wall"
+        },
+        {
+          "player_id": "P4",
+          "word": "Paint"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tag"
+        },
+        {
+          "player_id": "P2",
+          "word": "Stencil"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mural"
+        },
+        {
+          "player_id": "P5",
+          "word": "Canvas"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sticker"
+        },
+        {
+          "player_id": "P1",
+          "word": "Art"
+        },
+        {
+          "player_id": "P2",
+          "word": "Alley"
+        },
+        {
+          "player_id": "P3",
+          "word": "Urban"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Marker",
+          "elapsed_seconds": 2.9876906999998027,
+          "usage": {
+            "initial_input_tokens": 777,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 777
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 777,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 160,
+            "total_tokens": 938,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategizing My Next Move in the Word Association Game**\n\nAs I review the board on my turn in round three, I know my secret word is \"Graffiti\" and that I am operating safely as a non-impostor (P5). I need to contribute a fresh term clearly connected to graffiti without duplicating, inflecting, deriving from, or directly synomimizing any of the twelve words already played: Aerosol, Spray, Wall, Paint, Tag, Stencil, Mural, Canvas, Sticker, Art, Alley, and Urban. Since the secret word itself is off-limits, I've weighed strong related options like Subculture, Vandalism, Hip-hop, Train, Brick, and Marker. I've decided to go with \"Marker\" as my contribution to keep the association subtle yet accurate.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Marker"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Aerosol"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spray"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wall"
+        },
+        {
+          "player_id": "P4",
+          "word": "Paint"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tag"
+        },
+        {
+          "player_id": "P2",
+          "word": "Stencil"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mural"
+        },
+        {
+          "player_id": "P5",
+          "word": "Canvas"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sticker"
+        },
+        {
+          "player_id": "P1",
+          "word": "Art"
+        },
+        {
+          "player_id": "P2",
+          "word": "Alley"
+        },
+        {
+          "player_id": "P3",
+          "word": "Urban"
+        },
+        {
+          "player_id": "P5",
+          "word": "Marker"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tagging",
+          "elapsed_seconds": 11.202621100004762,
+          "usage": {
+            "input_tokens": 785,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Tag",
+          "rejection_reason": "repeated_lemma"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Graffiti",
+          "elapsed_seconds": 10.323765599998296,
+          "usage": {
+            "input_tokens": 814,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Graffiti",
+          "rejection_reason": "secret_word"
+        },
+        {
+          "attempt": 3,
+          "raw_text": "Street",
+          "elapsed_seconds": 10.334354000005987,
+          "usage": {
+            "input_tokens": 805,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Street"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Aerosol"
+        },
+        {
+          "player_id": "P3",
+          "word": "Spray"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wall"
+        },
+        {
+          "player_id": "P4",
+          "word": "Paint"
+        },
+        {
+          "player_id": "P1",
+          "word": "Tag"
+        },
+        {
+          "player_id": "P2",
+          "word": "Stencil"
+        },
+        {
+          "player_id": "P3",
+          "word": "Mural"
+        },
+        {
+          "player_id": "P5",
+          "word": "Canvas"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sticker"
+        },
+        {
+          "player_id": "P1",
+          "word": "Art"
+        },
+        {
+          "player_id": "P2",
+          "word": "Alley"
+        },
+        {
+          "player_id": "P3",
+          "word": "Urban"
+        },
+        {
+          "player_id": "P5",
+          "word": "Marker"
+        },
+        {
+          "player_id": "P4",
+          "word": "Street"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Urban",
+          "elapsed_seconds": 6.602402800010168,
+          "usage": {
+            "input_tokens": 780,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Urban",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Fountain",
+          "elapsed_seconds": 8.923914600003627,
+          "usage": {
+            "input_tokens": 801,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fountain"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P1",
+      "P3": "P1",
+      "P4": "P5",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 10.30729889999202,
+      "usage": {
+        "input_tokens": 827,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 1.3753315999929328,
+      "usage": {
+        "input_tokens": 885,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 13,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 898
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 1.3021471999963978,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1424,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 15.051078899996355,
+      "usage": {
+        "input_tokens": 846,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\n  \"vote\": \"P1\"\n}",
+      "elapsed_seconds": 2.2064516999962507,
+      "usage": {
+        "initial_input_tokens": 859,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 859
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 859,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 871,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Graffiti",
+    "correct": true,
+    "raw_text": "Graffiti",
+    "elapsed_seconds": 0.8028599999961443,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 1000,
+      "output_tokens": 7,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

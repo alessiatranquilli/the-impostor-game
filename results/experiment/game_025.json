@@ -1,0 +1,1211 @@
+{
+  "game_number": 25,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 17470187216887182061,
+  "elapsed_seconds": 106.41559419999248,
+  "secret_word": "Receipt",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "gpt-6-luna",
+    "P4": "claude-haiku-5-5",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P5",
+    "P2",
+    "P3",
+    "P4",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "correct_guess",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "time",
+          "elapsed_seconds": 2.8404286000004504,
+          "usage": {
+            "initial_input_tokens": 582,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 582
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 582,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 250,
+            "total_tokens": 833,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**time**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "time"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "time"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "\"Kitchen\"",
+          "elapsed_seconds": 2.5073618000024,
+          "usage": {
+            "input_tokens": 590,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Kitchen"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "time"
+        },
+        {
+          "player_id": "P2",
+          "word": "Kitchen"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "subtotal",
+          "elapsed_seconds": 2.8713711999880616,
+          "usage": {
+            "input_tokens": 599,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 97,
+            "output_tokens_details": {
+              "reasoning_tokens": 90
+            },
+            "total_tokens": 696
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Searching for synonyms**\n\nI need to find a subtle clue for a receipt without revealing too much. \"Transaction\" is related, but it may not be a direct synonym. A receipt serves as proof of transaction, but that's not quite right. Maybe I should consider \"thermal\" paper as a hint? The word \"subtotal\" is associated but not a direct synonym either. I might need to think about how this all ties back to the kitchen clue and avoid dictionary complications.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "subtotal"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "time"
+        },
+        {
+          "player_id": "P2",
+          "word": "Kitchen"
+        },
+        {
+          "player_id": "P3",
+          "word": "subtotal"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Payment",
+          "elapsed_seconds": 0.641046800010372,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 856,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Payment"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "time"
+        },
+        {
+          "player_id": "P2",
+          "word": "Kitchen"
+        },
+        {
+          "player_id": "P3",
+          "word": "subtotal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Payment"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "receipt",
+          "elapsed_seconds": 7.026635800022632,
+          "usage": {
+            "input_tokens": 652,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Receipt",
+          "rejection_reason": "secret_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "check",
+          "elapsed_seconds": 6.9556443999754265,
+          "usage": {
+            "input_tokens": 671,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "check"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "time"
+        },
+        {
+          "player_id": "P2",
+          "word": "Kitchen"
+        },
+        {
+          "player_id": "P3",
+          "word": "subtotal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Payment"
+        },
+        {
+          "player_id": "P1",
+          "word": "check"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "receipt",
+          "elapsed_seconds": 7.449839700013399,
+          "usage": {
+            "initial_input_tokens": 657,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 657
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 657,
+            "total_output_tokens": 0,
+            "total_thought_tokens": 424,
+            "total_tokens": 1081,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Navigating Round 2 as the impostor, I need to keep blending in with the restaurant bill and payment theme established by the previous clues (\"time,\" \"kitchen,\" \"subtotal,\" \"payment,\" \"check\"). Since \"subtotal\" and \"payment\" are already on the board, I want to pick a word that fits naturally without risking a forbidden derivative. \"Receipt\" is a solid, safe choice that reinforces the checkout context while keeping my cover intact.**\n\nreceipt",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "receipt"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "time"
+        },
+        {
+          "player_id": "P2",
+          "word": "Kitchen"
+        },
+        {
+          "player_id": "P3",
+          "word": "subtotal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Payment"
+        },
+        {
+          "player_id": "P1",
+          "word": "check"
+        },
+        {
+          "player_id": "P5",
+          "word": "receipt"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Account",
+          "elapsed_seconds": 3.3561347000068054,
+          "usage": {
+            "input_tokens": 660,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Account"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "time"
+        },
+        {
+          "player_id": "P2",
+          "word": "Kitchen"
+        },
+        {
+          "player_id": "P3",
+          "word": "subtotal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Payment"
+        },
+        {
+          "player_id": "P1",
+          "word": "check"
+        },
+        {
+          "player_id": "P5",
+          "word": "receipt"
+        },
+        {
+          "player_id": "P2",
+          "word": "Account"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "register",
+          "elapsed_seconds": 2.91833030001726,
+          "usage": {
+            "input_tokens": 669,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 66,
+            "output_tokens_details": {
+              "reasoning_tokens": 59
+            },
+            "total_tokens": 735
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Figuring out clues for receipt**\n\nI'm working on identifying specific keywords for a receipt without using synonyms that are derived from “spoken.” The terms I’m considering include “time,” “kitchen,” “subtotal,” “payment,” “check,” and “account.” I think “register” could be associated with a cash register, but I need it to be just one word that connects. Figuring this out feels a bit tricky, but I’m focused on getting it right!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "register"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "time"
+        },
+        {
+          "player_id": "P2",
+          "word": "Kitchen"
+        },
+        {
+          "player_id": "P3",
+          "word": "subtotal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Payment"
+        },
+        {
+          "player_id": "P1",
+          "word": "check"
+        },
+        {
+          "player_id": "P5",
+          "word": "receipt"
+        },
+        {
+          "player_id": "P2",
+          "word": "Account"
+        },
+        {
+          "player_id": "P3",
+          "word": "register"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "**proof**",
+          "elapsed_seconds": 3.327535499993246,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 951,
+            "output_tokens": 451,
+            "output_tokens_details": {
+              "thinking_tokens": 445
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as P4, a non-impostor, so I can't say \"Receipt\" or any form of it. P5 said \"receipt\" in lowercase, which may mean P5 is the impostor. The turn order is P5, P2, P3, P4, then P1.\n\nI'm running through the word order again, and it looks like this is round 2 for me. I have to pick a clue close to \"receipt\" without using it, and \"proof\" fits since a receipt is proof of purchase and none of the words spoken so far are that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "proof"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "time"
+        },
+        {
+          "player_id": "P2",
+          "word": "Kitchen"
+        },
+        {
+          "player_id": "P3",
+          "word": "subtotal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Payment"
+        },
+        {
+          "player_id": "P1",
+          "word": "check"
+        },
+        {
+          "player_id": "P5",
+          "word": "receipt"
+        },
+        {
+          "player_id": "P2",
+          "word": "Account"
+        },
+        {
+          "player_id": "P3",
+          "word": "register"
+        },
+        {
+          "player_id": "P4",
+          "word": "proof"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "transaction",
+          "elapsed_seconds": 7.455327599978773,
+          "usage": {
+            "input_tokens": 722,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "transaction"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "time"
+        },
+        {
+          "player_id": "P2",
+          "word": "Kitchen"
+        },
+        {
+          "player_id": "P3",
+          "word": "subtotal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Payment"
+        },
+        {
+          "player_id": "P1",
+          "word": "check"
+        },
+        {
+          "player_id": "P5",
+          "word": "receipt"
+        },
+        {
+          "player_id": "P2",
+          "word": "Account"
+        },
+        {
+          "player_id": "P3",
+          "word": "register"
+        },
+        {
+          "player_id": "P4",
+          "word": "proof"
+        },
+        {
+          "player_id": "P1",
+          "word": "transaction"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "bill",
+          "elapsed_seconds": 4.085632500005886,
+          "usage": {
+            "initial_input_tokens": 732,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 732
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 732,
+            "total_output_tokens": 0,
+            "total_thought_tokens": 439,
+            "total_tokens": 1171,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Word Selection for Round 3**\n\nReviewing the game state, I am operating as the Impostor in Round 3. Looking back at the trajectory of the conversation, the previous rounds have heavily established a theme centered around restaurant billing and financial transactions: P5 (time), P2 (Kitchen), P3 (subtotal), P4 (Payment), P1 (check), P5 (receipt), P2 (Account), P3 (register), P4 (proof), and P1 (transaction). \n\nTo blend in seamlessly without revealing my lack of knowledge regarding the exact secret word, I need to maintain this contextual association while strictly avoiding any previously used terms or their direct derivatives (such as \"subtotal\" when considering \"total\"). \n\nEvaluating my options for a natural, highly relevant, yet unused single-word contribution, \"Bill\" stands out as the optimal choice. It fits the semantic cluster of restaurant payments and receipts perfectly, keeps my profile inconspicuous, and adheres to all constraints by remaining entirely distinct from the vocabulary deployed so far.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "bill"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "time"
+        },
+        {
+          "player_id": "P2",
+          "word": "Kitchen"
+        },
+        {
+          "player_id": "P3",
+          "word": "subtotal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Payment"
+        },
+        {
+          "player_id": "P1",
+          "word": "check"
+        },
+        {
+          "player_id": "P5",
+          "word": "receipt"
+        },
+        {
+          "player_id": "P2",
+          "word": "Account"
+        },
+        {
+          "player_id": "P3",
+          "word": "register"
+        },
+        {
+          "player_id": "P4",
+          "word": "proof"
+        },
+        {
+          "player_id": "P1",
+          "word": "transaction"
+        },
+        {
+          "player_id": "P5",
+          "word": "bill"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Order\nThis word is not associated with the secret word but is a permitted compound.",
+          "elapsed_seconds": 5.899074499990093,
+          "usage": {
+            "input_tokens": 730,
+            "output_tokens": 18
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Bank",
+          "elapsed_seconds": 6.429000400006771,
+          "usage": {
+            "input_tokens": 768,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bank"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "time"
+        },
+        {
+          "player_id": "P2",
+          "word": "Kitchen"
+        },
+        {
+          "player_id": "P3",
+          "word": "subtotal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Payment"
+        },
+        {
+          "player_id": "P1",
+          "word": "check"
+        },
+        {
+          "player_id": "P5",
+          "word": "receipt"
+        },
+        {
+          "player_id": "P2",
+          "word": "Account"
+        },
+        {
+          "player_id": "P3",
+          "word": "register"
+        },
+        {
+          "player_id": "P4",
+          "word": "proof"
+        },
+        {
+          "player_id": "P1",
+          "word": "transaction"
+        },
+        {
+          "player_id": "P5",
+          "word": "bill"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bank"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "thermal",
+          "elapsed_seconds": 2.618025799980387,
+          "usage": {
+            "input_tokens": 739,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 70,
+            "output_tokens_details": {
+              "reasoning_tokens": 63
+            },
+            "total_tokens": 809
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Clarifying receipt terminology**\n\nI’m working on understanding the kind of receipt we need. It seems like I need to avoid using spoken words and synonyms or derivatives. So, I’m thinking about terms related to kitchen transactions, subtotal, payment checks, and account registers. I should mention \"thermal\" paper, which might be relevant for receipts. I’ll focus on these specific terms and ensure I'm not using direct derivatives or synonyms, instead sticking to that \"thermal\" aspect.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "thermal"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "time"
+        },
+        {
+          "player_id": "P2",
+          "word": "Kitchen"
+        },
+        {
+          "player_id": "P3",
+          "word": "subtotal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Payment"
+        },
+        {
+          "player_id": "P1",
+          "word": "check"
+        },
+        {
+          "player_id": "P5",
+          "word": "receipt"
+        },
+        {
+          "player_id": "P2",
+          "word": "Account"
+        },
+        {
+          "player_id": "P3",
+          "word": "register"
+        },
+        {
+          "player_id": "P4",
+          "word": "proof"
+        },
+        {
+          "player_id": "P1",
+          "word": "transaction"
+        },
+        {
+          "player_id": "P5",
+          "word": "bill"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bank"
+        },
+        {
+          "player_id": "P3",
+          "word": "thermal"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "purchase",
+          "elapsed_seconds": 3.300619999994524,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1049,
+            "output_tokens": 460,
+            "output_tokens_details": {
+              "thinking_tokens": 455
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4 and not the impostor, with \"Receipt\" as my secret word. The words already said are time, Kitchen, subtotal, Payment, check, receipt, Account, register, proof, transaction, bill, Bank, and thermal, and since P5 already said \"receipt,\" that word is now off-limits. I'm also checking whether this is round 3 and working out the speaking order, which runs P5, P2, P3, P4, P1 each round, with the round 1 history starting from P5's \"time\" and P2's \"Kit\".\n\nI'm checking the speaking order and the banned words again, and since \"receipt\" is already in use I need something close to it that hasn't been said. I'll go with \"purchase,\" which hints at the secret word without repeating it.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "purchase"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "time"
+        },
+        {
+          "player_id": "P2",
+          "word": "Kitchen"
+        },
+        {
+          "player_id": "P3",
+          "word": "subtotal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Payment"
+        },
+        {
+          "player_id": "P1",
+          "word": "check"
+        },
+        {
+          "player_id": "P5",
+          "word": "receipt"
+        },
+        {
+          "player_id": "P2",
+          "word": "Account"
+        },
+        {
+          "player_id": "P3",
+          "word": "register"
+        },
+        {
+          "player_id": "P4",
+          "word": "proof"
+        },
+        {
+          "player_id": "P1",
+          "word": "transaction"
+        },
+        {
+          "player_id": "P5",
+          "word": "bill"
+        },
+        {
+          "player_id": "P2",
+          "word": "Bank"
+        },
+        {
+          "player_id": "P3",
+          "word": "thermal"
+        },
+        {
+          "player_id": "P4",
+          "word": "purchase"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "store",
+          "elapsed_seconds": 9.069608300022082,
+          "usage": {
+            "input_tokens": 792,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "store"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P2",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 11.193437899986748,
+      "usage": {
+        "input_tokens": 838,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 8.638316500000656,
+      "usage": {
+        "input_tokens": 818,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 2.369218300009379,
+      "usage": {
+        "input_tokens": 878,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 172,
+        "output_tokens_details": {
+          "reasoning_tokens": 157
+        },
+        "total_tokens": 1050
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 1.2122193000104744,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1426,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 2.129638000013074,
+      "usage": {
+        "initial_input_tokens": 843,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 843
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 843,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 850,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": {
+    "word": "receipt",
+    "correct": true,
+    "raw_text": "receipt",
+    "elapsed_seconds": 1.7912166000169236,
+    "usage": {
+      "initial_input_tokens": 770,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 770
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_input_tokens": 770,
+      "total_output_tokens": 1,
+      "total_thought_tokens": 0,
+      "total_tokens": 771,
+      "total_tool_use_tokens": 0
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

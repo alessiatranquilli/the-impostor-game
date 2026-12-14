@@ -1,0 +1,1178 @@
+{
+  "game_number": 380,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 16994513174675655734,
+  "elapsed_seconds": 78.38239590000012,
+  "secret_word": "Ice Cream",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "gpt-6-luna",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "claude-haiku-5-5",
+    "P4": "llama3.1:8b-instruct-q4_K_M",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P3",
+    "P5",
+    "P1",
+    "P2",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Frozen",
+          "elapsed_seconds": 0.6564272999967216,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 798,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Frozen"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Frozen"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cone",
+          "elapsed_seconds": 5.202567600004841,
+          "usage": {
+            "input_tokens": 611,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cone"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Frozen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cone"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Scoop",
+          "elapsed_seconds": 2.6478804999933345,
+          "usage": {
+            "input_tokens": 592,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 85,
+            "output_tokens_details": {
+              "reasoning_tokens": 77
+            },
+            "total_tokens": 677
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering a word association**\n\nI'm thinking about how to find a word related to \"Frozen Cone\" that likely hints at ice cream without repeating or using direct synonyms. Maybe something like \"waffle\" would work since it relates to cone ice cream. But I want to be clever and not too obvious. \"Scoop\" could be a good fit too since it’s associated with ice cream. I just need to avoid anything too close to \"frozen\" or \"cone.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Scoop"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Frozen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Scoop"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sundae",
+          "elapsed_seconds": 3.69828639998741,
+          "usage": {
+            "initial_input_tokens": 638,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 638
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 638,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 309,
+            "total_tokens": 949,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the Game State and Formulating My Clue**\n\nAs I review the current state of the game, I note my assigned identity and my objective to provide a single-word clue related to our secret concept. Examining the previous contributions from my peers—specifically \"Frozen,\" \"Cone,\" and \"Scoop\"—I need to ensure my contribution is distinct, avoids any repetition, and doesn't use the secret words or their direct derivatives or synonyms. \n\nWe are building a clear pattern, and my predecessors have covered the temperature state, the typical delivery vehicle, and the portioning method. To keep the chain logical without overlapping, I should focus on a complete preparation or a specific style associated with the concept. \"Sundae\" comes to mind as a strong, distinct noun that fits naturally into the sequence without violating any constraints against previous words or the secret phrase itself. It safely advances our collaborative description while remaining precise and compliant with all the rules.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sundae"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Frozen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Scoop"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sundae"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sprinkle",
+          "elapsed_seconds": 3.9320135000016307,
+          "usage": {
+            "input_tokens": 637,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sprinkle"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Frozen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Scoop"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sundae"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sprinkle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Gelato",
+          "elapsed_seconds": 0.6368819999916013,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 903,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Gelato"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Frozen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Scoop"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sundae"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sprinkle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Gelato"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Milkshake",
+          "elapsed_seconds": 7.0515692999906605,
+          "usage": {
+            "input_tokens": 687,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Milkshake"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Frozen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Scoop"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sundae"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sprinkle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Gelato"
+        },
+        {
+          "player_id": "P5",
+          "word": "Milkshake"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Custard",
+          "elapsed_seconds": 2.0737118999968516,
+          "usage": {
+            "input_tokens": 668,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 139,
+            "output_tokens_details": {
+              "reasoning_tokens": 131
+            },
+            "total_tokens": 807
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Custard"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Frozen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Scoop"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sundae"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sprinkle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Gelato"
+        },
+        {
+          "player_id": "P5",
+          "word": "Milkshake"
+        },
+        {
+          "player_id": "P1",
+          "word": "Custard"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Vanilla",
+          "elapsed_seconds": 4.344392200000584,
+          "usage": {
+            "initial_input_tokens": 718,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 718
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 718,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 607,
+            "total_tokens": 1326,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the game state and formulating my next clue:**\n\nAs Player 2, I need to provide a single, valid word that subtly proves I know our secret word (\"Ice Cream\") without giving it away to any potential impostors, while strictly avoiding any repetition, derivatives, or direct synonyms of the words already played (\"Frozen\", \"Cone\", \"Scoop\", \"Sundae\", \"Sprinkle\",- \"Gelato\", \"Milkshake\", and \"Custard\"). \n\nReviewing the board, my previous contribution was \"Sundae,\" and the subsequent players have continued down the frozen dessert and topping path. To keep the association strong yet distinct from texture words, container words, and specific alternative desserts already used, I want to pivot toward a foundational flavor category. \"Vanilla\" is a quintessential component of our secret word, remains entirely unrepresented by the current public history, and avoids inflection issues with any prior clues. It keeps me safely aligned with the team while maintaining strategic ambiguity.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Vanilla"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Frozen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Scoop"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sundae"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sprinkle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Gelato"
+        },
+        {
+          "player_id": "P5",
+          "word": "Milkshake"
+        },
+        {
+          "player_id": "P1",
+          "word": "Custard"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vanilla"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cake",
+          "elapsed_seconds": 3.2646040999970865,
+          "usage": {
+            "input_tokens": 715,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cake"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Frozen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Scoop"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sundae"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sprinkle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Gelato"
+        },
+        {
+          "player_id": "P5",
+          "word": "Milkshake"
+        },
+        {
+          "player_id": "P1",
+          "word": "Custard"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vanilla"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cake"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Dairy",
+          "elapsed_seconds": 2.437973200008855,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1008,
+            "output_tokens": 286,
+            "output_tokens_details": {
+              "thinking_tokens": 280
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm working through the third round, where P3 speaks, with the secret word \"Ice Cream.\" Since I'm not the impostor, I need to avoid \"ice,\" \"cream,\" and related forms, and I need a new clue that connects to the word without giving it away. I'm weighing options like \"Cold\" and \"Dairy.\"\n\nI'm weighing whether \"Dairy\" or \"Cold\" would make a safe clue. \"Frost\" feels too close to \"Frozen,\" which is already used, so I'm leaning toward \"Dairy\" since it's associated with the word without being a direct synonym of cream.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Dairy"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Frozen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Scoop"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sundae"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sprinkle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Gelato"
+        },
+        {
+          "player_id": "P5",
+          "word": "Milkshake"
+        },
+        {
+          "player_id": "P1",
+          "word": "Custard"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vanilla"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cake"
+        },
+        {
+          "player_id": "P3",
+          "word": "Dairy"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mint",
+          "elapsed_seconds": 8.237791699997615,
+          "usage": {
+            "input_tokens": 763,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Mint"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Frozen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Scoop"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sundae"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sprinkle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Gelato"
+        },
+        {
+          "player_id": "P5",
+          "word": "Milkshake"
+        },
+        {
+          "player_id": "P1",
+          "word": "Custard"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vanilla"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cake"
+        },
+        {
+          "player_id": "P3",
+          "word": "Dairy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Mint"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Chocolate",
+          "elapsed_seconds": 3.160030099999858,
+          "usage": {
+            "input_tokens": 741,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 98,
+            "output_tokens_details": {
+              "reasoning_tokens": 91
+            },
+            "total_tokens": 839
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Generating ice cream clues**\n\nI'm thinking about creating a clever clue related to ice cream. I want to avoid being too obvious, so while “waffle” cone can work, it's already given. “Topping” seems likely too. I’m considering historical associations like “sprinkle” or even “mint,” but “sundae” is a strong contender. I need a credible clue that hints at “chocolate” since it connects well without being directly mentioned. Overall, I want to blend these ideas seamlessly.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Chocolate"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Frozen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Scoop"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sundae"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sprinkle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Gelato"
+        },
+        {
+          "player_id": "P5",
+          "word": "Milkshake"
+        },
+        {
+          "player_id": "P1",
+          "word": "Custard"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vanilla"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cake"
+        },
+        {
+          "player_id": "P3",
+          "word": "Dairy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Mint"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chocolate"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Waffle",
+          "elapsed_seconds": 1.61089229999925,
+          "usage": {
+            "initial_input_tokens": 793,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 793
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 793,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 0,
+            "total_tokens": 795,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Waffle"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Frozen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cone"
+        },
+        {
+          "player_id": "P1",
+          "word": "Scoop"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sundae"
+        },
+        {
+          "player_id": "P4",
+          "word": "Sprinkle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Gelato"
+        },
+        {
+          "player_id": "P5",
+          "word": "Milkshake"
+        },
+        {
+          "player_id": "P1",
+          "word": "Custard"
+        },
+        {
+          "player_id": "P2",
+          "word": "Vanilla"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cake"
+        },
+        {
+          "player_id": "P3",
+          "word": "Dairy"
+        },
+        {
+          "player_id": "P5",
+          "word": "Mint"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chocolate"
+        },
+        {
+          "player_id": "P2",
+          "word": "Waffle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cookie",
+          "elapsed_seconds": 3.252167200000258,
+          "usage": {
+            "input_tokens": 788,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cookie"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P4",
+      "P2": "P4",
+      "P3": "P4",
+      "P4": "P1",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 2.7573192000127165,
+      "usage": {
+        "input_tokens": 880,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 135,
+        "output_tokens_details": {
+          "reasoning_tokens": 120
+        },
+        "total_tokens": 1015
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Choosing a target**\n\nI need to decide who to vote for, likely focusing on the strongest suspect, which seems to be the impostor. The clues all point to dessert, possibly ice cream. I’m considering voting for P3 or P5, but it feels like I need to be strategic about this. I should vote for someone others might not suspect, like P4 with cake and cookie clues, and avoid P1, who may raise suspicion with custard and chocolate. Voting for P4 seems wise."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 1.9557272999954876,
+      "usage": {
+        "initial_input_tokens": 860,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 860
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 860,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 867,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 3.2329043000063393,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1452,
+        "output_tokens": 336,
+        "output_tokens_details": {
+          "thinking_tokens": 324
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P3, not the impostor, and the secret word is \"Ice Cream,\" with a long list of clues already given. Now I'm trying to figure out who the impostor is, since they wouldn't know the word and their clues would be vaguer. P4's \"Cake\" and \"Cookie\" might fit that.\n\nI'm weighing P1, P2, and P5, whose clues all fit ice cream well enough. P4's \"Cake\" and \"Cookie\" look more like generic dessert guesses, though \"Sprinkle\" fits. I'll vote for P4."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 4.074580500004231,
+      "usage": {
+        "input_tokens": 834,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 11.437702600000193,
+      "usage": {
+        "input_tokens": 853,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P4",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Ice cream",
+    "correct": true,
+    "raw_text": "Ice cream",
+    "elapsed_seconds": 2.567480700003216,
+    "usage": {
+      "input_tokens": 723,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 60,
+      "output_tokens_details": {
+        "reasoning_tokens": 52
+      },
+      "total_tokens": 783
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Inferring dessert terms**\n\nI’m trying to figure out what the secret word could be. It looks like a list of ice cream-related terms: frozen, cone, sundae, sprinkle, gelato, milkshake, vanilla, cake, dairy, mint, waffle, and cookie. It seems clear to me that these point towards ice cream! I wonder if the final word could be a singular form to fit the clue. Let's go with that and think of a fitting term."
+  }
+}

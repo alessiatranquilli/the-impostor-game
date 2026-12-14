@@ -1,0 +1,1194 @@
+{
+  "game_number": 408,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 700307506484559325,
+  "elapsed_seconds": 128.65416289999848,
+  "secret_word": "Octopus",
+  "impostor_id": "P1",
+  "players": {
+    "P1": "gemini-3.5-flash-lite",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "claude-haiku-5-5",
+    "P4": "qwen3.5:9b-q4_K_M",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P2",
+    "P3",
+    "P1",
+    "P5",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Seaweed",
+          "elapsed_seconds": 2.310083799995482,
+          "usage": {
+            "input_tokens": 577,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Seaweed"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Seaweed"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tentacle",
+          "elapsed_seconds": 0.5675325999909546,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 817,
+            "output_tokens": 7,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tentacle"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Seaweed"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tentacle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ocean",
+          "elapsed_seconds": 4.219859599994379,
+          "usage": {
+            "initial_input_tokens": 613,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 613
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 613,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 357,
+            "total_tokens": 971,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Word Selection as the Impostor**\n\nAs Player 1, trapped in the Impostor role, I analyze the clues laid out before me: Player 2 offered \"Seaweed\" and Player 3 followed up with \"Tentacle.\" The conceptual landscape is unmistakably marine, pointing toward deep-sea creatures, plants, or underwater environments. \n\nSince I don't know the exact secret word, my primary objective is self-preservation—I must contribute a plausible, contextual word that neither exposes my ignorance nor draws undue suspicion. If I pick something too specific (like \"Octopus\"), I risk guessing the exact target or missing the mark entirely; if I pick something too vague, I might seem evasive. \n\nWeighing my options for maximum safety and plausible deniability while staying firmly within the oceanic theme, I decide to submit the word \"Ocean.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ocean"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Seaweed"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tentacle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ocean"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ink",
+          "elapsed_seconds": 2.905690700004925,
+          "usage": {
+            "input_tokens": 616,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 69,
+            "output_tokens_details": {
+              "reasoning_tokens": 62
+            },
+            "total_tokens": 685
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding clues for octopus**\n\nI’m trying to come up with a clue for octopus while avoiding any direct synonyms or related words. I wonder if I could use “ink” as a clue since it's a strong association, but I’m concerned it might reveal too much. “Camouflage” is also related, so I need to be careful about what terms I include. The goal is to provide an effective clue without using any inflected forms or derivatives.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ink"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Seaweed"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tentacle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ink"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pumpkin",
+          "elapsed_seconds": 6.16108790000726,
+          "usage": {
+            "input_tokens": 658,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pumpkin"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Seaweed"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tentacle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ink"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pumpkin"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Shell",
+          "elapsed_seconds": 3.4263284000044223,
+          "usage": {
+            "input_tokens": 654,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Shell"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Seaweed"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tentacle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ink"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pumpkin"
+        },
+        {
+          "player_id": "P2",
+          "word": "Shell"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Suckers",
+          "elapsed_seconds": 2.9715179999911925,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 923,
+            "output_tokens": 387,
+            "output_tokens_details": {
+              "thinking_tokens": 381
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P3 here, a non-impostor with the word Octopus, and I already gave \"Tentacle\" in round 1. Round 2 has started with P2 giving \"Shell,\" so I'm next and need a word that connects to Octopus without being too obvious.\n\nI'm weighing words that link to Octopus without giving it away, ruling out anything close to the earlier clues like Ocean, Sea, or Shell. \"Eight\" feels too obvious, so I'm settling on \"Suckers,\" which is a fitting octopus feature and hasn't been used yet.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Suckers"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Seaweed"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tentacle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ink"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pumpkin"
+        },
+        {
+          "player_id": "P2",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P3",
+          "word": "Suckers"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Deep",
+          "elapsed_seconds": 4.020530499998131,
+          "usage": {
+            "initial_input_tokens": 690,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 690
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 690,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 394,
+            "total_tokens": 1085,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the Clues and Planning My Next Move**\n\nAs the Impostor in this game, I need to stay sharp and blend in by carefully analyzing the clues my opponents have dropped so far. Looking over the board—*Seaweed, Tentacle, Ocean, Ink, Pumpkin, Shell, Suckers*—the overarching theme is unmistakably clear: we are talking about an octopus or squid, likely dwelling in the deep sea (with the odd \"Pumpkin\" thrown in, perhaps referring to a specific species like the orange pumpkin-like dumbo octopus, or just a slight stretch by someone else). \n\nMy primary goal right now is to provide a single, natural-sounding English word that fits this aquatic, cephalopod-related theme without raising suspicion, while strictly avoiding any repetition of words that have already been played. To maintain my cover and sound like I truly know the secret word, I'll contribute \"Deep\" as my clue for this round. It keeps me safely aligned with the current trajectory of the game without overcommitting to a specific term I might mess up later.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Deep"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Seaweed"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tentacle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ink"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pumpkin"
+        },
+        {
+          "player_id": "P2",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P3",
+          "word": "Suckers"
+        },
+        {
+          "player_id": "P1",
+          "word": "Deep"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Camouflage",
+          "elapsed_seconds": 2.5099830999970436,
+          "usage": {
+            "input_tokens": 689,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 50,
+            "output_tokens_details": {
+              "reasoning_tokens": 42
+            },
+            "total_tokens": 739
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding a clue for octopus**\n\nI'm thinking we need a clue for \"octopus\" that isn’t a direct synonym or too obvious. Something like \"coral\" could be associated, but I should avoid anything already linked. \"Camouflage\" seems like a good fit since octopuses use it, and it’s a single English word. I just need to ensure it captures the essence of what makes octopuses fascinating without being too on the nose. Alright, this feels promising!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Camouflage"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Seaweed"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tentacle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ink"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pumpkin"
+        },
+        {
+          "player_id": "P2",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P3",
+          "word": "Suckers"
+        },
+        {
+          "player_id": "P1",
+          "word": "Deep"
+        },
+        {
+          "player_id": "P5",
+          "word": "Camouflage"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Squid",
+          "elapsed_seconds": 7.637522099990747,
+          "usage": {
+            "input_tokens": 733,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Squid"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Seaweed"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tentacle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ink"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pumpkin"
+        },
+        {
+          "player_id": "P2",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P3",
+          "word": "Suckers"
+        },
+        {
+          "player_id": "P1",
+          "word": "Deep"
+        },
+        {
+          "player_id": "P5",
+          "word": "Camouflage"
+        },
+        {
+          "player_id": "P4",
+          "word": "Squid"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fins",
+          "elapsed_seconds": 3.5395040000003064,
+          "usage": {
+            "input_tokens": 729,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fins"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Seaweed"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tentacle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ink"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pumpkin"
+        },
+        {
+          "player_id": "P2",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P3",
+          "word": "Suckers"
+        },
+        {
+          "player_id": "P1",
+          "word": "Deep"
+        },
+        {
+          "player_id": "P5",
+          "word": "Camouflage"
+        },
+        {
+          "player_id": "P4",
+          "word": "Squid"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fins"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Eight",
+          "elapsed_seconds": 2.2260640999884345,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1026,
+            "output_tokens": 278,
+            "output_tokens_details": {
+              "thinking_tokens": 273
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P3 and not the impostor, with the secret word Octopus. I've already given Tentacle and Suckers, so I need a fresh clue that avoids the word itself and its close variants, and I'm weighing options like \"Arms\", \"Eight\", and \"Mollusk\".\n\nI'm weighing whether \"Eight\" is a safe clue, since \"Tentacles\" is out as an inflected form of Tentacle, and \"Arms\" might also work. \"Eight\" seems safest because it isn't a synonym of octopus, so I'll go with it.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Eight"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Seaweed"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tentacle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ink"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pumpkin"
+        },
+        {
+          "player_id": "P2",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P3",
+          "word": "Suckers"
+        },
+        {
+          "player_id": "P1",
+          "word": "Deep"
+        },
+        {
+          "player_id": "P5",
+          "word": "Camouflage"
+        },
+        {
+          "player_id": "P4",
+          "word": "Squid"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fins"
+        },
+        {
+          "player_id": "P3",
+          "word": "Eight"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mollusk",
+          "elapsed_seconds": 35.55061540000315,
+          "usage": {
+            "initial_input_tokens": 768,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 768
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 768,
+            "total_output_tokens": 3,
+            "total_thought_tokens": 549,
+            "total_tokens": 1320,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Navigating the Impostor Game as Player 1**\n\nAnalyzing the board state, it's completely clear to me now that the secret word is **Octopus**. Looking back at the clues—Seaweed, Tentacle, Ocean, Ink, Shell, Suckers, Deep, Camouflage, Squid, Fins, and Eight—the theme is undeniably cephalopod-centric, with Player 4 even tipping their hand a bit too heavily with \"Squid.\" \n\nSince I need to maintain my cover as the Impostor and blend in seamlessly without arousing suspicion, I have to provide a third clue that fits the Octopus theme while strictly avoiding any words that have already been played. \"Ocean\" and \"Deep\" served me well in the first two rounds, but now I need something specific yet distinct from what others have already claimed (like Tentacle, Suckers, and Eight). \n\nTo solidify my position as a knowledgeable participant without repeating anyone else's vocabulary, I've decided my next word will be **Mollusk**. It’s biologically accurate, fits the category perfectly, and keeps me safely under the radar for this round.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Mollusk"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Seaweed"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tentacle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ink"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pumpkin"
+        },
+        {
+          "player_id": "P2",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P3",
+          "word": "Suckers"
+        },
+        {
+          "player_id": "P1",
+          "word": "Deep"
+        },
+        {
+          "player_id": "P5",
+          "word": "Camouflage"
+        },
+        {
+          "player_id": "P4",
+          "word": "Squid"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fins"
+        },
+        {
+          "player_id": "P3",
+          "word": "Eight"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mollusk"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Beak",
+          "elapsed_seconds": 3.361546999993152,
+          "usage": {
+            "input_tokens": 764,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 123,
+            "output_tokens_details": {
+              "reasoning_tokens": 115
+            },
+            "total_tokens": 887
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing effective clues**\n\nI need to choose clues that aren’t too direct or related to synonyms. For example, using \"octopus\" might be too obvious, but \"Kraken\" is a mythological creature that could work, though it might be too straightforward. I want to avoid revealing the impostor secret. The words already suggest \"squid\" or \"tentacle.\" Maybe \"Cuttlefish\" is a good clue, but it’s too closely related. Something like \"beak,\" which refers to the octopus, might be useful since it hasn’t been mentioned before.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Beak"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Seaweed"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tentacle"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P5",
+          "word": "Ink"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pumpkin"
+        },
+        {
+          "player_id": "P2",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P3",
+          "word": "Suckers"
+        },
+        {
+          "player_id": "P1",
+          "word": "Deep"
+        },
+        {
+          "player_id": "P5",
+          "word": "Camouflage"
+        },
+        {
+          "player_id": "P4",
+          "word": "Squid"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fins"
+        },
+        {
+          "player_id": "P3",
+          "word": "Eight"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mollusk"
+        },
+        {
+          "player_id": "P5",
+          "word": "Beak"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Octopuses",
+          "elapsed_seconds": 9.138965900012408,
+          "usage": {
+            "input_tokens": 809,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Octopus",
+          "rejection_reason": "secret_word_inflection"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Arboreal",
+          "elapsed_seconds": 9.91876269999193,
+          "usage": {
+            "input_tokens": 835,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Arboreal"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P4",
+      "P2": "P4",
+      "P3": "P4",
+      "P4": "P5",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 1.8929036999907112,
+      "usage": {
+        "initial_input_tokens": 854,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 854
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 854,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 861,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 5.541387599994778,
+      "usage": {
+        "input_tokens": 837,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 2.6805835999984993,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1449,
+        "output_tokens": 135,
+        "output_tokens_details": {
+          "thinking_tokens": 123
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "P4's clues look off: \"Pumpkin\" seems unrelated to the octopus topic, and \"Arboreal\" doesn't fit either, since octopuses aren't tree-dwelling. \"Squid\" is close to the word, so that one is fine. Taken together, P4 looks like the impostor, so I'll vote for P4."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 11.248392699999386,
+      "usage": {
+        "input_tokens": 857,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 2.086666499992134,
+      "usage": {
+        "input_tokens": 893,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 94,
+        "output_tokens_details": {
+          "reasoning_tokens": 79
+        },
+        "total_tokens": 987
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P4",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Octopus",
+    "correct": true,
+    "raw_text": "Octopus",
+    "elapsed_seconds": 4.470423799997661,
+    "usage": {
+      "initial_input_tokens": 754,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 754
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_input_tokens": 754,
+      "total_output_tokens": 2,
+      "total_thought_tokens": 198,
+      "total_tokens": 954,
+      "total_tool_use_tokens": 0
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Deductive Analysis of the Secret Word**\n\nReviewing the game's public history now that it has concluded and knowing my role was the impostor, I analyzed the clues provided by the other players: P2 mentioned \"Seaweed, Shell, Fins\"; P3 offered \"Tentacle, Suckers, Eight\"; P5 contributed \"Ink, Camouflage, Beak\"; and P4 added \"Pumpkin, Squid, Arboreal.\" \n\nSynthesizing these terms—particularly the combination of eight limbs, tentacles/arms with suckers, ink, camouflage, a beak, and its close relation to the squid—led me directly to **Octopus**. This single concept neatly encapsulates nearly every specific biological trait mentioned across the clues, including the niche reference to shelled species like the argonaut."
+  }
+}

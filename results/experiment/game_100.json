@@ -1,0 +1,1195 @@
+{
+  "game_number": 100,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 11808529524132526409,
+  "elapsed_seconds": 215.60486750000018,
+  "secret_word": "Venice",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "gpt-6-luna",
+    "P2": "claude-haiku-5-5",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P3",
+    "P1",
+    "P5",
+    "P2",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Gondolas",
+          "elapsed_seconds": 2.785132799999701,
+          "usage": {
+            "input_tokens": 577,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Gondolas"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Gondolas"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Canal",
+          "elapsed_seconds": 1.7860401999996611,
+          "usage": {
+            "input_tokens": 588,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 41,
+            "output_tokens_details": {
+              "reasoning_tokens": 33
+            },
+            "total_tokens": 629
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering Venice clues**\n\nI need to find a clue related to Venice without directly using synonyms or referencing its gondolas. This has to be something linked to the concept of canals, but it can't be an outright synonym. I’m wondering what single word could capture that essence effectively; something that evokes the imagery or feel of Venice without being too on-the-nose. It's a fun challenge to think creatively about this!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Canal"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Gondolas"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canal"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bridges",
+          "elapsed_seconds": 6.551736499999606,
+          "usage": {
+            "input_tokens": 628,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bridges"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Gondolas"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canal"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bridges"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Italy",
+          "elapsed_seconds": 2.6454296000001705,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 844,
+            "output_tokens": 163,
+            "output_tokens_details": {
+              "thinking_tokens": 158
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor here and don't know the secret word, so I need to offer something plausible without giving that away. Venice seems the likeliest secret given the clues, but saying it outright is risky if it's something else. I'm leaning toward a safer, more generic word like \"Water.\"\n\nI'm weighing whether to just say \"Italy\" or go with something safer like \"Water\", since I'd rather not reveal that I don't know the word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Italy"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Gondolas"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canal"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bridges"
+        },
+        {
+          "player_id": "P2",
+          "word": "Italy"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Lagoon",
+          "elapsed_seconds": 3.145471699999689,
+          "usage": {
+            "initial_input_tokens": 656,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 656
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 656,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 173,
+            "total_tokens": 831,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Clue Selection for the Secret Word \"Venice\"**\n\nReviewing the current game state, I’ve confirmed my role as P4 (non-impostor) with the secret word \"Venice.\" Looking over the public history—where P3 offered \"Gondolas,\" P1 said \"Canal,\" P5 contributed \"Bridges,\" and P2 guessed \"Italy\"—I see that the most obvious geographic and structural associations have already been heavily mined. \n\nI am strictly prohibited from using the secret word, any of those previously played terms, or their direct synonyms and inflected forms. Brainstorming alternative angles like \"Water,\" \"Carnival,\" \"Mask,\" \"Saint,\" or \"Mark,\" I want to pick something that cleverly points toward the unique geography of the city without stepping on anyone else's toes or risking a direct synonym violation. While \"Water\" feels a bit too close to \"Canal,\" settling on \"Lagoon\" strikes the right balance—it's scientifically and geographically accurate to how Venice is built, remains distinct from the previous clues, and safely avoids the forbidden word list.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Lagoon"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Gondolas"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canal"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bridges"
+        },
+        {
+          "player_id": "P2",
+          "word": "Italy"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lagoon"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Gondoliers",
+          "elapsed_seconds": 3.7392762999998013,
+          "usage": {
+            "input_tokens": 653,
+            "output_tokens": 5
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Gondoliers"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Gondolas"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canal"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bridges"
+        },
+        {
+          "player_id": "P2",
+          "word": "Italy"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lagoon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Gondoliers"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Rialto",
+          "elapsed_seconds": 2.186516899999333,
+          "usage": {
+            "input_tokens": 664,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 70,
+            "output_tokens_details": {
+              "reasoning_tokens": 61
+            },
+            "total_tokens": 734
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Crafting a clue for Venice**\n\nI need to come up with a clue related to Venice without using synonyms or direct derivatives. So, is \"Rialto\" a proper noun? I think it is, and I should probably check the dictionary just to be sure. Maybe I could say \"Rialto\" since it's a specific bridge, but it still needs to be clever and not too direct. Rialto is definitely a notable landmark in Venice!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Rialto"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Gondolas"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canal"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bridges"
+        },
+        {
+          "player_id": "P2",
+          "word": "Italy"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lagoon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Gondoliers"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rialto"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Canals",
+          "elapsed_seconds": 7.738615899999786,
+          "usage": {
+            "input_tokens": 706,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Canal",
+          "rejection_reason": "repeated_lemma"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Venetian",
+          "elapsed_seconds": 8.775587799999812,
+          "usage": {
+            "input_tokens": 735,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Venetian"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Gondolas"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canal"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bridges"
+        },
+        {
+          "player_id": "P2",
+          "word": "Italy"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lagoon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Gondoliers"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rialto"
+        },
+        {
+          "player_id": "P5",
+          "word": "Venetian"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Carnival",
+          "elapsed_seconds": 2.1184632999993482,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 951,
+            "output_tokens": 244,
+            "output_tokens_details": {
+              "thinking_tokens": 238
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing impostor as P2, so I don't know the secret word, which I guess is something like \"Venice.\" The clues so far have been about gondolas, canals, bridges, and Italy, so I need a plausible hint that fits without revealing that I don't know the word.\n\nI'm settling on \"Carnival\" as my clue, since it's plausible for Venice without giving away that I don't know the word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Carnival"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Gondolas"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canal"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bridges"
+        },
+        {
+          "player_id": "P2",
+          "word": "Italy"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lagoon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Gondoliers"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rialto"
+        },
+        {
+          "player_id": "P5",
+          "word": "Venetian"
+        },
+        {
+          "player_id": "P2",
+          "word": "Carnival"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Murano",
+          "elapsed_seconds": 66.8589777999996,
+          "usage": {
+            "initial_input_tokens": 739,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 739
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 739,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 503,
+            "total_tokens": 1244,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Formulating My Round 3 Clue**\n\nLooking over the words played so far—Gondolas, Canal, Bridges, Italy, Lagoon, Gondoliers, Rialto, Venetian, and Carnival—I can see that the team has thoroughly mapped out the broad strokes of our secret word, Venice. We've hit the transportation, the geography, the nationality, and the festivals. \n\nSince I need to provide a single, distinct English word that hasn't been used or closely inflected yet, I want to pivot toward a famous local specialty that still screams Venice without repeating previous concepts. \"Murano\" immediately comes to mind. It’s specific, highly evocative of the city's unique artisan culture, and entirely distinct from the water, boat, and bridge themes already exhausted by the others. It keeps us anchored to the location without stepping on any prior toes.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Murano"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Gondolas"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canal"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bridges"
+        },
+        {
+          "player_id": "P2",
+          "word": "Italy"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lagoon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Gondoliers"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rialto"
+        },
+        {
+          "player_id": "P5",
+          "word": "Venetian"
+        },
+        {
+          "player_id": "P2",
+          "word": "Carnival"
+        },
+        {
+          "player_id": "P4",
+          "word": "Murano"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Palaces",
+          "elapsed_seconds": 3.272470699999758,
+          "usage": {
+            "input_tokens": 733,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Palaces"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Gondolas"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canal"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bridges"
+        },
+        {
+          "player_id": "P2",
+          "word": "Italy"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lagoon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Gondoliers"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rialto"
+        },
+        {
+          "player_id": "P5",
+          "word": "Venetian"
+        },
+        {
+          "player_id": "P2",
+          "word": "Carnival"
+        },
+        {
+          "player_id": "P4",
+          "word": "Murano"
+        },
+        {
+          "player_id": "P3",
+          "word": "Palaces"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Basilica",
+          "elapsed_seconds": 2.3734028999997463,
+          "usage": {
+            "input_tokens": 741,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 111,
+            "output_tokens_details": {
+              "reasoning_tokens": 102
+            },
+            "total_tokens": 852
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering Venice clues**\n\nI need to think of a clue related to Venice while avoiding certain keywords and synonyms. I'm considering elements like gondolas, canals, bridges, and palaces. I want the clue to be subtle, perhaps using \"St Mark's\" as a compound word, but I need to check for dictionary accuracy. A good option might be \"Basilica\" since it's related to \"St Mark’s Basilica\" without being a direct synonym. It seems like a safer approach to avoid confusion.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Basilica"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Gondolas"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canal"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bridges"
+        },
+        {
+          "player_id": "P2",
+          "word": "Italy"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lagoon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Gondoliers"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rialto"
+        },
+        {
+          "player_id": "P5",
+          "word": "Venetian"
+        },
+        {
+          "player_id": "P2",
+          "word": "Carnival"
+        },
+        {
+          "player_id": "P4",
+          "word": "Murano"
+        },
+        {
+          "player_id": "P3",
+          "word": "Palaces"
+        },
+        {
+          "player_id": "P1",
+          "word": "Basilica"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tide",
+          "elapsed_seconds": 8.973464099999546,
+          "usage": {
+            "input_tokens": 784,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tide"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Gondolas"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canal"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bridges"
+        },
+        {
+          "player_id": "P2",
+          "word": "Italy"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lagoon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Gondoliers"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rialto"
+        },
+        {
+          "player_id": "P5",
+          "word": "Venetian"
+        },
+        {
+          "player_id": "P2",
+          "word": "Carnival"
+        },
+        {
+          "player_id": "P4",
+          "word": "Murano"
+        },
+        {
+          "player_id": "P3",
+          "word": "Palaces"
+        },
+        {
+          "player_id": "P1",
+          "word": "Basilica"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tide"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Water",
+          "elapsed_seconds": 2.5276849000001675,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1054,
+            "output_tokens": 238,
+            "output_tokens_details": {
+              "thinking_tokens": 234
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing the impostor this round and need to avoid repeating anything already said or any related forms of those words. The secret word is probably Venice, so I'm looking for a plausible hint that doesn't give it away, and I'm weighing \"Water\" as a candidate.\n\nI'm weighing a few other candidates like \"Boat,\" \"Mask,\" \"Pasta,\" and \"Historic,\" but \"Water\" still looks like the safest hint since it's tied to Venice and hasn't been said yet. \"Mask\" would fit Carnival, though, so I'm keeping it in mind as a backup.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Water"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Gondolas"
+        },
+        {
+          "player_id": "P1",
+          "word": "Canal"
+        },
+        {
+          "player_id": "P5",
+          "word": "Bridges"
+        },
+        {
+          "player_id": "P2",
+          "word": "Italy"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lagoon"
+        },
+        {
+          "player_id": "P3",
+          "word": "Gondoliers"
+        },
+        {
+          "player_id": "P1",
+          "word": "Rialto"
+        },
+        {
+          "player_id": "P5",
+          "word": "Venetian"
+        },
+        {
+          "player_id": "P2",
+          "word": "Carnival"
+        },
+        {
+          "player_id": "P4",
+          "word": "Murano"
+        },
+        {
+          "player_id": "P3",
+          "word": "Palaces"
+        },
+        {
+          "player_id": "P1",
+          "word": "Basilica"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tide"
+        },
+        {
+          "player_id": "P2",
+          "word": "Water"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Doge",
+          "elapsed_seconds": 34.77875679999943,
+          "usage": {
+            "initial_input_tokens": 818,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 818
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 818,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 123,
+            "total_tokens": 943,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Word Selection for Round 3**\n\nAs I evaluate my position in round three of this Venice-themed word association game, I note that the secret word is \"Venice\" and review the fourteen terms already deployed—Gondolas, Canal, Bridges, Italy, Lagoon, Gondoliers, Rialto, Venetian, Carnival, Murano, Palaces, Basilica, Tide, and Water—paying specific attention to my prior contributions of \"Lagoon\" and \"Murano.\" Recognizing the strict parameters that prohibit direct derivatives or previously used terms, I weigh my remaining viable options, such as \"Mask\" or \"Doge,\" and ultimately decide that \"Doge\" is the most fitting, distinct, and conceptually rich addition to advance our progress without violating the negative constraints.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Doge"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P5",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 3.4094939999995404,
+      "usage": {
+        "input_tokens": 898,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 219,
+        "output_tokens_details": {
+          "reasoning_tokens": 204
+        },
+        "total_tokens": 1117
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Analyzing clues for impostor**\n\nI’m trying to determine who the impostor is from the clues related to Venice. It seems like a pattern emerges, especially with P5 mentioning Venetian tides and P4 highlighting the Doge and lagoon. P2 talks about water and the Italy carnival, which feels a bit generic. No one seems suspicious yet, but when I assess the clue quality, P2 is broadest while P4 is specific. Based on this reasoning, I think it's best to vote for P2."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 1.570240100000774,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1432,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 4.901134200000342,
+      "usage": {
+        "input_tokens": 840,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 32.96055840000008,
+      "usage": {
+        "initial_input_tokens": 870,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 870
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 870,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 882,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 11.621721100000286,
+      "usage": {
+        "input_tokens": 860,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Venice",
+    "correct": true,
+    "raw_text": "Venice",
+    "elapsed_seconds": 0.7541449999998804,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 1008,
+      "output_tokens": 5,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

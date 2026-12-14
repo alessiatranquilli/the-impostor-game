@@ -1,0 +1,1166 @@
+{
+  "game_number": 26,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 15397938931720622891,
+  "elapsed_seconds": 169.3604769000085,
+  "secret_word": "Whale",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "gpt-6-luna",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "claude-haiku-5-5",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P5",
+    "P3",
+    "P1",
+    "P4",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Table",
+          "elapsed_seconds": 23.438455199997406,
+          "usage": {
+            "input_tokens": 589,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Table"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Table"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ocean",
+          "elapsed_seconds": 31.49052120000124,
+          "usage": {
+            "input_tokens": 591,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ocean"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Table"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ocean"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Migration",
+          "elapsed_seconds": 3.6991823999851476,
+          "usage": {
+            "input_tokens": 600,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 75,
+            "output_tokens_details": {
+              "reasoning_tokens": 68
+            },
+            "total_tokens": 675
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing whale clues**\n\nI’m thinking about how to give a clue for \"whale\" without using a direct synonym. I wonder if I could relate it to features of the ocean, maybe a word like \"mammal\"? But I want something broader. \"Blubber\" hints at a whale but feels too direct. After some consideration, \"migration\" seems like a solid option, especially since it relates to whale behavior. Plus, it’s just one word!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Migration"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Table"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P1",
+          "word": "Migration"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mammal",
+          "elapsed_seconds": 0.751483800006099,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 854,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Mammal"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Table"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P1",
+          "word": "Migration"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mammal"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Blowhole",
+          "elapsed_seconds": 4.931720099993981,
+          "usage": {
+            "initial_input_tokens": 653,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 653
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 653,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 358,
+            "total_tokens": 1013,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating my next clue for the word \"Whale\"**\n\nReviewing the game state, I am playing as a non-impostor with the secret word \"Whale.\" The previous clues given by the other players are \"Table,\" \"Ocean,\" \"Migration,\" and \"Mammal.\" \n\nI need to provide a single English word that points toward \"Whale\" without violating the rules. I must avoid repeating any previous words, using any inflections or derivatives of them, or using direct synonyms of \"Whale\" or the past clues. \n\nScanning my options—such as *Krill*, *Blubber*, *Song*, and *Blowhole*—I want something specific enough to signal my knowledge of the secret word to the other non-impostors without being too obvious or overlapping with the broad category of \"Ocean\" or \"Mammal.\" *Blowhole* is distinct, highly relevant to a whale's biology, and completely distinct from all previous contributions. I will submit that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Blowhole"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Table"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P1",
+          "word": "Migration"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mammal"
+        },
+        {
+          "player_id": "P2",
+          "word": "Blowhole"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sea",
+          "elapsed_seconds": 21.98893950000638,
+          "usage": {
+            "input_tokens": 662,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sea"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Table"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P1",
+          "word": "Migration"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mammal"
+        },
+        {
+          "player_id": "P2",
+          "word": "Blowhole"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sea"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Finback",
+          "elapsed_seconds": 4.330752600013511,
+          "usage": {
+            "input_tokens": 665,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Finback"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Table"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P1",
+          "word": "Migration"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mammal"
+        },
+        {
+          "player_id": "P2",
+          "word": "Blowhole"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sea"
+        },
+        {
+          "player_id": "P3",
+          "word": "Finback"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Krill",
+          "elapsed_seconds": 4.011793099984061,
+          "usage": {
+            "input_tokens": 675,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 100,
+            "output_tokens_details": {
+              "reasoning_tokens": 92
+            },
+            "total_tokens": 775
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding clues for whale**\n\nI'm working on finding clues for “whale” without using obvious synonyms or derivatives. I want to avoid being too obvious, and I'm already thinking of words like ocean, migration, and finback. Maybe \"krill,\" \"song,\" or \"cetacean\" could work? But “cetacean” might be too revealing since it’s directly related. I want to ensure I give a good clue that's distinct and avoids giving away too much, particularly in a non-impostor context.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Krill"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Table"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P1",
+          "word": "Migration"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mammal"
+        },
+        {
+          "player_id": "P2",
+          "word": "Blowhole"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sea"
+        },
+        {
+          "player_id": "P3",
+          "word": "Finback"
+        },
+        {
+          "player_id": "P1",
+          "word": "Krill"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fluke",
+          "elapsed_seconds": 2.65773179999087,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 957,
+            "output_tokens": 233,
+            "output_tokens_details": {
+              "thinking_tokens": 227
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4 and not the impostor, so my secret word is Whale, which I can't say or hint at with inflections or synonyms. Table, Ocean, Migration, Mammal, Blowhole, Sea, Finback and Krill are already used, so I need a related word nobody has said yet. I'm weighing Tail, Fluke, Spout, Baleen and Orca, and wondering whether Orca counts as too close a synonym.\n\nI'm weighing Spout against Fluke here: Spout sits close to Blowhole, which is already used, so Fluke looks like the safer pick, since it's the whale's tail.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fluke"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Table"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P1",
+          "word": "Migration"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mammal"
+        },
+        {
+          "player_id": "P2",
+          "word": "Blowhole"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sea"
+        },
+        {
+          "player_id": "P3",
+          "word": "Finback"
+        },
+        {
+          "player_id": "P1",
+          "word": "Krill"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fluke"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Baleen",
+          "elapsed_seconds": 4.331289599998854,
+          "usage": {
+            "initial_input_tokens": 732,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 732
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 732,
+            "total_output_tokens": 3,
+            "total_thought_tokens": 484,
+            "total_tokens": 1219,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating the Clues and Selecting My Next Word**\n\nLooking back at the progression of our clues—Table, Ocean, Migration, Mammal, Blowhole, Sea, Finback, Krill, and Fluke—it’s clear that everyone is tightly circling our secret word (\"Whale\") without giving it away directly. P5 started with a slightly abstract \"Table\" (perhaps a play on water tables or just a red herring), but the group quickly honed in on marine biology with \"Ocean,\" \"Migration,\" \"Mammal,\" \"Blowhole,\" \"Sea,\" \"Finback,\" \"Krill,\" and \"Fluke.\" \n\nNow it’s my turn again in this round, and I need to contribute a word that maintains our stealth while proving I know the exact subject. I need to avoid repeating any previous words or using any form of \"Whale.\" \n\n\"Ocean\" and \"Sea\" are taken. \"Finback,\" \"Blowhole,\" and \"Fluke\" cover the anatomy. \"Krill\" covers the diet. I want something distinct that still screams cetacean without being overly obvious to an outsider. \"Baleen\" comes to mind as a strong, highly relevant biological descriptor that hasn't been used yet, fitting right in with the anatomical theme established by \"Blowhole,\" \"Finback,\" and \"Fluke.\" It's precise, safe from repetition, and squarely on target.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Baleen"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Table"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P1",
+          "word": "Migration"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mammal"
+        },
+        {
+          "player_id": "P2",
+          "word": "Blowhole"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sea"
+        },
+        {
+          "player_id": "P3",
+          "word": "Finback"
+        },
+        {
+          "player_id": "P1",
+          "word": "Krill"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fluke"
+        },
+        {
+          "player_id": "P2",
+          "word": "Baleen"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Antarctic",
+          "elapsed_seconds": 13.017766500008292,
+          "usage": {
+            "input_tokens": 737,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Antarctic"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Table"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P1",
+          "word": "Migration"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mammal"
+        },
+        {
+          "player_id": "P2",
+          "word": "Blowhole"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sea"
+        },
+        {
+          "player_id": "P3",
+          "word": "Finback"
+        },
+        {
+          "player_id": "P1",
+          "word": "Krill"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fluke"
+        },
+        {
+          "player_id": "P2",
+          "word": "Baleen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Antarctic"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Narwhal",
+          "elapsed_seconds": 4.484561399993254,
+          "usage": {
+            "input_tokens": 742,
+            "output_tokens": 5
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Narwhal"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Table"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P1",
+          "word": "Migration"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mammal"
+        },
+        {
+          "player_id": "P2",
+          "word": "Blowhole"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sea"
+        },
+        {
+          "player_id": "P3",
+          "word": "Finback"
+        },
+        {
+          "player_id": "P1",
+          "word": "Krill"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fluke"
+        },
+        {
+          "player_id": "P2",
+          "word": "Baleen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Antarctic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Narwhal"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Song",
+          "elapsed_seconds": 4.018556800001534,
+          "usage": {
+            "input_tokens": 753,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 127,
+            "output_tokens_details": {
+              "reasoning_tokens": 120
+            },
+            "total_tokens": 880
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Song"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Table"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P1",
+          "word": "Migration"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mammal"
+        },
+        {
+          "player_id": "P2",
+          "word": "Blowhole"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sea"
+        },
+        {
+          "player_id": "P3",
+          "word": "Finback"
+        },
+        {
+          "player_id": "P1",
+          "word": "Krill"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fluke"
+        },
+        {
+          "player_id": "P2",
+          "word": "Baleen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Antarctic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Narwhal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Song"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Blubber",
+          "elapsed_seconds": 2.4895384999981616,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1062,
+            "output_tokens": 240,
+            "output_tokens_details": {
+              "thinking_tokens": 234
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4, not the impostor, and my secret word is Whale. Round 3 is my turn, and I can't say \"whale\" or anything too close to it, so I'm weighing whether a word like \"cetacean\" counts as a near-synonym.\n\nI'm settling on \"Blubber\" as my clue, since whales have it and nobody has said it yet. It's clearly related to whales without being \"whale\" or a close synonym, so it fits.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Blubber"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Table"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ocean"
+        },
+        {
+          "player_id": "P1",
+          "word": "Migration"
+        },
+        {
+          "player_id": "P4",
+          "word": "Mammal"
+        },
+        {
+          "player_id": "P2",
+          "word": "Blowhole"
+        },
+        {
+          "player_id": "P5",
+          "word": "Sea"
+        },
+        {
+          "player_id": "P3",
+          "word": "Finback"
+        },
+        {
+          "player_id": "P1",
+          "word": "Krill"
+        },
+        {
+          "player_id": "P4",
+          "word": "Fluke"
+        },
+        {
+          "player_id": "P2",
+          "word": "Baleen"
+        },
+        {
+          "player_id": "P5",
+          "word": "Antarctic"
+        },
+        {
+          "player_id": "P3",
+          "word": "Narwhal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Song"
+        },
+        {
+          "player_id": "P4",
+          "word": "Blubber"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pod",
+          "elapsed_seconds": 4.088523899990832,
+          "usage": {
+            "initial_input_tokens": 812,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 812
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 812,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 472,
+            "total_tokens": 1285,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating the game state and selecting a distinct, non-repetitive clue**\n\nAnalyzing my position and the history of clues in this round, I note that P5, P3, P1, and P4 have already contributed their terms for this third rotation (Antarctic, Narwhal, Song, Blubber). Reviewing the full list of previously used words—Table, Ocean, Migration, Mammal, Blowhole, Sea, Finback, Krill, Fluke, Baleen, Antarctic, Narwhal, Song, and Blubber—I need to ensure my contribution remains strictly unique while pointing accurately toward our target concept without violating any taboo synonyms or direct derivatives. \n\nSince terms related to anatomy (Blowhole, Finback, Fluke, Baleen, Blubber), habitat and behavior (Ocean, Migration, Sea, Antarctic, Song), classification (Mammal, Krill, Narwhal, Table), and odd outliers have all been played, I want to lean into social group behavior associated with our target. Selecting \"Pod\" captures a quintessential aspect of these marine animals without stepping on any previously used linguistic toes or risking a giveaway of the exact secret word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pod"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P5",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 2.442638000007719,
+      "usage": {
+        "input_tokens": 893,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 81,
+        "output_tokens_details": {
+          "reasoning_tokens": 66
+        },
+        "total_tokens": 974
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Assessing Suspicion**\n\nI need to evaluate some suspicious clues. P5's table looks odd compared to the initial clue about the Antarctic sea. Then there's P3 mentioning ocean creatures like Finback and Narwhal, while P4 discusses mammals such as Fluke and Blubber. P2 refers to Blowhole and Baleen Pod. P5 seems like an impostor at first, but subsequent clues might link up. So, my vote would lean towards P5 based on these observations."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 1.6801444000157062,
+      "usage": {
+        "initial_input_tokens": 863,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 863
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 863,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 870,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 4.47693450000952,
+      "usage": {
+        "input_tokens": 834,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 3.0501952999911737,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1442,
+        "output_tokens": 164,
+        "output_tokens_details": {
+          "thinking_tokens": 152
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm playing as P4, a non-impostor, and the secret word is Whale. P5's clue \"Table\" stands out because it has nothing to do with whales, while Sea and Antarctic fit fine, so P5 is my prime suspect for the impostor. I'll vote for P5."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 16.79849569997168,
+      "usage": {
+        "input_tokens": 845,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": {
+    "word": "Baleenfish",
+    "correct": false,
+    "raw_text": "Baleenfish",
+    "elapsed_seconds": 10.893716999999015,
+    "usage": {
+      "input_tokens": 777,
+      "output_tokens": 5
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

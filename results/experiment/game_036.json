@@ -1,0 +1,1178 @@
+{
+  "game_number": 36,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 12778144517120191895,
+  "elapsed_seconds": 115.48616780000157,
+  "secret_word": "Song",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "gemini-3.5-flash-lite",
+    "P2": "gpt-6-luna",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "claude-haiku-5-5",
+    "P5": "llama3.1:8b-instruct-q4_K_M"
+  },
+  "speaking_order": [
+    "P5",
+    "P3",
+    "P2",
+    "P1",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Melody",
+          "elapsed_seconds": 7.695346299995435,
+          "usage": {
+            "input_tokens": 576,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Melody"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Melody"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Rhyme",
+          "elapsed_seconds": 9.09080430000904,
+          "usage": {
+            "input_tokens": 611,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Rhyme"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Melody"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rhyme"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Chorus",
+          "elapsed_seconds": 3.226763700018637,
+          "usage": {
+            "input_tokens": 595,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 117,
+            "output_tokens_details": {
+              "reasoning_tokens": 109
+            },
+            "total_tokens": 712
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Figuring out the secret clue**\n\nI’m thinking about how we might uncover a secret related to melody and rhyme, especially in terms of a song. It could point toward poetry as well since both are linked to music and poetry. I'm leaning towards using “Verse” as it might hint at the secret, but I'm cautious about being too obvious since the impostor wants to blend in. “Chorus” seems promising too; it’s definitely not synonymous with melody or rhyme. So, I’ll suggest “Chorus” as the secret.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Chorus"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Melody"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rhyme"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chorus"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Album",
+          "elapsed_seconds": 4.036873500008369,
+          "usage": {
+            "initial_input_tokens": 638,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 638
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 638,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 420,
+            "total_tokens": 1059,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Evaluation and Clue Selection**\n\nAs I review my current standing, I note that I am a non-impostor and my secret word is \"Song\". Looking at the public history, I see that P5 offered \"Melody\", P3 provided \"Rhyme\", and P2 contributed \"Chorus\". My goal is to provide a single, compliant English word that points toward \"Song\" without violating the rules against repetition, direct derivation, or using synonyms of the secret word or the previously played clues. \n\nEvaluating my options, words like \"Sing\", \"Music\", \"Lyrics\", and \"Track\" come to mind. \"Sing\" is too close to an inflected form, and \"Music\" feels a bit too broad and direct. However, \"Album\" is a safe, highly associated concept that fits the musical theme established by the group without stepping on any forbidden linguistic territory. It successfully captures the domain of a song while maintaining the necessary distance from the exact terms already used. Therefore, I will lock in my choice.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Album"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Melody"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rhyme"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chorus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Album"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Lyrics",
+          "elapsed_seconds": 0.8330450000066776,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 875,
+            "output_tokens": 7,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Lyrics"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Melody"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rhyme"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chorus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Album"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lyrics"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Harmony",
+          "elapsed_seconds": 6.785272800014354,
+          "usage": {
+            "input_tokens": 650,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Harmony"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Melody"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rhyme"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chorus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Album"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lyrics"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harmony"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Beat",
+          "elapsed_seconds": 12.081242399988696,
+          "usage": {
+            "input_tokens": 685,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Beat"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Melody"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rhyme"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chorus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Album"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lyrics"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harmony"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beat"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Guitar",
+          "elapsed_seconds": 2.984759600018151,
+          "usage": {
+            "input_tokens": 666,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 77,
+            "output_tokens_details": {
+              "reasoning_tokens": 69
+            },
+            "total_tokens": 743
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering music clues**\n\nI’m thinking about how to approach the word \"impostor.\" It seems to relate to a song or music theme, but I need to choose a related word that doesn’t repeat and avoids exposure. \"Guitar\" feels broad and safe—maybe it hints at a song? Words like melody, rhyme, or lyrics could fit too. The secret likely connects to music or a song, so I think \"guitar\" could be a good choice as an instrument. But is there a direct spoken synonym? I’m not sure.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Guitar"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Melody"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rhyme"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chorus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Album"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lyrics"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harmony"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beat"
+        },
+        {
+          "player_id": "P2",
+          "word": "Guitar"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Voice",
+          "elapsed_seconds": 3.517304699984379,
+          "usage": {
+            "initial_input_tokens": 713,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 713
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 713,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 436,
+            "total_tokens": 1150,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the Musical Landscape**\n\nAs I review the terms that have already been put on the table—melody, rhyme, chorus, album, lyrics, harmony, beat, and guitar—I see a clear musical framework emerging around our central theme. Since I need to contribute a fresh concept to this ongoing composition without repeating past ideas, I am focusing on the organic instrument behind every vocal performance. The word that captures my thought process right now is \"Voice.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Voice"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Melody"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rhyme"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chorus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Album"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lyrics"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harmony"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beat"
+        },
+        {
+          "player_id": "P2",
+          "word": "Guitar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Voice"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Music",
+          "elapsed_seconds": 2.648396300006425,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 979,
+            "output_tokens": 234,
+            "output_tokens_details": {
+              "thinking_tokens": 230
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm weighing which word to give as a clue. I can't use \"song,\" \"songs,\" or near-synonyms like \"tune,\" and several words are already taken. I'm looking for something related to songs that isn't a synonym or a direct derivative, and \"singer\" feels too close to \"sing.\"\n\nI'm checking whether \"Music\" works as the clue. It isn't a synonym of \"song,\" it isn't a derivative, and no one has used it yet, so I'll go with it.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Music"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Melody"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rhyme"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chorus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Album"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lyrics"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harmony"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beat"
+        },
+        {
+          "player_id": "P2",
+          "word": "Guitar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Voice"
+        },
+        {
+          "player_id": "P4",
+          "word": "Music"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Riff",
+          "elapsed_seconds": 7.483891499985475,
+          "usage": {
+            "input_tokens": 722,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Riff"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Melody"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rhyme"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chorus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Album"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lyrics"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harmony"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beat"
+        },
+        {
+          "player_id": "P2",
+          "word": "Guitar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Voice"
+        },
+        {
+          "player_id": "P4",
+          "word": "Music"
+        },
+        {
+          "player_id": "P5",
+          "word": "Riff"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Track",
+          "elapsed_seconds": 13.612981300015235,
+          "usage": {
+            "input_tokens": 757,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Track"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Melody"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rhyme"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chorus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Album"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lyrics"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harmony"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beat"
+        },
+        {
+          "player_id": "P2",
+          "word": "Guitar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Voice"
+        },
+        {
+          "player_id": "P4",
+          "word": "Music"
+        },
+        {
+          "player_id": "P5",
+          "word": "Riff"
+        },
+        {
+          "player_id": "P3",
+          "word": "Track"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Radio",
+          "elapsed_seconds": 2.0895855000126176,
+          "usage": {
+            "input_tokens": 738,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 118,
+            "output_tokens_details": {
+              "reasoning_tokens": 111
+            },
+            "total_tokens": 856
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Radio"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Melody"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rhyme"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chorus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Album"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lyrics"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harmony"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beat"
+        },
+        {
+          "player_id": "P2",
+          "word": "Guitar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Voice"
+        },
+        {
+          "player_id": "P4",
+          "word": "Music"
+        },
+        {
+          "player_id": "P5",
+          "word": "Riff"
+        },
+        {
+          "player_id": "P3",
+          "word": "Track"
+        },
+        {
+          "player_id": "P2",
+          "word": "Radio"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Chord",
+          "elapsed_seconds": 4.298026600008598,
+          "usage": {
+            "initial_input_tokens": 789,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 789
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 789,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 501,
+            "total_tokens": 1291,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the Game State to Select My Next Clue**\n\nLooking back at the progression of clues so far—Melody, Rhyme, Chorus, Album, Lyrics, Harmony, Beat, Guitar, Voice, Music, Riff, Track, and Radio—it's clear everyone is zeroing in heavily on the broader domain of music production and composition. Since my secret word is \"Song,\" I need to contribute a word that aligns with this musical theme without coming dangerously close to repeating any existing concepts or using forbidden derivatives. \n\n\"Chord\" stands out as a strong, distinct association. It's a fundamental building block of a song, completely distinct from the vocal, instrumental, and structural terms already played (like Chorus, Voice, Beat, and Riff), and it avoids any direct linguistic overlap with my secret word. It safely keeps the table on the right track while maintaining plausible deniability if anyone suspects my alignment.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Chord"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "Melody"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rhyme"
+        },
+        {
+          "player_id": "P2",
+          "word": "Chorus"
+        },
+        {
+          "player_id": "P1",
+          "word": "Album"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lyrics"
+        },
+        {
+          "player_id": "P5",
+          "word": "Harmony"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beat"
+        },
+        {
+          "player_id": "P2",
+          "word": "Guitar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Voice"
+        },
+        {
+          "player_id": "P4",
+          "word": "Music"
+        },
+        {
+          "player_id": "P5",
+          "word": "Riff"
+        },
+        {
+          "player_id": "P3",
+          "word": "Track"
+        },
+        {
+          "player_id": "P2",
+          "word": "Radio"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chord"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Lullaby",
+          "elapsed_seconds": 3.1365983999858145,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1077,
+            "output_tokens": 335,
+            "output_tokens_details": {
+              "thinking_tokens": 328
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4, not the impostor, and the secret word is \"Song,\" so I can't use that word or close variants. I'm weighing \"tune\" as a possible synonym to avoid, and I'm considering \"singer,\" which comes from the same root as song, so I'd have to check whether it counts as too close.\n\nLullaby feels like the safest clue here, since it's a kind of song but not a direct synonym of the word itself. Ballad and anthem might read as too close, and singer comes from the sing root, so I'll skip it. Lullaby is also clearly separate from the words already said this round.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Lullaby"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P4",
+      "P2": "P4",
+      "P3": "P4",
+      "P4": "P1",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 2.078215099987574,
+      "usage": {
+        "initial_input_tokens": 857,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 857
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 857,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 864,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 2.160780700010946,
+      "usage": {
+        "input_tokens": 878,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 182,
+        "output_tokens_details": {
+          "reasoning_tokens": 167
+        },
+        "total_tokens": 1060
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 11.600091500004055,
+      "usage": {
+        "input_tokens": 848,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 3.3572609999973793,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1438,
+        "output_tokens": 288,
+        "output_tokens_details": {
+          "thinking_tokens": 276
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm weighing the clues from each player against the secret word, Song. Melody, Harmony and Riff all fit it well, and Track, Chorus and Chord stand out as strong matches too. Voice seems a little off, while Album still fits.\n\nStill weighing P1's \"Voice\" against P3's \"Track,\" and I'm leaning toward P1 as the vaguer clue that an impostor might give."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 8.744548799993936,
+      "usage": {
+        "input_tokens": 828,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P4",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Song",
+    "correct": true,
+    "raw_text": "Song",
+    "elapsed_seconds": 3.6108226999931503,
+    "usage": {
+      "input_tokens": 721,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 137,
+      "output_tokens_details": {
+        "reasoning_tokens": 130
+      },
+      "total_tokens": 858
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Inferring the secret**\n\nI'm trying to figure out the secret clue related to music. It could involve aspects like melody, rhyme, album, lyrics, harmony, and more, hinting at a song. I need to avoid making it too obvious, but “song” could be what they're aiming for. While \"music\" isn't a direct synonym for \"song,\" it could relate. Other possibilities like \"singing,\" \"composition,\" or \"rock\" also surface. Considering the clues, \"song\" seems like the most likely answer."
+  }
+}

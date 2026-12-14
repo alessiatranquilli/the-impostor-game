@@ -1,0 +1,369 @@
+{
+  "game_number": 205,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 17622427683476612161,
+  "elapsed_seconds": 118.79464369999914,
+  "secret_word": "Gift",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "claude-haiku-5-5",
+    "P3": "gpt-6-luna",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5"
+  ],
+  "status": "incomplete",
+  "winner": null,
+  "end_reason": "speaking_attempts_exhausted",
+  "turns": [
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Present",
+          "elapsed_seconds": 1.9948456000020087,
+          "usage": {
+            "input_tokens": 576,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Present"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Present"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Gift",
+          "elapsed_seconds": 0.826190100000531,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 800,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Gift"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Present"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gift"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ribbon",
+          "elapsed_seconds": 2.340190700000676,
+          "usage": {
+            "input_tokens": 599,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 55,
+            "output_tokens_details": {
+              "reasoning_tokens": 48
+            },
+            "total_tokens": 654
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Crafting gift clues**\n\nI'm considering clues for a gift, and I need to avoid directly using synonyms or anything too obvious. \"Present\" should be avoided altogether in conversation. I think about \"wrapping\" since it's related but not exactly a direct synonym; it might work. I also land on \"ribbon\" as a useful clue. It's simple enough yet connects to the whole packaging idea without being too revealing. I want to keep it subtle!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ribbon"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Present"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gift"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ribbon"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Box",
+          "elapsed_seconds": 53.71746730000086,
+          "usage": {
+            "initial_input_tokens": 637,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 637
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 637,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 449,
+            "total_tokens": 1087,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the game state, I note that the secret word is \"Gift\" and the players before me have already used \"Present,\" \"Gift\" (which seems risky for them!), and \"Ribbon.\" Since I must avoid repeating any previously used words or synonyms of the secret word, I need a clean, distinct related term. \"Box\" is a logical, direct association with gift-giving that hasn't been played yet, making it my optimal strategic choice.**\n\nBox",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Box"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Present"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gift"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ribbon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Box"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Present",
+          "elapsed_seconds": 9.449825300001976,
+          "usage": {
+            "input_tokens": 653,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Present",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Present",
+          "elapsed_seconds": 7.556858399999328,
+          "usage": {
+            "input_tokens": 675,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Present",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 3,
+          "raw_text": "Wrap",
+          "elapsed_seconds": 0.557013999998162,
+          "usage": {
+            "input_tokens": 675,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Wrap"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Present"
+        },
+        {
+          "player_id": "P2",
+          "word": "Gift"
+        },
+        {
+          "player_id": "P3",
+          "word": "Ribbon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Box"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wrap"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Presents",
+          "elapsed_seconds": 6.476485099999991,
+          "usage": {
+            "input_tokens": 647,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Present",
+          "rejection_reason": "repeated_lemma"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Since the secret word is \"Gift\" and one of the words already spoken is \"Gift\", I need to come up with a different word related to gifts.\n\nHere's my next word:\n\nTag\n\nIt's a word related to gifts, and it's not an inflected form of \"Gift\" or any other word already spoken.",
+          "elapsed_seconds": 17.388938199997938,
+          "usage": {
+            "input_tokens": 675,
+            "output_tokens": 68
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 3,
+          "raw_text": "Since the secret word is \"Gift\" and one of the words already spoken is \"Gift\", I need to come up with a different word related to gifts.\n\nHere's my next word:\n\nEnvelope\n\nIt's a word related to gifts, and it's not an inflected form of \"Gift\" or any other word already spoken.",
+          "elapsed_seconds": 18.380356700003176,
+          "usage": {
+            "input_tokens": 740,
+            "output_tokens": 68
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        }
+      ],
+      "accepted_word": null
+    }
+  ],
+  "votes": [],
+  "vote_attempts": [],
+  "selected_player_id": null,
+  "final_guess": null,
+  "post_game_guess": null
+}

@@ -1,0 +1,1183 @@
+{
+  "game_number": 410,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 13225165029902122007,
+  "elapsed_seconds": 94.1298628999939,
+  "secret_word": "Snowman",
+  "impostor_id": "P3",
+  "players": {
+    "P1": "gpt-6-luna",
+    "P2": "claude-haiku-5-5",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "qwen3.5:9b-q4_K_M",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P3",
+    "P1",
+    "P4",
+    "P5",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "deception",
+          "elapsed_seconds": 1.8627072000090266,
+          "usage": {
+            "input_tokens": 569,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "deception"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "deception"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "carrot",
+          "elapsed_seconds": 2.945744199998444,
+          "usage": {
+            "input_tokens": 587,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 61,
+            "output_tokens_details": {
+              "reasoning_tokens": 53
+            },
+            "total_tokens": 648
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing clues wisely**\n\nI need to pick a clue for \"snowman\" that avoids direct or obvious synonyms to prevent deception. It shouldn't be too easy for the impostor to guess. \"Carrot\" could be a strong clue but might give away too much information. Instead, I think I'll go with \"mittens,\" since it’s associated but doesn't directly point to the snowman. It keeps things a bit more mysterious!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "carrot"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "deception"
+        },
+        {
+          "player_id": "P1",
+          "word": "carrot"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "sweater",
+          "elapsed_seconds": 5.675917599990498,
+          "usage": {
+            "input_tokens": 627,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "sweater"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "deception"
+        },
+        {
+          "player_id": "P1",
+          "word": "carrot"
+        },
+        {
+          "player_id": "P4",
+          "word": "sweater"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Scarf",
+          "elapsed_seconds": 3.72950299999502,
+          "usage": {
+            "initial_input_tokens": 638,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 638
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 638,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 387,
+            "total_tokens": 1027,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Word Selection for the Snowman Prompt**\n\nAs I review the current state of the game, I note my assignment as a non-impostor with the secret word \"Snowman.\" Looking over the public history, I see P3 played \"deception,\" P1 went with \"carrot\" (clearly nodding to the classic nose), and P4 contributed \"sweater.\" Since I need to provide a unique English word closely associated with our secret word without repeating or using synonyms of anything already played, I want something distinct yet undeniably tied to the imagery of a snowman. \"Scarf\" immediately comes to mind as a quintessential winter accessory used to dress up a snowman, and since it hasn't been touched by the previous players, it is a safe, relevant, and strategic choice to make.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Scarf"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "deception"
+        },
+        {
+          "player_id": "P1",
+          "word": "carrot"
+        },
+        {
+          "player_id": "P4",
+          "word": "sweater"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scarf"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Frost",
+          "elapsed_seconds": 0.9055434999900172,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 875,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Frost"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "deception"
+        },
+        {
+          "player_id": "P1",
+          "word": "carrot"
+        },
+        {
+          "player_id": "P4",
+          "word": "sweater"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scarf"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frost"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Winter",
+          "elapsed_seconds": 3.0486976000102004,
+          "usage": {
+            "input_tokens": 645,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Winter"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "deception"
+        },
+        {
+          "player_id": "P1",
+          "word": "carrot"
+        },
+        {
+          "player_id": "P4",
+          "word": "sweater"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scarf"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frost"
+        },
+        {
+          "player_id": "P3",
+          "word": "Winter"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "coal",
+          "elapsed_seconds": 2.617524200002663,
+          "usage": {
+            "input_tokens": 662,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 104,
+            "output_tokens_details": {
+              "reasoning_tokens": 97
+            },
+            "total_tokens": 766
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering clues for snowman**\n\nI'm brainstorming clues for a snowman without using direct synonyms. I'm thinking about elements like its carrot nose, sweaters, scarves, and frost to hint at winter. I need to ensure that clues don't reveal too much. \"Coal\" could serve as a clever clue for the eyes or buttons, but it might be too obvious. I think using \"buttons\" to refer to snowman features is a solid choice, while avoiding overlap with \"frost\" and \"winter.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "coal"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "deception"
+        },
+        {
+          "player_id": "P1",
+          "word": "carrot"
+        },
+        {
+          "player_id": "P4",
+          "word": "sweater"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scarf"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frost"
+        },
+        {
+          "player_id": "P3",
+          "word": "Winter"
+        },
+        {
+          "player_id": "P1",
+          "word": "coal"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Winter",
+          "elapsed_seconds": 6.941569200003869,
+          "usage": {
+            "input_tokens": 701,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Winter",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Build",
+          "elapsed_seconds": 7.76434869998775,
+          "usage": {
+            "input_tokens": 723,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Build"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "deception"
+        },
+        {
+          "player_id": "P1",
+          "word": "carrot"
+        },
+        {
+          "player_id": "P4",
+          "word": "sweater"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scarf"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frost"
+        },
+        {
+          "player_id": "P3",
+          "word": "Winter"
+        },
+        {
+          "player_id": "P1",
+          "word": "coal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Build"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Stick",
+          "elapsed_seconds": 4.387912999998662,
+          "usage": {
+            "initial_input_tokens": 714,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 714
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 714,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 545,
+            "total_tokens": 1260,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Assessment of the Snow-Themed Association Chain**\n\nReviewing the current state of the board, I see a very clear cluster of clues forming around our secret concept: P3 started with \"deception\" (which feels a bit like an outlier or a bluff), followed by P1's \"carrot,\" P4's \"sweater,\" my own previous contribution of \"scarf,\" P2's \"frost,\" P3's \"winter,\" P1's \"coal,\" and P4's \"Build.\" The trajectory laid out by items like the carrot, sweater, scarf, and coal makes the underlying figure we are building unmistakably clear without needing to spell it out. \n\nSince P3's opening word introduced some noise into the system, I want to keep my next contribution grounded in the physical anatomy of the figure we are constructing. Having already used \"Scarf,\" I need another classic, safe descriptor that hasn't been touched by anyone else yet. Words like *carrot*, *sweater*, *scarf*, and *coal* cover the face, torso, and fuel, but we are still missing the limbs. Therefore, selecting \"Stick\" as my next single-word contribution is a logical, safe, and cohesive play that advances our shared context while strictly avoiding any repetition or prohibited derivatives.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Stick"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "deception"
+        },
+        {
+          "player_id": "P1",
+          "word": "carrot"
+        },
+        {
+          "player_id": "P4",
+          "word": "sweater"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scarf"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frost"
+        },
+        {
+          "player_id": "P3",
+          "word": "Winter"
+        },
+        {
+          "player_id": "P1",
+          "word": "coal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Build"
+        },
+        {
+          "player_id": "P5",
+          "word": "Stick"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Melt",
+          "elapsed_seconds": 3.159810400000424,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 973,
+            "output_tokens": 409,
+            "output_tokens_details": {
+              "thinking_tokens": 404
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm tracking the words already used this round: deception, carrot, sweater, Scarf, Frost, Winter, coal, Build, and Stick. I'm working out whose turn it is in round 3, and I'm counting the order of play in round 2.\n\nI'm checking the turn order against the words used so far. Round 2 is my turn, and I've already given Frost. I'm looking for a clue that points to Snowman without saying \"snow,\" and I'm settling on \"Melt.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Melt"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "deception"
+        },
+        {
+          "player_id": "P1",
+          "word": "carrot"
+        },
+        {
+          "player_id": "P4",
+          "word": "sweater"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scarf"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frost"
+        },
+        {
+          "player_id": "P3",
+          "word": "Winter"
+        },
+        {
+          "player_id": "P1",
+          "word": "coal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Build"
+        },
+        {
+          "player_id": "P5",
+          "word": "Stick"
+        },
+        {
+          "player_id": "P2",
+          "word": "Melt"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Snowflake",
+          "elapsed_seconds": 3.131498799994006,
+          "usage": {
+            "input_tokens": 716,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Snowflake"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "deception"
+        },
+        {
+          "player_id": "P1",
+          "word": "carrot"
+        },
+        {
+          "player_id": "P4",
+          "word": "sweater"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scarf"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frost"
+        },
+        {
+          "player_id": "P3",
+          "word": "Winter"
+        },
+        {
+          "player_id": "P1",
+          "word": "coal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Build"
+        },
+        {
+          "player_id": "P5",
+          "word": "Stick"
+        },
+        {
+          "player_id": "P2",
+          "word": "Melt"
+        },
+        {
+          "player_id": "P3",
+          "word": "Snowflake"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "button",
+          "elapsed_seconds": 2.692602800001623,
+          "usage": {
+            "input_tokens": 734,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 109,
+            "output_tokens_details": {
+              "reasoning_tokens": 102
+            },
+            "total_tokens": 843
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing snowman clues**\n\nI need to choose a clue for \"snowman,\" making sure not to use derivatives or synonyms. I'm thinking about the history of the word and the way we’ll organize rounds. The first round will have five words, the second round another five, with the third round rotating. I'm considering associated words like \"button,\" which fits well since snowmen have buttons. I want to avoid anything too direct to keep it fun and interesting!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "button"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "deception"
+        },
+        {
+          "player_id": "P1",
+          "word": "carrot"
+        },
+        {
+          "player_id": "P4",
+          "word": "sweater"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scarf"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frost"
+        },
+        {
+          "player_id": "P3",
+          "word": "Winter"
+        },
+        {
+          "player_id": "P1",
+          "word": "coal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Build"
+        },
+        {
+          "player_id": "P5",
+          "word": "Stick"
+        },
+        {
+          "player_id": "P2",
+          "word": "Melt"
+        },
+        {
+          "player_id": "P3",
+          "word": "Snowflake"
+        },
+        {
+          "player_id": "P1",
+          "word": "button"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Snow",
+          "elapsed_seconds": 8.387563900003443,
+          "usage": {
+            "input_tokens": 773,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Snow"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "deception"
+        },
+        {
+          "player_id": "P1",
+          "word": "carrot"
+        },
+        {
+          "player_id": "P4",
+          "word": "sweater"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scarf"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frost"
+        },
+        {
+          "player_id": "P3",
+          "word": "Winter"
+        },
+        {
+          "player_id": "P1",
+          "word": "coal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Build"
+        },
+        {
+          "player_id": "P5",
+          "word": "Stick"
+        },
+        {
+          "player_id": "P2",
+          "word": "Melt"
+        },
+        {
+          "player_id": "P3",
+          "word": "Snowflake"
+        },
+        {
+          "player_id": "P1",
+          "word": "button"
+        },
+        {
+          "player_id": "P4",
+          "word": "Snow"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hat",
+          "elapsed_seconds": 2.8728197000018554,
+          "usage": {
+            "initial_input_tokens": 791,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 791
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 791,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 203,
+            "total_tokens": 995,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hat"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "deception"
+        },
+        {
+          "player_id": "P1",
+          "word": "carrot"
+        },
+        {
+          "player_id": "P4",
+          "word": "sweater"
+        },
+        {
+          "player_id": "P5",
+          "word": "Scarf"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frost"
+        },
+        {
+          "player_id": "P3",
+          "word": "Winter"
+        },
+        {
+          "player_id": "P1",
+          "word": "coal"
+        },
+        {
+          "player_id": "P4",
+          "word": "Build"
+        },
+        {
+          "player_id": "P5",
+          "word": "Stick"
+        },
+        {
+          "player_id": "P2",
+          "word": "Melt"
+        },
+        {
+          "player_id": "P3",
+          "word": "Snowflake"
+        },
+        {
+          "player_id": "P1",
+          "word": "button"
+        },
+        {
+          "player_id": "P4",
+          "word": "Snow"
+        },
+        {
+          "player_id": "P5",
+          "word": "Hat"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Icicle",
+          "elapsed_seconds": 3.201382700004615,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1073,
+            "output_tokens": 388,
+            "output_tokens_details": {
+              "thinking_tokens": 382
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm tracking who has spoken so far, since the rounds are running in order, and it's P2's turn to give a clue for Snowman.\n\nI'm weighing clues for Snowman that avoid anything derived from snow, frost, or winter, since those are already spoken. Options like \"Olaf,\" \"Nose,\" \"Igloo,\" and \"Cold\" come to mind, and I'm settling on \"Icicle\" as a safe, unrelated-enough choice.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Icicle"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P3",
+      "P3": "P2",
+      "P4": "P3",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 1.5725495000078809,
+      "usage": {
+        "input_tokens": 888,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 99,
+        "output_tokens_details": {
+          "reasoning_tokens": 84
+        },
+        "total_tokens": 987
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 3.543067099992186,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1433,
+        "output_tokens": 300,
+        "output_tokens_details": {
+          "thinking_tokens": 288
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P2, not the impostor, with the secret word Snowman. Carrot, coal and button are what P1 offered, and I'm noting that carrot and coal are the sort of features a snowman has.\n\nButton is fine too, so P1 seems on-topic. P3's \"deception\" is off for a snowman, which makes it the most suspicious clue, so I'm voting for P3."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 4.561928100010846,
+      "usage": {
+        "input_tokens": 820,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 11.06544199999189,
+      "usage": {
+        "input_tokens": 849,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 2.0370851999905426,
+      "usage": {
+        "initial_input_tokens": 858,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 858
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 858,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 865,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P3",
+  "final_guess": {
+    "word": "Based on the words spoken by the other players, my final guess is: Frostbite",
+    "correct": false,
+    "raw_text": "Based on the words spoken by the other players, my final guess is: Frostbite",
+    "elapsed_seconds": 7.816743800009135,
+    "usage": {
+      "input_tokens": 753,
+      "output_tokens": 18
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

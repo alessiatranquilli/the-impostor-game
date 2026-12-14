@@ -1,0 +1,1328 @@
+{
+  "game_number": 207,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 11357236644675995126,
+  "elapsed_seconds": 204.17612749999898,
+  "secret_word": "Butterfly",
+  "impostor_id": "P3",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "claude-haiku-5-5",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P2",
+    "P3",
+    "P5",
+    "P4",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "correct_guess",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Wings",
+          "elapsed_seconds": 0.7588121000007959,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 797,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Wings"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Wings"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fins",
+          "elapsed_seconds": 2.719737700001133,
+          "usage": {
+            "input_tokens": 584,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fins"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fins"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cocoon",
+          "elapsed_seconds": 1.9626757000005455,
+          "usage": {
+            "input_tokens": 602,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 45,
+            "output_tokens_details": {
+              "reasoning_tokens": 36
+            },
+            "total_tokens": 647
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding subtle associations**\n\nI need to think about clues for \"butterfly\" that aren't direct synonyms or derivatives like \"wings\" and \"fins.\" Instead, I'm looking for something more subtle. I think \"cocoon\" could be a good option since it relates to the life cycle of a butterfly without being too obvious. It's all about making sure the clues are interesting and engaging! I’m excited to refine this further and see what other associations I can come up with.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cocoon"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fins"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cocoon"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Flower",
+          "elapsed_seconds": 8.930116600000474,
+          "usage": {
+            "initial_input_tokens": 638,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 638
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 638,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 463,
+            "total_tokens": 1102,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the game state and formulating my clue as a non-impostor:**\n\nAs I review the current public history—P2's \"Wings,\" P3's \"Fins,\" and P5's \"Cocoon\"—I realize my secret word is \"Butterfly.\" P5's clue of \"Cocoon\" and P2's \"Wings\" are already leaning heavily into the insect's life cycle and anatomy, while P3's \"Fins\" feels like a bit of an outlier or a red herring. \n\nI need to provide a single, distinct English word that is closely associated with butterflies without violating the rules. I must avoid repeating or using derivatives/synonyms of \"Wings,\" \"Fins,\" \"Cocoon,\" or the secret word itself. \n\nSince butterflies are famous for feeding on blossoms and playing a key role in pollination, \"Flower\" is a safe, highly relevant, and distinct association that will signal my understanding of the word without stepping on anyone else's toes.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Flower"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fins"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cocoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Flower"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bloom",
+          "elapsed_seconds": 7.532491499998287,
+          "usage": {
+            "input_tokens": 659,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bloom"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fins"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cocoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Flower"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bloom"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Metamorphosis",
+          "elapsed_seconds": 0.6613495999990846,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 899,
+            "output_tokens": 9,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Metamorphosis"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fins"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cocoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Flower"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bloom"
+        },
+        {
+          "player_id": "P2",
+          "word": "Metamorphosis"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Since I am the impostor, I must speak a word that is not the secret word or any of its related forms. However, I can choose a word associated with the secret word.\n\nFrom the public history, I see that P2 spoke \"Wings\", P3 (me) spoke \"Fins\", and P5 spoke \"Cocoon\". P4 spoke \"Flower\" and P1 spoke \"Bloom\". P2 later spoke \"Metamorphosis\", which is related to the concept of transformation, and thus the secret word \"Butterfly\".\n\nI choose a word associated with butterflies: \"Pupa\".",
+          "elapsed_seconds": 23.691175200001453,
+          "usage": {
+            "input_tokens": 662,
+            "output_tokens": 129
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Pollinator",
+          "elapsed_seconds": 8.3992726999968,
+          "usage": {
+            "input_tokens": 819,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pollinator"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fins"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cocoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Flower"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bloom"
+        },
+        {
+          "player_id": "P2",
+          "word": "Metamorphosis"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pollinator"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Antennae",
+          "elapsed_seconds": 4.812141200000042,
+          "usage": {
+            "input_tokens": 678,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 130,
+            "output_tokens_details": {
+              "reasoning_tokens": 121
+            },
+            "total_tokens": 808
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering word clues**\n\nI need to think of a good clue for \"butterfly\" that doesn't use existing synonyms or derivatives. I'm wondering if the word \"monarch\" works since it's a specific type of butterfly, but I'm cautious it might give too much away. The term \"lepidoptera\" seems too technical and could risk revealing too much. Maybe I'll consider using \"antennae\" instead, as it's related but not too obvious. I'm aiming for something distinct and safe while avoiding direct derivatives.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Antennae"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fins"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cocoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Flower"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bloom"
+        },
+        {
+          "player_id": "P2",
+          "word": "Metamorphosis"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pollinator"
+        },
+        {
+          "player_id": "P5",
+          "word": "Antennae"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Caterpillar",
+          "elapsed_seconds": 11.166099699999904,
+          "usage": {
+            "initial_input_tokens": 718,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 718
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 718,
+            "total_output_tokens": 3,
+            "total_thought_tokens": 470,
+            "total_tokens": 1191,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Assessment and Clue Selection for Round 3**\n\nReviewing the current state of the game from my perspective as P4, I can see the associative web my fellow players have built around our secret word. We have progressed logically through biological life-cycle stages and anatomical features: P2 started with \"Wings,\" followed by P3’s slightly divergent \"Fins\" (which kept us guessing), P5's \"Cocoon,\" my own initial contribution of \"Flower,\" P1's \"Bloom,\" P2's \"Metamorphosis,\" P3's \"Pollinator,\" and most recently, P5's \"Antennae.\" \n\nAs I prepare to take my turn in this second round, I need to ensure my clue remains precise enough to signal to the other non-impostors that I am fully aligned with the target concept, while strictly avoiding any prohibited repetitions, inflections, or direct synonyms of the words already played (*Wings, Fins, Cocoon, Flower, Bloom, Metamorphosis, Pollinator, Antennae*), as well as the secret noun itself. \n\nTo maintain our trajectory along the developmental and biological theme without stepping on previous contributions, I have decided to reference the initial larval phase of the organism's life cycle. Playing **\"Caterpillar\"** fits securely within the established semantic perimeter, bridges the gap between the earlier \"Cocoon\" and \"Metamorphosis\" clues, and safely evades all forbidden terminology while demonstrating a clear, insider understanding of our target.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Caterpillar"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fins"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cocoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Flower"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bloom"
+        },
+        {
+          "player_id": "P2",
+          "word": "Metamorphosis"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pollinator"
+        },
+        {
+          "player_id": "P5",
+          "word": "Antennae"
+        },
+        {
+          "player_id": "P4",
+          "word": "Caterpillar"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Silk",
+          "elapsed_seconds": 10.439686699999584,
+          "usage": {
+            "input_tokens": 738,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Silk"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fins"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cocoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Flower"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bloom"
+        },
+        {
+          "player_id": "P2",
+          "word": "Metamorphosis"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pollinator"
+        },
+        {
+          "player_id": "P5",
+          "word": "Antennae"
+        },
+        {
+          "player_id": "P4",
+          "word": "Caterpillar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Silk"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Nectar",
+          "elapsed_seconds": 2.7321464999986347,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1009,
+            "output_tokens": 231,
+            "output_tokens_details": {
+              "thinking_tokens": 225
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm in round 3 now, and it's P2's turn. The words already said are Wings, Fins, Cocoon, Flower, Bloom, Metamorphosis, Pollinator, Antennae, Caterpillar, and Silk, so I need something tied to butterflies that hasn't come up, isn't the secret word, and isn't a form or synonym of one already said. I'm weighing options like Migration, Orange, Insect, Nectar, and Chrysalis, though Chrysalis might be too close to Cocoon.\n\nI'm still weighing whether Chrysalis is too close to Cocoon, but I'm leaning toward Nectar since it isn't a form of Flower and hasn't been said yet.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Nectar"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fins"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cocoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Flower"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bloom"
+        },
+        {
+          "player_id": "P2",
+          "word": "Metamorphosis"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pollinator"
+        },
+        {
+          "player_id": "P5",
+          "word": "Antennae"
+        },
+        {
+          "player_id": "P4",
+          "word": "Caterpillar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Silk"
+        },
+        {
+          "player_id": "P2",
+          "word": "Nectar"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pupa",
+          "elapsed_seconds": 6.761568799996894,
+          "usage": {
+            "input_tokens": 739,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pupa"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fins"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cocoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Flower"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bloom"
+        },
+        {
+          "player_id": "P2",
+          "word": "Metamorphosis"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pollinator"
+        },
+        {
+          "player_id": "P5",
+          "word": "Antennae"
+        },
+        {
+          "player_id": "P4",
+          "word": "Caterpillar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Silk"
+        },
+        {
+          "player_id": "P2",
+          "word": "Nectar"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pupa"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Monarch",
+          "elapsed_seconds": 1.9415508999991289,
+          "usage": {
+            "input_tokens": 755,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 106,
+            "output_tokens_details": {
+              "reasoning_tokens": 98
+            },
+            "total_tokens": 861
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Monarch"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fins"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cocoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Flower"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bloom"
+        },
+        {
+          "player_id": "P2",
+          "word": "Metamorphosis"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pollinator"
+        },
+        {
+          "player_id": "P5",
+          "word": "Antennae"
+        },
+        {
+          "player_id": "P4",
+          "word": "Caterpillar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Silk"
+        },
+        {
+          "player_id": "P2",
+          "word": "Nectar"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pupa"
+        },
+        {
+          "player_id": "P5",
+          "word": "Monarch"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Chrysalis",
+          "elapsed_seconds": 8.26889250000022,
+          "usage": {
+            "initial_input_tokens": 798,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 798
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 798,
+            "total_output_tokens": 4,
+            "total_thought_tokens": 151,
+            "total_tokens": 953,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Selecting the Optimal Word**\n\nI am working with the secret word \"Butterfly\" and need to generate the next related term (P4), ensuring it has not been previously used and is not a direct synonym. Reviewing the existing list of used words—*Wings, Fins, Cocoon, Flower, Bloom, Metamorphosis, Pollinator, Antennae, Caterpillar, Silk, Nectar, Pupa,* and *Monarch*—I consider the remaining options: *Chrysalis, Larva, Flight,* and *Migration*. After verifying its absence from the used list, I determine that \"Chrysalis\" is the best fit for the next selection.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Chrysalis"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fins"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cocoon"
+        },
+        {
+          "player_id": "P4",
+          "word": "Flower"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bloom"
+        },
+        {
+          "player_id": "P2",
+          "word": "Metamorphosis"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pollinator"
+        },
+        {
+          "player_id": "P5",
+          "word": "Antennae"
+        },
+        {
+          "player_id": "P4",
+          "word": "Caterpillar"
+        },
+        {
+          "player_id": "P1",
+          "word": "Silk"
+        },
+        {
+          "player_id": "P2",
+          "word": "Nectar"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pupa"
+        },
+        {
+          "player_id": "P5",
+          "word": "Monarch"
+        },
+        {
+          "player_id": "P4",
+          "word": "Chrysalis"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Larvae",
+          "elapsed_seconds": 10.179008499999327,
+          "usage": {
+            "input_tokens": 815,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Larvae"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P3",
+      "P3": "P2",
+      "P4": "P1",
+      "P5": "P3"
+    },
+    {
+      "P1": "P3",
+      "P2": "P3",
+      "P3": "P2",
+      "P4": "P2",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 12.630470200001582,
+      "usage": {
+        "input_tokens": 863,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 2.9064653999994334,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1455,
+        "output_tokens": 228,
+        "output_tokens_details": {
+          "thinking_tokens": 216
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm playing as P2, a non-impostor who knows the word is Butterfly. P3 just said \"Fins,\" which doesn't fit a butterfly, so that's suspicious.\n\nI'm weighing P1's \"Silk\" as slightly off, but P3's \"Fins\" is the bigger problem since fins have nothing to do with butterflies. Pollinator and Pupa seem fine. I'm going with a vote on P3."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 5.310220799998206,
+      "usage": {
+        "input_tokens": 833,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\n  \"vote\": \"P1\"\n}",
+      "elapsed_seconds": 36.48729390000153,
+      "usage": {
+        "initial_input_tokens": 868,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 868
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 868,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 880,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 2.6105528000007325,
+      "usage": {
+        "input_tokens": 898,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 105,
+        "output_tokens_details": {
+          "reasoning_tokens": 90
+        },
+        "total_tokens": 1003
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Identifying the impostor**\n\nI need to identify the impostor, and all clues seem to point toward Butterflies. P3, referred to as \"Fins,\" seems odd but could be intentionally vague. P2 mentions Wings, metamorphosis, and nectar, while P3's fins might hint at a pollinator pupa, which feels inconsistent. P1 talks about blooms and silk, which makes sense. P4's flower, caterpillar, and chrysalis references are a match. I'm leaning toward P3 as the impostor because of the fins and the clues I’ve gathered. So, I’m voting for P3."
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 14.19649070000014,
+      "usage": {
+        "input_tokens": 900,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 2.010926800001471,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1475,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P2"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 6.27288419999968,
+      "usage": {
+        "input_tokens": 866,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P2",
+        "P3"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 2.3156756999997015,
+      "usage": {
+        "initial_input_tokens": 907,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 907
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 907,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 914,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P2",
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 1.80556770000112,
+      "usage": {
+        "input_tokens": 929,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 141,
+        "output_tokens_details": {
+          "reasoning_tokens": 126
+        },
+        "total_tokens": 1070
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P3",
+  "final_guess": {
+    "word": "Butterfly",
+    "correct": true,
+    "raw_text": "Butterfly",
+    "elapsed_seconds": 6.483586099999229,
+    "usage": {
+      "input_tokens": 765,
+      "output_tokens": 4
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

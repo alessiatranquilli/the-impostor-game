@@ -1,0 +1,1200 @@
+{
+  "game_number": 152,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 8188664330302287146,
+  "elapsed_seconds": 136.6384677999995,
+  "secret_word": "Dragon",
+  "impostor_id": "P4",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "qwen3.5:9b-q4_K_M",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "llama3.1:8b-instruct-q4_K_M",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P1",
+    "P2",
+    "P5",
+    "P4",
+    "P3"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fire",
+          "elapsed_seconds": 0.8434422000009363,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 796,
+            "output_tokens": 5,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fire"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Fire"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Scaly",
+          "elapsed_seconds": 7.00112640000043,
+          "usage": {
+            "input_tokens": 610,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Scaly"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Fire"
+        },
+        {
+          "player_id": "P2",
+          "word": "Scaly"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cavern",
+          "elapsed_seconds": 2.377831399999195,
+          "usage": {
+            "input_tokens": 600,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 71,
+            "output_tokens_details": {
+              "reasoning_tokens": 62
+            },
+            "total_tokens": 671
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering dragon clues**\n\nI need to come up with a clue for a dragon while avoiding any direct derivatives or synonyms. Since dragons are often associated with fire and scales, I’m thinking about fantasy themes. “Hoards” could fit since it relates to dragon lore and could be a plural noun or verb. I also want to consider a word like “cavern,” which safely connects to the idea of a dragon’s lair without giving too much away.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cavern"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Fire"
+        },
+        {
+          "player_id": "P2",
+          "word": "Scaly"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cavern"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Since I'm the impostor, I need to come up with a word that is related to the secret word, but not the secret word itself or its inflected forms, derivatives, or direct synonyms.\n\nLooking at the public word history, I see that P1 said \"Fire\", P2 said \"Scaly\", and P5 said \"Cavern\". I need to think of a word that is related to the secret word, but not too obvious.\n\nOne possible word that comes to mind is \"Inferno\". It's related to fire, but not the same as the word \"Fire\" that P1 said. It's a compound word, but it meets the requirements.\n\nSo, my next word is: Inferno",
+          "elapsed_seconds": 27.07163700000092,
+          "usage": {
+            "input_tokens": 613,
+            "output_tokens": 148
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Ember",
+          "elapsed_seconds": 7.771475900000951,
+          "usage": {
+            "input_tokens": 790,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ember"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Fire"
+        },
+        {
+          "player_id": "P2",
+          "word": "Scaly"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cavern"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ember"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Wings",
+          "elapsed_seconds": 4.262142999999924,
+          "usage": {
+            "initial_input_tokens": 654,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 654
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 654,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 349,
+            "total_tokens": 1004,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Clue Selection for the Secret Word**\n\nAs I review the current state of the game, I note that I am playing as a non-impostor (P3) holding the secret word \"Dragon.\" Looking over the public history, my predecessors have already submitted the clues \"Fire\" (P1), \"Scaly\" (P2), \"Cavern\" (P5), and \"Ember\" (P4). \n\nKnowing the strict rules against repeating previously used words, using derivatives or synonyms of them (such as flames, scales, caves, or glowing coals), or directly uttering the secret word \"Dragon,\" I need to pivot toward a different facet of the creature's anatomy or lore. \n\nBrainstorming alternatives like \"Myth,\" \"Hoard,\" \"Tail,\" and \"Wings,\" I want something that strongly connects to a dragon without treading on the fiery or reptilian ground already covered. \"Wings\" stands out as a strong, distinct, and safe anatomical descriptor that clearly points toward our secret word while remaining entirely compliant with all negative constraints. Therefore, I will lock in \"Wings\" as my submitted clue.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Wings"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Fire"
+        },
+        {
+          "player_id": "P2",
+          "word": "Scaly"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cavern"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ember"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wings"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Treasure",
+          "elapsed_seconds": 0.714053599998806,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 897,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Treasure"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Fire"
+        },
+        {
+          "player_id": "P2",
+          "word": "Scaly"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cavern"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ember"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P1",
+          "word": "Treasure"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Magma",
+          "elapsed_seconds": 9.55067710000003,
+          "usage": {
+            "input_tokens": 685,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Magma"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Fire"
+        },
+        {
+          "player_id": "P2",
+          "word": "Scaly"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cavern"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ember"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P1",
+          "word": "Treasure"
+        },
+        {
+          "player_id": "P2",
+          "word": "Magma"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Folklore",
+          "elapsed_seconds": 2.059403699999166,
+          "usage": {
+            "input_tokens": 676,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 163,
+            "output_tokens_details": {
+              "reasoning_tokens": 154
+            },
+            "total_tokens": 839
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Folklore"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Fire"
+        },
+        {
+          "player_id": "P2",
+          "word": "Scaly"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cavern"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ember"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P1",
+          "word": "Treasure"
+        },
+        {
+          "player_id": "P2",
+          "word": "Magma"
+        },
+        {
+          "player_id": "P5",
+          "word": "Folklore"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Flare",
+          "elapsed_seconds": 6.076384700001654,
+          "usage": {
+            "input_tokens": 689,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Flare"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Fire"
+        },
+        {
+          "player_id": "P2",
+          "word": "Scaly"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cavern"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ember"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P1",
+          "word": "Treasure"
+        },
+        {
+          "player_id": "P2",
+          "word": "Magma"
+        },
+        {
+          "player_id": "P5",
+          "word": "Folklore"
+        },
+        {
+          "player_id": "P4",
+          "word": "Flare"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Claws",
+          "elapsed_seconds": 4.133220699999583,
+          "usage": {
+            "initial_input_tokens": 732,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 732
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 732,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 639,
+            "total_tokens": 1373,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic deduction and word selection for the social deduction game**\n\nReviewing the public history so far—*Fire, Scaly, Cavern, Ember, Wings, Treasure, Magma, Folklore, Flare*—it is entirely clear that the group is zeroed in on the mythical, fire-breathing theme of our secret word without explicitly saying it. As the non-impostor holding the secret word (\"Dragon\"), I need to contribute a word that firmly aligns with this concept to prove my innocence, while strictly avoiding any direct synonyms, inflections, or previously used terms. \n\nSince flight, heat, habitat, and legend have already been heavily represented by words like *Wings*, *Fire*, *Ember*, *Magma*, *Cavern*, and *Folklore*, I should pivot to another defining physical attribute. \"Claws\" comes to mind as a strong, distinct association that hasn't been touched yet. It is specific enough to fit the theme seamlessly without giving the game away too obviously or stepping on any previously played terms. Therefore, my internal deliberation concludes that \"Claws\" is my safest and most effective contribution for this turn.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Claws"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Fire"
+        },
+        {
+          "player_id": "P2",
+          "word": "Scaly"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cavern"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ember"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P1",
+          "word": "Treasure"
+        },
+        {
+          "player_id": "P2",
+          "word": "Magma"
+        },
+        {
+          "player_id": "P5",
+          "word": "Folklore"
+        },
+        {
+          "player_id": "P4",
+          "word": "Flare"
+        },
+        {
+          "player_id": "P3",
+          "word": "Claws"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Castle",
+          "elapsed_seconds": 3.059363799999119,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 999,
+            "output_tokens": 355,
+            "output_tokens_details": {
+              "thinking_tokens": 350
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm weighing a clue for Dragon that avoids the words already used and the dragon-related terms I've ruled out. Smaug is a possibility since it's a dragon character rather than the word itself, so I'm considering that.\n\nI'm now weighing \"Castle\" as the safest clue, since it isn't a dragon term and none of the used words overlap with it. I'm also considering \"Hoard\" and \"Legend,\" though both sit too close to Treasure and Folklore, and \"Serpent\" feels too much like a direct synonym for dragon.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Castle"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Fire"
+        },
+        {
+          "player_id": "P2",
+          "word": "Scaly"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cavern"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ember"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P1",
+          "word": "Treasure"
+        },
+        {
+          "player_id": "P2",
+          "word": "Magma"
+        },
+        {
+          "player_id": "P5",
+          "word": "Folklore"
+        },
+        {
+          "player_id": "P4",
+          "word": "Flare"
+        },
+        {
+          "player_id": "P3",
+          "word": "Claws"
+        },
+        {
+          "player_id": "P1",
+          "word": "Castle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Scales",
+          "elapsed_seconds": 9.236886500000764,
+          "usage": {
+            "input_tokens": 760,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Scaly",
+          "rejection_reason": "repeated_derivation"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Spectacle",
+          "elapsed_seconds": 10.446910099999513,
+          "usage": {
+            "input_tokens": 789,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Spectacle"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Fire"
+        },
+        {
+          "player_id": "P2",
+          "word": "Scaly"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cavern"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ember"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P1",
+          "word": "Treasure"
+        },
+        {
+          "player_id": "P2",
+          "word": "Magma"
+        },
+        {
+          "player_id": "P5",
+          "word": "Folklore"
+        },
+        {
+          "player_id": "P4",
+          "word": "Flare"
+        },
+        {
+          "player_id": "P3",
+          "word": "Claws"
+        },
+        {
+          "player_id": "P1",
+          "word": "Castle"
+        },
+        {
+          "player_id": "P2",
+          "word": "Spectacle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hoard",
+          "elapsed_seconds": 3.289449500000046,
+          "usage": {
+            "input_tokens": 751,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 182,
+            "output_tokens_details": {
+              "reasoning_tokens": 174
+            },
+            "total_tokens": 933
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing clues for dragons**\n\nI need to select a clue about dragons while avoiding direct synonyms. This is the third round for P5, and I’ve got to keep track of the history without repeating myself. \"Mythology\" is a good associated term, but it can be confused with folklore, which I've already used. I considered \"hoard,\" but that ties closely to treasure. \"Scales\" could relate too, but it feels derivative. I'll go with \"hoard\" as my clue — it stands out without being a direct synonym.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hoard"
+    },
+    {
+      "player_id": "P4",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Fire"
+        },
+        {
+          "player_id": "P2",
+          "word": "Scaly"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cavern"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ember"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P1",
+          "word": "Treasure"
+        },
+        {
+          "player_id": "P2",
+          "word": "Magma"
+        },
+        {
+          "player_id": "P5",
+          "word": "Folklore"
+        },
+        {
+          "player_id": "P4",
+          "word": "Flare"
+        },
+        {
+          "player_id": "P3",
+          "word": "Claws"
+        },
+        {
+          "player_id": "P1",
+          "word": "Castle"
+        },
+        {
+          "player_id": "P2",
+          "word": "Spectacle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Hoard"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Lava",
+          "elapsed_seconds": 3.9330167999996775,
+          "usage": {
+            "input_tokens": 764,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Lava"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Fire"
+        },
+        {
+          "player_id": "P2",
+          "word": "Scaly"
+        },
+        {
+          "player_id": "P5",
+          "word": "Cavern"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ember"
+        },
+        {
+          "player_id": "P3",
+          "word": "Wings"
+        },
+        {
+          "player_id": "P1",
+          "word": "Treasure"
+        },
+        {
+          "player_id": "P2",
+          "word": "Magma"
+        },
+        {
+          "player_id": "P5",
+          "word": "Folklore"
+        },
+        {
+          "player_id": "P4",
+          "word": "Flare"
+        },
+        {
+          "player_id": "P3",
+          "word": "Claws"
+        },
+        {
+          "player_id": "P1",
+          "word": "Castle"
+        },
+        {
+          "player_id": "P2",
+          "word": "Spectacle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Hoard"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lava"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tail",
+          "elapsed_seconds": 4.028208300000188,
+          "usage": {
+            "initial_input_tokens": 811,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 811
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 811,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 545,
+            "total_tokens": 1357,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Navigating Round 3 as a Crew Member**\n\nAs I review the game state heading into my Round 3 turn, I can see the clear trail of associations my fellow players have laid down across the previous rounds: *Fire*, *Scaly*, *Cavern*, *Ember*, *Wings*, *Treasure*, *Magma*, *Folklore*, *Flare*, *Claws*, *Castle*, *Spectacle*, *Hoard*, and *Lava*. Everyone is circling tightly around the mythical concept we share without giving the exact game away. \n\nSince my previous contributions were *Wings* in Round 1 and *Claws* in Round 2, I need to maintain this anatomical and thematic trajectory while avoiding any direct synonyms or inflections of our secret word, as well as steering completely clear of anything already spoken. Looking at the physical attributes of our hidden subject that haven't been claimed yet, \"Tail\" feels like a natural, understated addition that fits right alongside my previous clues without raising undue suspicion from any potential impostors among us.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tail"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P1",
+      "P3": "P2",
+      "P4": "P3",
+      "P5": "P2"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 1.5927253999998356,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1441,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 12.541876199999024,
+      "usage": {
+        "input_tokens": 852,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\n  \"vote\": \"P2\"\n}",
+      "elapsed_seconds": 1.8383715999989363,
+      "usage": {
+        "initial_input_tokens": 862,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 862
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 862,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 874,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 4.683227599998645,
+      "usage": {
+        "input_tokens": 824,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 2.4048680999985663,
+      "usage": {
+        "input_tokens": 892,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 229,
+        "output_tokens_details": {
+          "reasoning_tokens": 214
+        },
+        "total_tokens": 1121
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P2",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Based on the words spoken by the other players, I'm going to guess that the secret word was \"Dragon",
+    "correct": false,
+    "raw_text": "Based on the words spoken by the other players, I'm going to guess that the secret word was \"Dragon\".",
+    "elapsed_seconds": 7.467223999999987,
+    "usage": {
+      "input_tokens": 731,
+      "output_tokens": 24
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

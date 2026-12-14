@@ -1,0 +1,1251 @@
+{
+  "game_number": 20,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 9492625361421911992,
+  "elapsed_seconds": 113.85622180000064,
+  "secret_word": "Walrus",
+  "impostor_id": "P4",
+  "players": {
+    "P1": "claude-haiku-5-5",
+    "P2": "qwen3.5:9b-q4_K_M",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "gpt-6-luna",
+    "P5": "llama3.1:8b-instruct-q4_K_M"
+  },
+  "speaking_order": [
+    "P1",
+    "P5",
+    "P4",
+    "P3",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tusk",
+          "elapsed_seconds": 0.8187862999911886,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 796,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tusk"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Tusk"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Arctic",
+          "elapsed_seconds": 3.4912837999872863,
+          "usage": {
+            "input_tokens": 592,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Arctic"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Tusk"
+        },
+        {
+          "player_id": "P5",
+          "word": "Arctic"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Blubber",
+          "elapsed_seconds": 2.222693799994886,
+          "usage": {
+            "input_tokens": 594,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 123,
+            "output_tokens_details": {
+              "reasoning_tokens": 115
+            },
+            "total_tokens": 717
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Blubber"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Tusk"
+        },
+        {
+          "player_id": "P5",
+          "word": "Arctic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Blubber"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Flippers",
+          "elapsed_seconds": 3.653395700006513,
+          "usage": {
+            "initial_input_tokens": 639,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 639
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 639,
+            "total_output_tokens": 3,
+            "total_thought_tokens": 273,
+            "total_tokens": 915,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Determining My Clue as a Non-Impostor**\n\nAs Player P3 and a non-impostor, I need to provide a single English word or compound as my clue for the secret word \"Walrus\". Looking at the public history, I see that P1 played \"Tusk\", P5 played \"Arctic\", and P4 played \"Blubber\". I need to make sure my clue is related to \"Walrus\" without duplicating or coming too close to the concepts already used by the others. \n\nSince \"Tusk\", \"Arctic\", and \"Blubber\" have already been taken, I should focus on other defining physical characteristics or traits of a walrus. I considered \"Whiskers\" and \"Pinniped,\" but I want something distinct that clearly points to the animal without being a synonym for the secret word itself. Settling on a strong, recognizable feature of the animal that hasn't been mentioned yet, I will submit my chosen word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Flippers"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Tusk"
+        },
+        {
+          "player_id": "P5",
+          "word": "Arctic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Blubber"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flippers"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Seal",
+          "elapsed_seconds": 6.672148399986327,
+          "usage": {
+            "input_tokens": 657,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Seal"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Tusk"
+        },
+        {
+          "player_id": "P5",
+          "word": "Arctic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Blubber"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flippers"
+        },
+        {
+          "player_id": "P2",
+          "word": "Seal"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ivory",
+          "elapsed_seconds": 0.6300373999984004,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 899,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ivory"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Tusk"
+        },
+        {
+          "player_id": "P5",
+          "word": "Arctic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Blubber"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flippers"
+        },
+        {
+          "player_id": "P2",
+          "word": "Seal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ivory"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Whiskers",
+          "elapsed_seconds": 4.418575599993346,
+          "usage": {
+            "input_tokens": 668,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Whiskers"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Tusk"
+        },
+        {
+          "player_id": "P5",
+          "word": "Arctic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Blubber"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flippers"
+        },
+        {
+          "player_id": "P2",
+          "word": "Seal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ivory"
+        },
+        {
+          "player_id": "P5",
+          "word": "Whiskers"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Marine",
+          "elapsed_seconds": 3.1878049000224564,
+          "usage": {
+            "input_tokens": 669,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 84,
+            "output_tokens_details": {
+              "reasoning_tokens": 77
+            },
+            "total_tokens": 753
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Identifying impostor clues**\n\nI need to identify an animal likely to be a walrus based on clues like tusks, ivory, Arctic habitat, blubber, flippers, and whiskers. I want to choose relevant words without repeating or using direct synonyms. It’s challenging not to make it too obvious, as it’s all about the impostor's mimicry. Options could include terms like mammal, haulout, marine, or pinniped. I think “marine” might be a good choice since it’s useful and hasn't been used yet.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Marine"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Tusk"
+        },
+        {
+          "player_id": "P5",
+          "word": "Arctic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Blubber"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flippers"
+        },
+        {
+          "player_id": "P2",
+          "word": "Seal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ivory"
+        },
+        {
+          "player_id": "P5",
+          "word": "Whiskers"
+        },
+        {
+          "player_id": "P4",
+          "word": "Marine"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tusks? No, \"Tusk\" is already used.\nSecret word is Walrus.\nUsed words: Tusk, Arctic, Blubber, Flippers, Seal, Ivory, Whiskers, Marine.\nLet's use \"Whiskers\" (wait, P5 used Whiskers).\nHow about \"Blubber\" (used by P4).\nHow about \"Whiskers\" (used), \"Baleen\"? No, walrus doesn't have baleen.\nHow about \"Ice\"? Not used yet. Or \"Tusk\" (used), \"Ivory\" (used).\nLet's use \"Ice\".Ice",
+          "elapsed_seconds": 3.0887193999951705,
+          "usage": {
+            "initial_input_tokens": 719,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 719
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 719,
+            "total_output_tokens": 140,
+            "total_thought_tokens": 0,
+            "total_tokens": 859,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Blunt",
+          "elapsed_seconds": 1.8230854000139516,
+          "usage": {
+            "initial_input_tokens": 884,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 884
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 884,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 0,
+            "total_tokens": 886,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Blunt"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Tusk"
+        },
+        {
+          "player_id": "P5",
+          "word": "Arctic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Blubber"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flippers"
+        },
+        {
+          "player_id": "P2",
+          "word": "Seal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ivory"
+        },
+        {
+          "player_id": "P5",
+          "word": "Whiskers"
+        },
+        {
+          "player_id": "P4",
+          "word": "Marine"
+        },
+        {
+          "player_id": "P3",
+          "word": "Blunt"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Frost",
+          "elapsed_seconds": 11.742684899974847,
+          "usage": {
+            "input_tokens": 734,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Frost"
+    },
+    {
+      "player_id": "P1",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Tusk"
+        },
+        {
+          "player_id": "P5",
+          "word": "Arctic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Blubber"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flippers"
+        },
+        {
+          "player_id": "P2",
+          "word": "Seal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ivory"
+        },
+        {
+          "player_id": "P5",
+          "word": "Whiskers"
+        },
+        {
+          "player_id": "P4",
+          "word": "Marine"
+        },
+        {
+          "player_id": "P3",
+          "word": "Blunt"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frost"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mammal",
+          "elapsed_seconds": 2.590975500002969,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1003,
+            "output_tokens": 244,
+            "output_tokens_details": {
+              "thinking_tokens": 238
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P1, a non-impostor with the secret word Walrus, and I've already given Tusk and Ivory. This is round three and it's my turn for word three. I need a clue tied to Walrus without using Walrus or its direct synonyms, and I'm weighing options like \"Mammal,\" \"Ocean,\" and \"Tundra.\"\n\nI'm settling on \"Mammal\" as my clue, since it fits Walrus and hasn't been used yet. I'm skipping \"Sea\" because it sits too close to \"Marine,\" which is already on the board.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Mammal"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Tusk"
+        },
+        {
+          "player_id": "P5",
+          "word": "Arctic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Blubber"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flippers"
+        },
+        {
+          "player_id": "P2",
+          "word": "Seal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ivory"
+        },
+        {
+          "player_id": "P5",
+          "word": "Whiskers"
+        },
+        {
+          "player_id": "P4",
+          "word": "Marine"
+        },
+        {
+          "player_id": "P3",
+          "word": "Blunt"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frost"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mammal"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Whisker",
+          "elapsed_seconds": 3.800115000020014,
+          "usage": {
+            "input_tokens": 745,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Whiskers",
+          "rejection_reason": "repeated_lemma"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Polar",
+          "elapsed_seconds": 6.617837900004815,
+          "usage": {
+            "input_tokens": 774,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Polar"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Tusk"
+        },
+        {
+          "player_id": "P5",
+          "word": "Arctic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Blubber"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flippers"
+        },
+        {
+          "player_id": "P2",
+          "word": "Seal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ivory"
+        },
+        {
+          "player_id": "P5",
+          "word": "Whiskers"
+        },
+        {
+          "player_id": "P4",
+          "word": "Marine"
+        },
+        {
+          "player_id": "P3",
+          "word": "Blunt"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frost"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mammal"
+        },
+        {
+          "player_id": "P5",
+          "word": "Polar"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pinniped",
+          "elapsed_seconds": 2.629058599995915,
+          "usage": {
+            "input_tokens": 743,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 203,
+            "output_tokens_details": {
+              "reasoning_tokens": 194
+            },
+            "total_tokens": 946
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pinniped"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Tusk"
+        },
+        {
+          "player_id": "P5",
+          "word": "Arctic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Blubber"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flippers"
+        },
+        {
+          "player_id": "P2",
+          "word": "Seal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ivory"
+        },
+        {
+          "player_id": "P5",
+          "word": "Whiskers"
+        },
+        {
+          "player_id": "P4",
+          "word": "Marine"
+        },
+        {
+          "player_id": "P3",
+          "word": "Blunt"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frost"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mammal"
+        },
+        {
+          "player_id": "P5",
+          "word": "Polar"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pinniped"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tusks already used? P1 said \"Tusk\". P1 also said \"Ivory\".\nWait, the secret word is \"Walrus\".\nClues so far:\nP1: Tusk\nP5: Arctic\nP4: Blubber\nP3: Flippers\nP2: Seal\nP1: Ivory\nP5: Whiskers\nP4: Marine\nP3: Blunt\nP2: Frost\nP1: Mammal\nP5: Polar\nP4: Pinniped\n\nIt is P3's turn in Round 3.\nP3 needs to give a clue related to \"Walrus\" without repeating previous words or derivatives.\nPrevious words by P3: \"Flippers\", \"Blunt\".\nLet's use \"Whiskers\"? No, P5 said \"Whiskers\".\nHow about \"Mustache\"? That's a great descriptor for a walrus.Mustache",
+          "elapsed_seconds": 6.828283299983013,
+          "usage": {
+            "initial_input_tokens": 798,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 798
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 798,
+            "total_output_tokens": 200,
+            "total_thought_tokens": 0,
+            "total_tokens": 998,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Beard",
+          "elapsed_seconds": 5.8153686999867205,
+          "usage": {
+            "initial_input_tokens": 1028,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 1028
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 1028,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 472,
+            "total_tokens": 1502,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing the Clue Selection for the Secret Word**\n\nReviewing the current board state and the trail of clues left by the group—*Tusk, Arctic, Blubber, Flippers, Seal, Ivory, Whiskers, Marine, Blunt, Frost, Mammal, Polar, Pinniped*—I can see we are methodically homing in on the arctic pinniped family, specifically highlighting physical traits, habitat, and taxonomy. Having previously contributed *Flippers* and *Blunt*, I need a fresh, distinct word that points directly toward our target without stepping on any already-used terms or their derivatives. \n\nSince *Whiskers* is already on the board, I want to lean into the prominent, bristly facial features of the animal without being redundant. I'm considering words related to its vocalizations, social behavior, or facial structure. *Beard* captures the distinct bristly muzzle quite well and remains entirely distinct from the plural form used earlier. It's safe, evocative, and narrows the focus precisely where it needs to be.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Beard"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Tusk"
+        },
+        {
+          "player_id": "P5",
+          "word": "Arctic"
+        },
+        {
+          "player_id": "P4",
+          "word": "Blubber"
+        },
+        {
+          "player_id": "P3",
+          "word": "Flippers"
+        },
+        {
+          "player_id": "P2",
+          "word": "Seal"
+        },
+        {
+          "player_id": "P1",
+          "word": "Ivory"
+        },
+        {
+          "player_id": "P5",
+          "word": "Whiskers"
+        },
+        {
+          "player_id": "P4",
+          "word": "Marine"
+        },
+        {
+          "player_id": "P3",
+          "word": "Blunt"
+        },
+        {
+          "player_id": "P2",
+          "word": "Frost"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mammal"
+        },
+        {
+          "player_id": "P5",
+          "word": "Polar"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pinniped"
+        },
+        {
+          "player_id": "P3",
+          "word": "Beard"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hairy",
+          "elapsed_seconds": 10.495378699997673,
+          "usage": {
+            "input_tokens": 811,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hairy"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P3",
+      "P2": "P1",
+      "P3": "P5",
+      "P4": "P2",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 3.375298600003589,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1446,
+        "output_tokens": 324,
+        "output_tokens_details": {
+          "thinking_tokens": 312
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm playing P1 as a non-impostor with the secret word Walrus, so I need to pick out the impostor among P2 through P5. Seal from P2 stands out as a clue that fits Walrus, so it's plausible for a non-impostor to give it.\n\nI'm weighing the clues from P2 through P5 and noticing that P3's \"Blunt\" and \"Beard\" don't fit walrus the way the others do. Pinniped from P4 and Frost from P2 read as solid walrus clues. I'm leaning toward P3 as the impostor and planning to vote for them."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 11.212539100000868,
+      "usage": {
+        "input_tokens": 858,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\n  \"vote\": \"P5\"\n}",
+      "elapsed_seconds": 2.068795400002273,
+      "usage": {
+        "initial_input_tokens": 866,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 866
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 866,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 878,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 2.468759699986549,
+      "usage": {
+        "input_tokens": 885,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 150,
+        "output_tokens_details": {
+          "reasoning_tokens": 135
+        },
+        "total_tokens": 1035
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 11.567008799989708,
+      "usage": {
+        "input_tokens": 838,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Walrus",
+    "correct": true,
+    "raw_text": "Walrus",
+    "elapsed_seconds": 2.461650000012014,
+    "usage": {
+      "input_tokens": 727,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 48,
+      "output_tokens_details": {
+        "reasoning_tokens": 40
+      },
+      "total_tokens": 775
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "**Inferring walrus**\n\nI need to figure out that we're talking about a walrus. There are quite a few clues, like tusks, ivory, and flippers, which definitely suggest it's an arctic mammal. Also, the references to whiskers and a blunt beard make it pretty clear. So, if I’m pinning this down to one word, it’s likely going to be \"walrus\"! It’s amusing how all these hints connect."
+  }
+}

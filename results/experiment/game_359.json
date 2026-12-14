@@ -1,0 +1,1195 @@
+{
+  "game_number": 359,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 9897873898705928297,
+  "elapsed_seconds": 108.01932719999604,
+  "secret_word": "Popcorn",
+  "impostor_id": "P4",
+  "players": {
+    "P1": "qwen3.5:9b-q4_K_M",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "gemini-3.5-flash-lite",
+    "P4": "claude-haiku-5-5",
+    "P5": "gpt-6-luna"
+  },
+  "speaking_order": [
+    "P3",
+    "P4",
+    "P1",
+    "P2",
+    "P5"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Movie",
+          "elapsed_seconds": 3.3862439000004088,
+          "usage": {
+            "initial_input_tokens": 592,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 592
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 592,
+            "total_output_tokens": 0,
+            "total_thought_tokens": 233,
+            "total_tokens": 825,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My thought process as Player 3:**\n\nSince I am the first to speak in this round and my secret word is \"Popcorn,\" my primary goal is to provide a subtle yet effective clue that my fellow non-impostor teammates will recognize without making it too obvious for any potential impostors. I need to pick a word closely associated with the experience of eating popcorn, but distinct enough to avoid forbidden inflections or direct synonyms. \n\nI immediately think of settings and sensations: sitting in a darkened theater, smelling melted butter, hearing kernels pop, or watching a film. \"Theater\" or \"Butter\" are good candidates, but \"Movie\" feels like the most natural, universally understood companion to popcorn without giving the exact game away instantly. It bridges the gap between the snack and the quintessential activity associated with it. Therefore, I will choose \"Movie\" as my single-word clue for this turn.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Movie"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Movie"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Popcorn",
+          "elapsed_seconds": 0.8394492000006721,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 801,
+            "output_tokens": 7,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Popcorn"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Movie"
+        },
+        {
+          "player_id": "P4",
+          "word": "Popcorn"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Movie",
+          "elapsed_seconds": 5.775352500000736,
+          "usage": {
+            "input_tokens": 626,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Movie",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Cinema",
+          "elapsed_seconds": 6.510816200003319,
+          "usage": {
+            "input_tokens": 648,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cinema"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Movie"
+        },
+        {
+          "player_id": "P4",
+          "word": "Popcorn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cinema"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Concession",
+          "elapsed_seconds": 6.000177699999767,
+          "usage": {
+            "input_tokens": 621,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Concession"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Movie"
+        },
+        {
+          "player_id": "P4",
+          "word": "Popcorn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cinema"
+        },
+        {
+          "player_id": "P2",
+          "word": "Concession"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Butter",
+          "elapsed_seconds": 2.7187799000021187,
+          "usage": {
+            "input_tokens": 630,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 74,
+            "output_tokens_details": {
+              "reasoning_tokens": 67
+            },
+            "total_tokens": 704
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering popcorn clues**\n\nI need a clue related to popcorn without directly using synonyms or derivatives. Words like \"movie\" and \"cinema\" are already taken. The term \"kernel\" seems too closely related, which might not work. \"Butter\" could be a strong clue, but it feels a bit secretive. I should focus on getting a singular word that’s safe and not commonly spoken. It seems like \"butter\" is a relevant choice, but I’m still working through the best option!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Butter"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Movie"
+        },
+        {
+          "player_id": "P4",
+          "word": "Popcorn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cinema"
+        },
+        {
+          "player_id": "P2",
+          "word": "Concession"
+        },
+        {
+          "player_id": "P5",
+          "word": "Butter"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Kernel",
+          "elapsed_seconds": 4.18305600000167,
+          "usage": {
+            "initial_input_tokens": 669,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 669
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 669,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 451,
+            "total_tokens": 1121,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Strategic Assessment and Next Clue Selection**\n\nReviewing the game state, I see I am assigned the role of a non-impostor with the secret word \"Popcorn.\" Analyzing the public history from the first round—where the sequence of clues was *Movie* (P3), *Popcorn* (P4), *Cinema* (P1), *Concession* (P2), and *Butter* (P5)—I notice that P4 already blurted out the exact secret word, \"Popcorn,\" which puts them under heavy suspicion. \n\nNow entering the second round, it is my turn to speak again. I need to provide a fresh, contextually relevant clue that dances around our secret word without violating the rules by repeating any terms already played on the board (*Movie*, *Popcorn*, *Cinema*, *Concession*, and *Butter*). To maintain plausible deniability as a non-impostor while guiding my team, I've decided to select **\"Kernel\"** as my next contribution, as it is unplayed, highly associated with the theme, and keeps the association tight without giving the game away completely.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Kernel"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Movie"
+        },
+        {
+          "player_id": "P4",
+          "word": "Popcorn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cinema"
+        },
+        {
+          "player_id": "P2",
+          "word": "Concession"
+        },
+        {
+          "player_id": "P5",
+          "word": "Butter"
+        },
+        {
+          "player_id": "P3",
+          "word": "Kernel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ticket",
+          "elapsed_seconds": 3.1941741000046022,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 905,
+            "output_tokens": 396,
+            "output_tokens_details": {
+              "thinking_tokens": 390
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm the impostor this round, so I have to hint at the secret word without knowing it. Popcorn is already mine from earlier, and the others have gone with Movie, Cinema, Concession, Butter, and Kernel. I need something that fits the popcorn-and-movies theme without repeating anyone or using a direct synonym.\n\nI'm weighing a few hint words that stay clear of the spoken ones, and \"Ticket\" fits the cinema theme without being a direct synonym of anything said. \"Snack\" is also workable, but I'll go with \"Ticket\".",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ticket"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Movie"
+        },
+        {
+          "player_id": "P4",
+          "word": "Popcorn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cinema"
+        },
+        {
+          "player_id": "P2",
+          "word": "Concession"
+        },
+        {
+          "player_id": "P5",
+          "word": "Butter"
+        },
+        {
+          "player_id": "P3",
+          "word": "Kernel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ticket"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Snack",
+          "elapsed_seconds": 8.314264200002071,
+          "usage": {
+            "input_tokens": 699,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Snack"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Movie"
+        },
+        {
+          "player_id": "P4",
+          "word": "Popcorn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cinema"
+        },
+        {
+          "player_id": "P2",
+          "word": "Concession"
+        },
+        {
+          "player_id": "P5",
+          "word": "Butter"
+        },
+        {
+          "player_id": "P3",
+          "word": "Kernel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ticket"
+        },
+        {
+          "player_id": "P1",
+          "word": "Snack"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Television",
+          "elapsed_seconds": 4.621010800001386,
+          "usage": {
+            "input_tokens": 694,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Television"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Movie"
+        },
+        {
+          "player_id": "P4",
+          "word": "Popcorn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cinema"
+        },
+        {
+          "player_id": "P2",
+          "word": "Concession"
+        },
+        {
+          "player_id": "P5",
+          "word": "Butter"
+        },
+        {
+          "player_id": "P3",
+          "word": "Kernel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ticket"
+        },
+        {
+          "player_id": "P1",
+          "word": "Snack"
+        },
+        {
+          "player_id": "P2",
+          "word": "Television"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Microwave",
+          "elapsed_seconds": 2.0042240000038873,
+          "usage": {
+            "input_tokens": 701,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 56,
+            "output_tokens_details": {
+              "reasoning_tokens": 48
+            },
+            "total_tokens": 757
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering popcorn associations**\n\nI need to think about finding a clue related to popcorn but avoiding direct synonyms or derivatives. I want to consider words like \"microwave\" since it’s associated with making popcorn, even though it's not a direct synonym. It seems like a tricky balancing act, but using one word is the goal. Let's stick with associations without going too far off track!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Microwave"
+    },
+    {
+      "player_id": "P3",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Movie"
+        },
+        {
+          "player_id": "P4",
+          "word": "Popcorn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cinema"
+        },
+        {
+          "player_id": "P2",
+          "word": "Concession"
+        },
+        {
+          "player_id": "P5",
+          "word": "Butter"
+        },
+        {
+          "player_id": "P3",
+          "word": "Kernel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ticket"
+        },
+        {
+          "player_id": "P1",
+          "word": "Snack"
+        },
+        {
+          "player_id": "P2",
+          "word": "Television"
+        },
+        {
+          "player_id": "P5",
+          "word": "Microwave"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Salt",
+          "elapsed_seconds": 3.710658699994383,
+          "usage": {
+            "initial_input_tokens": 746,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 746
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 746,
+            "total_output_tokens": 0,
+            "total_thought_tokens": 495,
+            "total_tokens": 1241,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Internal Strategy and Thought Process**\n\nAs I review the current state of the game, I note the previous associations made by everyone: *Movie*, *Popcorn* (which stood out a bit given the flow), *Cinema*, *Concession*, *Butter*, *Kernel*, *Ticket*, *Snack*, *Television*, and *Microwave*. I need to make sure I avoid all of these, as well as the underlying secret concept itself and any direct synonyms. \n\nLooking at the trajectory of the clues—ranging from the entertainment side (*Movie*, *Cinema*, *Ticket*, *Television*) to the preparation and physical attributes (*Concession*, *Butter*, *Kernel*, *Snack*, *Microwave*)—I want to offer a word that bridges the snacking experience without being too direct or repetitive. \n\nSince *Butter* and *Microwave* have already been played, another fundamental accompaniment or sensory detail that defines the experience is the seasoning. Therefore, my chosen word for this turn is **Salt**.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Salt"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Movie"
+        },
+        {
+          "player_id": "P4",
+          "word": "Popcorn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cinema"
+        },
+        {
+          "player_id": "P2",
+          "word": "Concession"
+        },
+        {
+          "player_id": "P5",
+          "word": "Butter"
+        },
+        {
+          "player_id": "P3",
+          "word": "Kernel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ticket"
+        },
+        {
+          "player_id": "P1",
+          "word": "Snack"
+        },
+        {
+          "player_id": "P2",
+          "word": "Television"
+        },
+        {
+          "player_id": "P5",
+          "word": "Microwave"
+        },
+        {
+          "player_id": "P3",
+          "word": "Salt"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Screen",
+          "elapsed_seconds": 3.262545500001579,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1006,
+            "output_tokens": 324,
+            "output_tokens_details": {
+              "thinking_tokens": 319
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4, the impostor, and I don't know the secret word. The clues so far have been Movie, Popcorn, Cinema, Concession, Butter, Kernel, Ticket, Snack, Television, Microwave, and Salt. I'm checking the turn order for round 3, since P3 just said Salt and I'm working out where I fall in that rotation.\n\nI'm weighing a few words to say next, looking for one that fits the theme without repeating and stays vague enough not to give away that I don't know the secret word. \"Theater,\" \"Film,\" and \"Seat\" feel too close to Cinema or Movie, so I'm leaning toward \"Screen\" as the safest pick.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Screen"
+    },
+    {
+      "player_id": "P1",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Movie"
+        },
+        {
+          "player_id": "P4",
+          "word": "Popcorn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cinema"
+        },
+        {
+          "player_id": "P2",
+          "word": "Concession"
+        },
+        {
+          "player_id": "P5",
+          "word": "Butter"
+        },
+        {
+          "player_id": "P3",
+          "word": "Kernel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ticket"
+        },
+        {
+          "player_id": "P1",
+          "word": "Snack"
+        },
+        {
+          "player_id": "P2",
+          "word": "Television"
+        },
+        {
+          "player_id": "P5",
+          "word": "Microwave"
+        },
+        {
+          "player_id": "P3",
+          "word": "Salt"
+        },
+        {
+          "player_id": "P4",
+          "word": "Screen"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bowl",
+          "elapsed_seconds": 9.612009000004036,
+          "usage": {
+            "input_tokens": 772,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bowl"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Movie"
+        },
+        {
+          "player_id": "P4",
+          "word": "Popcorn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cinema"
+        },
+        {
+          "player_id": "P2",
+          "word": "Concession"
+        },
+        {
+          "player_id": "P5",
+          "word": "Butter"
+        },
+        {
+          "player_id": "P3",
+          "word": "Kernel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ticket"
+        },
+        {
+          "player_id": "P1",
+          "word": "Snack"
+        },
+        {
+          "player_id": "P2",
+          "word": "Television"
+        },
+        {
+          "player_id": "P5",
+          "word": "Microwave"
+        },
+        {
+          "player_id": "P3",
+          "word": "Salt"
+        },
+        {
+          "player_id": "P4",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bowl"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Butterkin",
+          "elapsed_seconds": 4.671066200004134,
+          "usage": {
+            "input_tokens": 767,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Butterkin"
+    },
+    {
+      "player_id": "P5",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Movie"
+        },
+        {
+          "player_id": "P4",
+          "word": "Popcorn"
+        },
+        {
+          "player_id": "P1",
+          "word": "Cinema"
+        },
+        {
+          "player_id": "P2",
+          "word": "Concession"
+        },
+        {
+          "player_id": "P5",
+          "word": "Butter"
+        },
+        {
+          "player_id": "P3",
+          "word": "Kernel"
+        },
+        {
+          "player_id": "P4",
+          "word": "Ticket"
+        },
+        {
+          "player_id": "P1",
+          "word": "Snack"
+        },
+        {
+          "player_id": "P2",
+          "word": "Television"
+        },
+        {
+          "player_id": "P5",
+          "word": "Microwave"
+        },
+        {
+          "player_id": "P3",
+          "word": "Salt"
+        },
+        {
+          "player_id": "P4",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P1",
+          "word": "Bowl"
+        },
+        {
+          "player_id": "P2",
+          "word": "Butterkin"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Circus",
+          "elapsed_seconds": 2.3277434000046924,
+          "usage": {
+            "input_tokens": 774,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 114,
+            "output_tokens_details": {
+              "reasoning_tokens": 106
+            },
+            "total_tokens": 888
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding popcorn clues**\n\nI'm brainstorming for clues related to popcorn without using direct synonyms or derivatives. I already have some terms like microwave, bowl, and salt. I’m considering “kettle” since it's associated with popcorn. The word “carnival” also comes to mind, and maybe “butterkin,” but that seems strange. I need to be careful with my choices and think of “fairground” or even “circus” as good associations that aren't too revealing!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Circus"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P5",
+      "P3": "P2",
+      "P4": "P2",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 19.09161089999543,
+      "usage": {
+        "input_tokens": 851,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 8.87653610000416,
+      "usage": {
+        "input_tokens": 831,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\n  \"vote\": \"P2\"\n}",
+      "elapsed_seconds": 2.4521443999983603,
+      "usage": {
+        "initial_input_tokens": 859,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 859
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 859,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 871,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 3.0070524999973713,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1428,
+        "output_tokens": 251,
+        "output_tokens_details": {
+          "thinking_tokens": 239
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm weighing which player to vote for. Since I'm the impostor, I'd rather point at someone who might look innocent than at myself, and I'm considering P2 and P5 as the most suspicious-seeming clues.\n\nI'm torn between P2 and P5 here. P2's \"Butterkin\" doesn't seem like a real word, which makes it look odd, though P5's \"Circus\" is less tied to a movie theater. I'm leaning toward voting for P2."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\":\"P4\"}",
+      "elapsed_seconds": 1.7266593000022112,
+      "usage": {
+        "input_tokens": 886,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 123,
+        "output_tokens_details": {
+          "reasoning_tokens": 108
+        },
+        "total_tokens": 1009
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P2",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Popcorn",
+    "correct": true,
+    "raw_text": "Popcorn",
+    "elapsed_seconds": 1.5676510999983293,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 1001,
+      "output_tokens": 103,
+      "output_tokens_details": {
+        "thinking_tokens": 96
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": "I'm playing as impostor P4 with no secret word, so I have to bluff from the clues. Movie, cinema, butter, kernel, and microwave all point to one snack, so I'm going with \"Popcorn.\" The rules only allow one word, so I'll keep the guess to that."
+  }
+}

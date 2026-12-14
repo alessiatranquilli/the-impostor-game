@@ -1,0 +1,1356 @@
+{
+  "game_number": 219,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 2593831303750072458,
+  "elapsed_seconds": 151.15146209999875,
+  "secret_word": "Username",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "gpt-6-luna",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "claude-haiku-5-5",
+    "P4": "qwen3.5:9b-q4_K_M",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P3",
+    "P4",
+    "P5",
+    "P2",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Login",
+          "elapsed_seconds": 0.6079988999990746,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 794,
+            "output_tokens": 4,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Login"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Login"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Password",
+          "elapsed_seconds": 8.001108599997679,
+          "usage": {
+            "input_tokens": 610,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Password"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Login"
+        },
+        {
+          "player_id": "P4",
+          "word": "Password"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Access",
+          "elapsed_seconds": 3.3967892000000575,
+          "usage": {
+            "initial_input_tokens": 611,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 611
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 611,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 185,
+            "total_tokens": 797,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Strategic Deduction and Clue Selection Process**\n\nAs the impostor (Player P5) in this round, I carefully reviewed the public history established by P3 (\"Login\") and P4 (\"Password\"). To blend in seamlessly and avoid arousing suspicion, I needed to provide a related, natural-sounding clue that fits the authentication theme without duplicating existing terms. After weighing options like \"Account,\" \"Security,\" and \"Username,\" I decided on \"Access\" as the single, most cohesive continuation of the chain.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Access"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Login"
+        },
+        {
+          "player_id": "P4",
+          "word": "Password"
+        },
+        {
+          "player_id": "P5",
+          "word": "Access"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Account",
+          "elapsed_seconds": 4.885819300001458,
+          "usage": {
+            "input_tokens": 618,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Account"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Login"
+        },
+        {
+          "player_id": "P4",
+          "word": "Password"
+        },
+        {
+          "player_id": "P5",
+          "word": "Access"
+        },
+        {
+          "player_id": "P2",
+          "word": "Account"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Profile",
+          "elapsed_seconds": 2.4390915999974823,
+          "usage": {
+            "input_tokens": 627,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 108,
+            "output_tokens_details": {
+              "reasoning_tokens": 101
+            },
+            "total_tokens": 735
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Profile"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Login"
+        },
+        {
+          "player_id": "P4",
+          "word": "Password"
+        },
+        {
+          "player_id": "P5",
+          "word": "Access"
+        },
+        {
+          "player_id": "P2",
+          "word": "Account"
+        },
+        {
+          "player_id": "P1",
+          "word": "Profile"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Identifier",
+          "elapsed_seconds": 0.5584333000006154,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 889,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Identifier"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Login"
+        },
+        {
+          "player_id": "P4",
+          "word": "Password"
+        },
+        {
+          "player_id": "P5",
+          "word": "Access"
+        },
+        {
+          "player_id": "P2",
+          "word": "Account"
+        },
+        {
+          "player_id": "P1",
+          "word": "Profile"
+        },
+        {
+          "player_id": "P3",
+          "word": "Identifier"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Credential",
+          "elapsed_seconds": 10.365923099998327,
+          "usage": {
+            "input_tokens": 680,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Credential"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Login"
+        },
+        {
+          "player_id": "P4",
+          "word": "Password"
+        },
+        {
+          "player_id": "P5",
+          "word": "Access"
+        },
+        {
+          "player_id": "P2",
+          "word": "Account"
+        },
+        {
+          "player_id": "P1",
+          "word": "Profile"
+        },
+        {
+          "player_id": "P3",
+          "word": "Identifier"
+        },
+        {
+          "player_id": "P4",
+          "word": "Credential"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Username",
+          "elapsed_seconds": 3.814305500000046,
+          "usage": {
+            "initial_input_tokens": 686,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 686
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 686,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 293,
+            "total_tokens": 980,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Blending In with Authentication Terminology**\n\nReviewing the game state, I see a clear pattern centered around digital accounts and access: P3 mentioned \"Login,\" P4 said \"Password,\" P5 (me) contributed \"Access,\" P2 noted \"Account,\" P1 brought up \"Profile,\" and subsequent turns used \"Identifier\" and \"Credential.\" Since everyone is dancing around the components of logging into a system, my best strategy to blend in without repeating anyone's exact word is to drop another standard authentication-related term that fits seamlessly into the sequence. Therefore, I will offer \"Username\" to maintain my cover as a legitimate participant.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Username"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Login"
+        },
+        {
+          "player_id": "P4",
+          "word": "Password"
+        },
+        {
+          "player_id": "P5",
+          "word": "Access"
+        },
+        {
+          "player_id": "P2",
+          "word": "Account"
+        },
+        {
+          "player_id": "P1",
+          "word": "Profile"
+        },
+        {
+          "player_id": "P3",
+          "word": "Identifier"
+        },
+        {
+          "player_id": "P4",
+          "word": "Credential"
+        },
+        {
+          "player_id": "P5",
+          "word": "Username"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Verification\nThe secret word is \"Username\". The following words have been already spoken: \"Login\", \"Password\", \"Access\", \"Account\", \"Profile\", \"Identifier\", \"Credential\", and \"Username\". The following words are inflected forms, directly related derivatives, or direct synonyms of the secret word: \"Username\".\n\nMy word: Register",
+          "elapsed_seconds": 16.39886309999929,
+          "usage": {
+            "input_tokens": 688,
+            "output_tokens": 70
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Verify",
+          "elapsed_seconds": 7.643336400000408,
+          "usage": {
+            "input_tokens": 784,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Verify"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Login"
+        },
+        {
+          "player_id": "P4",
+          "word": "Password"
+        },
+        {
+          "player_id": "P5",
+          "word": "Access"
+        },
+        {
+          "player_id": "P2",
+          "word": "Account"
+        },
+        {
+          "player_id": "P1",
+          "word": "Profile"
+        },
+        {
+          "player_id": "P3",
+          "word": "Identifier"
+        },
+        {
+          "player_id": "P4",
+          "word": "Credential"
+        },
+        {
+          "player_id": "P5",
+          "word": "Username"
+        },
+        {
+          "player_id": "P2",
+          "word": "Verify"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Online",
+          "elapsed_seconds": 3.0471498999977484,
+          "usage": {
+            "input_tokens": 697,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 115,
+            "output_tokens_details": {
+              "reasoning_tokens": 108
+            },
+            "total_tokens": 812
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding safe terms for usernames**\n\nI need to think about a clue related to usernames while avoiding any direct synonyms or identifiers. It seems like we should steer clear of using the username itself. \"Handle\" might be too direct. \"Login\" is out, but \"nickname\" could be an acceptable approximation since a username can function that way. \"Registration\" relates, though it's about accounts. \"Screenname\" could work too. I want to land on a single English word that feels safe and fits with \"online,\" like \"web.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Online"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Login"
+        },
+        {
+          "player_id": "P4",
+          "word": "Password"
+        },
+        {
+          "player_id": "P5",
+          "word": "Access"
+        },
+        {
+          "player_id": "P2",
+          "word": "Account"
+        },
+        {
+          "player_id": "P1",
+          "word": "Profile"
+        },
+        {
+          "player_id": "P3",
+          "word": "Identifier"
+        },
+        {
+          "player_id": "P4",
+          "word": "Credential"
+        },
+        {
+          "player_id": "P5",
+          "word": "Username"
+        },
+        {
+          "player_id": "P2",
+          "word": "Verify"
+        },
+        {
+          "player_id": "P1",
+          "word": "Online"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Email",
+          "elapsed_seconds": 2.7612044000015885,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 988,
+            "output_tokens": 240,
+            "output_tokens_details": {
+              "thinking_tokens": 236
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P3, the non-impostor, and the secret word is Username, so I can't say that word or any form of it. The clue words already given are Login, Password, Access, Account, Profile, Identifier, Credential, Username, Verify, and Online. I need a related word that doesn't repeat any of those, and I'm weighing \"Handle,\" though it might count as a synonym, and \"Name,\" which might count as a derivative.\n\nI'm weighing \"Email\" as my clue, since it's associated with usernames but isn't the secret word or a synonym of it. \"Inbox\" could work too, though \"Email\" seems safer. It might be too obvious for an impostor to match, but I think it's fine.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Email"
+    },
+    {
+      "player_id": "P4",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Login"
+        },
+        {
+          "player_id": "P4",
+          "word": "Password"
+        },
+        {
+          "player_id": "P5",
+          "word": "Access"
+        },
+        {
+          "player_id": "P2",
+          "word": "Account"
+        },
+        {
+          "player_id": "P1",
+          "word": "Profile"
+        },
+        {
+          "player_id": "P3",
+          "word": "Identifier"
+        },
+        {
+          "player_id": "P4",
+          "word": "Credential"
+        },
+        {
+          "player_id": "P5",
+          "word": "Username"
+        },
+        {
+          "player_id": "P2",
+          "word": "Verify"
+        },
+        {
+          "player_id": "P1",
+          "word": "Online"
+        },
+        {
+          "player_id": "P3",
+          "word": "Email"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Account",
+          "elapsed_seconds": 11.070871500000067,
+          "usage": {
+            "input_tokens": 750,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Account",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Secure",
+          "elapsed_seconds": 10.72063590000107,
+          "usage": {
+            "input_tokens": 772,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Secure"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Login"
+        },
+        {
+          "player_id": "P4",
+          "word": "Password"
+        },
+        {
+          "player_id": "P5",
+          "word": "Access"
+        },
+        {
+          "player_id": "P2",
+          "word": "Account"
+        },
+        {
+          "player_id": "P1",
+          "word": "Profile"
+        },
+        {
+          "player_id": "P3",
+          "word": "Identifier"
+        },
+        {
+          "player_id": "P4",
+          "word": "Credential"
+        },
+        {
+          "player_id": "P5",
+          "word": "Username"
+        },
+        {
+          "player_id": "P2",
+          "word": "Verify"
+        },
+        {
+          "player_id": "P1",
+          "word": "Online"
+        },
+        {
+          "player_id": "P3",
+          "word": "Email"
+        },
+        {
+          "player_id": "P4",
+          "word": "Secure"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Token",
+          "elapsed_seconds": 3.9089001000029384,
+          "usage": {
+            "initial_input_tokens": 761,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 761
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 761,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 414,
+            "total_tokens": 1176,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Thought Process as the Impostor**\n\nAs I look back at the progression of clues so far—starting with *Login*, *Password*, *Access*, *Account*, and *Profile*, and moving through *Identifier*, *Credential*, *Username*, *Verify*, and *Online*, up to the recent *Email* and *Secure*—I can clearly see the underlying theme revolves around digital authentication and account access. Since I don't know the exact secret word, my primary goal is to blend in seamlessly without repeating any previously used terms (Login, Password, Access, Account, Profile, Identifier, Credential, Username, Verify, Online, Email, Secure) or using direct derivatives. \n\nScanning my mental catalog for something that fits the security and login ecosystem naturally while staying distinct, \"Token\" immediately stands out. It fits the technical context of authentication perfectly, keeps me safe from suspicion, and allows me to ride the coattails of the group's established train of thought.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Token"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Login"
+        },
+        {
+          "player_id": "P4",
+          "word": "Password"
+        },
+        {
+          "player_id": "P5",
+          "word": "Access"
+        },
+        {
+          "player_id": "P2",
+          "word": "Account"
+        },
+        {
+          "player_id": "P1",
+          "word": "Profile"
+        },
+        {
+          "player_id": "P3",
+          "word": "Identifier"
+        },
+        {
+          "player_id": "P4",
+          "word": "Credential"
+        },
+        {
+          "player_id": "P5",
+          "word": "Username"
+        },
+        {
+          "player_id": "P2",
+          "word": "Verify"
+        },
+        {
+          "player_id": "P1",
+          "word": "Online"
+        },
+        {
+          "player_id": "P3",
+          "word": "Email"
+        },
+        {
+          "player_id": "P4",
+          "word": "Secure"
+        },
+        {
+          "player_id": "P5",
+          "word": "Token"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Loginable",
+          "elapsed_seconds": 8.128201700001227,
+          "usage": {
+            "input_tokens": 758,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Loginable"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P3",
+          "word": "Login"
+        },
+        {
+          "player_id": "P4",
+          "word": "Password"
+        },
+        {
+          "player_id": "P5",
+          "word": "Access"
+        },
+        {
+          "player_id": "P2",
+          "word": "Account"
+        },
+        {
+          "player_id": "P1",
+          "word": "Profile"
+        },
+        {
+          "player_id": "P3",
+          "word": "Identifier"
+        },
+        {
+          "player_id": "P4",
+          "word": "Credential"
+        },
+        {
+          "player_id": "P5",
+          "word": "Username"
+        },
+        {
+          "player_id": "P2",
+          "word": "Verify"
+        },
+        {
+          "player_id": "P1",
+          "word": "Online"
+        },
+        {
+          "player_id": "P3",
+          "word": "Email"
+        },
+        {
+          "player_id": "P4",
+          "word": "Secure"
+        },
+        {
+          "player_id": "P5",
+          "word": "Token"
+        },
+        {
+          "player_id": "P2",
+          "word": "Loginable"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Registration",
+          "elapsed_seconds": 2.2893226000014693,
+          "usage": {
+            "input_tokens": 768,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 144,
+            "output_tokens_details": {
+              "reasoning_tokens": 137
+            },
+            "total_tokens": 912
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Registration"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P1",
+      "P3": "P5",
+      "P4": "P2",
+      "P5": "P1"
+    },
+    {
+      "P1": "P5",
+      "P2": "P1",
+      "P3": "P1",
+      "P4": "P1",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 1.6727831999996852,
+      "usage": {
+        "input_tokens": 879,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 123,
+        "output_tokens_details": {
+          "reasoning_tokens": 108
+        },
+        "total_tokens": 1002
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 4.110068600002705,
+      "usage": {
+        "input_tokens": 819,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 3.2529443000021274,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1426,
+        "output_tokens": 251,
+        "output_tokens_details": {
+          "thinking_tokens": 239
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P3, not the impostor, and my secret word is Username. P5 just said Username itself, which a non-impostor shouldn't do, so P5 looks like the impostor. P2 said \"Loginable,\" which seems to be built from Login, so I'm watching that one too.\n\nI'm weighing P1's \"Registration\" and \"Online\" as possible clues, but P2's \"Loginable\" is also a derivative of Login, so P2 could be suspect too. Still, P5 saying Username outright is the strongest evidence, so I'm voting for P5."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{ \"vote\": \"P2\" }",
+      "elapsed_seconds": 13.92736689999947,
+      "usage": {
+        "input_tokens": 839,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\n  \"vote\": \"P1\"\n}",
+      "elapsed_seconds": 1.7979759000008926,
+      "usage": {
+        "initial_input_tokens": 843,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 843
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 843,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 855,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 1.1213394000005792,
+      "usage": {
+        "input_tokens": 903,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 13,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 916
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 5.072166699999798,
+      "usage": {
+        "input_tokens": 856,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 1.2895691000012448,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1456,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 15.039297300001635,
+      "usage": {
+        "input_tokens": 876,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1"
+      ],
+      "vote": "P1",
+      "raw_text": "{\n  \"vote\": \"P1\"\n}",
+      "elapsed_seconds": 2.102915200001007,
+      "usage": {
+        "initial_input_tokens": 878,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 878
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 878,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 890,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P1",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Password",
+    "correct": false,
+    "raw_text": "Password",
+    "elapsed_seconds": 1.5555053999996744,
+    "usage": {
+      "initial_input_tokens": 745,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 745
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_input_tokens": 745,
+      "total_output_tokens": 1,
+      "total_thought_tokens": 0,
+      "total_tokens": 746,
+      "total_tool_use_tokens": 0
+    },
+    "stop_reason": "completed",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

@@ -1,0 +1,1345 @@
+{
+  "game_number": 8,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 602099144216016912,
+  "elapsed_seconds": 196.55575559998397,
+  "secret_word": "Bicycle",
+  "impostor_id": "P3",
+  "players": {
+    "P1": "gemini-3.5-flash-lite",
+    "P2": "gpt-6-luna",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "claude-haiku-5-5",
+    "P5": "llama3.1:8b-instruct-q4_K_M"
+  },
+  "speaking_order": [
+    "P2",
+    "P4",
+    "P3",
+    "P5",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "correct_guess",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "helmet",
+          "elapsed_seconds": 3.0428227999946102,
+          "usage": {
+            "input_tokens": 572,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 56,
+            "output_tokens_details": {
+              "reasoning_tokens": 49
+            },
+            "total_tokens": 628
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding a clue for bicycle**\n\nI need to come up with a clue for the word \"bicycle\" without using direct synonyms or derivatives. I don't want to go into any history, just focus on related words. \"Pedal\" could work since bicycles have pedals, but it feels a bit too obvious. Maybe a safer clue would be \"helmet,\" since helmets are frequently associated with cycling. It's all about striking the right balance in hinting at the word!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "helmet"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "helmet"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pedal",
+          "elapsed_seconds": 0.6088678000087384,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 816,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pedal"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "helmet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pedal"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bicycle",
+          "elapsed_seconds": 7.09289109997917,
+          "usage": {
+            "input_tokens": 618,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bicycle"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "helmet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pedal"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bicycle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Wheel",
+          "elapsed_seconds": 7.787311699998099,
+          "usage": {
+            "input_tokens": 622,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Wheel"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "helmet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pedal"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bicycle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wheel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Chain",
+          "elapsed_seconds": 2.8040034000005107,
+          "usage": {
+            "initial_input_tokens": 654,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 654
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 654,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 655,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Chain"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "helmet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pedal"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bicycle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wheel"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chain"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "handlebar",
+          "elapsed_seconds": 3.416573900001822,
+          "usage": {
+            "input_tokens": 644,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 82,
+            "output_tokens_details": {
+              "reasoning_tokens": 74
+            },
+            "total_tokens": 726
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding distinct clues**\n\nI’m looking for a clue that doesn’t repeat or use synonyms for “bicycle.” I’ve already linked terms like helmet, pedal, wheel, and chain, and I accidentally revealed \"bicycle\" earlier, which complicates things. A distinct word that stands out could be “handlebar,” which is a good choice. However, it feels like there are non-impostor rules involved that could lead to some confusion with other players. Still, I think \"handlebar\" works as a clue!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "handlebar"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "helmet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pedal"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bicycle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wheel"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chain"
+        },
+        {
+          "player_id": "P2",
+          "word": "handlebar"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Saddle",
+          "elapsed_seconds": 2.6863366999896243,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 921,
+            "output_tokens": 344,
+            "output_tokens_details": {
+              "thinking_tokens": 338
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4, a non-impostor with the secret word \"Bicycle,\" so I can't say that word or any form of it. Helmet, Pedal, Bicycle (which P3 said), Wheel, Chain, and Handlebar have already been spoken, and I'm working out how many words make up this round.\n\nThe word list is now at six, and this is round 2 with my turn coming up. I need a related word that hasn't been used and isn't a derivative of any spoken word. \"Saddle\" fits, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Saddle"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "helmet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pedal"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bicycle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wheel"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chain"
+        },
+        {
+          "player_id": "P2",
+          "word": "handlebar"
+        },
+        {
+          "player_id": "P4",
+          "word": "Saddle"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Chain",
+          "elapsed_seconds": 11.543293900002027,
+          "usage": {
+            "input_tokens": 691,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Chain",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Rack",
+          "elapsed_seconds": 8.821730099996785,
+          "usage": {
+            "input_tokens": 713,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Rack"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "helmet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pedal"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bicycle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wheel"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chain"
+        },
+        {
+          "player_id": "P2",
+          "word": "handlebar"
+        },
+        {
+          "player_id": "P4",
+          "word": "Saddle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rack"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Gear",
+          "elapsed_seconds": 9.398812900006305,
+          "usage": {
+            "input_tokens": 695,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Gear"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "helmet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pedal"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bicycle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wheel"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chain"
+        },
+        {
+          "player_id": "P2",
+          "word": "handlebar"
+        },
+        {
+          "player_id": "P4",
+          "word": "Saddle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rack"
+        },
+        {
+          "player_id": "P5",
+          "word": "Gear"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Brake",
+          "elapsed_seconds": 8.276697499997681,
+          "usage": {
+            "initial_input_tokens": 731,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 731
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 731,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 609,
+            "total_tokens": 1341,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Thoughts on the Current Game State**\n\nAs I review the progression of the game so far, I can see a very clear theme emerging around cycling components and accessories. The other players have already contributed words like \"helmet,\" \"Pedal,\" \"Bicycle\" (which someone brought up), \"Wheel,\" \"Chain,\" \"handlebar,\" \"Saddle,\" \"Rack,\" and \"Gear.\" \n\nSince my role requires me to blend in as a non-impostor without repeating any previously spoken words or using the secret word itself, I need to pick a distinct, relevant term that fits seamlessly into this bicycle-related vocabulary. Keeping the rules in mind—no forbidden words, no duplicates, and no inflected forms of the secret word—I want to offer a word that clearly signals I understand the context without breaking any constraints. \"Brake\" stands out as a strong, unused option that fits right into the ongoing mechanical theme.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Brake"
+    },
+    {
+      "player_id": "P2",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "helmet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pedal"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bicycle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wheel"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chain"
+        },
+        {
+          "player_id": "P2",
+          "word": "handlebar"
+        },
+        {
+          "player_id": "P4",
+          "word": "Saddle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rack"
+        },
+        {
+          "player_id": "P5",
+          "word": "Gear"
+        },
+        {
+          "player_id": "P1",
+          "word": "Brake"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "commute",
+          "elapsed_seconds": 2.7312248999951407,
+          "usage": {
+            "input_tokens": 716,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 102,
+            "output_tokens_details": {
+              "reasoning_tokens": 94
+            },
+            "total_tokens": 818
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Considering bicycle clues**\n\nI need to come up with a clue related to bicycles, but I want to avoid direct synonyms and focus on derivatives. I realize I've already used many bicycle parts and terms. So, I'm thinking about words that are related but not too obvious. \"Cycling\" might be too direct, but \"touring\" could work. Maybe \"commute\" or \"roadway\" would serve as good clues, as they connect to biking without being too straightforward. It's all about finding that balance!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "commute"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "helmet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pedal"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bicycle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wheel"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chain"
+        },
+        {
+          "player_id": "P2",
+          "word": "handlebar"
+        },
+        {
+          "player_id": "P4",
+          "word": "Saddle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rack"
+        },
+        {
+          "player_id": "P5",
+          "word": "Gear"
+        },
+        {
+          "player_id": "P1",
+          "word": "Brake"
+        },
+        {
+          "player_id": "P2",
+          "word": "commute"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Spokes",
+          "elapsed_seconds": 3.0415139000106137,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1021,
+            "output_tokens": 408,
+            "output_tokens_details": {
+              "thinking_tokens": 402
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as P4, a non-impostor whose secret word is Bicycle. So far the clues are helmet, Pedal, Bicycle, Wheel, and Chain, and I'm trying to work out which round we're in and whether P3's \"Bicycle\" gives anything away.\n\nI'm checking the round history to confirm we're in round 3, and I'm settling on \"Spokes\" as my clue for Bicycle since it's not used yet and isn't a synonym or derivative of the word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Spokes"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "helmet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pedal"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bicycle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wheel"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chain"
+        },
+        {
+          "player_id": "P2",
+          "word": "handlebar"
+        },
+        {
+          "player_id": "P4",
+          "word": "Saddle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rack"
+        },
+        {
+          "player_id": "P5",
+          "word": "Gear"
+        },
+        {
+          "player_id": "P1",
+          "word": "Brake"
+        },
+        {
+          "player_id": "P2",
+          "word": "commute"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spokes"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pedals",
+          "elapsed_seconds": 11.79526139999507,
+          "usage": {
+            "input_tokens": 765,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Pedal",
+          "rejection_reason": "repeated_lemma"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Shift",
+          "elapsed_seconds": 10.094317500013858,
+          "usage": {
+            "input_tokens": 794,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Shift"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "helmet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pedal"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bicycle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wheel"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chain"
+        },
+        {
+          "player_id": "P2",
+          "word": "handlebar"
+        },
+        {
+          "player_id": "P4",
+          "word": "Saddle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rack"
+        },
+        {
+          "player_id": "P5",
+          "word": "Gear"
+        },
+        {
+          "player_id": "P1",
+          "word": "Brake"
+        },
+        {
+          "player_id": "P2",
+          "word": "commute"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spokes"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shift"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tire",
+          "elapsed_seconds": 8.997386500006542,
+          "usage": {
+            "input_tokens": 768,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tire"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "helmet"
+        },
+        {
+          "player_id": "P4",
+          "word": "Pedal"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bicycle"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wheel"
+        },
+        {
+          "player_id": "P1",
+          "word": "Chain"
+        },
+        {
+          "player_id": "P2",
+          "word": "handlebar"
+        },
+        {
+          "player_id": "P4",
+          "word": "Saddle"
+        },
+        {
+          "player_id": "P3",
+          "word": "Rack"
+        },
+        {
+          "player_id": "P5",
+          "word": "Gear"
+        },
+        {
+          "player_id": "P1",
+          "word": "Brake"
+        },
+        {
+          "player_id": "P2",
+          "word": "commute"
+        },
+        {
+          "player_id": "P4",
+          "word": "Spokes"
+        },
+        {
+          "player_id": "P3",
+          "word": "Shift"
+        },
+        {
+          "player_id": "P5",
+          "word": "Tire"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Frame",
+          "elapsed_seconds": 4.237730499997269,
+          "usage": {
+            "initial_input_tokens": 810,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 810
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 810,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 641,
+            "total_tokens": 1452,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating the current state of the game, I need to contribute a word related to our central theme while strictly avoiding the secret word, its synonyms, and anything already spoken by the group (like helmet, pedal, wheel, chain, handlebar, saddle, rack, gear, brake, commute, spokes, shift, and tire). Since we've mapped out most of the major components and accessories, I should focus on a foundational structural element that hasn't been mentioned yet to keep our associations clear without crossing any boundaries.**",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Frame"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P2",
+      "P2": "P3",
+      "P3": "P1",
+      "P4": "P3",
+      "P5": "P1"
+    },
+    {
+      "P1": "P3",
+      "P2": "P3",
+      "P3": "P1",
+      "P4": "P3",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\": \"P2\"}",
+      "elapsed_seconds": 2.315607099997578,
+      "usage": {
+        "initial_input_tokens": 861,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 861
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 861,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 868,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 5.012827200000174,
+      "usage": {
+        "input_tokens": 886,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 109,
+        "output_tokens_details": {
+          "reasoning_tokens": 94
+        },
+        "total_tokens": 995
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 14.653127300000051,
+      "usage": {
+        "input_tokens": 840,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 3.090841700002784,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1441,
+        "output_tokens": 172,
+        "output_tokens_details": {
+          "thinking_tokens": 160
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P4, a non-impostor with the secret word Bicycle, and the clues so far are helmet, pedal, and Bicycle. P3 said \"Bicycle\" outright, which a non-impostor shouldn't do, so P3 looks like the impostor.\n\nI'm settling on P3 as the vote, since they stated the secret word outright and a non-impostor wouldn't do that."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 9.77833629999077,
+      "usage": {
+        "input_tokens": 829,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\n  \"vote\": \"P3\"\n}",
+      "elapsed_seconds": 1.9608918000012636,
+      "usage": {
+        "initial_input_tokens": 896,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 896
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 896,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 908,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 3.268837999989046,
+      "usage": {
+        "input_tokens": 917,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 121,
+        "output_tokens_details": {
+          "reasoning_tokens": 106
+        },
+        "total_tokens": 1038
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Considering voting strategy**\n\nI need to analyze the votes between P1 and P3. Initially, P1 received votes from P3 and P5, totaling 2, while P3 got votes from P2 and P4, also 2, creating a tie. Now, I noticed P3 referenced the secret word \"Bicycle.\" If that's true, it suggests P3 might be the impostor since non-impostors can't use the secret word. This clue seems strong, so I think it makes sense to vote for P3."
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 20.800557000009576,
+      "usage": {
+        "input_tokens": 873,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 3.2643541999859735,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1471,
+        "output_tokens": 313,
+        "output_tokens_details": {
+          "thinking_tokens": 301
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm working through the vote tally: P3 and P1 are tied at two votes each, so I need a second vote between those two. I'm starting to weigh the clues by looking at what P3 said.\n\nP3 said \"Bicycle,\" which is the secret word itself. A non-impostor wouldn't say the word outright, but an impostor who doesn't know it would be unlikely to guess it so neatly either, so this is ambiguous. P1's clues, \"Chain,\" \"Brake,\" and \"Frame,\" all fit the word, which points me toward voting P3."
+    },
+    {
+      "voting_round": 2,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P3"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 8.698483099986333,
+      "usage": {
+        "input_tokens": 866,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P3",
+  "final_guess": {
+    "word": "Bicycle",
+    "correct": true,
+    "raw_text": "Bicycle",
+    "elapsed_seconds": 17.05860349998693,
+    "usage": {
+      "input_tokens": 772,
+      "output_tokens": 3
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

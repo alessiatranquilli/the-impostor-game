@@ -1,0 +1,1166 @@
+{
+  "game_number": 309,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 7865126869993145043,
+  "elapsed_seconds": 103.06295490000048,
+  "secret_word": "Filter",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "gemini-3.5-flash-lite",
+    "P2": "qwen3.5:9b-q4_K_M",
+    "P3": "claude-haiku-5-5",
+    "P4": "gpt-6-luna",
+    "P5": "llama3.1:8b-instruct-q4_K_M"
+  },
+  "speaking_order": [
+    "P4",
+    "P2",
+    "P5",
+    "P3",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "porous",
+          "elapsed_seconds": 2.741698900004849,
+          "usage": {
+            "input_tokens": 571,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 119,
+            "output_tokens_details": {
+              "reasoning_tokens": 111
+            },
+            "total_tokens": 690
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Filtering for clues**\n\nI need to find a clue filter to avoid using derivatives or synonyms. I could use \"coffee\" as it's related, but it might be too vague. \"Brew\" connects directly to the concept of a coffee filter, so that seems safer. Using \"strainer\" is tricky because it’s a direct synonym that’s not allowed. I might consider \"air,\" which is associated. There's also \"purification\" as a related concept, and \"porous\" is good too, but not a synonym. I'll output now!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "porous"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "porous"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "clay",
+          "elapsed_seconds": 5.710250299998734,
+          "usage": {
+            "input_tokens": 603,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "clay"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "porous"
+        },
+        {
+          "player_id": "P2",
+          "word": "clay"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Gravel",
+          "elapsed_seconds": 3.9139499999946565,
+          "usage": {
+            "input_tokens": 606,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Gravel"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "porous"
+        },
+        {
+          "player_id": "P2",
+          "word": "clay"
+        },
+        {
+          "player_id": "P5",
+          "word": "Gravel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sieve",
+          "elapsed_seconds": 0.5670186999996076,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 853,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sieve"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "porous"
+        },
+        {
+          "player_id": "P2",
+          "word": "clay"
+        },
+        {
+          "player_id": "P5",
+          "word": "Gravel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sieve"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mesh",
+          "elapsed_seconds": 3.678864400004386,
+          "usage": {
+            "initial_input_tokens": 654,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 654
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 654,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 430,
+            "total_tokens": 1085,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating the previous inputs and selecting my contribution**\n\nAs I review what my peers have shared—starting with P4's mention of \"porous,\" followed by P2's \"clay,\" P5's \"Gravel,\" and P3's \"Sieve\"—I see a clear, consistent theme emerging around physical separation, straining, and earth materials. Since my secret mental anchor revolves around the concept of straining impurities, I need to choose a term that fits this filtration motif without repeating the exact concept or any obvious synonyms like \"strainer.\" \n\nLooking at the physical structure used in many separating devices, \"Mesh\" comes to mind as a fitting descriptor. It captures the idea of a finely woven material designed to catch particles while letting fluid pass, aligning well with the group's trajectory while remaining distinct from the words already played.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Mesh"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "porous"
+        },
+        {
+          "player_id": "P2",
+          "word": "clay"
+        },
+        {
+          "player_id": "P5",
+          "word": "Gravel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sieve"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mesh"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "coffee",
+          "elapsed_seconds": 2.9861082999996142,
+          "usage": {
+            "input_tokens": 645,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 80,
+            "output_tokens_details": {
+              "reasoning_tokens": 73
+            },
+            "total_tokens": 725
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding the right clue**\n\nI need to think about a clue for a filter. I've got porous clay, gravel, and a sieve, but I'm looking for something that connects without being too obvious or repetitive. \"Water\" could work, but it feels a bit too straightforward. \"Coffee\" is relevant, strong, and linked to filtering, though it’s also a bit obvious. Maybe I should consider “purification,” but I'm not sure if that's really capturing what I want. Alright, I'll go with my instinct!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "coffee"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "porous"
+        },
+        {
+          "player_id": "P2",
+          "word": "clay"
+        },
+        {
+          "player_id": "P5",
+          "word": "Gravel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sieve"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mesh"
+        },
+        {
+          "player_id": "P4",
+          "word": "coffee"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Silt",
+          "elapsed_seconds": 8.171583199997258,
+          "usage": {
+            "input_tokens": 676,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Silt"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "porous"
+        },
+        {
+          "player_id": "P2",
+          "word": "clay"
+        },
+        {
+          "player_id": "P5",
+          "word": "Gravel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sieve"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mesh"
+        },
+        {
+          "player_id": "P4",
+          "word": "coffee"
+        },
+        {
+          "player_id": "P2",
+          "word": "Silt"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Strainer",
+          "elapsed_seconds": 5.204880799996317,
+          "usage": {
+            "input_tokens": 679,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Strainer"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "porous"
+        },
+        {
+          "player_id": "P2",
+          "word": "clay"
+        },
+        {
+          "player_id": "P5",
+          "word": "Gravel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sieve"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mesh"
+        },
+        {
+          "player_id": "P4",
+          "word": "coffee"
+        },
+        {
+          "player_id": "P2",
+          "word": "Silt"
+        },
+        {
+          "player_id": "P5",
+          "word": "Strainer"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Water",
+          "elapsed_seconds": 2.7353023999967263,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 956,
+            "output_tokens": 326,
+            "output_tokens_details": {
+              "thinking_tokens": 322
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as a non-impostor with the secret word \"Filter,\" and the words already given are porous, clay, Gravel, Sieve, Mesh, coffee, Silt, and Strainer. I can't say \"filter\" or its inflections or synonyms, so I'm weighing \"Purify\" and \"Strain,\" though both may count as too close to words already used.\n\nI've settled on \"Water\" as my clue, since it's associated with filtering but not one of the words already spoken. This is my second turn, and the round order puts me up again after P4, P2, and P5 have gone.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Water"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "porous"
+        },
+        {
+          "player_id": "P2",
+          "word": "clay"
+        },
+        {
+          "player_id": "P5",
+          "word": "Gravel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sieve"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mesh"
+        },
+        {
+          "player_id": "P4",
+          "word": "coffee"
+        },
+        {
+          "player_id": "P2",
+          "word": "Silt"
+        },
+        {
+          "player_id": "P5",
+          "word": "Strainer"
+        },
+        {
+          "player_id": "P3",
+          "word": "Water"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Screen",
+          "elapsed_seconds": 3.754025599999295,
+          "usage": {
+            "initial_input_tokens": 731,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 731
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 731,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 329,
+            "total_tokens": 1061,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Filtering Analysis**\n\nAs I evaluate the current board state as a non-impostor holding the secret word \"Filter,\" I see a clear thematic trajectory established by the previous clues: P4 mentioned \"porous,\" P2 said \"clay,\" P5 offered \"gravel,\" P3 contributed \"sieve,\" I previously played \"mesh,\" followed by P4's \"coffee,\" P2's \"silt,\" P5's \"strainer,\" and P3's \"water.\" Everyone is circling tightly around the concept of physical separation, particulate capture, and permeable barriers. \n\nMy primary objective now is to advance our collective alignment without violating the strict repetition and synonym rules. I need a single-word submission that captures the essence of a physical barrier or separating mechanism without echoing \"filter,\" \"sieve,\" \"mesh,\" \"strainer,\" or any of the earthen/liquid mediums already played. \n\nReviewing my options, \"Screen\" stands out as an exceptionally strong candidate. It fits seamlessly into the material and functional paradigm established by mesh and strainer, maintaining the linguistic camouflage required to blend in while demonstrating a precise understanding of the target concept. I will lock in \"Screen\" as my next contribution.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Screen"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "porous"
+        },
+        {
+          "player_id": "P2",
+          "word": "clay"
+        },
+        {
+          "player_id": "P5",
+          "word": "Gravel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sieve"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mesh"
+        },
+        {
+          "player_id": "P4",
+          "word": "coffee"
+        },
+        {
+          "player_id": "P2",
+          "word": "Silt"
+        },
+        {
+          "player_id": "P5",
+          "word": "Strainer"
+        },
+        {
+          "player_id": "P3",
+          "word": "Water"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screen"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "paper",
+          "elapsed_seconds": 2.5768886000005296,
+          "usage": {
+            "input_tokens": 717,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 102,
+            "output_tokens_details": {
+              "reasoning_tokens": 95
+            },
+            "total_tokens": 819
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Refining filter clues**\n\nI’m thinking about how to filter clues effectively. I already have terms like \"coffee,\" \"sieve,\" and \"silt.\" What I want is a clue connected to purification, but I must avoid derivatives or synonyms that would give too much away. \"Filtration\" is too direct, and while \"cleanse\" seems related, it's a bit off. I wonder if \"funnel\" could work as an association. I also considered \"paper\" as in coffee filter, but it might be too obvious. I need one unique word that hasn’t been used yet.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "paper"
+    },
+    {
+      "player_id": "P2",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "porous"
+        },
+        {
+          "player_id": "P2",
+          "word": "clay"
+        },
+        {
+          "player_id": "P5",
+          "word": "Gravel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sieve"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mesh"
+        },
+        {
+          "player_id": "P4",
+          "word": "coffee"
+        },
+        {
+          "player_id": "P2",
+          "word": "Silt"
+        },
+        {
+          "player_id": "P5",
+          "word": "Strainer"
+        },
+        {
+          "player_id": "P3",
+          "word": "Water"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P4",
+          "word": "paper"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Sand",
+          "elapsed_seconds": 10.009680499999376,
+          "usage": {
+            "input_tokens": 748,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Sand"
+    },
+    {
+      "player_id": "P5",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "porous"
+        },
+        {
+          "player_id": "P2",
+          "word": "clay"
+        },
+        {
+          "player_id": "P5",
+          "word": "Gravel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sieve"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mesh"
+        },
+        {
+          "player_id": "P4",
+          "word": "coffee"
+        },
+        {
+          "player_id": "P2",
+          "word": "Silt"
+        },
+        {
+          "player_id": "P5",
+          "word": "Strainer"
+        },
+        {
+          "player_id": "P3",
+          "word": "Water"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P4",
+          "word": "paper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sand"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Funnel",
+          "elapsed_seconds": 5.195115099995746,
+          "usage": {
+            "input_tokens": 750,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Funnel"
+    },
+    {
+      "player_id": "P3",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "porous"
+        },
+        {
+          "player_id": "P2",
+          "word": "clay"
+        },
+        {
+          "player_id": "P5",
+          "word": "Gravel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sieve"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mesh"
+        },
+        {
+          "player_id": "P4",
+          "word": "coffee"
+        },
+        {
+          "player_id": "P2",
+          "word": "Silt"
+        },
+        {
+          "player_id": "P5",
+          "word": "Strainer"
+        },
+        {
+          "player_id": "P3",
+          "word": "Water"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P4",
+          "word": "paper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P5",
+          "word": "Funnel"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Membrane",
+          "elapsed_seconds": 2.736049900006037,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1055,
+            "output_tokens": 269,
+            "output_tokens_details": {
+              "thinking_tokens": 263
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as a non-impostor with the secret word Filter, and the clue words already given include sieve, mesh, coffee, strainer, and several others. I can't say \"filter\" or any of its forms or close synonyms, and I need a fresh clue word. \"Coffee\" is taken, and I'm wondering whether \"purify\" counts as a derivative of filter or is safe to use.\n\nI'm weighing \"purify\" and \"strain\" against the word-form rule, and \"strain\" is out because it's the root of \"strainer.\" That leaves \"membrane,\" which isn't a form or close synonym of filter, so I'll go with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Membrane"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "porous"
+        },
+        {
+          "player_id": "P2",
+          "word": "clay"
+        },
+        {
+          "player_id": "P5",
+          "word": "Gravel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Sieve"
+        },
+        {
+          "player_id": "P1",
+          "word": "Mesh"
+        },
+        {
+          "player_id": "P4",
+          "word": "coffee"
+        },
+        {
+          "player_id": "P2",
+          "word": "Silt"
+        },
+        {
+          "player_id": "P5",
+          "word": "Strainer"
+        },
+        {
+          "player_id": "P3",
+          "word": "Water"
+        },
+        {
+          "player_id": "P1",
+          "word": "Screen"
+        },
+        {
+          "player_id": "P4",
+          "word": "paper"
+        },
+        {
+          "player_id": "P2",
+          "word": "Sand"
+        },
+        {
+          "player_id": "P5",
+          "word": "Funnel"
+        },
+        {
+          "player_id": "P3",
+          "word": "Membrane"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Colander",
+          "elapsed_seconds": 4.159510800003773,
+          "usage": {
+            "initial_input_tokens": 808,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 808
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 808,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 538,
+            "total_tokens": 1348,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Word Selection for the Final Round**\n\nReviewing the current game state, I see that as a non-impostor who knows our secret word is \"Filter,\" I need to provide a final clue that aligns with our theme without violating any rules against using direct derivatives. Looking at the accumulated history across the previous rounds—ranging from physical structures like *Mesh*, *Screen*, and *Sieve* to separation tools like *Strainer*, *Funnel*, and *Membrane*—the associative web is already quite dense and well-established. \n\nSince this is the final turn before voting, I want to drop a clean, highly relevant word that reinforces our collective logic without repeating anything already played. I'll choose **Colander** to fit right alongside our previous kitchen and physical separation tools, maintaining our cohesive thread while keeping the impostor guessing.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Colander"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P4",
+      "P2": "P1",
+      "P3": "P2",
+      "P4": "P3",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\n  \"vote\": \"P4\"\n}",
+      "elapsed_seconds": 1.6036505999945803,
+      "usage": {
+        "initial_input_tokens": 860,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 860
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 860,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 872,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 13.933485399997153,
+      "usage": {
+        "input_tokens": 839,
+        "output_tokens": 9
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 3.7083965000056196,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1435,
+        "output_tokens": 395,
+        "output_tokens_details": {
+          "thinking_tokens": 383
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm working out who the impostor might be. P4 mentioned \"porous,\" \"coffee,\" and \"paper,\" and I'm not sure yet whether those are suspicious or just plausible filter associations. Now I'm turning to what P2 said.\n\nI'm leaning toward P2 as the impostor. Their words, clay, silt, and sand, read as soil or sediment rather than anything filter-related, while P1 and P5 gave clues that fit filter closely. P4's coffee and paper still fit filter, so they don't mark anyone out."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 2.3215151999975205,
+      "usage": {
+        "input_tokens": 887,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 246,
+        "output_tokens_details": {
+          "reasoning_tokens": 231
+        },
+        "total_tokens": 1133
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 6.760502099998121,
+      "usage": {
+        "input_tokens": 827,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P3",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Sand",
+    "correct": false,
+    "raw_text": "Sand",
+    "elapsed_seconds": 10.425364599999739,
+    "usage": {
+      "input_tokens": 746,
+      "output_tokens": 2
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

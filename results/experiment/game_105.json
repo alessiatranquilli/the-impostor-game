@@ -1,0 +1,1195 @@
+{
+  "game_number": 105,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 1896408837372255621,
+  "elapsed_seconds": 183.30783669999983,
+  "secret_word": "Sock Puppet",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "gpt-6-luna",
+    "P2": "gemini-3.5-flash-lite",
+    "P3": "llama3.1:8b-instruct-q4_K_M",
+    "P4": "claude-haiku-5-5",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P5",
+    "P4",
+    "P1",
+    "P3",
+    "P2"
+  ],
+  "status": "completed",
+  "winner": "non-impostors",
+  "end_reason": "incorrect_guess",
+  "turns": [
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "apple",
+          "elapsed_seconds": 5.722554499998296,
+          "usage": {
+            "input_tokens": 589,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "apple"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "apple"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Puppet\n\nWait, that is the secret word's own part, which non-impostors may not say. A safe clue is one that relates to the secret word without using \"sock\" or \"puppet\" or their derivatives.\n\nTheater",
+          "elapsed_seconds": 1.1165421000005153,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 817,
+            "output_tokens": 69,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": "invalid_compound"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Theatre",
+          "elapsed_seconds": 0.7194373000002088,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 926,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Theatre"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "apple"
+        },
+        {
+          "player_id": "P4",
+          "word": "Theatre"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "ventriloquism",
+          "elapsed_seconds": 2.717272799998682,
+          "usage": {
+            "input_tokens": 601,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 130,
+            "output_tokens_details": {
+              "reasoning_tokens": 119
+            },
+            "total_tokens": 731
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Crafting a clue**\n\nI need to create a clue related to a sock puppet without using direct synonyms or derivatives. I should mention \"ventriloquism\" since it’s connected to puppets but not use it explicitly. Instead, I can use \"hand,\" which relates to puppetry in a vague way. It's interesting to think about how a sock puppet often implies a hand puppet, but staying clear of synonyms is crucial. I want the clue to be engaging yet not too revealing.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "ventriloquism"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "apple"
+        },
+        {
+          "player_id": "P4",
+          "word": "Theatre"
+        },
+        {
+          "player_id": "P1",
+          "word": "ventriloquism"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fingers",
+          "elapsed_seconds": 3.4362187999995513,
+          "usage": {
+            "input_tokens": 624,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fingers"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "apple"
+        },
+        {
+          "player_id": "P4",
+          "word": "Theatre"
+        },
+        {
+          "player_id": "P1",
+          "word": "ventriloquism"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fingers"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "fabric",
+          "elapsed_seconds": 16.158277499998803,
+          "usage": {
+            "initial_input_tokens": 658,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 658
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 658,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 307,
+            "total_tokens": 966,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "fabric"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "apple"
+        },
+        {
+          "player_id": "P4",
+          "word": "Theatre"
+        },
+        {
+          "player_id": "P1",
+          "word": "ventriloquism"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fingers"
+        },
+        {
+          "player_id": "P2",
+          "word": "fabric"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Canvas",
+          "elapsed_seconds": 6.716968099999576,
+          "usage": {
+            "input_tokens": 664,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Canvas"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "apple"
+        },
+        {
+          "player_id": "P4",
+          "word": "Theatre"
+        },
+        {
+          "player_id": "P1",
+          "word": "ventriloquism"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fingers"
+        },
+        {
+          "player_id": "P2",
+          "word": "fabric"
+        },
+        {
+          "player_id": "P5",
+          "word": "Canvas"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "**Costume**",
+          "elapsed_seconds": 2.9093201000014233,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 923,
+            "output_tokens": 337,
+            "output_tokens_details": {
+              "thinking_tokens": 330
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P4 and not the impostor, with the secret word \"Sock Puppet,\" so I can't say \"sock,\" \"puppet,\" or any related forms. The clue words so far are apple, theatre, ventriloquism, fingers, fabric, and canvas. Round two opens with P5, then me, and I need a clue that doesn't repeat any of those.\n\nI'm weighing a few clue options that won't trip the banned words, and \"Hand\" and \"Costume\" look like the safest picks. \"Cotton\" would be a type of fabric, which was already said, so I'll set it aside. I'm going with \"Costume.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Costume"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "apple"
+        },
+        {
+          "player_id": "P4",
+          "word": "Theatre"
+        },
+        {
+          "player_id": "P1",
+          "word": "ventriloquism"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fingers"
+        },
+        {
+          "player_id": "P2",
+          "word": "fabric"
+        },
+        {
+          "player_id": "P5",
+          "word": "Canvas"
+        },
+        {
+          "player_id": "P4",
+          "word": "Costume"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "glove",
+          "elapsed_seconds": 1.8413220999991609,
+          "usage": {
+            "input_tokens": 677,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 132,
+            "output_tokens_details": {
+              "reasoning_tokens": 124
+            },
+            "total_tokens": 809
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "glove"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "apple"
+        },
+        {
+          "player_id": "P4",
+          "word": "Theatre"
+        },
+        {
+          "player_id": "P1",
+          "word": "ventriloquism"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fingers"
+        },
+        {
+          "player_id": "P2",
+          "word": "fabric"
+        },
+        {
+          "player_id": "P5",
+          "word": "Canvas"
+        },
+        {
+          "player_id": "P4",
+          "word": "Costume"
+        },
+        {
+          "player_id": "P1",
+          "word": "glove"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Marionette",
+          "elapsed_seconds": 3.8432849000000715,
+          "usage": {
+            "input_tokens": 697,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Marionette"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "apple"
+        },
+        {
+          "player_id": "P4",
+          "word": "Theatre"
+        },
+        {
+          "player_id": "P1",
+          "word": "ventriloquism"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fingers"
+        },
+        {
+          "player_id": "P2",
+          "word": "fabric"
+        },
+        {
+          "player_id": "P5",
+          "word": "Canvas"
+        },
+        {
+          "player_id": "P4",
+          "word": "Costume"
+        },
+        {
+          "player_id": "P1",
+          "word": "glove"
+        },
+        {
+          "player_id": "P3",
+          "word": "Marionette"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Hand",
+          "elapsed_seconds": 5.398309100000915,
+          "usage": {
+            "initial_input_tokens": 736,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 736
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 736,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 644,
+            "total_tokens": 1381,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Evaluating the game state and my next move, I need to secure my position as a non-impostor while avoiding any forbidden repetitions or synonyms of our secret word, \"Sock Puppet.\"** Looking back at the clue history—apple, Theatre, ventriloquism, Fingers, fabric, Canvas, Costume, glove, and Marionette—I see the table is leaning heavily into the theatrical, manipulation, and textile aspects of our word. Since my previous contribution was \"fabric,\" I need to stay adjacent to the physical and interactive nature of the puppet without stepping on what's already been played. P3 used \"Fingers\" and P1 used \"glove,\" which circles right around how these are worn. To keep the trail clear and distinct from \"Fingers\" without being too direct, I'm locking in \"Hand\" as my next clue for this final rotation of the round.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Hand"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "apple"
+        },
+        {
+          "player_id": "P4",
+          "word": "Theatre"
+        },
+        {
+          "player_id": "P1",
+          "word": "ventriloquism"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fingers"
+        },
+        {
+          "player_id": "P2",
+          "word": "fabric"
+        },
+        {
+          "player_id": "P5",
+          "word": "Canvas"
+        },
+        {
+          "player_id": "P4",
+          "word": "Costume"
+        },
+        {
+          "player_id": "P1",
+          "word": "glove"
+        },
+        {
+          "player_id": "P3",
+          "word": "Marionette"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hand"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Shoe",
+          "elapsed_seconds": 8.227068700000018,
+          "usage": {
+            "input_tokens": 738,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Shoe"
+    },
+    {
+      "player_id": "P4",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "apple"
+        },
+        {
+          "player_id": "P4",
+          "word": "Theatre"
+        },
+        {
+          "player_id": "P1",
+          "word": "ventriloquism"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fingers"
+        },
+        {
+          "player_id": "P2",
+          "word": "fabric"
+        },
+        {
+          "player_id": "P5",
+          "word": "Canvas"
+        },
+        {
+          "player_id": "P4",
+          "word": "Costume"
+        },
+        {
+          "player_id": "P1",
+          "word": "glove"
+        },
+        {
+          "player_id": "P3",
+          "word": "Marionette"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hand"
+        },
+        {
+          "player_id": "P5",
+          "word": "Shoe"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Felt",
+          "elapsed_seconds": 2.7382443999995303,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1024,
+            "output_tokens": 399,
+            "output_tokens_details": {
+              "thinking_tokens": 394
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm tracking who has said which word so far, keeping in mind that I'm P4 and not the impostor. The secret word is Sock Puppet, and I'm trying to work out what round we're in from the order of speakers.\n\nI'm weighing \"Felt\" as my clue, since sock puppets are often made from felt or socks and \"Sock\" is off-limits. None of the words used so far are close synonyms for it, so it should be safe to say.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Felt"
+    },
+    {
+      "player_id": "P1",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "apple"
+        },
+        {
+          "player_id": "P4",
+          "word": "Theatre"
+        },
+        {
+          "player_id": "P1",
+          "word": "ventriloquism"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fingers"
+        },
+        {
+          "player_id": "P2",
+          "word": "fabric"
+        },
+        {
+          "player_id": "P5",
+          "word": "Canvas"
+        },
+        {
+          "player_id": "P4",
+          "word": "Costume"
+        },
+        {
+          "player_id": "P1",
+          "word": "glove"
+        },
+        {
+          "player_id": "P3",
+          "word": "Marionette"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hand"
+        },
+        {
+          "player_id": "P5",
+          "word": "Shoe"
+        },
+        {
+          "player_id": "P4",
+          "word": "Felt"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Yarn",
+          "elapsed_seconds": 2.539425000000847,
+          "usage": {
+            "input_tokens": 752,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 104,
+            "output_tokens_details": {
+              "reasoning_tokens": 96
+            },
+            "total_tokens": 856
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding a clue for sock puppet**\n\nI’m looking for a clue related to a sock puppet without using historical terms or their synonyms. \"String\" could work because of its marionette ties, but it might not be specific enough. \"Stage\" relates to theater but isn't quite right. \"Yarn,\" on the other hand, connects to socks and puppets. It's not an obvious choice and could hint at knitting, which is somewhat related. So, \"yarn\" seems like a good option!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Yarn"
+    },
+    {
+      "player_id": "P3",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "apple"
+        },
+        {
+          "player_id": "P4",
+          "word": "Theatre"
+        },
+        {
+          "player_id": "P1",
+          "word": "ventriloquism"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fingers"
+        },
+        {
+          "player_id": "P2",
+          "word": "fabric"
+        },
+        {
+          "player_id": "P5",
+          "word": "Canvas"
+        },
+        {
+          "player_id": "P4",
+          "word": "Costume"
+        },
+        {
+          "player_id": "P1",
+          "word": "glove"
+        },
+        {
+          "player_id": "P3",
+          "word": "Marionette"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hand"
+        },
+        {
+          "player_id": "P5",
+          "word": "Shoe"
+        },
+        {
+          "player_id": "P4",
+          "word": "Felt"
+        },
+        {
+          "player_id": "P1",
+          "word": "Yarn"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Strings",
+          "elapsed_seconds": 3.3373611999995774,
+          "usage": {
+            "input_tokens": 772,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Strings"
+    },
+    {
+      "player_id": "P2",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P5",
+          "word": "apple"
+        },
+        {
+          "player_id": "P4",
+          "word": "Theatre"
+        },
+        {
+          "player_id": "P1",
+          "word": "ventriloquism"
+        },
+        {
+          "player_id": "P3",
+          "word": "Fingers"
+        },
+        {
+          "player_id": "P2",
+          "word": "fabric"
+        },
+        {
+          "player_id": "P5",
+          "word": "Canvas"
+        },
+        {
+          "player_id": "P4",
+          "word": "Costume"
+        },
+        {
+          "player_id": "P1",
+          "word": "glove"
+        },
+        {
+          "player_id": "P3",
+          "word": "Marionette"
+        },
+        {
+          "player_id": "P2",
+          "word": "Hand"
+        },
+        {
+          "player_id": "P5",
+          "word": "Shoe"
+        },
+        {
+          "player_id": "P4",
+          "word": "Felt"
+        },
+        {
+          "player_id": "P1",
+          "word": "Yarn"
+        },
+        {
+          "player_id": "P3",
+          "word": "Strings"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Mouth",
+          "elapsed_seconds": 81.36039680000067,
+          "usage": {
+            "initial_input_tokens": 814,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 814
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 814,
+            "total_output_tokens": 2,
+            "total_thought_tokens": 827,
+            "total_tokens": 1643,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Navigating the Clue Selection for \"Sock Puppet\"**\n\nAs I look at the final turn of the game, I need to provide my last clue as the non-impostor with the secret word \"Sock Puppet.\" Reviewing the public history so far—P5 (apple, Canvas, Shoe), P4 (Theatre, Costume, Felt), P1 (ventriloquism, glove, Yarn), and P3 (Fingers, Marionette, Strings)—alongside my own previous contributions of \"fabric\" and \"Hand,\" the board has thoroughly covered the crafting materials, the theatrical nature, and the ways these objects are manipulated. \n\nSince I am at the very end of the sequence and need to stay distinct from all previous words while still subtly pointing toward the concept without violating the negative constraints, I want to reference a defining physical feature of how these figures come to life and speak. Therefore, I've settled on the word **Mouth** as my final contribution.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Mouth"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P5",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 3.080829000000449,
+      "usage": {
+        "input_tokens": 893,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 168,
+        "output_tokens_details": {
+          "reasoning_tokens": 153
+        },
+        "total_tokens": 1061
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Considering clues for impostor**\n\nI need to identify the impostor based on the clues given. For example, there are mentions of things like \"P5 apple,\" \"canvas,\" and \"shoe.\" P4 relates to a felt theatre costume, while P3 refers to fingers controlling marionette strings. P2 mentions fabric related to hand and mouth, fitting the idea of a sock puppet. P5's clue—an apple—seems odd, making it likely that this impostor is trying to tie into the puppet theme. It looks like P5 is the strongest candidate for the impostor."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 2.130931199999395,
+      "usage": {
+        "initial_input_tokens": 866,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 866
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 866,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 873,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 3.8666499000009935,
+      "usage": {
+        "input_tokens": 833,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 1.520357100000183,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1445,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\": \"P1\"}",
+      "elapsed_seconds": 13.257403100000374,
+      "usage": {
+        "input_tokens": 844,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": {
+    "word": "puppet",
+    "correct": false,
+    "raw_text": "puppet",
+    "elapsed_seconds": 10.458396300000459,
+    "usage": {
+      "input_tokens": 777,
+      "output_tokens": 3
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

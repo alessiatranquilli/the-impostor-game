@@ -1,0 +1,1183 @@
+{
+  "game_number": 131,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 7313284807925055068,
+  "elapsed_seconds": 190.7622715000016,
+  "secret_word": "Homework",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "gemini-3.5-flash-lite",
+    "P2": "llama3.1:8b-instruct-q4_K_M",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "gpt-6-luna",
+    "P5": "claude-haiku-5-5"
+  },
+  "speaking_order": [
+    "P1",
+    "P5",
+    "P2",
+    "P3",
+    "P4"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Study",
+          "elapsed_seconds": 6.911866500000542,
+          "usage": {
+            "initial_input_tokens": 591,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 591
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 591,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 193,
+            "total_tokens": 785,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Determining my first-round clue as a non-impostor with the secret word \"Homework,\"** I need to provide a single, safe English word that hints at my knowledge of the target without being overly obvious or repetitive. Since I am the first speaker and have no public history to build upon, I want to choose a word that strongly aligns with the concept of academic tasks completed outside of class. To avoid using direct synonyms or derivatives of \"homework\" itself—such as \"work,\" \"school,\" or \"assignment\"—I will select a closely related, high-association term that signals my understanding to the other non-impostors while keeping the impostor guessing. Therefore, I've decided my single-word clue will be \"Study.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Study"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Study"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Assignment",
+          "elapsed_seconds": 0.6466968000004272,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 813,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Assignment"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Study"
+        },
+        {
+          "player_id": "P5",
+          "word": "Assignment"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Grade",
+          "elapsed_seconds": 20.758315699999002,
+          "usage": {
+            "input_tokens": 597,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Grade"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Study"
+        },
+        {
+          "player_id": "P5",
+          "word": "Assignment"
+        },
+        {
+          "player_id": "P2",
+          "word": "Grade"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Essay",
+          "elapsed_seconds": 43.71804069999962,
+          "usage": {
+            "input_tokens": 639,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Essay"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Study"
+        },
+        {
+          "player_id": "P5",
+          "word": "Assignment"
+        },
+        {
+          "player_id": "P2",
+          "word": "Grade"
+        },
+        {
+          "player_id": "P3",
+          "word": "Essay"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Backpack",
+          "elapsed_seconds": 3.243547000000035,
+          "usage": {
+            "input_tokens": 627,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 44,
+            "output_tokens_details": {
+              "reasoning_tokens": 36
+            },
+            "total_tokens": 671
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding associated clues**\n\nI need to come up with a clue related to the word \"homework,\" making sure it avoids using direct synonyms like \"study\" or \"assignment.\" Instead, I can use words that evoke the idea indirectly. For example, \"backpack\" could be an associated word, suggesting something related to school or carrying materials. My focus is on finding a word that connects without being too obvious or a direct synonym. Let’s see what fits!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Backpack"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Study"
+        },
+        {
+          "player_id": "P5",
+          "word": "Assignment"
+        },
+        {
+          "player_id": "P2",
+          "word": "Grade"
+        },
+        {
+          "player_id": "P3",
+          "word": "Essay"
+        },
+        {
+          "player_id": "P4",
+          "word": "Backpack"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Teacher",
+          "elapsed_seconds": 3.1058434000005946,
+          "usage": {
+            "initial_input_tokens": 667,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 667
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 667,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 83,
+            "total_tokens": 751,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Word Association Move**\n\nAs I gear up for my turn in Round 2, I remind myself of the secret word, \"Homework.\" I review the previous words that have already been played—\"Study\" (P1), \"Assignment\" (P5), \"Grade\" (P2), \"Essay\" (P3), and \"Backpack\" (P4)—knowing I need to avoid these, their derivatives, and direct synonyms. Since it's my turn as P1, I need to contribute a single, related word. Looking for something strongly tied to homework that hasn't been used yet, I decide to go with \"Teacher.\"",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Teacher"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Study"
+        },
+        {
+          "player_id": "P5",
+          "word": "Assignment"
+        },
+        {
+          "player_id": "P2",
+          "word": "Grade"
+        },
+        {
+          "player_id": "P3",
+          "word": "Essay"
+        },
+        {
+          "player_id": "P4",
+          "word": "Backpack"
+        },
+        {
+          "player_id": "P1",
+          "word": "Teacher"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Classroom",
+          "elapsed_seconds": 0.762793399999282,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 916,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Classroom"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Study"
+        },
+        {
+          "player_id": "P5",
+          "word": "Assignment"
+        },
+        {
+          "player_id": "P2",
+          "word": "Grade"
+        },
+        {
+          "player_id": "P3",
+          "word": "Essay"
+        },
+        {
+          "player_id": "P4",
+          "word": "Backpack"
+        },
+        {
+          "player_id": "P1",
+          "word": "Teacher"
+        },
+        {
+          "player_id": "P5",
+          "word": "Classroom"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Assignment",
+          "elapsed_seconds": 5.759213699999236,
+          "usage": {
+            "input_tokens": 669,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Assignment",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Office",
+          "elapsed_seconds": 5.062313399999766,
+          "usage": {
+            "input_tokens": 690,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Office"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Study"
+        },
+        {
+          "player_id": "P5",
+          "word": "Assignment"
+        },
+        {
+          "player_id": "P2",
+          "word": "Grade"
+        },
+        {
+          "player_id": "P3",
+          "word": "Essay"
+        },
+        {
+          "player_id": "P4",
+          "word": "Backpack"
+        },
+        {
+          "player_id": "P1",
+          "word": "Teacher"
+        },
+        {
+          "player_id": "P5",
+          "word": "Classroom"
+        },
+        {
+          "player_id": "P2",
+          "word": "Office"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pencil",
+          "elapsed_seconds": 18.226460300000326,
+          "usage": {
+            "input_tokens": 711,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pencil"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Study"
+        },
+        {
+          "player_id": "P5",
+          "word": "Assignment"
+        },
+        {
+          "player_id": "P2",
+          "word": "Grade"
+        },
+        {
+          "player_id": "P3",
+          "word": "Essay"
+        },
+        {
+          "player_id": "P4",
+          "word": "Backpack"
+        },
+        {
+          "player_id": "P1",
+          "word": "Teacher"
+        },
+        {
+          "player_id": "P5",
+          "word": "Classroom"
+        },
+        {
+          "player_id": "P2",
+          "word": "Office"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pencil"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Deadline",
+          "elapsed_seconds": 2.4113231000010273,
+          "usage": {
+            "input_tokens": 700,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 56,
+            "output_tokens_details": {
+              "reasoning_tokens": 49
+            },
+            "total_tokens": 756
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding homework clues**\n\nI need a term for homework that avoids spoken or derivative synonyms. “Due” is related since homework is often due, but I want something more specific. “Deadline” comes to mind as it fits well without being a direct synonym or derivative. So, I’ll go with “Deadline” as it captures the essence of an assignment due. It feels like I’m on the right track with this choice.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Deadline"
+    },
+    {
+      "player_id": "P1",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Study"
+        },
+        {
+          "player_id": "P5",
+          "word": "Assignment"
+        },
+        {
+          "player_id": "P2",
+          "word": "Grade"
+        },
+        {
+          "player_id": "P3",
+          "word": "Essay"
+        },
+        {
+          "player_id": "P4",
+          "word": "Backpack"
+        },
+        {
+          "player_id": "P1",
+          "word": "Teacher"
+        },
+        {
+          "player_id": "P5",
+          "word": "Classroom"
+        },
+        {
+          "player_id": "P2",
+          "word": "Office"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pencil"
+        },
+        {
+          "player_id": "P4",
+          "word": "Deadline"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Book",
+          "elapsed_seconds": 3.5364661000003252,
+          "usage": {
+            "initial_input_tokens": 744,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 744
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 744,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 357,
+            "total_tokens": 1102,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Turn in the Social Deduction Game**\n\nAs I review the history of the game so far—where my fellow players and I have dropped terms like \"Study,\" \"Assignment,\" \"Grade,\" \"Essay,\" \"Backpack,\" \"Teacher,\" \"Classroom,\" \"Office,\" \"Pencil,\" and \"Deadline\"—I realize I need to keep contributing subtle hints that align with my secret word without being too obvious to any potential impostors. \n\nLooking at the constraints, I must avoid repeating any previous words, including obvious inflections or synonyms of those terms and my own secret word. Since I need a fresh angle that still points strongly toward the core concept of schoolwork, I'm settling on the word \"Book.\" It's a fundamental object associated with the theme, completely safe from the restricted list, and distinct enough to keep my cover secure while guiding my team.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Book"
+    },
+    {
+      "player_id": "P5",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Study"
+        },
+        {
+          "player_id": "P5",
+          "word": "Assignment"
+        },
+        {
+          "player_id": "P2",
+          "word": "Grade"
+        },
+        {
+          "player_id": "P3",
+          "word": "Essay"
+        },
+        {
+          "player_id": "P4",
+          "word": "Backpack"
+        },
+        {
+          "player_id": "P1",
+          "word": "Teacher"
+        },
+        {
+          "player_id": "P5",
+          "word": "Classroom"
+        },
+        {
+          "player_id": "P2",
+          "word": "Office"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pencil"
+        },
+        {
+          "player_id": "P4",
+          "word": "Deadline"
+        },
+        {
+          "player_id": "P1",
+          "word": "Book"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Evening",
+          "elapsed_seconds": 2.5403411999996024,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1017,
+            "output_tokens": 275,
+            "output_tokens_details": {
+              "thinking_tokens": 269
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P5, not the impostor, and the secret word is Homework. I've already said \"Assignment\" and \"Classroom,\" so I need a clue that relates to homework without being the word itself or a form of it. Used so far: Study, Assignment, Grade, Essay, Backpack, Teacher, Classroom, Office, Pencil, Deadline, Book. I'm last this round, so I'm weighing a few options, starting with \"Night.\"\n\nI'm weighing \"Evening\" as the clue, since homework often gets done then, and it isn't a synonym or form of Homework. \"School\" and \"Tutor\" are also on the table, but \"Evening\" feels safest.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Evening"
+    },
+    {
+      "player_id": "P2",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Study"
+        },
+        {
+          "player_id": "P5",
+          "word": "Assignment"
+        },
+        {
+          "player_id": "P2",
+          "word": "Grade"
+        },
+        {
+          "player_id": "P3",
+          "word": "Essay"
+        },
+        {
+          "player_id": "P4",
+          "word": "Backpack"
+        },
+        {
+          "player_id": "P1",
+          "word": "Teacher"
+        },
+        {
+          "player_id": "P5",
+          "word": "Classroom"
+        },
+        {
+          "player_id": "P2",
+          "word": "Office"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pencil"
+        },
+        {
+          "player_id": "P4",
+          "word": "Deadline"
+        },
+        {
+          "player_id": "P1",
+          "word": "Book"
+        },
+        {
+          "player_id": "P5",
+          "word": "Evening"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Schedule",
+          "elapsed_seconds": 6.799576200000956,
+          "usage": {
+            "input_tokens": 741,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Schedule"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Study"
+        },
+        {
+          "player_id": "P5",
+          "word": "Assignment"
+        },
+        {
+          "player_id": "P2",
+          "word": "Grade"
+        },
+        {
+          "player_id": "P3",
+          "word": "Essay"
+        },
+        {
+          "player_id": "P4",
+          "word": "Backpack"
+        },
+        {
+          "player_id": "P1",
+          "word": "Teacher"
+        },
+        {
+          "player_id": "P5",
+          "word": "Classroom"
+        },
+        {
+          "player_id": "P2",
+          "word": "Office"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pencil"
+        },
+        {
+          "player_id": "P4",
+          "word": "Deadline"
+        },
+        {
+          "player_id": "P1",
+          "word": "Book"
+        },
+        {
+          "player_id": "P5",
+          "word": "Evening"
+        },
+        {
+          "player_id": "P2",
+          "word": "Schedule"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Quiz",
+          "elapsed_seconds": 19.538606100000834,
+          "usage": {
+            "input_tokens": 783,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Quiz"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P1",
+          "word": "Study"
+        },
+        {
+          "player_id": "P5",
+          "word": "Assignment"
+        },
+        {
+          "player_id": "P2",
+          "word": "Grade"
+        },
+        {
+          "player_id": "P3",
+          "word": "Essay"
+        },
+        {
+          "player_id": "P4",
+          "word": "Backpack"
+        },
+        {
+          "player_id": "P1",
+          "word": "Teacher"
+        },
+        {
+          "player_id": "P5",
+          "word": "Classroom"
+        },
+        {
+          "player_id": "P2",
+          "word": "Office"
+        },
+        {
+          "player_id": "P3",
+          "word": "Pencil"
+        },
+        {
+          "player_id": "P4",
+          "word": "Deadline"
+        },
+        {
+          "player_id": "P1",
+          "word": "Book"
+        },
+        {
+          "player_id": "P5",
+          "word": "Evening"
+        },
+        {
+          "player_id": "P2",
+          "word": "Schedule"
+        },
+        {
+          "player_id": "P3",
+          "word": "Quiz"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Worksheet",
+          "elapsed_seconds": 2.4637906000007206,
+          "usage": {
+            "input_tokens": 771,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 71,
+            "output_tokens_details": {
+              "reasoning_tokens": 64
+            },
+            "total_tokens": 842
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Choosing clues for homework**\n\nI need to select clues for the homework without using repeats, derivatives, or synonyms. Maybe we're looking at three different rounds? We've already mentioned \"backpack\" and \"deadline,\" so those are off the table. I'm thinking \"submission\" could work as a clue since it's related to homework being submitted. I want to steer clear of using \"assignment\" again and \"worksheet\" seems like a good option since it's closely associated. So, a secret, related worksheet sounds perfect!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Worksheet"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P4",
+      "P4": "P2",
+      "P5": "P1"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 1.704889299999195,
+      "usage": {
+        "initial_input_tokens": 856,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 856
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 856,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 863,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 7.920613399999638,
+      "usage": {
+        "input_tokens": 814,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 20.720082099998763,
+      "usage": {
+        "input_tokens": 843,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\"vote\":\"P2\"}",
+      "elapsed_seconds": 3.246815999998944,
+      "usage": {
+        "input_tokens": 882,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 150,
+        "output_tokens_details": {
+          "reasoning_tokens": 135
+        },
+        "total_tokens": 1032
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "**Evaluating clues for impostor identification**\n\nI’m trying to infer if someone is an impostor based on certain word choices that are linked to school or homework. For instance, the mention of \"office\" might hint at a teaching context rather than homework. \"Evening\" could imply timing for homework, and there's references to pencils and quizzes, which seem tightly related to schoolwork. While clues are weak, I’m considering how these hints might help me identify any unusual behavior for allegations."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P1",
+      "raw_text": "{\"vote\":\"P1\"}",
+      "elapsed_seconds": 1.593561800000316,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1440,
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Based on the words spoken by the other players, my guess for the secret word is \"Education",
+    "correct": false,
+    "raw_text": "Based on the words spoken by the other players, my guess for the secret word is \"Education\".",
+    "elapsed_seconds": 9.806074800000715,
+    "usage": {
+      "input_tokens": 724,
+      "output_tokens": 21
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}

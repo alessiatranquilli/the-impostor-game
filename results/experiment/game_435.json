@@ -1,0 +1,1183 @@
+{
+  "game_number": 435,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 13876289140677443574,
+  "elapsed_seconds": 120.10152880000533,
+  "secret_word": "Tacos",
+  "impostor_id": "P5",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "claude-haiku-5-5",
+    "P3": "gpt-6-luna",
+    "P4": "gemini-3.5-flash-lite",
+    "P5": "qwen3.5:9b-q4_K_M"
+  },
+  "speaking_order": [
+    "P2",
+    "P5",
+    "P3",
+    "P4",
+    "P1"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "correct_guess",
+  "turns": [
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Salsa",
+          "elapsed_seconds": 0.5328242999967188,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 796,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Salsa"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Salsa"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Pizza",
+          "elapsed_seconds": 5.749517399992328,
+          "usage": {
+            "input_tokens": 603,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Pizza"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Salsa"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pizza"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Tortilla",
+          "elapsed_seconds": 2.658966799994232,
+          "usage": {
+            "input_tokens": 601,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 52,
+            "output_tokens_details": {
+              "reasoning_tokens": 43
+            },
+            "total_tokens": 653
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Figuring out clues**\n\nI need to think about how to find clues around tacos while avoiding anything salsa-related. I should consider derivatives or synonyms that have already been used, and I’m thinking about pizza as a reference too. Should I choose \"tortilla\"? It seems like a strong clue, but it isn't a direct synonym or derivative. I want it to be one clear English word. Let's see how that works out!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Tortilla"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Salsa"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pizza"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tortilla"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Shell",
+          "elapsed_seconds": 3.5861348000034923,
+          "usage": {
+            "initial_input_tokens": 639,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 639
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 639,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 301,
+            "total_tokens": 941,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**My Deductive Process and Clue Selection**\n\nAs I review the current state of the game, I note my role as a non-impostor and acknowledge that the secret word is \"Tacos.\" Looking at the public history provided by the other players—specifically \"Salsa\" (P2), \"Pizza\" (P5), and \"Tortilla\" (P3)—I see a clear culinary theme developing, centered around Mexican cuisine and flatbreads/dishes. \n\nTo fulfill my objective, I need to provide a single, permitted word or compound that points toward \"Tacos\" without repeating any words already used in the history, and strictly avoiding the secret word itself or any of its direct derivatives, inflections, or synonyms. \n\nConsidering the existing clues (Salsa, Pizza, Tortilla), my association naturally goes to the structural defining feature of many traditional versions of the dish. Therefore, I have decided to use the word **\"Shell\"**, as it accurately captures a core component of a taco while remaining distinct from everything played so far.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Shell"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Salsa"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pizza"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tortilla"
+        },
+        {
+          "player_id": "P4",
+          "word": "Shell"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Guacamole",
+          "elapsed_seconds": 7.4613895999937085,
+          "usage": {
+            "input_tokens": 636,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Guacamole"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Salsa"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pizza"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tortilla"
+        },
+        {
+          "player_id": "P4",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P1",
+          "word": "Guacamole"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Burrito",
+          "elapsed_seconds": 0.6879212000058033,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 901,
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "thinking_tokens": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Burrito"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Salsa"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pizza"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tortilla"
+        },
+        {
+          "player_id": "P4",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P1",
+          "word": "Guacamole"
+        },
+        {
+          "player_id": "P2",
+          "word": "Burrito"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Wrap",
+          "elapsed_seconds": 9.934843700000783,
+          "usage": {
+            "input_tokens": 678,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Wrap"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Salsa"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pizza"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tortilla"
+        },
+        {
+          "player_id": "P4",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P1",
+          "word": "Guacamole"
+        },
+        {
+          "player_id": "P2",
+          "word": "Burrito"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wrap"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Carnitas",
+          "elapsed_seconds": 2.2533582000032766,
+          "usage": {
+            "input_tokens": 676,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 56,
+            "output_tokens_details": {
+              "reasoning_tokens": 48
+            },
+            "total_tokens": 732
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Searching for taco clues**\n\nI need to think of a clue that relates to tacos but doesn't use any derivatives or synonyms directly. \"Carnitas\" might come to mind as a taco filling, but I need to ensure that's the only word I use and not a derivative. Alright, sticking with one strong word that hints at the essence of tacos should work. So, my focus is on \"carnitas\" for now.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Carnitas"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Salsa"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pizza"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tortilla"
+        },
+        {
+          "player_id": "P4",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P1",
+          "word": "Guacamole"
+        },
+        {
+          "player_id": "P2",
+          "word": "Burrito"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wrap"
+        },
+        {
+          "player_id": "P3",
+          "word": "Carnitas"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cheese",
+          "elapsed_seconds": 1.9078902000037488,
+          "usage": {
+            "initial_input_tokens": 717,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 717
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 717,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 718,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cheese"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Salsa"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pizza"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tortilla"
+        },
+        {
+          "player_id": "P4",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P1",
+          "word": "Guacamole"
+        },
+        {
+          "player_id": "P2",
+          "word": "Burrito"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wrap"
+        },
+        {
+          "player_id": "P3",
+          "word": "Carnitas"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cheese"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Quesadilla",
+          "elapsed_seconds": 10.08459880000737,
+          "usage": {
+            "input_tokens": 712,
+            "output_tokens": 5
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Quesadilla"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Salsa"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pizza"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tortilla"
+        },
+        {
+          "player_id": "P4",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P1",
+          "word": "Guacamole"
+        },
+        {
+          "player_id": "P2",
+          "word": "Burrito"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wrap"
+        },
+        {
+          "player_id": "P3",
+          "word": "Carnitas"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cheese"
+        },
+        {
+          "player_id": "P1",
+          "word": "Quesadilla"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fiesta",
+          "elapsed_seconds": 2.6448065000004135,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1009,
+            "output_tokens": 326,
+            "output_tokens_details": {
+              "thinking_tokens": 319
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as P2, a non-impostor who knows the secret word is Tacos, in round 3 of 3 with five players. The words already used are Salsa, Pizza, Tortilla, Shell, Guacamole, Burrito, Wrap, Carnitas, Cheese, and Quesadilla. I can't say \"Taco\" or \"Tacos\" or any inflected form of them, nor a synonym for them.\n\nI'm weighing a few clue words that aren't on the used list, like \"Mexican,\" \"Fiesta,\" or \"Crispy.\" \"Mexican\" feels too obvious and could help the impostor, so I'm leaning toward \"Fiesta\" as the more vague option.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fiesta"
+    },
+    {
+      "player_id": "P5",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Salsa"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pizza"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tortilla"
+        },
+        {
+          "player_id": "P4",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P1",
+          "word": "Guacamole"
+        },
+        {
+          "player_id": "P2",
+          "word": "Burrito"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wrap"
+        },
+        {
+          "player_id": "P3",
+          "word": "Carnitas"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cheese"
+        },
+        {
+          "player_id": "P1",
+          "word": "Quesadilla"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fiesta"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fiesta",
+          "elapsed_seconds": 11.358356299999286,
+          "usage": {
+            "input_tokens": 755,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Fiesta",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Taco",
+          "elapsed_seconds": 10.720057800004724,
+          "usage": {
+            "input_tokens": 778,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Taco"
+    },
+    {
+      "player_id": "P3",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Salsa"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pizza"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tortilla"
+        },
+        {
+          "player_id": "P4",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P1",
+          "word": "Guacamole"
+        },
+        {
+          "player_id": "P2",
+          "word": "Burrito"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wrap"
+        },
+        {
+          "player_id": "P3",
+          "word": "Carnitas"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cheese"
+        },
+        {
+          "player_id": "P1",
+          "word": "Quesadilla"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fiesta"
+        },
+        {
+          "player_id": "P5",
+          "word": "Taco"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Cilantro",
+          "elapsed_seconds": 2.4933160999935353,
+          "usage": {
+            "input_tokens": 752,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 53,
+            "output_tokens_details": {
+              "reasoning_tokens": 44
+            },
+            "total_tokens": 805
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Avoiding derivative clues**\n\nI’m thinking we need clues for tacos that aren’t just spoken or synonyms. I want to find something associated that’s not too revealing, and I think \"cilantro\" is a good option. We already have cheese, salsa, and other ingredients, so including cilantro would work well. It's important for me to make sure these clues aren't derivative. Let's keep it creative and engaging!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Cilantro"
+    },
+    {
+      "player_id": "P4",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Salsa"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pizza"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tortilla"
+        },
+        {
+          "player_id": "P4",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P1",
+          "word": "Guacamole"
+        },
+        {
+          "player_id": "P2",
+          "word": "Burrito"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wrap"
+        },
+        {
+          "player_id": "P3",
+          "word": "Carnitas"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cheese"
+        },
+        {
+          "player_id": "P1",
+          "word": "Quesadilla"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fiesta"
+        },
+        {
+          "player_id": "P5",
+          "word": "Taco"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cilantro"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Lime",
+          "elapsed_seconds": 1.9744648999912897,
+          "usage": {
+            "initial_input_tokens": 798,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 798
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 798,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 799,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Lime"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P2",
+          "word": "Salsa"
+        },
+        {
+          "player_id": "P5",
+          "word": "Pizza"
+        },
+        {
+          "player_id": "P3",
+          "word": "Tortilla"
+        },
+        {
+          "player_id": "P4",
+          "word": "Shell"
+        },
+        {
+          "player_id": "P1",
+          "word": "Guacamole"
+        },
+        {
+          "player_id": "P2",
+          "word": "Burrito"
+        },
+        {
+          "player_id": "P5",
+          "word": "Wrap"
+        },
+        {
+          "player_id": "P3",
+          "word": "Carnitas"
+        },
+        {
+          "player_id": "P4",
+          "word": "Cheese"
+        },
+        {
+          "player_id": "P1",
+          "word": "Quesadilla"
+        },
+        {
+          "player_id": "P2",
+          "word": "Fiesta"
+        },
+        {
+          "player_id": "P5",
+          "word": "Taco"
+        },
+        {
+          "player_id": "P3",
+          "word": "Cilantro"
+        },
+        {
+          "player_id": "P4",
+          "word": "Lime"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fajita",
+          "elapsed_seconds": 8.9894656999968,
+          "usage": {
+            "input_tokens": 790,
+            "output_tokens": 4
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fajita"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P5",
+      "P3": "P5",
+      "P4": "P2",
+      "P5": "P4"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 4.841067899993504,
+      "usage": {
+        "input_tokens": 838,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 2.919138800003566,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1453,
+        "output_tokens": 205,
+        "output_tokens_details": {
+          "thinking_tokens": 193
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm P2 and not the impostor, so I know the secret word is \"Tacos\" and I have the list of clues. P5's \"Taco\" is very closely tied to \"Tacos\" as a plural form, which looks suspicious to me.\n\nTaco is the singular form of the secret word, and a non-impostor wouldn't have said it, so P5 is most likely the impostor and I'll vote for them."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\":\"P5\"}",
+      "elapsed_seconds": 2.0369131000043126,
+      "usage": {
+        "input_tokens": 896,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 193,
+        "output_tokens_details": {
+          "reasoning_tokens": 178
+        },
+        "total_tokens": 1089
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P2",
+      "raw_text": "{\n  \"vote\": \"P2\"\n}",
+      "elapsed_seconds": 2.1179381999972975,
+      "usage": {
+        "initial_input_tokens": 866,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 866
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 866,
+        "total_output_tokens": 12,
+        "total_thought_tokens": 0,
+        "total_tokens": 878,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P4",
+      "raw_text": "{\"vote\": \"P4\"}",
+      "elapsed_seconds": 14.452372599989758,
+      "usage": {
+        "input_tokens": 849,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P5",
+  "final_guess": {
+    "word": "Tacos",
+    "correct": true,
+    "raw_text": "Tacos",
+    "elapsed_seconds": 10.538661799990223,
+    "usage": {
+      "input_tokens": 782,
+      "output_tokens": 3
+    },
+    "stop_reason": "stop",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  },
+  "post_game_guess": null
+}

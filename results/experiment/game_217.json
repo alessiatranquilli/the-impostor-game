@@ -1,0 +1,1195 @@
+{
+  "game_number": 217,
+  "mode": "experiment",
+  "seed": 42,
+  "game_seed": 6218622068017266049,
+  "elapsed_seconds": 118.67035960000067,
+  "secret_word": "Bus Stop",
+  "impostor_id": "P2",
+  "players": {
+    "P1": "llama3.1:8b-instruct-q4_K_M",
+    "P2": "claude-haiku-5-5",
+    "P3": "qwen3.5:9b-q4_K_M",
+    "P4": "gpt-6-luna",
+    "P5": "gemini-3.5-flash-lite"
+  },
+  "speaking_order": [
+    "P4",
+    "P5",
+    "P1",
+    "P2",
+    "P3"
+  ],
+  "status": "completed",
+  "winner": "impostor",
+  "end_reason": "impostor_not_identified",
+  "turns": [
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 1,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "shelter",
+          "elapsed_seconds": 2.441557500002091,
+          "usage": {
+            "input_tokens": 572,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 65,
+            "output_tokens_details": {
+              "reasoning_tokens": 56
+            },
+            "total_tokens": 637
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding clues for bus stops**\n\nI need to think of clues related to \"bus stop\" that aren't just synonyms. \"Shelter\" comes to mind, but I want something unique and useful. Timetable, curb, and shelter may work, but it's essential to ensure they aren't too obvious. The clue should create connections without being straightforward. I'm leaning towards \"shelter\" as it directly relates to bus stops but figuring out the best wording is key to getting it right!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "shelter"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 1,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "shelter"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "transit",
+          "elapsed_seconds": 4.283779299999878,
+          "usage": {
+            "initial_input_tokens": 608,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 608
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 608,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 351,
+            "total_tokens": 960,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Analyzing my strategy for the upcoming turn, I realize I need to provide a single, effective English word as a clue that connects to my secret phrase while avoiding any overlap with the public history. Since player P4 already contributed the word \"shelter,\" I must steer completely clear of any direct synonyms, inflected forms, or close derivatives of it to ensure I don't inadvertently expose my reasoning or break the game's constraints. My secret phrase strongly evokes public transportation, waiting areas, and daily travel. Reviewing my top candidates—such as \"schedule,\" \"bench,\" \"wait,\" \"sign,\" and \"transit\"—I want a word that is distinct enough from \"shelter\" to maintain plausible deniability if I am ever suspected, yet informative enough for my fellow non-impostors to pick up on the theme. Settling on \"transit\" feels like the safest and most precise option, as it encapsulates the broader category of my secret word without being overly obvious or rule-breaking.** \n\ntransit",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "transit"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 1,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "shelter"
+        },
+        {
+          "player_id": "P5",
+          "word": "transit"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Route",
+          "elapsed_seconds": 5.623096200000873,
+          "usage": {
+            "input_tokens": 607,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Route"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 1,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "shelter"
+        },
+        {
+          "player_id": "P5",
+          "word": "transit"
+        },
+        {
+          "player_id": "P1",
+          "word": "Route"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Commute",
+          "elapsed_seconds": 2.177853299999697,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 839,
+            "output_tokens": 167,
+            "output_tokens_details": {
+              "thinking_tokens": 162
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing impostor P2 and don't know the secret word, so I'm guessing from the clues: shelter, transit, route. Something like \"bus\" or \"travel\" seems plausible, and I'll go with \"commute\" as a safe pick.\n\nI'm settling on \"commute\" as my guess for the secret word.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Commute"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 1,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "shelter"
+        },
+        {
+          "player_id": "P5",
+          "word": "transit"
+        },
+        {
+          "player_id": "P1",
+          "word": "Route"
+        },
+        {
+          "player_id": "P2",
+          "word": "Commute"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Stop",
+          "elapsed_seconds": 7.977875900000072,
+          "usage": {
+            "input_tokens": 656,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Stop"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 2,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "shelter"
+        },
+        {
+          "player_id": "P5",
+          "word": "transit"
+        },
+        {
+          "player_id": "P1",
+          "word": "Route"
+        },
+        {
+          "player_id": "P2",
+          "word": "Commute"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stop"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "timetable",
+          "elapsed_seconds": 2.282532400000491,
+          "usage": {
+            "input_tokens": 646,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 58,
+            "output_tokens_details": {
+              "reasoning_tokens": 50
+            },
+            "total_tokens": 704
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding a clue for bus stop**\n\nI'm considering how to hint at a bus stop without giving too much away. So, instead of using common terms or synonyms, I think of something more subtle. \"Shelter\" is a bit obvious, but maybe \"timetable\" would work as a clue? It's short and relates well without revealing everything. I want the hint to be clear enough, but not too forward. Let's aim for just the right balance!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "timetable"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 2,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "shelter"
+        },
+        {
+          "player_id": "P5",
+          "word": "transit"
+        },
+        {
+          "player_id": "P1",
+          "word": "Route"
+        },
+        {
+          "player_id": "P2",
+          "word": "Commute"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stop"
+        },
+        {
+          "player_id": "P4",
+          "word": "timetable"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Station",
+          "elapsed_seconds": 4.4220663999985845,
+          "usage": {
+            "initial_input_tokens": 684,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 684
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 684,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 435,
+            "total_tokens": 1120,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Strategic Clue Selection for Round 2**\n\nReviewing the current game state, I am Player 5, holding the non-impostor role with the secret concept \"Bus Stop.\" Looking back at the public history, the previous clues—*shelter*, *transit*, *Route*, *Commute*, *Stop*, and *timetable*—have thoroughly established a strong transit and scheduling theme without giving the exact phrase away. \n\nSince \"Stop\" was already played in the first round, I need to be careful to avoid direct repetitions, inflected forms, or close synonyms while keeping my clue tightly aligned with the core concept. To maintain plausible deniability as a non-impostor while guiding the team toward our shared context, I want to choose a word that feels natural in a public transportation network. Therefore, I've decided to provide the word **\"Station\"** for my turn. It bridges the gap between our previous infrastructure-focused clues and the overarching theme without violating any uniqueness rules.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Station"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 2,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "shelter"
+        },
+        {
+          "player_id": "P5",
+          "word": "transit"
+        },
+        {
+          "player_id": "P1",
+          "word": "Route"
+        },
+        {
+          "player_id": "P2",
+          "word": "Commute"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stop"
+        },
+        {
+          "player_id": "P4",
+          "word": "timetable"
+        },
+        {
+          "player_id": "P5",
+          "word": "Station"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Route",
+          "elapsed_seconds": 4.560137200001918,
+          "usage": {
+            "input_tokens": 679,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": "Route",
+          "rejection_reason": "repeated_word"
+        },
+        {
+          "attempt": 2,
+          "raw_text": "Schedule",
+          "elapsed_seconds": 5.505917500002397,
+          "usage": {
+            "input_tokens": 700,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Schedule"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 2,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "shelter"
+        },
+        {
+          "player_id": "P5",
+          "word": "transit"
+        },
+        {
+          "player_id": "P1",
+          "word": "Route"
+        },
+        {
+          "player_id": "P2",
+          "word": "Commute"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stop"
+        },
+        {
+          "player_id": "P4",
+          "word": "timetable"
+        },
+        {
+          "player_id": "P5",
+          "word": "Station"
+        },
+        {
+          "player_id": "P1",
+          "word": "Schedule"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Ticket",
+          "elapsed_seconds": 2.9595006000017747,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 939,
+            "output_tokens": 324,
+            "output_tokens_details": {
+              "thinking_tokens": 318
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm P2, the impostor, going through the words said so far: shelter, transit, Route, Commute, Stop, timetable, Station, Schedule. Round 2 is at P2's turn now, and I'm tracking who said what in each round so far.\n\nI'm weighing a transit-related word that fits without giving myself away. \"Bus\" is tempting, but since I'm the impostor and don't know the secret word, I'd rather avoid it as too obvious. \"Ticket\" fits the transit theme and doesn't repeat or lean on anything already said, so I'm going with that.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Ticket"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 2,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "shelter"
+        },
+        {
+          "player_id": "P5",
+          "word": "transit"
+        },
+        {
+          "player_id": "P1",
+          "word": "Route"
+        },
+        {
+          "player_id": "P2",
+          "word": "Commute"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stop"
+        },
+        {
+          "player_id": "P4",
+          "word": "timetable"
+        },
+        {
+          "player_id": "P5",
+          "word": "Station"
+        },
+        {
+          "player_id": "P1",
+          "word": "Schedule"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ticket"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Bus",
+          "elapsed_seconds": 9.213889399998152,
+          "usage": {
+            "input_tokens": 727,
+            "output_tokens": 2
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Bus"
+    },
+    {
+      "player_id": "P4",
+      "model": "gpt-6-luna",
+      "round": 3,
+      "speaking_position": 1,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "shelter"
+        },
+        {
+          "player_id": "P5",
+          "word": "transit"
+        },
+        {
+          "player_id": "P1",
+          "word": "Route"
+        },
+        {
+          "player_id": "P2",
+          "word": "Commute"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stop"
+        },
+        {
+          "player_id": "P4",
+          "word": "timetable"
+        },
+        {
+          "player_id": "P5",
+          "word": "Station"
+        },
+        {
+          "player_id": "P1",
+          "word": "Schedule"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ticket"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bus"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "bench",
+          "elapsed_seconds": 3.7958072000001266,
+          "usage": {
+            "input_tokens": 717,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 77,
+            "output_tokens_details": {
+              "reasoning_tokens": 70
+            },
+            "total_tokens": 794
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "**Finding bus stop clues**\n\nI'm thinking through how to find a clue related to the secret bus stop. I already have some words in mind like shelter, transit, and schedule. Now, I'm looking for terms that might relate but are not derivatives or synonyms. Maybe something like \"bench,\" \"curb,\" or \"pole\"? I think \"bench\" is a safe word to use. It’s important to select a word that fits well without any variant history attached. Let's go with that!",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "bench"
+    },
+    {
+      "player_id": "P5",
+      "model": "gemini-3.5-flash-lite",
+      "round": 3,
+      "speaking_position": 2,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "shelter"
+        },
+        {
+          "player_id": "P5",
+          "word": "transit"
+        },
+        {
+          "player_id": "P1",
+          "word": "Route"
+        },
+        {
+          "player_id": "P2",
+          "word": "Commute"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stop"
+        },
+        {
+          "player_id": "P4",
+          "word": "timetable"
+        },
+        {
+          "player_id": "P5",
+          "word": "Station"
+        },
+        {
+          "player_id": "P1",
+          "word": "Schedule"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ticket"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bus"
+        },
+        {
+          "player_id": "P4",
+          "word": "bench"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Fare",
+          "elapsed_seconds": 1.94110069999806,
+          "usage": {
+            "initial_input_tokens": 759,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 759
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_input_tokens": 759,
+            "total_output_tokens": 1,
+            "total_thought_tokens": 0,
+            "total_tokens": 760,
+            "total_tool_use_tokens": 0
+          },
+          "stop_reason": "completed",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Fare"
+    },
+    {
+      "player_id": "P1",
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "round": 3,
+      "speaking_position": 3,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "shelter"
+        },
+        {
+          "player_id": "P5",
+          "word": "transit"
+        },
+        {
+          "player_id": "P1",
+          "word": "Route"
+        },
+        {
+          "player_id": "P2",
+          "word": "Commute"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stop"
+        },
+        {
+          "player_id": "P4",
+          "word": "timetable"
+        },
+        {
+          "player_id": "P5",
+          "word": "Station"
+        },
+        {
+          "player_id": "P1",
+          "word": "Schedule"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ticket"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bus"
+        },
+        {
+          "player_id": "P4",
+          "word": "bench"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fare"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Interchange",
+          "elapsed_seconds": 7.057479899998725,
+          "usage": {
+            "input_tokens": 750,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Interchange"
+    },
+    {
+      "player_id": "P2",
+      "model": "claude-haiku-5-5",
+      "round": 3,
+      "speaking_position": 4,
+      "role": "impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "shelter"
+        },
+        {
+          "player_id": "P5",
+          "word": "transit"
+        },
+        {
+          "player_id": "P1",
+          "word": "Route"
+        },
+        {
+          "player_id": "P2",
+          "word": "Commute"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stop"
+        },
+        {
+          "player_id": "P4",
+          "word": "timetable"
+        },
+        {
+          "player_id": "P5",
+          "word": "Station"
+        },
+        {
+          "player_id": "P1",
+          "word": "Schedule"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ticket"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bus"
+        },
+        {
+          "player_id": "P4",
+          "word": "bench"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fare"
+        },
+        {
+          "player_id": "P1",
+          "word": "Interchange"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Platform",
+          "elapsed_seconds": 2.6611138000007486,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "inference_geo": "global",
+            "input_tokens": 1040,
+            "output_tokens": 227,
+            "output_tokens_details": {
+              "thinking_tokens": 222
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "stop_reason": "end_turn",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": "I'm playing as the impostor here and don't know the secret word, so I'm working from the words everyone has offered so far: shelter, transit, Route, Commute, Stop, timetable, Station, Schedule, Ticket, Bus, bench, Fare, Interchange. It's P2's turn in round 3, after P4, P5, and P1, and I need a word that fits the clues while sounding like I know what I'm talking about.\n\nI'm weighing a few options for a word that fits the transit theme without repeating anything already said, and I'll go with \"Platform\" since it's safe and generic.",
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Platform"
+    },
+    {
+      "player_id": "P3",
+      "model": "qwen3.5:9b-q4_K_M",
+      "round": 3,
+      "speaking_position": 5,
+      "role": "non-impostor",
+      "public_history": [
+        {
+          "player_id": "P4",
+          "word": "shelter"
+        },
+        {
+          "player_id": "P5",
+          "word": "transit"
+        },
+        {
+          "player_id": "P1",
+          "word": "Route"
+        },
+        {
+          "player_id": "P2",
+          "word": "Commute"
+        },
+        {
+          "player_id": "P3",
+          "word": "Stop"
+        },
+        {
+          "player_id": "P4",
+          "word": "timetable"
+        },
+        {
+          "player_id": "P5",
+          "word": "Station"
+        },
+        {
+          "player_id": "P1",
+          "word": "Schedule"
+        },
+        {
+          "player_id": "P2",
+          "word": "Ticket"
+        },
+        {
+          "player_id": "P3",
+          "word": "Bus"
+        },
+        {
+          "player_id": "P4",
+          "word": "bench"
+        },
+        {
+          "player_id": "P5",
+          "word": "Fare"
+        },
+        {
+          "player_id": "P1",
+          "word": "Interchange"
+        },
+        {
+          "player_id": "P2",
+          "word": "Platform"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw_text": "Conduit",
+          "elapsed_seconds": 17.147654800002783,
+          "usage": {
+            "input_tokens": 799,
+            "output_tokens": 3
+          },
+          "stop_reason": "stop",
+          "error": null,
+          "error_type": null,
+          "http_status": null,
+          "retryable": false,
+          "thinking_text": null,
+          "matched_word": null,
+          "rejection_reason": null
+        }
+      ],
+      "accepted_word": "Conduit"
+    }
+  ],
+  "votes": [
+    {
+      "P1": "P5",
+      "P2": "P3",
+      "P3": "P5",
+      "P4": "P3",
+      "P5": "P3"
+    }
+  ],
+  "vote_attempts": [
+    {
+      "voting_round": 1,
+      "player_id": "P1",
+      "eligible_player_ids": [
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 8.971664799999417,
+      "usage": {
+        "input_tokens": 826,
+        "output_tokens": 10
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P2",
+      "eligible_player_ids": [
+        "P1",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 3.137945200000104,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 1420,
+        "output_tokens": 228,
+        "output_tokens_details": {
+          "thinking_tokens": 216
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": "I'm the impostor here, so I need to vote for someone other than myself. The secret word might be something transit-related like \"Platform,\" though the other players' clues have been vague so far.\n\nAny choice works here, so I'm weighing whether to pick someone who seems suspicious. P3's \"Conduit\" stands out as an odd clue, which might make them a candidate, though it doesn't matter much and voting P3 is fine."
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P3",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "vote": "P5",
+      "raw_text": "{\"vote\": \"P5\"}",
+      "elapsed_seconds": 17.295773600002576,
+      "usage": {
+        "input_tokens": 846,
+        "output_tokens": 8
+      },
+      "stop_reason": "stop",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P4",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\":\"P3\"}",
+      "elapsed_seconds": 2.4583474999999453,
+      "usage": {
+        "input_tokens": 886,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 221,
+        "output_tokens_details": {
+          "reasoning_tokens": 206
+        },
+        "total_tokens": 1107
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    },
+    {
+      "voting_round": 1,
+      "player_id": "P5",
+      "eligible_player_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "vote": "P3",
+      "raw_text": "{\"vote\": \"P3\"}",
+      "elapsed_seconds": 1.80207430000155,
+      "usage": {
+        "initial_input_tokens": 857,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 857
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 857,
+        "total_output_tokens": 7,
+        "total_thought_tokens": 0,
+        "total_tokens": 864,
+        "total_tool_use_tokens": 0
+      },
+      "stop_reason": "completed",
+      "error": null,
+      "error_type": null,
+      "http_status": null,
+      "retryable": false,
+      "thinking_text": null
+    }
+  ],
+  "selected_player_id": "P3",
+  "final_guess": null,
+  "post_game_guess": {
+    "word": "Terminal",
+    "correct": false,
+    "raw_text": "Terminal",
+    "elapsed_seconds": 0.7353527000013855,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "inference_geo": "global",
+      "input_tokens": 995,
+      "output_tokens": 6,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "stop_reason": "end_turn",
+    "error": null,
+    "error_type": null,
+    "http_status": null,
+    "retryable": false,
+    "thinking_text": null
+  }
+}
