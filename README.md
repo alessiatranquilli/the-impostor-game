@@ -4,7 +4,7 @@ In *The Impostor Game*, four players know a secret word and one does not. Each p
 
 This project investigates how five Large Language Models (LLMs) choose their clues, how much information these clues reveal and how players use them to identify the impostor. Across 450 simulated games, non-impostors tended to give more revealing clues in the first round, while some models showed a preference for specific positions in the voting list.
 
-[Read the paper](The_Impostor_Game_Alessia_Tranquilli.pdf)
+[Read the paper](report.pdf)
 
 ## Analysis
 
