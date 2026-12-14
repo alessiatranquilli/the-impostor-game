@@ -20,17 +20,6 @@ This project investigates how five Large Language Models (LLMs) choose their clu
 - [experiments](experiments/) contains the scripts for preparing the data and running games.
 - [results](results/experiment/) contains the run plan and all 450 game logs.
 
-## Running the notebooks
-
-The notebooks use the saved logs and require no API keys. With Python 3.12, install the following dependencies and download Open English WordNet.
-
-```bash
-python -m pip install numpy scipy matplotlib wn pydantic jupyterlab
-python -c "import wn; wn.download('oewn:2025')"
-```
-
-Download `numberbatch-en-19.08.txt.gz` from [ConceptNet Numberbatch](https://github.com/commonsense/conceptnet-numberbatch#downloads) and place it in `data/processed/.embedding_cache/` without extracting it. Run `python -m jupyterlab` from the repository root.
-
 ---
 
 Alessia Tranquilli · Natural Language Processing · Università degli Studi di Milano
